@@ -137,6 +137,28 @@ async function playFrom(i) {
 }
 function stopPlay() { playing = false; hush(); document.querySelectorAll('.sent.live').forEach(e => e.classList.remove('live')); const a = $('#all'); if (a) a.innerHTML = ico.play + 'Listen'; }
 
+/* ---------- character breakdown + stroke order ---------- */
+let STK = null;
+const strokes = () => STK || (STK = fetch('strokes.json').then(r => r.json()).catch(() => ({})));
+let svgN = 0;
+function strokeSvg(g) {
+  const id = 'k' + (++svgN);
+  return `<svg viewBox="0 0 1024 1024" class="stk" role="img" aria-label="Stroke order, tap to replay"><g transform="scale(1,-1) translate(0,-900)">${g[0].map((s, i) => `<clipPath id="${id}-${i}"><path d="${s}"/></clipPath><path d="${s}" class="ghost"/>
+    <path d="M${g[1][i].map(p => p.join(' ')).join(' L')}" clip-path="url(#${id}-${i})" class="ink" pathLength="1" style="animation-delay:${i * .45}s"/>`).join('')}</g></svg>`;
+}
+function charBlocks(w) {
+  const C = window.CHARS || {};
+  return [...new Set(w)].filter(c => C[c]).map(c => { const x = C[c];
+    return `<div class="cb"><button class="cstk" data-ch="${esc(c)}" aria-label="Replay stroke order of ${esc(c)}"><span class="hzph">${esc(c)}</span></button>
+     <div class="cinfo"><div class="cdef"><b>${esc(c)}</b> ${esc(x.d)}</div>
+     <div class="parts">${x.p.map(p => `<span class="part ${p[3]}"><b>${esc(p[0])}</b>${p[1] ? ' ' + esc(p[1]) : ''}${p[3] === 'sound' ? ' · ' + esc(p[2]) : ''}</span>`).join('<i>+</i>')}</div>
+     ${x.h ? `<p class="hint">${esc(x.h)}</p>` : ''}</div></div>`; }).join('');
+}
+async function fillStrokes(root) {
+  const G = await strokes();
+  root.querySelectorAll('.cstk').forEach(b => { const g = G[b.dataset.ch]; if (g) b.innerHTML = strokeSvg(g); });
+}
+
 /* ---------- word drawer ---------- */
 let pick = null;
 function openWord(btn) {
@@ -144,6 +166,7 @@ function openWord(btn) {
   pick = {w: tok[0], p: tok[1], g: tok[2], story: cur.id, si};
   $('#dhz').innerHTML = [...tok[0]].map((c, i) => `<span class="c${tone(tok[1][i] || '')}">${esc(c)}</span>`).join('');
   $('#dpy').textContent = tok[1].join(''); $('#dgl').textContent = tok[2];
+  $('#dchars').innerHTML = charBlocks(tok[0]); fillStrokes($('#dchars'));
   const has = !!st.cards[tok[0]];
   $('#dsave').textContent = has ? 'Saved' : 'Save to review'; $('#dsave').disabled = has;
   $('#chop').classList.toggle('hit', false); $('#chop').style.opacity = has ? 1 : 0;
@@ -476,6 +499,7 @@ document.addEventListener('click', e => {
   if (t.classList.contains('w') && t.closest('.slip')) return sayWord(t.dataset.w);
   if (t.id === 'fin') { st.done[cur.id] = true; save(); t.style.opacity = 1; t.classList.add('hit'); t.querySelector('small').textContent = 'Read'; return; }
   if (t.id === 'dx') return closeWord();
+  if (t.dataset.ch) { const s = t.querySelector('svg'); if (s) { const c = s.cloneNode(true); s.replaceWith(c); } return; }
   if (t.id === 'dplay') return sayWord(pick.w);
   if (t.id === 'dsave') return saveWord();
   if (t.id === 'show') { $('#ans').classList.remove('hide'); $('.slip').classList.remove('nopy'); $('#act').classList.add('hide'); $('#gr').classList.remove('hide'); return sayWord(rv.w); }

@@ -17,3 +17,9 @@ Audio currently uses the browser's built-in Chinese voices. Pre-recorded MP3s (o
 - `tools/preview.py`: inlines everything into one HTML file
 
 Run locally: `python3 -m http.server` in this folder.
+
+## Credits
+- Character parts, hints and stroke order: [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) (dictionary: LGPL; stroke graphics: Arphic Public License). Built with `python3 tools/build_chars.py <makemeahanzi dir> .`
+- HSK 3.0 word lists: [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT)
+- Voices: [Kokoro-82M-v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) (Apache-2.0)
+- Scheduling: [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) (MIT)

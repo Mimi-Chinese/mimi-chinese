@@ -33,12 +33,13 @@
   <button class="btn ghost" id="dplay"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg>Hear it</button>
   <button class="btn red" id="dsave">Save to review</button>
  </div>
+ <div id="dchars" class="chars"></div>
 </aside>
 
 <aside class="guide" id="guide" aria-label="How to use"><div class="in">
  <button class="icon" id="gx" aria-label="Close"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
  <h2>How to use it</h2>
- <section id="g-read"><b>读</b><h3>Read and listen</h3><p>Stories are on shelves by level: level 1 uses the first ~500 words, level 2 adds ~750 more, level 3 another ~950. Start at level 1 and pick any book. Press <strong>Listen</strong> for the whole story, or the small play arrow by a line for one sentence. <strong>Tap any word</strong> to hear it and see its meaning, then <strong>Save</strong> it to review later. Tap <strong>EN</strong> under a line to see it in English, or turn on <strong>English</strong> at the top for every line. The pinyin buttons show pinyin always, only for words you haven't learned yet, or never. At the end, tap <strong>Mark as read</strong>. <strong>Listen mode</strong> (under the shelves) plays stories hands free, each line twice.</p></section>
+ <section id="g-read"><b>读</b><h3>Read and listen</h3><p>Stories are on shelves by level: level 1 uses the first ~500 words, level 2 adds ~750 more, level 3 another ~950. Start at level 1 and pick any book. Press <strong>Listen</strong> for the whole story, or the small play arrow by a line for one sentence. <strong>Tap any word</strong> to hear it and see its meaning, then <strong>Save</strong> it to review later. Tap <strong>EN</strong> under a line to see it in English, or turn on <strong>English</strong> at the top for every line. The pinyin buttons show pinyin always, only for words you haven't learned yet, or never. Under each word you'll see how its characters are built: the parts, which part gives the meaning and which gives the sound, a memory hint, and the stroke order (tap a character to replay it). At the end, tap <strong>Mark as read</strong>. <strong>Listen mode</strong> (under the shelves) plays stories hands free, each line twice.</p></section>
  <section id="g-review"><b>记</b><h3>Review</h3><p>Every word you saved comes back inside its sentence. Read it and say it out loud, then press <strong>Show meaning</strong> and be honest: <strong>Again</strong> if you forgot, <strong>Hard</strong>, <strong>Good</strong> or <strong>Easy</strong>. The app decides when you see it next (the times are on the buttons). The number on Review is how many cards are waiting.</p></section>
  <section id="g-tones"><b>声</b><h3>Tones</h3><p>Press the speaker and listen. Then <strong>swipe the shape of the pitch</strong> left to right on the big pad: flat for tone 1, up for tone 2, down and back up for tone 3, down for tone 4. You can also tap one of the four shapes under the pad. In <strong>Tone pairs</strong> you draw two shapes, one per syllable. A set is 10 sounds.</p></section>
  <section id="g-speak"><b>说</b><h3>Speak</h3><p>Shadowing: press <strong>Listen</strong>, then the round <strong>record</strong> button, say the same line, and press it again to stop. Your pitch is drawn as a dark line over the coloured target shapes, which already include the tone changes Mandarin makes in real speech (like 你好 said as ní hǎo). A <strong>filled</strong> dot means that syllable was close, <strong>hollow</strong> means try again. <strong>Mine</strong> plays your recording back. It's a rough guide, so trust your ears too.</p></section>
@@ -48,6 +49,7 @@
 
 <script src="firebase-config.js"></script>
 <script src="stories.js"></script>
+<script src="chars.js"></script>
 <script src="fsrs.js"></script>
 <script src="app.js"></script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai'))navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).catch(()=>{})</script>

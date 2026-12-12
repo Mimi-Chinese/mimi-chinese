@@ -114,7 +114,7 @@ button.w:hover{background:var(--wash)}
 @keyframes thump{0%{transform:scale(2.2) rotate(10deg);opacity:0}100%{transform:scale(1) rotate(-8deg);opacity:1}}
 
 /* ---------- drawer ---------- */
-.drawer{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);color:var(--bg);padding:40px 24px max(28px,env(safe-area-inset-bottom));
+.drawer{position:fixed;left:0;right:0;bottom:0;z-index:30;max-height:88vh;overflow-y:auto;overscroll-behavior:contain;background:var(--ink);color:var(--bg);padding:40px 24px max(28px,env(safe-area-inset-bottom));
  transform:translateY(110%);transition:transform .35s cubic-bezier(.2,1,.3,1);border-radius:50% 50% 0 0/40px 40px 0 0;max-width:720px;margin:auto}
 .drawer:not(.up){visibility:hidden;transition:transform .35s,visibility 0s .35s}
 .drawer.up{transform:none}
@@ -206,3 +206,21 @@ button.w:hover{background:var(--wash)}
 .pform input{height:52px;border-radius:16px;border:2px solid var(--wash);background:var(--bg);color:var(--ink);font:16px var(--ui);padding:0 16px}
 .pform input:focus{outline:none;border-color:var(--brand)}
 .row2{display:flex;gap:10px;flex-wrap:wrap}.row2 .btn{flex:1}
+.chars{margin-top:22px;display:grid;gap:18px}
+.cb{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--bg) 18%,transparent)}
+.cstk{width:96px;height:96px;border-radius:20px;background:color-mix(in srgb,var(--bg) 8%,transparent);display:grid;place-items:center;
+ background-image:linear-gradient(color-mix(in srgb,var(--bg) 12%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--bg) 12%,transparent) 1px,transparent 1px);background-size:50% 50%;background-position:center}
+.hzph{font:56px/1 var(--hz);opacity:.3}
+.stk{width:86px;height:86px}
+.stk .ghost{fill:color-mix(in srgb,var(--bg) 16%,transparent)}
+.stk .ink{fill:none;stroke:var(--bg);stroke-width:140;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.02;stroke-dashoffset:1.02;animation:drawk .45s ease-out forwards}
+@keyframes drawk{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.stk .ink{stroke-dashoffset:0}}
+.cdef{font-size:16px;opacity:.9}.cdef b{font:24px var(--hz);font-weight:600;margin-right:6px}
+.parts{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+.parts i{opacity:.5;font-style:normal}
+.part{font-size:14px;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--bg) 12%,transparent)}
+.part b{font:17px var(--hz);font-weight:600}
+.part.meaning{background:color-mix(in srgb,var(--t3) 45%,transparent)}
+.part.sound{background:color-mix(in srgb,var(--t2) 45%,transparent)}
+.hint{margin:8px 0 0;font-size:15px;opacity:.85}
