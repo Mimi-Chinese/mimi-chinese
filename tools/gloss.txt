@@ -770,3 +770,7 @@
 那年 that year
 陌生人 stranger
 麻雀 sparrow
+八十五 eighty-five
+上半场 first half
+下半场 second half
+邮递员 postman
