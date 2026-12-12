@@ -18679,3 +18679,163 @@
 刚 开始 ， 爸爸 跑 五 分钟 就 累 了 ， 他们 就 一边 走 一边 聊天 。 | At first Dad tired after five minutes, so they walked and chatted.
 半 年 以后 ， 爸爸 已经 能 一 口 气 跑 三 公里 了 ， 体检 的 结果 也 好 了 很 多 。 | Six months later Dad could run three km without stopping, and his check-up results had improved greatly.
 小星 发现 ， 这 半 年 他 跟 爸爸 说 的 话 ， 比 过去 十 年 加 起来 还 多 。 | Xiaoxing found he'd talked more with Dad in those six months than in the previous ten years combined.
+# 下午 去 哪儿 | Where to go this afternoon
+@ 1
+“ 下午 你 去 哪儿 ？ ” | "Where are you going this afternoon?"
+“ 我 去 学校 。 ” | "I'm going to school."
+“ 你 去 学校 做 什么 ？ ” | "What are you doing at school?"
+“ 我 去 打 球 。 ” | "I'm playing ball."
+“ 我 能 去 吗 ？ ” | "Can I come?"
+“ 能 ， 我们 一起 去 吧 ！ ” | "Yes, let's go together!"
+# 米米 在 哪儿 睡觉 | Where Mimi sleeps
+@ 1
+米米 喜欢 睡觉 。 | Mimi likes sleeping.
+早上 ， 它 在 床 上 睡觉 。 | In the morning she sleeps on the bed.
+中午 ， 它 在 桌子 上 睡觉 。 | At noon she sleeps on the table.
+下午 ， 它 在 椅子 上 睡觉 。 | In the afternoon she sleeps on the chair.
+晚上 ， 它 在 我 的 书 上 睡觉 ！ | In the evening she sleeps on my book!
+我 说 ： “ 米米 ， 我 要 看 书 ！ ” | I say: "Mimi, I want to read!"
+# 一 杯 水 | A cup of water
+@ 1
+爷爷 说 ： “ 我 想 喝 水 。 ” | Grandpa says: "I want some water."
+我 去 给 爷爷 拿 水 。 | I go to get Grandpa water.
+水 很 热 。 | The water is hot.
+我 说 ： “ 爷爷 ， 水 很 热 ， 你 等 一下 。 ” | I say: "Grandpa, the water's hot; wait a moment."
+十 分钟 以后 ， 爷爷 喝 了 水 。 | Ten minutes later Grandpa drinks it.
+爷爷 说 ： “ 谢谢 你 ！ ” | Grandpa says: "Thank you!"
+# 我 的 朋友 小 雨 | My friend Xiaoyu
+@ 1
+小 雨 是 我 的 好 朋友 。 | Xiaoyu is my good friend.
+她 很 漂亮 。 | She's very pretty.
+她 喜欢 看 书 。 | She likes reading.
+她 也 喜欢 喝 茶 。 | She also likes drinking tea.
+她 家 有 一 只 狗 。 | She has a dog at home.
+我们 每天 一起 去 学校 。 | We go to school together every day.
+# 太 好 了 | That's great
+@ 1
+今天 我 很 高兴 。 | I'm very happy today.
+爸爸 回来 了 。 | Dad came back.
+他 给 我 买 了 一 本 书 。 | He bought me a book.
+妈妈 做 了 很 多 好吃 的 菜 。 | Mom made lots of tasty dishes.
+我们 一起 吃 饭 。 | We eat together.
+太 好 了 ！ | That's great!
+# 看 电视 | Watching TV
+@ 1
+晚上 ， 我们 一起 看 电视 。 | In the evening we watch TV together.
+爸爸 想 看 打 球 。 | Dad wants to watch a ball game.
+妈妈 想 看 电影 。 | Mom wants to watch a film.
+我 想 看 小 狗 的 电视 。 | I want to watch a show about puppies.
+最后 ， 我们 看 了 电影 。 | In the end we watched the film.
+小 白 在 我 旁边 睡 了 。 | Xiaobai fell asleep beside me.
+# 去 商店 买 东西 | Shopping
+@ 1
+今天 我 和 妈妈 去 商店 。 | Today Mom and I go to the shop.
+我们 买 了 米 。 | We bought rice.
+我们 买 了 水果 。 | We bought fruit.
+我们 也 买 了 茶 。 | We also bought tea.
+东西 很 多 ， 我 和 妈妈 一起 拿 。 | There were lots of things; Mom and I carried them together.
+我们 坐 车 回家 。 | We took the bus home.
+# 我 是 中国 人 | I'm Chinese
+@ 1
+我 叫 大明 。 | My name is Daming.
+我 是 中国 人 。 | I'm Chinese.
+我 家 在 北京 。 | My home is in Beijing.
+我 十 岁 了 。 | I'm ten.
+我 有 一 个 妹妹 。 | I have a little sister.
+我们 都 喜欢 小 狗 。 | We both like puppies.
+# 你 在 做 什么 | What are you doing
+@ 1
+“ 你 在 做 什么 ？ ” | "What are you doing?"
+“ 我 在 写 字 。 ” | "I'm writing characters."
+“ 你 写 的 是 什么 字 ？ ” | "What characters are you writing?"
+“ 我 写 的 是 ‘ 猫 ’ 。 ” | "I'm writing 'cat'."
+“ 你 写 得 很 好 ！ ” | "You write it well!"
+“ 谢谢 ！ ” | "Thanks!"
+# 小 白 想 吃 | Xiaobai wants to eat
+@ 1
+我 在 吃 饭 。 | I'm eating.
+小 白 看 着 我 。 | Xiaobai watches me.
+它 想 吃 我 的 饭 。 | He wants my food.
+我 说 ： “ 不 行 ， 这 是 我 的 ！ ” | I say: "No, this is mine!"
+小 白 不 高兴 了 。 | Xiaobai is unhappy.
+我 给 了 它 一点儿 肉 ， 它 又 高兴 了 。 | I give him a little meat, and he's happy again.
+# 两千 个 故事 | Two thousand stories
+@ 5
+王 老师 退休 以后 ， 开始 给 社区 里 的 孩子 们 讲 故事 ， 每天 一 个 ， 从来 不 重复 。 | After retiring, Teacher Wang began telling the community's children a story every day, never repeating one.
+有 的 故事 是 她 从 书 里 看 来 的 ， 有 的 是 她 自己 的 经历 ， 还 有 的 是 她 自己 想 出来 的 。 | Some came from books, some from her own life, and some she made up herself.
+孩子 们 每天 放学 以后 都 跑 到 她 家 门 口 ， 坐 在 小 凳子 上 等 。 | Every day after school the children ran to her door and sat on little stools waiting.
+有 一 天 ， 一 个 孩子 问 她 ： “ 王 奶奶 ， 您 的 故事 什么 时候 会 讲 完 ？ ” | One day a child asked: "Grandma Wang, when will your stories run out?"
+王 老师 笑 着 说 ： “ 只 要 你们 还 愿意 听 ， 我 的 故事 就 永远 讲 不 完 。 ” | Teacher Wang smiled: "As long as you want to listen, my stories will never run out."
+五 年 以后 ， 她 讲 了 两千 多 个 故事 ， 那些 孩子 里 ， 有 好 几 个 已经 开始 自己 写 故事 了 。 | Five years later she'd told over two thousand stories, and several of those children had begun writing their own.
+# 在 路上 | On the road
+@ 5
+小星 辞职 以后 ， 骑 自行车 从 北京 出发 ， 计划 用 三 个 月 骑 到 云南 。 | After quitting his job, Xiaoxing set off from Beijing by bicycle, planning to reach Yunnan in three months.
+朋友 们 都 觉得 他 疯 了 ， 父母 更是 担心 得 睡 不 着 觉 。 | Friends thought he was mad, and his parents were too worried to sleep.
+一 路 上 ， 他 遇到 过 大 雨 、 迷路 、 车 坏 ， 也 有 好 几 次 想 放弃 。 | Along the way he met heavy rain, got lost, had breakdowns, and wanted to quit several times.
+可是 他 也 遇到 了 很 多 好 人 ： 给 他 免费 住宿 的 农民 、 帮 他 修 车 的 师傅 、 请 他 吃 饭 的 陌生人 。 | But he also met many good people: farmers who housed him free, mechanics who fixed his bike, strangers who fed him.
+到达 云南 的 那 天 ， 他 站 在 山 上 ， 看 着 远处 的 雪山 ， 哭 得 像 个 孩子 。 | The day he reached Yunnan, he stood on a mountain gazing at distant snow peaks and wept like a child.
+他 说 ， 这 次 旅行 让 他 明白 ， 这 个 世界 比 他 想象 的 更 大 ， 也 更 温暖 。 | He said the trip taught him the world is bigger and warmer than he'd imagined.
+# 米米 的 一 天 | A day in Mimi's life
+@ 5
+早上 六 点 ， 米米 准时 叫醒 小月 ， 然后 监督 她 准备 早饭 ， 一 分钟 都 不 能 晚 。 | At six sharp Mimi wakes Xiaoyue, then supervises breakfast preparation; not a minute's delay is allowed.
+小月 出门 以后 ， 米米 会 先 在 整个 家 里 走 一 遍 ， 确定 一切 都 在 它 的 控制 之 下 。 | After Xiaoyue leaves, Mimi walks through the whole home to ensure everything is under her control.
+上午 ， 它 在 阳台 上 晒 太阳 ， 偶尔 看看 窗户 外面 的 鸟 ， 但是 早就 懒 得 去 追 了 。 | Mornings she sunbathes on the balcony, occasionally eyeing birds outside, long past bothering to chase them.
+下午 ， 它 会 换 好 几 个 地方 睡觉 ， 沙发 、 书架 、 小月 的 枕头 ， 根据 阳光 的 位置 来 决定 。 | Afternoons she naps in several spots, sofa, bookshelf, Xiaoyue's pillow, depending on where the sun falls.
+晚上 小月 回家 ， 它 会 假装 不 在意 ， 可是 总是 第一 个 走 到 门 口 。 | When Xiaoyue comes home in the evening she pretends not to care but is always first to the door.
+小月 常 说 ， 米米 的 生活 ， 比 她 自己 的 有 规律 多 了 。 | Xiaoyue often says Mimi's life is far more orderly than her own.
+# 父亲 的 手 | Father's hands
+@ 5
+小星 的 父亲 是 一 名 建筑 工人 ， 干 了 三十 年 ， 双手 又 粗 又 硬 ， 上面 全 是 伤 。 | Xiaoxing's father was a construction worker for thirty years; his hands are rough and hard, covered in scars.
+小时候 ， 小星 有点儿 不好意思 让 同学 看到 父亲 的 手 ， 觉得 不 好看 。 | As a child Xiaoxing was a bit embarrassed for classmates to see his father's hands, thinking them ugly.
+上 大学 以后 ， 他 在 城市 里 看到 一 栋 栋 高楼 ， 才 知道 这些 楼 都 是 像 父亲 这样 的 人 建 起来 的 。 | At university, seeing tower after tower in the city, he realised they were built by people like his father.
+有 一 次 回家 ， 他 拉 着 父亲 的 手 看 了 很 久 ， 父亲 有点儿 不 自在 ， 问 他 怎么 了 。 | Home once, he held his father's hands and looked at them a long time; his father, a bit uneasy, asked what was wrong.
+小星 说 ： “ 爸 ， 这 是 我 见 过 的 最 了不起 的 一 双 手 。 ” | Xiaoxing said: "Dad, these are the most remarkable hands I've ever seen."
+父亲 没有 说话 ， 转 过 头 去 ， 小星 看到 他 的 眼睛 红 了 。 | His father said nothing and turned his head away; Xiaoxing saw his eyes had reddened.
+# 一 只 鸟 的 选择 | A bird's choice
+@ 5
+小月 的 医院 救 了 一 只 受伤 的 野 鸽子 ， 养 了 一 个 月 ， 伤 好 了 。 | Xiaoyue's clinic saved an injured wild pigeon and cared for it a month until it healed.
+放 它 走 的 那 天 ， 鸽子 飞 了 一 圈 ， 又 回到 了 医院 的 窗台 上 。 | On release day it flew one circle and came back to the clinic's windowsill.
+大家 以为 它 还 没有 完全 恢复 ， 可是 检查 以后 ， 一切 都 很 正常 。 | Everyone thought it hadn't fully recovered, but checks showed all was normal.
+从那以后 ， 鸽子 每天 白天 出去 ， 晚上 就 回到 窗台 上 睡觉 ， 已经 一 年 多 了 。 | Since then it goes out by day and returns to the sill to sleep at night, for over a year now.
+医院 的 同事 们 给 它 搭 了 一 个 小 窝 ， 还 给 它 起 了 一 个 名字 ， 叫 “ 回来 ” 。 | Colleagues built it a little nest and named it "Comeback".
+小月 想 ， 也许 对 这 只 鸟 来说 ， 家 不 是 它 出生 的 地方 ， 而是 有人 关心 它 的 地方 。 | Xiaoyue thinks perhaps for this bird, home isn't where it was born but where someone cares about it.
+# 读书 的 意义 | Why we read
+@ 5
+小星 的 侄子 问 他 ： “ 现在 什么 都 可以 在 网上 查 到 ， 为什么 还 要 读书 ？ ” | Xiaoxing's nephew asked: "Now everything's searchable online, why still read books?"
+小星 想 了 想 ， 没有 直接 回答 ， 而是 给 了 侄子 一 本 小说 ， 让 他 读 完 再 来 找 他 。 | Xiaoxing thought, didn't answer directly, but gave him a novel and told him to come back once he'd read it.
+一 个 星期 以后 ， 侄子 来 了 ， 眼睛 红 了 ， 说 书 里 的 主人公 最后 太 可怜 了 。 | A week later the nephew returned, eyes red, saying the protagonist's ending was so sad.
+他 说 ， 读 的 时候 ， 他 好像 也 跟 主人公 一起 经历 了 一 生 。 | He said reading it felt like living a whole life alongside the protagonist.
+小星 说 ： “ 这 就是 答案 。 网上 能 告诉 你 信息 ， 可是 书 能 让 你 活 过 很 多 种 人生 。 ” | Xiaoxing said: "That's your answer. The internet gives information, but books let you live many lives."
+侄子 点 了 点 头 ， 又 从 小星 的 书架 上 拿 了 两 本 书 。 | The nephew nodded and took two more books from Xiaoxing's shelf.
+# 被 需要 的 感觉 | Being needed
+@ 5
+小月 的 外公 退休 以后 ， 整天 在 家 里 看 电视 ， 话 越来越 少 ， 脾气 也 越来越 坏 。 | After retiring, Xiaoyue's grandpa watched TV all day, spoke less and less, and grew ill-tempered.
+医生 说 他 身体 没有 问题 ， 可能 是 觉得 自己 没 用 了 ， 心情 不 好 。 | The doctor said he was physically fine, probably just feeling useless and low.
+小月 想 了 一 个 办法 ， 请 外公 帮 她 照顾 医院 里 一些 住院 的 小 动物 。 | Xiaoyue had an idea: ask Grandpa to help care for some hospitalised animals at her clinic.
+外公 开始 有点儿 不 情愿 ， 可是 去 了 几 次 以后 ， 就 每天 准时 到 。 | Grandpa was reluctant at first but after a few visits came punctually every day.
+他 给 小 狗 们 喂 饭 ， 陪 小 猫 们 晒 太阳 ， 还 记住 了 每 一 只 动物 的 名字 和 脾气 。 | He fed the puppies, sunned with the kittens, and learned every animal's name and temperament.
+外婆 说 ， 外公 好像 一下子 年轻 了 十 岁 ， 原来 人 最 需要 的 ， 是 被 需要 的 感觉 。 | Grandma said he seemed ten years younger; what people need most is to feel needed.
+# 城市 的 灯光 | City lights
+@ 5
+小星 加班 到 深夜 ， 站 在 公司 二十 层 的 窗户 前 ， 看 着 外面 的 城市 。 | Working late into the night, Xiaoxing stood at the twentieth-floor window looking at the city.
+无数 的 窗户 还 亮 着 灯 ， 每 一 盏 灯 后面 ， 都 有 一 个 人 在 忙碌 。 | Countless windows were still lit, each lamp with someone busy behind it.
+他 想起 小时候 在 农村 ， 天 一 黑 ， 整个 村子 就 安静 下来 ， 只 能 看到 满 天 的 星星 。 | He recalled his rural childhood: when night fell the village went quiet, with only a sky full of stars.
+现在 他 住 在 城市 里 ， 已经 很 多 年 没有 看 过 那样 的 星星 了 。 | Now in the city, he hadn't seen such a starry sky in years.
+那 年 春节 ， 他 回 了 老家 ， 晚上 一个人 走 到 村 外 的 田 边 ， 抬 头 看 天 。 | That Spring Festival he went home and at night walked alone to the field's edge outside the village and looked up.
+满 天 的 星星 一 如 当年 ， 他 突然 觉得 ， 不管 走 多 远 ， 总 有 一些 东西 在 原地 等 着 他 。 | The stars were as they'd always been, and he suddenly felt that however far he went, some things wait for him where they always were.
+# 小 白 的 晚年 | Xiaobai's later years
+@ 5
+小 白 九 岁 了 ， 耳朵 开始 不 太 灵 ， 有时候 小月 叫 它 好 几 声 ， 它 才 慢慢 地 转 过 头 来 。 | Xiaobai is nine; his hearing is going, and sometimes Xiaoyue calls several times before he slowly turns.
+它 不 再 追 球 了 ， 散步 的 时候 也 走 得 很 慢 ， 喜欢 在 每 一 棵 树 下 停 很 久 。 | He no longer chases balls and walks slowly, lingering under every tree.
+小月 学 会 了 用 手势 跟 它 交流 ， 拍 拍 腿 是 “ 过来 ” ， 举 起 手 是 “ 坐 下 ” 。 | Xiaoyue has learned to communicate with hand signs: a pat on the leg means "come", a raised hand means "sit".
+小 白 很 快 就 学 会 了 ， 好像 一点儿 都 不 在乎 听 不 见 。 | Xiaobai learned quickly, as if not minding his deafness at all.
+米米 虽然 比 它 还 老 ， 却 好像 在 照顾 它 ， 晚上 总是 睡 在 它 旁边 。 | Mimi, though older still, seems to look after him, always sleeping beside him at night.
+小月 看 着 两 个 老 朋友 靠 在 一起 ， 心里 很 平静 ： 只 要 在 一起 ， 老 也 没 什么 可怕 的 。 | Watching the two old friends curled together, Xiaoyue feels at peace: together, growing old holds nothing to fear.
+# 写 给 未来 的 自己 | To my future self
+@ 5
+小月 三十 岁 生日 那 天 ， 拿 出 了 十五 岁 时 写 给 自己 的 信 ， 又 读 了 一 遍 。 | On her thirtieth birthday Xiaoyue took out the letter she wrote herself at fifteen and read it again.
+那 时候 的 她 希望 成为 兽医 ， 希望 米米 一直 在 身边 ， 希望 永远 不 要 变成 无聊 的 大人 。 | Back then she hoped to become a vet, to keep Mimi by her side, and never to become a boring adult.
+前 两 个 愿望 都 实现 了 ， 至于 第三 个 ， 她 也 不 确定 。 | The first two came true; as for the third, she isn't sure.
+于是 她 拿 起 笔 ， 给 五十 岁 的 自己 写 了 一 封 新 的 信 。 | So she picked up a pen and wrote a new letter to herself at fifty.
+她 写 道 ： “ 希望 你 还 对 世界 好奇 ， 还 会 为 一 只 小 动物 的 康复 而 高兴 得 跳 起来 。 ” | She wrote: "I hope you're still curious about the world and still jump for joy when a little animal recovers."
+写 完 以后 ， 她 把 信 放 进 了 一 个 盒子 ， 米米 在 旁边 看 着 她 ， 好像 也 在 为 她 保守 这 个 秘密 。 | Finished, she put the letter in a box, and Mimi watched beside her as if keeping the secret too.
