@@ -10546,3 +10546,158 @@
 她 想 吃 电视 里 的 鱼 ！ | She wants to eat the fish on TV!
 爸爸 说 ： “ 米米 ， 那 不 是 真 的 鱼 。 ” | Dad says: "Mimi, those aren't real fish."
 米米 不 相信 ， 看 了 一 个 晚上 。 | Mimi doesn't believe him and watches all evening.
+# 小月 的 包 | Xiaoyue's bag
+@ 1
+这 是 小月 的 包 。 | This is Xiaoyue's bag.
+包 里 有 三 本 书 。 | There are three books in the bag.
+包 里 有 一 个 杯子 。 | There's a cup in the bag.
+包 里 还 有 一 个 苹果 。 | There's also an apple in the bag.
+米米 也 想 在 包 里 。 | Mimi wants to be in the bag too.
+小月 说 ： “ 不 行 ， 你 太 大 了 ！ ” | Xiaoyue says: "No, you're too big!"
+# 爸爸 的 车 | Dad's car
+@ 1
+爸爸 有 一 个 车 。 | Dad has a car.
+车 是 白 的 ， 不 大 。 | The car is white and not big.
+星期六 ， 爸爸 开 车 去 商店 。 | On Saturday Dad drives to the shop.
+大白 也 想 去 。 | Dabai wants to go too.
+大白 坐 在 车 里 ， 很 高兴 。 | Dabai sits in the car, very happy.
+# 你 叫 什么 名字 ？ | What's your name?
+@ 1
+安娜 在 学校 看见 一 个 小 孩子 。 | At school Anna sees a little child.
+“ 你 好 ， 你 叫 什么 名字 ？ ” | "Hello, what's your name?"
+“ 我 叫 小星 。 你 呢 ？ ” | "I'm Xiaoxing. And you?"
+“ 我 叫 安娜 。 ” | "I'm Anna."
+“ 你 是 哪 国 人 ？ ” | "What country are you from?"
+“ 我 是 美国 人 。 很 高兴 认识 你 ！ ” | "I'm American. Nice to meet you!"
+# 吃 什么 ？ | What to eat?
+@ 1
+中午 了 ， 小星 很 饿 。 | It's noon, and Xiaoxing is hungry.
+他 想 吃 米饭 。 | He wants rice.
+妈妈 想 吃 面条 。 | Mom wants noodles.
+爸爸 说 ： “ 我们 吃 饺子 吧 ！ ” | Dad says: "Let's have dumplings!"
+小星 和 妈妈 说 ： “ 好 ！ ” | Xiaoxing and Mom say: "OK!"
+他们 吃 了 很 多 饺子 。 | They eat lots of dumplings.
+# 小黑 和 水 | Xiaohei and water
+@ 1
+今天 很 热 。 | It's hot today.
+小黑 在 外面 跑 了 很 多 。 | Xiaohei ran around a lot outside.
+回 家 了 ， 小黑 想 喝 水 。 | Home again, Xiaohei wants water.
+小星 给 它 一 大 杯 水 。 | Xiaoxing gives him a big cup of water.
+小黑 喝 了 ， 又 想 喝 。 | Xiaohei drinks it and wants more.
+小星 说 ： “ 你 喝 得 太 多 了 ！ ” | Xiaoxing says: "You drink too much!"
+# 明天 见 | See you tomorrow
+@ 1
+下午 五 点 ， 学校 没有 人 了 。 | At five in the afternoon, the school is empty.
+小月 和 小星 一起 回 家 。 | Xiaoyue and Xiaoxing go home together.
+小月 家 在 前面 ， 小星 家 在 后面 。 | Xiaoyue's home is ahead; Xiaoxing's is behind.
+到 了 小月 家 ， 小星 说 ： “ 明天 见 ！ ” | At Xiaoyue's home, Xiaoxing says: "See you tomorrow!"
+小月 说 ： “ 明天 见 ！ ” | Xiaoyue says: "See you tomorrow!"
+# 爷爷 的 茶 | Grandpa's tea
+@ 1
+爷爷 很 喜欢 喝 茶 。 | Grandpa loves drinking tea.
+他 早上 喝 茶 ， 下午 也 喝 茶 。 | He drinks tea in the morning and afternoon.
+晚上 ， 他 不 喝 茶 。 | In the evening he doesn't.
+小月 问 ： “ 爷爷 ， 晚上 为什么 不 喝 ？ ” | Xiaoyue asks: "Grandpa, why not in the evening?"
+爷爷 说 ： “ 晚上 喝 茶 ， 我 睡 不 好 。 ” | Grandpa says: "If I drink tea at night, I don't sleep well."
+# 米米 想 出去 | Mimi wants to go out
+@ 1
+米米 在 窗户 前面 。 | Mimi is at the window.
+她 看 外面 的 小 鸟 。 | She watches the little birds outside.
+她 想 出去 。 | She wants to go out.
+可是 外面 下 雨 了 。 | But it's raining outside.
+米米 说 ： “ 我 不 出去 了 ， 我 睡觉 。 ” | Mimi says: "I won't go out; I'll sleep."
+# 新 的 杯子 | A new cup
+@ 1
+安娜 买 了 一 个 新 杯子 。 | Anna bought a new cup.
+杯子 上 有 一 个 “ 爱 ” 字 。 | The cup has the character "爱" on it.
+她 很 喜欢 这 个 杯子 。 | She really likes this cup.
+她 每天 用 这 个 杯子 喝 茶 。 | She drinks tea from it every day.
+小月 说 ： “ 你 的 杯子 很 漂亮 ！ ” | Xiaoyue says: "Your cup is very pretty!"
+# 大白 的 生日 | Dabai's birthday
+@ 1
+今天 是 大白 的 生日 。 | Today is Dabai's birthday.
+大白 五 岁 了 。 | Dabai is five.
+小月 给 大白 买 了 很 多 好吃 的 。 | Xiaoyue buys Dabai lots of treats.
+米米 也 想 吃 。 | Mimi wants some too.
+小月 说 ： “ 米米 ， 今天 不 是 你 的 生日 。 ” | Xiaoyue says: "Mimi, today isn't your birthday."
+大白 说 ： “ 没 关系 ， 我们 一起 吃 吧 ！ ” | Dabai says: "That's OK, let's eat together!"
+# 一 个 雨 天 | A rainy day
+@ 3
+星期六 下 了 一 天 的 雨 ， 大家 都 不 能 出去 。 | It rained all Saturday, and no one could go out.
+小月 觉得 很 无聊 ， 不 知道 做 什么 。 | Xiaoyue was bored and didn't know what to do.
+爸爸 拿 出 了 一 个 很 旧 的 游戏 ， 说 ： “ 我们 一起 玩儿 吧 。 ” | Dad took out a very old game and said: "Let's play together."
+妈妈 也 参加 了 ， 三 个 人 玩儿 得 很 开心 。 | Mom joined too, and the three of them had a great time.
+米米 坐 在 旁边 ， 有时候 还 用 手 拿 走 一 个 小 东西 。 | Mimi sat nearby and sometimes swiped a little piece.
+小月 说 ： “ 下 雨 天 也 可以 很 有意思 ！ ” | Xiaoyue said: "Rainy days can be fun too!"
+# 安娜 生病 了 | Anna is ill
+@ 3
+安娜 感冒 了 ， 一个人 在 宿舍 里 ， 觉得 很 难受 。 | Anna had a cold and felt miserable alone in her dorm.
+她 给 小月 发 了 一 条 消息 。 | She sent Xiaoyue a message.
+半 个 小时 以后 ， 小月 带 着 药 和 水果 来 了 。 | Half an hour later, Xiaoyue came with medicine and fruit.
+她 还 给 安娜 做 了 一 碗 热 汤 。 | She even made Anna a bowl of hot soup.
+安娜 喝 了 汤 ， 感觉 好 多 了 。 | After the soup, Anna felt much better.
+她 说 ： “ 在 这里 ， 你 就 像 我 的 家 人 一样 。 ” | She said: "Here, you're like family to me."
+# 小黑 和 鞋 | Xiaohei and the shoes
+@ 3
+小星 买 了 一 双 新 运动鞋 ， 非常 喜欢 。 | Xiaoxing bought new trainers and loved them.
+第二 天 早上 ， 他 发现 一 只 鞋 不 见 了 。 | The next morning, he found one shoe was missing.
+他 找 遍 了 房间 ， 都 没有 找到 。 | He searched the whole room without finding it.
+最后 ， 他 在 小黑 的 床 上 找到 了 那 只 鞋 。 | Finally he found it on Xiaohei's bed.
+鞋 已经 被 小黑 咬 坏 了 。 | Xiaohei had already chewed it up.
+小星 又 生气 又 好笑 ， 只 好 把 鞋 放 在 小黑 够 不 到 的 地方 。 | Annoyed but amused, Xiaoxing had to keep shoes where Xiaohei couldn't reach.
+# 爸爸 的 新 工作 | Dad's new job
+@ 3
+爸爸 换 了 一 个 新 工作 ， 公司 离 家 很 远 。 | Dad changed jobs, and the new company is far from home.
+他 每天 要 坐 一 个 小时 的 地铁 。 | He has to ride the subway an hour every day.
+开始 的 时候 ， 他 觉得 很 累 。 | At first he found it tiring.
+后来 ， 他 在 地铁 上 看 书 ， 一 个 月 看 完 了 三 本 。 | Later he read on the subway and finished three books in a month.
+他 说 ： “ 现在 我 觉得 坐 地铁 的 时间 很 有 用 。 ” | He says: "Now I find the subway time really useful."
+小月 也 想 让 爸爸 给 她 讲讲 书 里 的 故事 。 | Xiaoyue wants Dad to tell her the stories from the books.
+# 第一 次 坐 飞机 | First time flying
+@ 3
+暑假 ， 小月 第一 次 坐 飞机 去 南方 。 | In summer, Xiaoyue flew south for the first time.
+飞机 起飞 的 时候 ， 她 有点儿 紧张 ， 一直 拉 着 妈妈 的 手 。 | During takeoff she was a bit nervous and held Mom's hand.
+后来 ， 她 从 窗户 看 出去 ， 下面 都 是 白 云 。 | Later she looked out the window; there were white clouds everywhere below.
+“ 我们 在 云 的 上面 ！ ” 她 高兴 地 说 。 | "We're above the clouds!" she said happily.
+两 个 小时 以后 ， 飞机 到 了 。 | Two hours later, the plane landed.
+她 说 ： “ 坐 飞机 一点儿 也 不 可怕 ， 下次 我 还 要 坐 ！ ” | She said: "Flying isn't scary at all; I want to fly again!"
+# 帮 邻居 | Helping a neighbour
+@ 3
+楼 下 的 李 奶奶 腿 不 好 ， 走路 很 慢 。 | Granny Li downstairs has bad legs and walks slowly.
+有 一 天 ， 小星 看见 她 拿 着 很 多 东西 ， 走 得 很 累 。 | One day Xiaoxing saw her carrying lots of things, looking tired.
+他 马上 跑 过去 ， 帮 她 把 东西 拿 回 家 。 | He ran over at once and carried them home for her.
+李 奶奶 非常 感谢 他 ， 给 了 他 一些 饺子 。 | Granny Li thanked him warmly and gave him some dumplings.
+从 那 以后 ， 小星 每 个 周末 都 帮 她 去 超市 买 东西 。 | Since then, Xiaoxing shops at the supermarket for her every weekend.
+李 奶奶 说 ： “ 有 你 这样 的 邻居 ， 我 真 幸运 。 ” | Granny Li says: "I'm so lucky to have a neighbour like you."
+# 学 骑 自行车 | Learning to ride a bike
+@ 3
+小月 七 岁 的 时候 ， 爸爸 教 她 骑 自行车 。 | When Xiaoyue was seven, Dad taught her to ride a bike.
+爸爸 在 后面 拉 着 车 ， 小月 在 前面 骑 。 | Dad held the bike from behind while Xiaoyue rode.
+她 骑 了 很 久 ， 回头 一 看 ， 爸爸 早 就 不 在 后面 了 ！ | After a long way she looked back, and Dad was long gone!
+她 一 紧张 ， 就 从 车 上 下来 了 。 | As soon as she panicked, she got off the bike.
+爸爸 跑 过来 ， 笑 着 说 ： “ 你 看 ， 你 自己 会 骑 了 ！ ” | Dad ran up laughing: "See, you can ride by yourself!"
+从 那 天 起 ， 小月 每天 都 骑 车 去 公园 。 | From that day on, Xiaoyue rode to the park every day.
+# 冬天 的 早上 | A winter morning
+@ 3
+冬天 的 早上 ， 外面 特别 冷 。 | On winter mornings it's especially cold outside.
+小星 不 想 起床 ， 一直 在 床 上 睡觉 。 | Xiaoxing doesn't want to get up and stays in bed.
+妈妈 叫 了 他 三 次 ， 他 才 起来 。 | Mom calls him three times before he gets up.
+他 穿 了 很 多 衣服 ， 看 起来 像 一 个 大 球 。 | He puts on so many clothes he looks like a big ball.
+小黑 看见 他 ， 叫 了 起来 ， 好像 不 认识 他 了 。 | Xiaohei sees him and barks, as if he doesn't recognise him.
+小星 笑 了 ： “ 小黑 ， 是 我 啊 ！ ” | Xiaoxing laughs: "Xiaohei, it's me!"
+# 安娜 的 日记 | Anna's diary
+@ 3
+安娜 每天 晚上 都 用 中文 写 日记 。 | Anna writes a diary in Chinese every night.
+开始 的 时候 ， 她 只 能 写 两 三 句 话 。 | At first she could only write two or three sentences.
+有 很 多 字 她 不 会 写 ， 只 能 写 拼音 。 | She couldn't write many characters and could only write pinyin.
+半 年 以后 ， 她 每天 能 写 一 页 了 。 | Half a year later, she could write a page a day.
+王 老师 看 了 她 的 日记 ， 说 她 进步 很 大 。 | Teacher Wang read her diary and said she'd improved a lot.
+安娜 说 ： “ 写 日记 让 我 记住 了 很 多 汉字 。 ” | Anna said: "Keeping a diary has helped me remember lots of characters."
+# 米米 和 镜子 | Mimi and the mirror
+@ 3
+妈妈 买 了 一 面 大 镜子 ， 放 在 客厅 里 。 | Mom bought a big mirror and put it in the living room.
+米米 走 过去 ， 看见 镜子 里 有 一 只 猫 。 | Mimi walks over and sees a cat in the mirror.
+她 很 生气 ， 对 着 镜子 叫 了 起来 。 | She gets angry and hisses at the mirror.
+镜子 里 的 猫 也 在 叫 ， 她 更 生气 了 。 | The cat in the mirror hisses too, which makes her angrier.
+她 跑 到 镜子 后面 去 找 ， 可是 什么 也 没有 。 | She runs behind the mirror to look, but there's nothing.
+最后 ， 她 决定 不 理 那 只 猫 了 ， 回去 睡觉 。 | In the end, she decides to ignore that cat and goes back to sleep.
