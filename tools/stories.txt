@@ -19155,3 +19155,168 @@
 她 让 自己 冷静 下来 ， 往 有 声音 的 地方 走 。 | She made herself calm down and walked towards the sound.
 原来 那 是 一 条 小 河 。 | It turned out to be a small river.
 她 沿着 河 一直 往 下 走 ， 终于 看 到 了 村子 的 灯 。 | She followed the river down and finally saw the village lights.
+# 我 的 杯子 | My cup
+@ 1
+这 是 我 的 杯子 。 | This is my cup.
+杯子 是 白 的 ， 上面 有 一 只 猫 。 | The cup is white with a cat on it.
+我 喜欢 用 这 个 杯子 喝 茶 。 | I like drinking tea from this cup.
+今天 ， 杯子 不 在 桌子 上 。 | Today the cup isn't on the table.
+它 在 哪儿 ？ | Where is it?
+哦 ， 它 在 爸爸 的 手 里 ！ | Oh, it's in Dad's hand!
+# 坐 出租车 | Taking a taxi
+@ 1
+“ 你好 ， 我 去 北京 大学 。 ” | "Hello, I'm going to Peking University."
+“ 好 的 。 ” | "OK."
+“ 去 那儿 要 多少 分钟 ？ ” | "How many minutes to get there?"
+“ 二十 分钟 。 ” | "Twenty minutes."
+二十 分钟 以后 ， 我 到 了 。 | Twenty minutes later I arrived.
+“ 谢谢 ， 再见 ！ ” | "Thanks, goodbye!"
+# 小 白 和 米米 | Xiaobai and Mimi
+@ 1
+小 白 是 狗 ， 米米 是 猫 。 | Xiaobai is a dog, Mimi is a cat.
+小 白 很 大 ， 米米 很 小 。 | Xiaobai is big, Mimi is small.
+小 白 喜欢 叫 ， 米米 喜欢 睡觉 。 | Xiaobai likes barking, Mimi likes sleeping.
+小 白 叫 的 时候 ， 米米 不 高兴 。 | When Xiaobai barks, Mimi isn't happy.
+可是 晚上 ， 它们 在 一起 睡觉 。 | But at night they sleep together.
+# 星期天 | Sunday
+@ 1
+星期天 ， 我 不 工作 。 | On Sunday I don't work.
+上午 ， 我 在 家 睡觉 。 | In the morning I sleep at home.
+中午 ， 我 和 朋友 去 吃 饭 。 | At noon I eat with a friend.
+下午 ， 我们 去 商店 买 衣服 。 | In the afternoon we go buy clothes.
+晚上 ， 我 看 电视 。 | In the evening I watch TV.
+星期天 太 好 了 ！ | Sunday is great!
+# 你 会 说 汉语 吗 | Can you speak Chinese
+@ 1
+“ 你 会 说 汉语 吗 ？ ” | "Can you speak Chinese?"
+“ 我 会 说 一点儿 。 ” | "I can speak a little."
+“ 你 在 哪儿 学习 汉语 ？ ” | "Where do you study Chinese?"
+“ 我 在 学校 学习 。 ” | "I study at school."
+“ 你 说 得 很 好 ！ ” | "You speak very well!"
+“ 谢谢 ！ ” | "Thanks!"
+# 几 点 了 | What time is it
+@ 1
+“ 现在 几 点 ？ ” | "What time is it now?"
+“ 八 点 了 。 ” | "It's eight."
+“ 八 点 ？ 我 要 去 学校 ！ ” | "Eight? I have to go to school!"
+“ 今天 是 星期六 ， 不 去 学校 。 ” | "Today is Saturday; no school."
+“ 是 吗 ？ 太 好 了 ， 我 再 睡 一下 。 ” | "Really? Great, I'll sleep a bit more."
+# 买 一 本 书 | Buying a book
+@ 1
+我 想 买 一 本 汉语 书 。 | I want to buy a Chinese book.
+我 去 了 书店 。 | I went to the bookshop.
+书店 里 有 很 多 书 。 | There are many books in the shop.
+这 本 书 很 好 ， 也 不 贵 。 | This book is good and not expensive.
+我 买 了 这 本 书 。 | I bought this book.
+回家 以后 ， 我 看 了 一 个 下午 。 | At home I read it all afternoon.
+# 小月 的 妈妈 | Xiaoyue's mom
+@ 1
+小月 的 妈妈 是 医生 。 | Xiaoyue's mom is a doctor.
+她 每天 很 早 去 医院 。 | She goes to the hospital early every day.
+她 很 忙 ， 也 很 累 。 | She is busy and tired.
+晚上 ， 小月 给 妈妈 做 饭 。 | In the evening Xiaoyue cooks for her mom.
+妈妈 说 ： “ 我 的 女儿 太 好 了 ！ ” | Mom says: "My daughter is wonderful!"
+# 下雪 了 | It's snowing
+@ 1
+今天 很 冷 ， 下雪 了 。 | It's cold today and snowing.
+外面 都 是 白 的 。 | Outside everything is white.
+小 白 很 高兴 ， 它 在 雪 里 跑 。 | Xiaobai is happy and runs in the snow.
+米米 不 想 出去 。 | Mimi doesn't want to go out.
+它 在 家 里 看 小 白 。 | She watches Xiaobai from inside.
+# 我 的 同学 | My classmate
+@ 1
+我 的 同学 叫 大明 。 | My classmate is called Daming.
+他 十 岁 。 | He's ten.
+他 很 高 ， 喜欢 打 球 。 | He's tall and likes playing ball.
+我们 每天 一起 回家 。 | We go home together every day.
+他 是 我 的 好 朋友 。 | He's my good friend.
+# 老 照相机 | The old camera
+@ 5
+整理 父亲 的 遗物 时 ， 小星 在 柜子 深处 发现 了 一 台 老 照相机 。 | Sorting his father's belongings, Xiaoxing found an old camera deep in a cupboard.
+里面 居然 还 有 一 卷 没 洗 的 胶卷 。 | Amazingly, there was still an undeveloped roll of film inside.
+他 跑 了 好 几 家 店 ， 才 找 到 一 家 还 能 洗 胶卷 的 。 | He tried several shops before finding one that could still develop film.
+照片 洗 出来 以后 ， 他 愣住 了 。 | When the photos came out, he froze.
+每 一 张 都 是 他 小时候 的 样子 ： 睡觉 的 ， 哭 的 ， 笑 的 。 | Every one was of him as a child: sleeping, crying, laughing.
+原来 父亲 一直 默默 地 记录 着 他 的 成长 。 | His father had quietly been recording him growing up.
+小星 把 这些 照片 挂 在 墙 上 ， 好像 父亲 从来 没有 离开 。 | Xiaoxing hung them on the wall, as if his father had never left.
+# 一 场 争论 | An argument
+@ 5
+会议 上 ， 两 位 经理 为了 新 产品 的 设计 争论 了 起来 。 | At the meeting two managers began arguing over the new product's design.
+一 个 坚持 要 简单 ， 一 个 认为 功能 越 多 越 好 。 | One insisted on simplicity, the other thought the more features the better.
+气氛 越 来 越 紧张 ， 谁 也 不 愿意 让步 。 | The mood grew tenser and neither would give way.
+这时 ， 一 位 刚 来 的 年轻 员工 小声 地 说 ： “ 我们 能 不 能 问问 用户 ？ ” | Then a new young employee said quietly: "Could we ask the users?"
+会议室 突然 安静 了 。 | The room went quiet.
+后来 ， 他们 做 了 调查 ， 结果 发现 两 种 意见 都 有 道理 。 | Later they ran a survey and found both views had merit.
+最后 的 产品 ， 是 两 个 人 的 想法 结合 在 一起 的 。 | The final product combined both their ideas.
+# 米米 的 秘密 | Mimi's secret
+@ 5
+米米 年纪 大 了 ， 大部分 时间 都 在 睡觉 。 | Mimi is old now and sleeps most of the time.
+可是 小月 发现 ， 每天 下午 三 点 ， 它 都 会 准时 消失 。 | But Xiaoyue noticed that every day at three she disappeared right on time.
+有 一 天 ， 小月 悄悄 地 跟 在 它 后面 。 | One day Xiaoyue quietly followed her.
+米米 慢慢 地 走 到 阳台 ， 跳 上 一 个 旧 箱子 。 | Mimi slowly walked to the balcony and hopped onto an old box.
+那里 正好 是 阳光 最 暖和 的 地方 。 | That was exactly where the sun was warmest.
+对面 楼 的 窗户 上 ， 也 有 一 只 老 猫 在 晒 太阳 。 | In a window across the way, another old cat was sunbathing too.
+两 只 猫 隔 着 一 条 街 ， 安静 地 互相 看 着 。 | Across the street, the two cats quietly watched each other.
+# 失眠 | Insomnia
+@ 5
+最近 安娜 总是 失眠 ， 躺 在 床 上 怎么 也 睡 不 着 。 | Lately Anna couldn't sleep, lying in bed unable to drift off.
+她 试 过 喝 牛奶 ， 听 音乐 ， 可是 都 没有 用 。 | She tried milk and music, but nothing helped.
+医生 问 她 ： “ 你 睡觉 前 是不是 一直 看 手机 ？ ” | The doctor asked: "Do you look at your phone right before bed?"
+安娜 不好意思 地 承认 了 。 | Anna admitted it, embarrassed.
+医生 建议 她 睡 前 一 个 小时 把 手机 放 到 别的 房间 。 | The doctor suggested putting her phone in another room an hour before bed.
+刚 开始 很 难 ， 她 总 想 去 拿 。 | At first it was hard; she kept wanting to grab it.
+一 个 星期 以后 ， 她 终于 能 一 觉 睡 到 天亮 了 。 | A week later she could finally sleep through till dawn.
+# 修 自行车 的 老人 | The old bike repairman
+@ 5
+街 口 有 一 位 修 自行车 的 老人 ， 在 那里 干 了 三十 多 年 。 | On the corner was an old man who had fixed bikes there for over thirty years.
+现在 骑 自行车 的 人 少 了 ， 他 的 生意 也 越来越 差 。 | Fewer people ride bikes now and his business has kept falling.
+有人 劝 他 退休 ， 他 却 摇 了 摇 头 。 | People urged him to retire, but he shook his head.
+“ 只要 还 有 一 个 人 需要 我 ， 我 就 在 这儿 。 ” | "As long as one person still needs me, I'll be here."
+后来 ， 城市 里 有 了 共享 单车 ， 坏 的 车 特别 多 。 | Later, shared bikes came to the city, and many broke down.
+公司 专门 请 他 当 师傅 ， 教 年轻 人 修 车 。 | A company hired him as a master to teach young people repairs.
+老人 笑 着 说 ： “ 你 看 ， 手艺 是 不 会 过时 的 。 ” | The old man smiled: "See, a craft never goes out of date."
+# 给 妈妈 的 信 | A letter to Mom
+@ 5
+小月 当 了 兽医 以后 ， 工作 忙 得 很少 回家 。 | Once Xiaoyue became a vet she was so busy she rarely went home.
+母亲节 那天 ， 她 本来 想 打 个 电话 ， 却 又 加班 到 很 晚 。 | On Mother's Day she meant to call but worked late again.
+半夜 ， 她 拿 出 纸 和 笔 ， 给 妈妈 写 了 一 封 信 。 | At midnight she took out paper and pen and wrote her mom a letter.
+她 写 了 很 多 平时 说 不 出口 的 话 。 | She wrote much that she normally couldn't say aloud.
+几 天 后 ， 妈妈 打 来 电话 ， 声音 有点儿 哑 。 | A few days later her mom called, voice a bit hoarse.
+“ 信 我 看 了 三 遍 ， 每 一 遍 都 哭 了 。 ” | "I read the letter three times and cried every time."
+小月 也 红 了 眼睛 ， 决定 下 个 周末 一定 回家 。 | Xiaoyue's eyes reddened too; she decided to go home next weekend for sure.
+# 慢 一点 | Slow down
+@ 5
+王 先生 是 一 家 公司 的 老板 ， 做 什么 都 讲究 效率 。 | Mr. Wang ran a company and prized efficiency in everything.
+吃饭 快 ， 走路 快 ， 连 说话 都 很 快 。 | He ate fast, walked fast, even talked fast.
+直到 有 一 天 ， 他 因为 压力 太 大 住 进 了 医院 。 | Until one day stress put him in hospital.
+在 医院 的 那 两 个 星期 ， 他 第一 次 有 时间 看 窗外 的 树 。 | In those two weeks he had time, for the first time, to look at the tree outside.
+他 发现 ， 叶子 每天 都 在 一点点 地 变 黄 。 | He noticed the leaves turning yellow a little each day.
+出院 以后 ， 他 每天 下午 都 会 留 半 个 小时 散步 。 | After leaving hospital he kept half an hour each afternoon for a walk.
+员工 们 说 ， 老板 变 了 ， 公司 的 气氛 也 好 了 很 多 。 | Staff said the boss had changed, and the office felt much better.
+# 网上 的 朋友 | An online friend
+@ 5
+小星 在 一 个 学习 语言 的 网站 上 认识 了 一 个 西班牙 人 。 | On a language-learning site Xiaoxing met a Spaniard.
+他们 约定 ： 每天 用 半 个 小时 汉语 ， 半 个 小时 西班牙语 聊天 。 | They agreed: half an hour of Chinese and half of Spanish every day.
+一 年 下来 ， 两 个 人 的 进步 都 很 大 。 | After a year both had improved a lot.
+更 重要 的 是 ， 他们 成 了 什么 都 能 聊 的 朋友 。 | More importantly they became friends who told each other everything.
+去年 夏天 ， 小星 终于 飞 到 了 西班牙 。 | Last summer Xiaoxing finally flew to Spain.
+在 机场 见面 的 那 一 刻 ， 两 个 人 都 笑 了 。 | The moment they met at the airport they both laughed.
+虽然 第一 次 见面 ， 却 好像 认识 了 很 多 年 。 | Though it was their first meeting, it felt like years.
+# 一 盆 花 | A pot of flowers
+@ 5
+老 李 退休 后 ， 每天 无所事事 ， 心情 很 不 好 。 | After retiring old Li had nothing to do and felt low.
+女儿 送 给 他 一 盆 快 死 的 花 ， 说 ： “ 爸 ， 你 能 救 它 吗 ？ ” | His daughter gave him a dying plant: "Dad, can you save it?"
+老 李 开始 上网 查 资料 ， 研究 怎么 浇水 ， 怎么 施肥 。 | Old Li started researching online how to water and fertilise.
+一 个 月 后 ， 花 长 出 了 新 叶子 。 | A month later it grew new leaves.
+他 又 买 了 几 盆 ， 阳台 慢慢 变成 了 一 个 小 花园 。 | He bought a few more, and the balcony slowly became a small garden.
+后来 女儿 才 告诉 他 ， 那 盆 花 是 她 故意 买 的 。 | Later his daughter told him she'd bought that plant on purpose.
+老 李 笑 了 ： “ 你 救 的 不 是 花 ， 是 你 爸 。 ” | Old Li laughed: "It wasn't the plant you saved, it was your dad."
+# 小 白 的 生日 | Xiaobai's birthday
+@ 5
+小 白 十 岁 了 ， 按 狗 的 年龄 算 ， 已经 是 老人 了 。 | Xiaobai turned ten, already elderly in dog years.
+小月 给 它 做 了 一 个 特别 的 蛋糕 ， 用 的 是 鸡肉 和 萝卜 。 | Xiaoyue made it a special cake of chicken and carrot.
+她 还 请 了 几 个 养 狗 的 邻居 来 参加 。 | She invited a few dog-owning neighbours too.
+院子 里 一下子 热闹 了 起来 ， 几 只 狗 追 来 追 去 。 | The yard suddenly got lively, dogs chasing each other around.
+小 白 跑 不 动 了 ， 就 躺 在 小月 脚 边 看 着 。 | Xiaobai couldn't run any more, so it lay at Xiaoyue's feet watching.
+米米 在 窗台 上 ， 好像 在 说 “ 真 吵 ” 。 | Mimi sat on the windowsill looking like "so noisy."
+小月 想 ， 这样 平凡 的 日子 ， 就 是 最 大 的 幸福 。 | Xiaoyue thought such ordinary days were the greatest happiness.
