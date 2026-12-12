@@ -20441,3 +20441,160 @@
 一 个 月 后 ， 手表 又 重新 走 了 起来 。 | A month later the watch was ticking again.
 小月 把 它 戴 在 手 上 ， 好像 爷爷 一直 陪 在 身边 。 | Xiaoyue wears it, as if Grandpa is always by her side.
 师傅 说 ： “ 东西 修 好 了 ， 回忆 也 就 留 住 了 。 ” | The craftsman said: "Fix the object and you keep the memory."
+# 我 会 写 字 | I can write characters
+@ 1
+我 七 岁 了 。 | I'm seven.
+我 会 写 很 多 字 。 | I can write lots of characters.
+我 会 写 “ 大 ” ， 也 会 写 “ 小 ” 。 | I can write "big" and "small".
+我 会 写 “ 爸爸 ” 和 “ 妈妈 ” 。 | I can write "Dad" and "Mom".
+今天 ， 我 写 了 我 的 名字 。 | Today I wrote my name.
+妈妈 说 ： “ 你 写 得 很 好 ！ ” | Mom says: "You write very well!"
+# 米米 想 吃 鱼 | Mimi wants fish
+@ 1
+妈妈 买 了 鱼 。 | Mom bought fish.
+米米 看 见 了 。 | Mimi saw it.
+它 一直 叫 。 | She keeps meowing.
+妈妈 说 ： “ 米米 ， 你 等 一下 。 ” | Mom says: "Mimi, wait a moment."
+晚上 ， 我们 吃 鱼 ， 米米 也 吃 鱼 。 | In the evening we eat fish, and so does Mimi.
+它 很 高兴 。 | She's very happy.
+# 你 住 在 哪儿 | Where do you live
+@ 1
+“ 你 住 在 哪儿 ？ ” | "Where do you live?"
+“ 我 住 在 学校 后面 。 ” | "I live behind the school."
+“ 你 家 大 吗 ？ ” | "Is your home big?"
+“ 不 大 ， 可是 很 漂亮 。 ” | "Not big, but pretty."
+“ 我 能 去 你 家 看 一下 吗 ？ ” | "Can I come see it?"
+“ 能 ， 明天 来 吧 ！ ” | "Sure, come tomorrow!"
+# 冷 了 | It's getting cold
+@ 1
+十一 月 了 ， 天气 冷 了 。 | It's November and it's getting cold.
+我 买 了 新 衣服 。 | I bought new clothes.
+小 白 也 有 新 衣服 ！ | Xiaobai has new clothes too!
+它 的 衣服 是 红 的 。 | Its clothes are red.
+我们 一起 出去 ， 很 多 人 都 看 它 。 | We go out together and lots of people look at it.
+# 喂 ， 你好 | Hello?
+@ 1
+“ 喂 ， 你好 ， 王 老师 在 吗 ？ ” | "Hello, is Teacher Wang there?"
+“ 他 不 在 。 你 是 谁 ？ ” | "He's not here. Who's this?"
+“ 我 是 他 的 学生 ， 我 叫 大明 。 ” | "I'm his student, Daming."
+“ 他 下午 回来 。 ” | "He'll be back this afternoon."
+“ 好 ， 谢谢 ！ 我 下午 再 打 。 ” | "OK, thanks! I'll call again this afternoon."
+# 我 的 书 | My books
+@ 1
+我 有 很 多 书 。 | I have lots of books.
+有 中文 书 ， 也 有 英文 书 。 | Chinese books and English books.
+我 喜欢 中文 书 。 | I like the Chinese ones.
+中文 书 很 有意思 。 | Chinese books are interesting.
+我 每天 看 一点儿 。 | I read a bit every day.
+# 爷爷 和 我 | Grandpa and me
+@ 1
+星期六 ， 我 去 爷爷 家 。 | On Saturday I go to Grandpa's.
+爷爷 很 高兴 。 | Grandpa is very happy.
+他 给 我 做 了 很 多 菜 。 | He makes me lots of dishes.
+下午 ， 我们 一起 看 书 。 | In the afternoon we read together.
+晚上 ， 爸爸 来 了 ， 我 不 想 回家 ！ | In the evening Dad comes, and I don't want to go home!
+# 九 点 了 | It's nine o'clock
+@ 1
+九 点 了 ， 我 要 睡觉 了 。 | It's nine; time for bed.
+米米 也 要 睡觉 。 | Mimi wants to sleep too.
+它 在 我 的 床 上 。 | She's on my bed.
+我 说 ： “ 米米 ， 这 是 我 的 床 ！ ” | I say: "Mimi, this is my bed!"
+米米 不 听 。 | Mimi doesn't listen.
+我们 都 在 床 上 睡觉 了 。 | We both sleep on the bed.
+# 认识 一下 | Let me introduce
+@ 1
+“ 妈妈 ， 这 是 我 的 朋友 安娜 。 ” | "Mom, this is my friend Anna."
+“ 你好 ， 安娜 ！ ” | "Hello, Anna!"
+“ 阿姨 好 ！ ” | "Hello, auntie!"
+“ 你 会 说 汉语 ！ 太 好 了 ！ ” | "You speak Chinese! Wonderful!"
+“ 我 会 说 一点儿 。 ” | "A little."
+# 小星 的 杯子 | Xiaoxing's cup
+@ 1
+小星 有 一 个 杯子 。 | Xiaoxing has a cup.
+是 他 的 老师 给 他 的 。 | His teacher gave it to him.
+杯子 上 有 一 个 字 ： “ 好 ” 。 | It has one character on it: "good".
+小星 每天 用 这 个 杯子 喝 水 。 | Xiaoxing drinks water from it every day.
+他 很 喜欢 这 个 杯子 。 | He really likes this cup.
+# 失败 的 蛋糕 | The failed cake
+@ 4
+小星 想 给 女朋友 做 一 个 生日 蛋糕 。 | Xiaoxing wanted to make his girlfriend a birthday cake.
+他 从来 没有 做 过 ， 就 在 网上 找 了 一 个 方法 。 | He'd never made one, so he found a recipe online.
+可是 蛋糕 从 烤箱 里 拿 出来 的 时候 ， 又 平 又 硬 。 | But when it came out of the oven it was flat and hard.
+他 很 失望 ， 差点儿 把 它 扔 了 。 | He was disappointed and nearly threw it away.
+最后 他 还是 在 上面 写 了 一 句 “ 生日 快乐 ” 。 | In the end he wrote "Happy birthday" on it anyway.
+女朋友 看 到 以后 ， 笑 得 停 不 下来 ， 却 把 蛋糕 吃 得 一点 也 不 剩 。 | His girlfriend laughed nonstop but ate every bit.
+# 搬家 公司 | The moving company
+@ 4
+大明 要 搬家 了 ， 他 请 了 一 家 搬家 公司 。 | Daming was moving and hired a moving company.
+来 的 是 两 个 年轻 的 小伙子 ， 力气 特别 大 。 | Two young guys came, both very strong.
+他们 动作 很 快 ， 一 个 小时 就 把 东西 都 搬 上 了 车 。 | They were quick, loading everything in an hour.
+可是 到 了 新 家 ， 大明 发现 有 一 个 箱子 不 见 了 。 | But at the new place Daming found a box missing.
+那 个 箱子 里 都 是 他 的 旧 照片 。 | It held all his old photos.
+小伙子 们 马上 开 车 回去 找 ， 原来 箱子 被 忘 在 了 门口 。 | The guys drove straight back; the box had been left at the door.
+大明 感激 得 一定 要 请 他们 喝 饮料 。 | Daming was so grateful he insisted on buying them drinks.
+# 米米 和 新 窗帘 | Mimi and the new curtains
+@ 4
+小月 换 了 新 窗帘 ， 颜色 很 浅 ， 很 漂亮 。 | Xiaoyue put up new pale curtains; very pretty.
+米米 年轻 的 时候 ， 最 喜欢 抓 窗帘 。 | When Mimi was young she loved scratching curtains.
+小月 有点儿 担心 ， 每天 都 去 检查 。 | Xiaoyue was a bit worried and checked every day.
+可是 一 个 星期 过去 了 ， 窗帘 还是 好好 的 。 | But a week went by and the curtains were fine.
+米米 只 是 躺 在 窗帘 下面 ， 让 风 把 它 轻轻 地 吹 到 自己 身上 。 | Mimi just lay under them, letting the breeze brush them over her.
+小月 笑 了 ： 米米 真的 老 了 ， 也 变 得 更 温柔 了 。 | Xiaoyue smiled: Mimi really was old now, and gentler.
+# 学 游泳 的 妈妈 | Mom learns to swim
+@ 4
+小月 的 妈妈 五十 岁 了 ， 还 不 会 游泳 。 | Xiaoyue's mom was fifty and still couldn't swim.
+她 小时候 差点儿 在 河 里 出事 ， 所以 一直 怕 水 。 | She'd nearly drowned in a river as a child, so she'd always feared water.
+今年 ， 她 终于 决定 面对 这 个 问题 。 | This year she finally decided to face it.
+刚 开始 ， 她 连 脸 都 不 敢 放 进 水 里 。 | At first she didn't even dare put her face in.
+教练 很 耐心 ， 一点 一点 地 教 她 。 | The coach was patient and taught her bit by bit.
+三 个 月 以后 ， 她 能 一个人 游 五十 米 了 。 | Three months later she could swim fifty metres alone.
+她 说 ， 她 战胜 的 不 是 水 ， 是 自己 。 | She said it wasn't the water she beat, it was herself.
+# 一 个 错 号码 | A wrong number
+@ 4
+有 一 天 晚上 ， 王 奶奶 接到 一 个 电话 。 | One evening Grandma Wang got a call.
+一 个 年轻 人 说 ： “ 妈 ， 我 这 个 月 不 能 回家 了 。 ” | A young man said: "Mom, I can't come home this month."
+王 奶奶 知道 他 打 错 了 ， 却 没有 马上 挂 。 | She knew it was a wrong number but didn't hang up straight away.
+她 听 出来 他 的 声音 很 累 ， 就 关心 地 问 了 几 句 。 | Hearing how tired he sounded, she asked a few caring questions.
+年轻 人 后来 发现 打 错 了 ， 很 不好意思 。 | Later the young man realised his mistake and felt embarrassed.
+但 从 那 以后 ， 他 每 个 月 都 会 给 王 奶奶 打 一 个 电话 。 | But since then he calls Grandma Wang every month.
+# 网上 学习 | Learning online
+@ 4
+因为 天气 太 冷 ， 学校 决定 这 个 星期 在 网上 上课 。 | Because of the cold, the school held classes online that week.
+第一 天 ， 很 多 问题 都 出现 了 。 | On day one lots of problems came up.
+有 的 学生 听 不 到 声音 ， 有 的 学生 家里 太 吵 。 | Some couldn't hear, some had noisy homes.
+大家 还 听 到 了 一 个 同学 家里 的 狗 在 叫 。 | Everyone also heard a classmate's dog barking.
+老师 一点 也 不 生气 ， 还 让 那 个 同学 把 狗 介绍 给 大家 。 | The teacher wasn't annoyed and even asked the student to introduce the dog.
+那 节 课 ， 是 大家 最 难忘 的 一 节 。 | That lesson was the most memorable for everyone.
+# 小 白 和 小 朋友 | Xiaobai and the children
+@ 4
+小 白 很 喜欢 小 孩子 。 | Xiaobai loves small children.
+每天 下午 放学 的 时候 ， 它 都 会 在 小区 门口 等 着 。 | Every afternoon when school lets out, it waits at the complex gate.
+孩子 们 一 看 到 它 ， 就 跑 过来 摸 它 的 头 。 | As soon as the kids see it they run over to pat its head.
+小 白 也 会 高兴 地 摇 尾巴 。 | Xiaobai happily wags its tail.
+有 一 个 小 女孩儿 以前 很 怕 狗 ， 现在 却 每天 给 它 带 一 块 饼干 。 | One girl used to fear dogs, but now brings it a biscuit every day.
+她 妈妈 说 ： “ 是 小 白 让 她 不 怕 了 。 ” | Her mom says: "Xiaobai cured her fear."
+# 一 次 误会 | A mix-up
+@ 4
+安娜 在 饭馆 点 菜 ， 想 要 一 碗 “ 汤 ” 。 | At a restaurant Anna wanted to order a bowl of "soup".
+可是 她 的 声调 说 错 了 ， 服务员 听 成 了 “ 糖 ” 。 | But she got the tone wrong and the waiter heard "sugar".
+过 了 一会儿 ， 服务员 拿 来 了 一 小 盘 糖 。 | A moment later he brought a little plate of sugar.
+安娜 愣 了 一下 ， 然后 大笑 起来 。 | Anna froze, then burst out laughing.
+服务员 明白 了 以后 ， 也 笑 了 。 | When the waiter understood, he laughed too.
+从 那 天 起 ， 安娜 练习 声调 更 认真 了 。 | From that day Anna practised tones more seriously.
+# 早 起 的 一 天 | An early start
+@ 4
+小李 平时 总是 睡 到 最后 一 分钟 才 起床 。 | Xiao Li usually sleeps until the very last minute.
+有 一 天 ， 他 不 小心 把 闹钟 定 早 了 一 个 小时 。 | One day he accidentally set the alarm an hour early.
+他 起来 以后 发现 了 ， 本来 想 再 睡 ， 却 怎么 也 睡 不 着 。 | He noticed after getting up, tried to sleep again but couldn't.
+他 只好 出门 散步 ， 看 到 了 很 久 没 看 过 的 日出 。 | So he went for a walk and saw his first sunrise in ages.
+他 还 吃 了 一 顿 不 着急 的 早饭 ， 慢慢 地 走 去 上班 。 | He ate an unhurried breakfast and strolled to work.
+那 一 天 ， 他 工作 的 效率 特别 高 。 | That day he was especially productive.
+从 那 以后 ， 他 决定 每天 早 起 半 个 小时 。 | Since then he's decided to get up half an hour earlier daily.
+# 老 照片 里 的 城市 | The city in old photos
+@ 4
+小星 在 网上 看 到 一 组 他 住 的 城市 三十 年 前 的 照片 。 | Online Xiaoxing saw a set of photos of his city thirty years ago.
+那时候 没有 高 楼 ， 街 上 到处 是 自行车 。 | Back then there were no tall buildings, bikes everywhere.
+他 认 出 了 一 个 地方 ， 就是 现在 他 公司 的 位置 。 | He recognised one place: where his office is now.
+照片 上 那里 只 是 一 片 田 。 | In the photo it was just a field.
+他 把 照片 给 爸爸 看 ， 爸爸 说 ： “ 那 是 我 小时候 放 风筝 的 地方 。 ” | He showed his dad, who said: "That's where I flew kites as a kid."
+小星 第一 次 觉得 ， 这 个 城市 有 那么 多 他 不 知道 的 故事 。 | For the first time Xiaoxing felt the city had so many stories he didn't know.
