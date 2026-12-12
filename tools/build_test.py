@@ -11,6 +11,7 @@ for w, (lv, py, m) in H.items():
     if not g or len(g) > 28: continue
     g = re.sub(r'\s*\(.*?\)\s*', ' ', g).strip()
     if len(g) < 2: continue
+    if g[0].isupper() and w not in GL: continue  # proper nouns like 法 = France mislead
     out.setdefault(lv, {})
     if g.lower() in {v[1].lower() for v in out[lv].values()}: continue
     out[lv][w] = [py[0].lower(), g]
