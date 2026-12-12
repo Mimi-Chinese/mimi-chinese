@@ -224,3 +224,28 @@ button.w:hover{background:var(--wash)}
 .part.meaning{background:color-mix(in srgb,var(--t3) 45%,transparent)}
 .part.sound{background:color-mix(in srgb,var(--t2) 45%,transparent)}
 .hint{margin:8px 0 0;font-size:15px;opacity:.85}
+.due{display:flex;flex-direction:column;max-width:676px;margin:18px auto 0;margin-inline:max(22px,calc((100% - 676px)/2));padding:16px 20px;border-radius:22px;background:var(--wash);color:var(--ink);text-decoration:none;border-left:6px solid var(--t2)}
+.due span{color:var(--soft);font-size:14px}
+.qhz{font:clamp(64px,20vw,110px)/1.1 var(--hz);font-weight:600;text-align:center;margin:34px 0}
+.qopts{display:grid;gap:10px}
+.qo{min-height:56px;border-radius:18px;background:var(--wash);font-size:17px;padding:10px 16px;text-align:left}
+.qo.hzo{font:26px var(--hz);text-align:center}
+.qo.idk{background:none;border:2px dashed var(--wash);color:var(--soft);text-align:center}
+.bars{display:grid;gap:10px;margin:22px 0}
+.lbar{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px}
+.lbar div{height:12px;background:var(--wash);border-radius:6px;overflow:hidden}
+.lbar i{display:block;height:100%;background:var(--brand);border-radius:6px}
+.lbar b{font-weight:600}
+a.btn{text-decoration:none}
+.tickets{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 22px 4px;max-width:720px;margin:auto;scrollbar-width:none;scroll-padding-inline:22px}
+.tickets::-webkit-scrollbar{display:none}
+.ticket{flex:none;width:180px;scroll-snap-align:start;text-align:left;padding:18px 18px 16px;background:var(--wash);border-radius:6px;position:relative;
+ -webkit-mask:radial-gradient(circle 10px at 0 62%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 62%,#0000 98%,#000) right/51% 100% no-repeat;
+ mask:radial-gradient(circle 10px at 0 62%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 62%,#0000 98%,#000) right/51% 100% no-repeat}
+.ticket b{display:block;font:30px/1.1 var(--brush);font-weight:400}
+.ticket span{display:block;font-size:15px;margin-top:6px}
+.ticket small{display:block;margin-top:18px;padding-top:10px;border-top:2px dashed color-mix(in srgb,var(--soft) 40%,transparent);color:var(--soft);font-size:13px}
+.ticket.read b{color:var(--brand)}
+.yt{font:600 26px var(--ui);margin:34px 0 0}
+.sent.task{background:color-mix(in srgb,var(--brand) 8%,transparent);border-radius:18px;padding-right:12px;margin-bottom:8px}
+.tr.prac{margin-left:8px;color:var(--brand)}

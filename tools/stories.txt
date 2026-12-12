@@ -382,3 +382,92 @@
 米米 想 起 一 年 前 ， 她 一 个 汉字 也 不 会 写 。 | Mimi remembers that a year ago, she couldn't write a single character.
 现在 ， 她 可以 读 书 、 写 日记 ， 还 能 教 小黑 。 | Now she can read books, write a diary, and even teach Xiaohei.
 她 对 自己 说 ： “ 学 东西 ， 慢 一点儿 没关系 ， 重要 的 是 每天 都 学 。 ” | She says to herself: "When learning, going slowly is fine; what matters is learning every day."
+# 点 菜 | Ordering food
+@ 1
+% unit
+服务员 ： “ 你好 ， 几 位 ？ ” | Server: "Hello, how many people?"
+米米 ： “ 两 位 。 ” | Mimi: "Two."
+服务员 ： “ 请 坐 。 你们 想 吃 什么 ？ ” | Server: "Please sit. What would you like to eat?"
+米米 ： “ 我 要 一 个 鱼 ， 一 碗 米饭 。 ” | Mimi: "I'd like a fish dish and a bowl of rice."
+大白 ： “ 我 要 一 个 肉 菜 。 有 面条 吗 ？ ” | Dabai: "I'd like a meat dish. Do you have noodles?"
+服务员 ： “ 有 。 你们 喝 什么 ？ ” | Server: "We do. What will you drink?"
+米米 ： “ 两 杯 茶 ， 谢谢 。 ” | Mimi: "Two cups of tea, thanks."
+大白 ： “ 服务员 ， 买单 ！ 多少 钱 ？ ” | Dabai: "Excuse me, the bill! How much?"
+服务员 ： “ 一共 八十 块 。 ” | Server: "Eighty yuan in total."
+! 我 要 一 碗 米饭 。 | I'd like a bowl of rice.
+! 两 杯 茶 ， 谢谢 。 | Two cups of tea, thanks.
+! 服务员 ， 买单 ！ | Excuse me, the bill!
+# 问 路 | Asking the way
+@ 1
+% unit
+米米 ： “ 你好 ， 请问 ， 医院 在 哪儿 ？ ” | Mimi: "Hello, excuse me, where is the hospital?"
+女人 ： “ 医院 ？ 不 远 。 ” | Woman: "The hospital? It's not far."
+女人 ： “ 你 一直 往 前 走 。 ” | Woman: "Go straight ahead."
+女人 ： “ 到 第二 个 路口 ， 往 右 走 。 ” | Woman: "At the second crossing, go right."
+女人 ： “ 医院 在 你 的 左边 。 ” | Woman: "The hospital is on your left."
+米米 ： “ 走 路 要 多 长 时间 ？ ” | Mimi: "How long does it take on foot?"
+女人 ： “ 十 分钟 。 ” | Woman: "Ten minutes."
+米米 ： “ 谢谢 您 ！ ” | Mimi: "Thank you!"
+! 请问 ， 医院 在 哪儿 ？ | Excuse me, where is the hospital?
+! 一直 往 前 走 ， 往 右 走 。 | Go straight, then go right.
+! 谢谢 您 ！ | Thank you!
+# 介绍 自己 | Introducing yourself
+@ 1
+% unit
+王老师 ： “ 你好 ！ 你 叫 什么 名字 ？ ” | Teacher Wang: "Hello! What's your name?"
+米米 ： “ 我 叫 米米 。 ” | Mimi: "My name is Mimi."
+王老师 ： “ 你 是 哪 国 人 ？ ” | Teacher Wang: "Which country are you from?"
+米米 ： “ 我 是 中国 猫 ， 我 家 在 北京 。 ” | Mimi: "I'm a Chinese cat; my home is in Beijing."
+王老师 ： “ 你 今年 多 大 ？ ” | Teacher Wang: "How old are you this year?"
+米米 ： “ 我 三 岁 。 ” | Mimi: "I'm three."
+王老师 ： “ 你 喜欢 做 什么 ？ ” | Teacher Wang: "What do you like to do?"
+米米 ： “ 我 喜欢 看 书 ， 也 喜欢 吃 鱼 。 ” | Mimi: "I like reading, and I like eating fish."
+王老师 ： “ 认识 你 很 高兴 ！ ” | Teacher Wang: "Nice to meet you!"
+! 我 叫 米米 。 | My name is Mimi.
+! 我 喜欢 看 书 。 | I like reading.
+! 认识 你 很 高兴 ！ | Nice to meet you!
+# 买 衣服 | Buying clothes
+@ 2
+% unit
+米米 ： “ 你好 ， 我 想 买 一 件 衣服 。 ” | Mimi: "Hello, I'd like to buy a piece of clothing."
+老板 ： “ 你 喜欢 什么 颜色 的 ？ ” | Shop owner: "What color do you like?"
+米米 ： “ 我 喜欢 蓝色 的 。 ” | Mimi: "I like blue ones."
+老板 ： “ 这 件 怎么样 ？ 你 可以 试 一下 。 ” | Shop owner: "How about this one? You can try it on."
+米米 ： “ 有点儿 大 ， 有 小 一点儿 的 吗 ？ ” | Mimi: "It's a bit big; do you have a smaller one?"
+老板 ： “ 有 ， 这 件 是 小 号 的 。 ” | Shop owner: "Yes, this one is a small."
+米米 ： “ 很 好 。 多少 钱 ？ ” | Mimi: "Great. How much?"
+老板 ： “ 两百 块 。 ” | Shop owner: "Two hundred yuan."
+米米 ： “ 太 贵 了 ， 便宜 一点儿 吧 。 ” | Mimi: "Too expensive, make it a bit cheaper."
+老板 ： “ 好 吧 ， 一百 五 。 ” | Shop owner: "All right, a hundred and fifty."
+! 我 可以 试 一下 吗 ？ | Can I try it on?
+! 有 小 一点儿 的 吗 ？ | Do you have a smaller one?
+! 太 贵 了 ， 便宜 一点儿 吧 。 | Too expensive, make it a bit cheaper.
+# 打车 | Taking a taxi
+@ 2
+% unit
+司机 ： “ 你好 ， 去 哪儿 ？ ” | Driver: "Hello, where to?"
+米米 ： “ 去 北京 火车站 。 ” | Mimi: "To Beijing railway station."
+司机 ： “ 好 的 。 你 要 坐 几 点 的 火车 ？ ” | Driver: "OK. What time is your train?"
+米米 ： “ 十 点 半 。 我们 能 到 吗 ？ ” | Mimi: "Half past ten. Can we make it?"
+司机 ： “ 没 问题 ， 现在 路 上 车 不 多 。 ” | Driver: "No problem, there isn't much traffic now."
+米米 ： “ 师傅 ， 请 开 快 一点儿 。 ” | Mimi: "Driver, please go a bit faster."
+司机 ： “ 到 了 。 三十五 块 。 ” | Driver: "We're here. Thirty-five yuan."
+米米 ： “ 可以 用 手机 付 吗 ？ ” | Mimi: "Can I pay by phone?"
+司机 ： “ 可以 。 ” | Driver: "Sure."
+! 去 北京 火车站 。 | To Beijing railway station.
+! 请 开 快 一点儿 。 | Please go a bit faster.
+! 可以 用 手机 付 吗 ？ | Can I pay by phone?
+# 约 朋友 | Making plans
+@ 2
+% unit
+米米 ： “ 喂 ， 大白 ， 你 明天 有 时间 吗 ？ ” | Mimi: "Hello, Dabai, are you free tomorrow?"
+大白 ： “ 上午 没有 ， 下午 有 。 怎么 了 ？ ” | Dabai: "Not in the morning, but in the afternoon. Why?"
+米米 ： “ 我们 一起 去 看 电影 吧 ！ ” | Mimi: "Let's go see a movie together!"
+大白 ： “ 好 啊 ！ 几 点 ？ ” | Dabai: "Sure! What time?"
+米米 ： “ 下午 三 点 ， 怎么样 ？ ” | Mimi: "Three in the afternoon, how about it?"
+大白 ： “ 可以 。 我们 在 哪儿 见面 ？ ” | Dabai: "OK. Where shall we meet?"
+米米 ： “ 在 电影院 门口 见 。 ” | Mimi: "Let's meet at the cinema entrance."
+大白 ： “ 好 ， 明天 见 ！ ” | Dabai: "OK, see you tomorrow!"
+! 你 明天 有 时间 吗 ？ | Are you free tomorrow?
+! 我们 一起 去 看 电影 吧 ！ | Let's go see a movie together!
+! 我们 在 哪儿 见面 ？ | Where shall we meet?
