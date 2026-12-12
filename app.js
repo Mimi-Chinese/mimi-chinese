@@ -72,36 +72,34 @@ function moon(f) {
    values="M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y + 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z"/></path>
   <circle cx="50" cy="50" r="46" fill="none" stroke="#fff8f0" stroke-width="3"/></svg>`;
 }
+const SPINE = ['#1f45c8', '#e9b949', '#1b1613', '#13a37c', '#c9c2b8', '#f2553a', '#6b4fd8', '#1f45c8', '#e9b949', '#13a37c'];
 function home() {
   const w = week(), hr = new Date().getHours();
   const greet = hr < 11 ? ['早上好', 'Good morning'] : hr < 18 ? ['下午好', 'Good afternoon'] : ['晚上好', 'Good evening'];
   const met = new Set(S.filter(s => st.done[s.id]).flatMap(s => s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0]))));
-  app.innerHTML = `<header class="hero"><div class="big" aria-hidden="true">月</div>
+  const nx = S.find(s => !st.done[s.id]) || S[0];
+  app.innerHTML = `<header class="hero"><div class="big" aria-hidden="true">月</div><button class="help" data-guide="g-week" aria-label="How to use">?</button>
    <div class="hello"><b>${greet[0]}</b>${greet[1]}</div>
    <div class="moonrow">${moon(w.h / st.goal)}<div><h1>${w.h < 10 ? w.h.toFixed(1) : Math.round(w.h)} / ${st.goal} h</h1>
    <p>this week. The moon fills as you listen and read. Missed days cost nothing.</p>
    <div class="days">${w.days.map(d => `<i class="${d.s >= 60 ? 'on' : ''} ${d.today ? 'today' : ''}"></i>`).join('')}</div></div></div></header>
-   <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.keys(st.done).length}/${S.length}<small>stories read</small></div></div>
-   <div class="path" id="path"><svg class="river" id="river" aria-hidden="true"></svg>
-   ${S.map((s, i) => `<button class="stop" data-story="${s.id}"><span class="blob" style="background:${COLORS[i % 4]}">${esc([...s.title][0])}</span>
-     <span><span class="n">Story ${s.id}${st.done[s.id] ? '<span class="seal">读</span>' : ''}</span><span class="zh">${esc(s.title)}</span><span class="en">${esc(s.en)}</span></span></button>`).join('')}</div>`;
-  const path = $('#path'), riv = $('#river');
-  const draw = () => {
-    const pr = path.getBoundingClientRect();
-    const pts = [...path.querySelectorAll('.blob')].map(b => { const r = b.getBoundingClientRect(); return [r.left - pr.left + r.width / 2, r.top - pr.top + r.height / 2]; });
-    let d = `M${pts[0][0]} ${pts[0][1]}`;
-    for (let i = 1; i < pts.length; i++) { const [a, b] = pts[i - 1], [c, e] = pts[i], m = (b + e) / 2; d += ` C${a} ${m} ${c} ${m} ${c} ${e}`; }
-    riv.innerHTML = `<path d="${d}" fill="none" stroke="var(--wash)" stroke-width="26" stroke-linecap="round"/><path d="${d}" fill="none" stroke="var(--soft)" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round" opacity=".5"/>`;
-  };
-  draw(); new ResizeObserver(draw).observe(path);
+   <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : 'Up next'} · story ${nx.id}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
+    <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
+   <div class="shelfhead"><h3>Your shelf</h3><span>${Object.keys(st.done).length} of ${S.length} read</span></div>
+   <div class="shelf" aria-label="Stories">${S.map((s, i) => `<button class="spine ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}" aria-label="Story ${s.id}: ${esc(s.en)}"
+     style="background:${SPINE[i]};color:${['#e9b949', '#c9c2b8'].includes(SPINE[i]) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${240 + (i * 53 % 6) * 14}px"><b style="font-size:${Math.min(30, Math.floor((200 + (i * 53 % 6) * 14 - 40) / [...s.title.replace(/[，？！]/g, '')].length))}px">${esc(s.title.replace(/[，？！]/g, ''))}</b><small>${s.id}</small></button>`).join('')}
+     <button class="spine lean" data-go="home" tabindex="-1" aria-hidden="true" style="background:var(--wash);color:var(--soft);width:56px;height:230px"><b>更多</b><small>soon</small></button></div>
+   <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.values(st.cards).filter(x => x.card.state === 2).length}<small>learned</small></div></div>`;
+  if (!st.seenGuide) { st.seenGuide = true; save(); setTimeout(() => guide(), 400); }
 }
+function guide(id) { $('#guide').classList.add('up'); $('#guide').scrollTop = 0; if (id) setTimeout(() => document.getElementById(id)?.scrollIntoView({block: 'start'}), 350); }
 
 /* ---------- reader ---------- */
 let cur = null, playing = false;
 function reader(id) {
   const s = S.find(x => x.id === id); if (!s) return go('home'); cur = s;
   app.innerHTML = `<div class="bar"><button class="icon" data-go="home" aria-label="Back">${ico.back}</button><h2>${esc(s.en)}</h2>
-   <button class="btn red" id="all" style="height:44px">${ico.play}Listen</button></div>
+   <button class="qa" data-guide="g-read" aria-label="How to use">?</button><button class="btn red" id="all" style="height:44px">${ico.play}Listen</button></div>
    <div class="pills" role="group" aria-label="Pinyin">${[['all', 'Pinyin on'], ['new', 'Only new words'], ['off', 'Pinyin off']].map(([k, l]) => `<button class="pill ${st.py === k ? 'on' : ''}" data-py="${k}">${l}</button>`).join('')}
    <button class="pill ${st.tint ? 'on' : ''}" id="tint">Tone colours</button>
    <button class="pill" id="rate">${st.rate < .8 ? 'Slow' : st.rate < 1 ? 'Relaxed' : 'Normal'} speed</button></div>
@@ -158,7 +156,7 @@ function review() {
     return;
   }
   rv = due[0]; const prev = F.repeat(rv.card, new Date());
-  app.innerHTML = `<div class="deck"><div class="count"><span><b>${due.length}</b> due</span><span><b>${total}</b> saved</span></div>
+  app.innerHTML = `<div class="deck"><div class="count"><span><b>${due.length}</b> due</span><button class="qa" data-guide="g-review" aria-label="How to use" style="margin:-8px 0">?</button><span><b>${total}</b> saved</span></div>
    <div class="slip nopy"><div class="line">${rv.sent.map(t => word(t, t[0] === rv.w ? 'target' : '')).join('')}</div>
    <div class="ans hide" id="ans"><div class="pyb">${esc(rv.w)} · ${esc(rv.p.join(''))}</div><div class="gl">${esc(rv.g)}</div><span class="en">${esc(rv.en)}</span></div></div>
    <div id="act"><button class="reveal" id="show">Show meaning</button></div>
@@ -183,7 +181,7 @@ const glyph = t => { const p = CHAO[t].map((v, i, a) => [4 + 32 * i / (a.length 
 function tones() {
   studying = true;
   if (!tg) tg = {mode: 'singles', round: 0, res: []};
-  app.innerHTML = `<div class="tones"><h1>Hear it. Draw it.</h1><p class="sub">Listen, then swipe the pitch shape across the pad: flat, rising, dip, or falling.</p>
+  app.innerHTML = `<div class="tones"><h1>Hear it. Draw it. <button class="qa" data-guide="g-tones" aria-label="How to use" style="vertical-align:middle">?</button></h1><p class="sub">Listen, then swipe the pitch shape across the pad: flat, rising, dip, or falling.</p>
    <div class="pills" style="padding:0"><button class="pill ${tg.mode === 'singles' ? 'on' : ''}" data-mode="singles">Single tones</button><button class="pill ${tg.mode === 'pairs' ? 'on' : ''}" data-mode="pairs">Tone pairs</button></div>
    <div class="score">${[...Array(10)].map((_, i) => `<i class="${tg.res[i] === true ? 'ok' : tg.res[i] === false ? 'no' : ''}"></i>`).join('')}</div>
    <button class="listen" id="hear" aria-label="Play again">${ico.ear}</button>
@@ -202,11 +200,12 @@ function nextItem() {
 }
 const hear = () => { $('#hear')?.classList.remove('ping'); void $('#hear')?.offsetWidth; $('#hear')?.classList.add('ping'); say(tg.item.hz, {rate: .75, voice: tg.voice, pitch: .9 + (tg.voice % 3) * .1}); };
 let cv, cx, pts = [];
+const col = v => { const p = document.createElement('i'); p.style.color = `var(${v})`; document.body.append(p); const c = getComputedStyle(p).color; p.remove(); return c; };
 function padReset() {
   cv = $('#cv'); const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1;
   cv.width = r.width * dpr; cv.height = r.height * dpr; cx = cv.getContext('2d'); cx.scale(dpr, dpr);
   const n = tg.item.want.length, W = r.width, H = r.height;
-  cx.clearRect(0, 0, W, H); cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--soft'); cx.globalAlpha = .25; cx.lineWidth = 1;
+  cx.clearRect(0, 0, W, H); cx.strokeStyle = col('--soft'); cx.globalAlpha = .25; cx.lineWidth = 1;
   for (let i = 1; i < 5; i++) { cx.beginPath(); cx.moveTo(18, H * i / 5); cx.lineTo(W - 18, H * i / 5); cx.stroke(); }
   for (let i = 1; i < n; i++) { cx.setLineDash([4, 8]); cx.beginPath(); cx.moveTo(W * i / n, 20); cx.lineTo(W * i / n, H - 20); cx.stroke(); cx.setLineDash([]); }
   cx.globalAlpha = 1; drawSyl();
@@ -227,7 +226,7 @@ function answer(t) {
   const ok = it.got.every((g, i) => g === it.want[i]); tg.res[tg.round++] = ok;
   // paint the right contour
   const r = cv.getBoundingClientRect(), n = it.want.length, W = r.width / n, H = r.height;
-  it.want.forEach((t, i) => { const c = CHAO[t]; cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--t' + t); cx.lineWidth = 10; cx.lineCap = 'round'; cx.globalAlpha = .55;
+  it.want.forEach((t, i) => { const c = CHAO[t]; cx.strokeStyle = col('--t' + t); cx.lineWidth = 10; cx.lineCap = 'round'; cx.globalAlpha = .55;
     cx.beginPath(); c.forEach((v, j) => { const x = i * W + W * .15 + W * .7 * j / (c.length - 1), y = H * .12 + (5 - v) / 4 * H * .76; j ? cx.lineTo(x, y) : cx.moveTo(x, y); }); cx.stroke(); });
   cx.globalAlpha = 1;
   $('#res').innerHTML = `<div class="hzbig">${[...it.hz].map((c, i) => `<span class="c${it.want[i]}">${esc(c)}</span>`).join('')}</div>
@@ -236,12 +235,13 @@ function answer(t) {
    <button class="btn red" id="nxt" style="margin-top:10px">Next</button>`;
   document.querySelectorAll('.score i').forEach((e, i) => e.className = tg.res[i] === true ? 'ok' : tg.res[i] === false ? 'no' : '');
   $('#hint').textContent = '';
+  $('#res').scrollIntoView({block: 'center', behavior: 'smooth'});
   say(it.hz, {rate: .75});
 }
 function padEvents() {
   app.addEventListener('pointerdown', e => { if (e.target.id !== 'cv' || !tg?.item || tg.item.got.length >= tg.item.want.length) return;
     cv.setPointerCapture(e.pointerId); const r = cv.getBoundingClientRect(); pts = [[e.clientX - r.left, e.clientY - r.top]];
-    cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--ink'); cx.lineWidth = 7; cx.lineCap = cx.lineJoin = 'round'; cx.beginPath(); cx.moveTo(...pts[0]); });
+    cx.strokeStyle = col('--ink'); cx.lineWidth = 7; cx.lineCap = cx.lineJoin = 'round'; cx.beginPath(); cx.moveTo(...pts[0]); });
   app.addEventListener('pointermove', e => { if (!pts.length || e.target.id !== 'cv') return; const r = cv.getBoundingClientRect(), q = [e.clientX - r.left, e.clientY - r.top]; pts.push(q); cx.lineTo(...q); cx.stroke(); });
   app.addEventListener('pointerup', e => { if (!pts.length) return; const H = cv.getBoundingClientRect().height, p = pts.map(q => [q[0], 1 - q[1] / H]); pts = []; const t = classify(p); if (t) answer(t); else $('#hint').textContent = 'Draw a longer line'; });
 }
@@ -256,6 +256,8 @@ function route() {
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.guide) return guide(t.dataset.guide);
+  if (t.id === 'gx' || t.id === 'gok') return $('#guide').classList.remove('up');
   if (t.dataset.go) return go(t.dataset.go);
   if (t.dataset.story) return go('story-' + t.dataset.story);
   if (t.dataset.py) { st.py = t.dataset.py; save(); return reader(cur.id); }

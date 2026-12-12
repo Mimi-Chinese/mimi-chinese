@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mimi Chinese</title>
 <meta name="claude:search" content="A Chinese learning app prototype for English speakers. Read short beginner stories about a cat named Mimi with audio and tone-coloured pinyin, tap words to save them as spaced-repetition review cards, and train Mandarin tones by drawing the pitch shape with your finger. Bold vermilion and ink look with brush lettering, a moon that fills with weekly study hours instead of a streak.">
-<meta name="theme-color" content="#ff4b2b">
+<meta name="theme-color" content="#1f45c8">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@600;700&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Nunito:wght@600;700&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -32,6 +32,16 @@
   <button class="btn red" id="dsave">Save to review</button>
  </div>
 </aside>
+
+<aside class="guide" id="guide" aria-label="How to use"><div class="in">
+ <button class="icon" id="gx" aria-label="Close"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+ <h2>How to use it</h2>
+ <section id="g-read"><b>读</b><h3>Read and listen</h3><p>Pick a book on the shelf. Press <strong>Listen</strong> for the whole story, or the small play arrow by a line for one sentence. <strong>Tap any word</strong> to hear it and see its meaning, then <strong>Save</strong> it to review later. <strong>Press and hold a line</strong> to see it in English. The pinyin buttons show pinyin always, only for words you haven't learned yet, or never. At the end, tap <strong>Mark as read</strong>.</p></section>
+ <section id="g-review"><b>记</b><h3>Review</h3><p>Every word you saved comes back inside its sentence. Read it and say it out loud, then press <strong>Show meaning</strong> and be honest: <strong>Again</strong> if you forgot, <strong>Hard</strong>, <strong>Good</strong> or <strong>Easy</strong>. The app decides when you see it next (the times are on the buttons). The number on Review is how many cards are waiting.</p></section>
+ <section id="g-tones"><b>声</b><h3>Tones</h3><p>Press the speaker and listen. Then <strong>swipe the shape of the pitch</strong> left to right on the big pad: flat for tone 1, up for tone 2, down and back up for tone 3, down for tone 4. You can also tap one of the four shapes under the pad. In <strong>Tone pairs</strong> you draw two shapes, one per syllable. A set is 10 sounds.</p></section>
+ <section id="g-week"><b>月</b><h3>Weekly hours</h3><p>Time you spend reading, reviewing or training tones fills the moon. The goal is 10 hours a week, about 1.5 hours a day. There is no streak, so a missed day costs nothing.</p></section>
+ <button class="btn red" id="gok">Start</button>
+</div></aside>
 
 <script src="stories.js"></script>
 <script src="fsrs.js"></script>
