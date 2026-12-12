@@ -21239,3 +21239,159 @@
 可是 太阳 一 出来 ， 字 就 慢慢 不 见 了 。 | But once the sun comes out the characters slowly vanish.
 有人 问 他 ： “ 你 写 的 字 都 没 了 ， 不 可惜 吗 ？ ” | Someone asked: "Your writing disappears; isn't that a shame?"
 老人 笑 着 说 ： “ 写 的 时候 快乐 ， 就 够 了 。 ” | He smiled: "Being happy while I write is enough."
+# 小 猫 和 小 狗 | The kitten and the puppy
+@ 1
+小 猫 很 小 。 | The kitten is small.
+小 狗 也 很 小 。 | The puppy is small too.
+小 猫 喜欢 睡觉 。 | The kitten likes sleeping.
+小 狗 喜欢 叫 。 | The puppy likes barking.
+小 狗 叫 ， 小 猫 不 睡觉 了 。 | The puppy barks, and the kitten stops sleeping.
+小 猫 很 不 高兴 ！ | The kitten is very unhappy!
+# 你 几 岁 | How old are you
+@ 1
+“ 小 朋友 ， 你 几 岁 了 ？ ” | "Little one, how old are you?"
+“ 我 五 岁 。 ” | "I'm five."
+“ 你 叫 什么 名字 ？ ” | "What's your name?"
+“ 我 叫 小 东 。 ” | "I'm Xiaodong."
+“ 你 妈妈 呢 ？ ” | "Where's your mom?"
+“ 她 在 那儿 ， 在 买 东西 。 ” | "Over there, shopping."
+# 下午 三 点 | Three in the afternoon
+@ 1
+下午 三 点 ， 我 想 睡觉 。 | At three in the afternoon I want to sleep.
+可是 我 在 工作 。 | But I'm working.
+我 喝 了 一 杯 咖啡 。 | I drank a cup of coffee.
+我 不 想 睡觉 了 。 | I don't want to sleep any more.
+晚上 十二 点 ， 我 也 不 想 睡觉 ！ | At midnight I still don't want to sleep!
+# 在 商店 | At the shop
+@ 1
+“ 你好 ， 我 想 买 一 个 杯子 。 ” | "Hello, I'd like to buy a cup."
+“ 这 个 怎么样 ？ ” | "How about this one?"
+“ 很 漂亮 。 多少 钱 ？ ” | "Pretty. How much?"
+“ 二十 块 。 ” | "Twenty kuai."
+“ 好 ， 我 买 了 。 ” | "OK, I'll take it."
+# 中国 菜 | Chinese food
+@ 1
+我 很 喜欢 中国 菜 。 | I really like Chinese food.
+我 喜欢 吃 饺子 ， 也 喜欢 吃 米饭 。 | I like dumplings and rice.
+我 的 朋友 会 做 中国 菜 。 | My friend can cook Chinese food.
+星期六 ， 我 去 他 家 吃 饭 。 | On Saturday I go to his place to eat.
+他 做 的 菜 太 好 吃 了 ！ | His food is so delicious!
+# 妈妈 的 电话 | Mom's call
+@ 1
+妈妈 给 我 打 电话 。 | Mom calls me.
+“ 你 在 哪儿 ？ ” | "Where are you?"
+“ 我 在 学校 。 ” | "I'm at school."
+“ 几 点 回家 ？ ” | "What time are you coming home?"
+“ 五 点 。 ” | "Five."
+“ 好 ， 我 做 饭 ， 等 你 回来 。 ” | "OK, I'll cook and wait for you."
+# 米米 看 电视 | Mimi watches TV
+@ 1
+晚上 ， 我 看 电视 。 | In the evening I watch TV.
+米米 也 来 了 。 | Mimi comes too.
+它 坐 在 电视 前面 。 | She sits in front of the TV.
+电视 里 有 很 多 小 鸟 。 | There are lots of little birds on TV.
+米米 很 喜欢 看 ！ | Mimi loves watching!
+# 去 朋友 家 | Going to a friend's
+@ 1
+今天 我 去 小 雨 家 。 | Today I go to Xiaoyu's place.
+她 家 在 学校 前面 。 | Her home is in front of the school.
+她 的 妈妈 很 好 。 | Her mom is very nice.
+我们 一起 看 书 ， 一起 喝 茶 。 | We read and drink tea together.
+五 点 ， 我 回家 了 。 | At five I go home.
+# 我 爱 爸爸 | I love Dad
+@ 1
+我 的 爸爸 是 老师 。 | My dad is a teacher.
+他 很 忙 ， 每天 都 工作 。 | He's busy and works every day.
+可是 星期天 ， 他 和 我 一起 玩 。 | But on Sundays he plays with me.
+他 会 做 饭 ， 也 会 开 车 。 | He can cook and drive.
+我 爱 我 的 爸爸 。 | I love my dad.
+# 很 热 的 水 | Very hot water
+@ 1
+“ 小心 ， 水 很 热 ！ ” | "Careful, the water's hot!"
+“ 我 想 喝 水 。 ” | "I want to drink water."
+“ 你 等 一下 。 ” | "Wait a moment."
+十 分钟 以后 ， 水 不 热 了 。 | Ten minutes later the water isn't hot.
+“ 现在 能 喝 了 。 ” | "Now you can drink it."
+“ 谢谢 ！ ” | "Thanks!"
+# 两 千 五百 个 故事 | Two and a half thousand stories
+@ 4
+安娜 用 一 个 学 中文 的 应用 已经 一 年 了 。 | Anna has used a Chinese-learning app for a year.
+里面 有 两 千 五百 多 个 小 故事 ， 每天 都 在 增加 。 | It has over 2,500 short stories, more every day.
+她 发现 ， 同 一 个 词 在 不同 的 故事 里 出现 很 多 次 。 | She notices the same word appears in many different stories.
+第一 次 遇到 的 时候 ， 她 要 查 意思 。 | The first time she meets it she looks it up.
+第五 次 的 时候 ， 她 已经 不 用 想 了 。 | By the fifth time she doesn't even need to think.
+她 终于 明白 ： 学 语言 最 重要 的 ， 是 重复 。 | She finally understands: the key to learning a language is repetition.
+# 堵车 时 的 歌 | A song in the traffic jam
+@ 4
+下班 路上 ， 王 先生 又 遇到 了 堵车 。 | On his way home Mr. Wang hit traffic again.
+他 本来 很 烦 ， 一直 看 时间 。 | He was annoyed and kept checking the time.
+这时 ， 收音机 里 放 起 了 一 首 老 歌 。 | Then an old song came on the radio.
+那 是 他 年轻 时 最 喜欢 的 歌 。 | It was his favourite song when young.
+他 跟着 唱 了 起来 ， 旁边 车 里 的 人 也 在 唱 。 | He sang along, and so did the person in the next car.
+两 个 人 互相 看 了 一 眼 ， 都 笑 了 。 | They glanced at each other and laughed.
+那 天 的 堵车 ， 好像 也 没 那么 难受 了 。 | That traffic jam didn't seem so bad.
+# 一 封 邀请 | An invitation
+@ 4
+小星 收到 了 一 封 婚礼 邀请 。 | Xiaoxing received a wedding invitation.
+结婚 的 是 他 大学 时候 的 室友 ， 两 个 人 已经 很 多 年 没 联系 了 。 | It was from his university roommate; they hadn't been in touch for years.
+他 有点儿 犹豫 ： 去 ， 还是 不 去 ？ | He hesitated: to go or not?
+最后 ， 他 决定 去 。 | In the end he decided to go.
+婚礼 上 ， 室友 紧紧 地 抱住 了 他 。 | At the wedding his old roommate hugged him tight.
+“ 我 一直 记得 ， 大学 的 时候 你 帮 我 交 过 学费 。 ” | "I always remembered you helped pay my fees at university."
+小星 早就 忘 了 这 件 事 ， 心里 却 很 温暖 。 | Xiaoxing had long forgotten it, but felt warm inside.
+# 米米 的 早上 | Mimi's mornings
+@ 4
+米米 每天 早上 六 点 准时 醒 来 。 | Mimi wakes at exactly six every morning.
+它 先 慢慢 地 站 起来 ， 然后 走 到 小月 的 床 边 。 | She slowly gets up, then walks to Xiaoyue's bed.
+如果 小月 还 在 睡 ， 它 就 用 头 轻轻 地 碰 她 的 脸 。 | If Xiaoyue is asleep, she gently bumps her face with her head.
+小月 假装 没 醒 ， 米米 就 坐 在 她 身上 。 | If Xiaoyue pretends to sleep, Mimi sits on her chest.
+最后 ， 小月 只好 起来 给 它 准备 早饭 。 | In the end Xiaoyue has to get up and make her breakfast.
+她 常 说 ： “ 我 不 需要 闹钟 ， 我 有 米米 。 ” | She often says: "I don't need an alarm; I have Mimi."
+# 学 开车 的 小星 | Xiaoxing learns to drive
+@ 4
+小星 二十五 岁 才 开始 学 开车 。 | Xiaoxing only started learning to drive at twenty-five.
+第一 次 上 路 ， 他 紧张 得 手 都 在 出 汗 。 | His first time on the road his hands were sweating.
+教练 坐 在 旁边 ， 一直 提醒 他 ： “ 慢 一点 ， 看 后面 ！ ” | The instructor kept reminding him: "Slower, check behind!"
+他 练 了 三 个 月 ， 才 敢 一个人 开 车 出门 。 | It took three months before he dared drive alone.
+第一 次 一个人 开 车 ， 他 去 了 父母 家 。 | His first solo drive was to his parents'.
+妈妈 站 在 门口 看着 他 停 车 ， 笑 得 合 不 上 嘴 。 | Mom watched him park from the door, grinning ear to ear.
+# 楼下 的 小 面馆 | The little noodle shop downstairs
+@ 4
+公司 楼下 有 一 家 小 面馆 ， 只 有 四 张 桌子 。 | Below the office is a noodle shop with only four tables.
+老板 是 一 对 老 夫妻 ， 每天 早上 四 点 就 开始 准备 。 | The owners are an old couple who start preparing at four every morning.
+他们 的 面 很 简单 ， 可是 味道 特别 好 。 | Their noodles are simple but taste great.
+中午 的 时候 ， 门口 总是 排 着 长 队 。 | At lunchtime there's always a long queue.
+有人 建议 他们 开 一 家 大 一点 的 店 。 | Someone suggested they open a bigger shop.
+老板 笑 着 说 ： “ 小 一点 好 ， 我们 能 记住 每 个 客人 。 ” | The owner smiled: "Small is good; we can remember every customer."
+# 小 白 的 新 衣服 | Xiaobai's new coat
+@ 4
+冬天 到 了 ， 小月 给 小 白 买 了 一 件 新 衣服 。 | Winter came and Xiaoyue bought Xiaobai a new coat.
+是 红色 的 ， 上面 还有 一些 小 白 花 。 | It was red with little white flowers on it.
+小 白 刚 穿 上 的 时候 很 不 习惯 ， 走路 的 样子 特别 奇怪 。 | At first Xiaobai wasn't used to it and walked very strangely.
+小月 笑 得 停 不 下来 ， 拍 了 很 多 视频 。 | Xiaoyue couldn't stop laughing and filmed lots of videos.
+可是 出门 以后 ， 很 多 人 都 夸 它 漂亮 。 | But outside, lots of people praised how pretty it looked.
+从 那 以后 ， 小 白 每次 出门 都 主动 等 小月 给 它 穿 衣服 。 | Since then Xiaobai waits to be dressed every time it goes out.
+# 一 次 难忘 的 旅行 | An unforgettable trip
+@ 4
+大学 毕业 那年 ， 大明 和 三 个 好 朋友 一起 去 旅行 。 | The year they graduated, Daming went travelling with three good friends.
+他们 没有 什么 钱 ， 坐 的 是 最 便宜 的 火车 ， 住 的 是 最 便宜 的 旅馆 。 | They had little money, took the cheapest trains and stayed in the cheapest hotels.
+一路 上 出 了 很 多 问题 ： 钱包 丢 了 ， 火车 晚 了 ， 还 遇到 了 大雨 。 | Lots went wrong: a lost wallet, late trains, heavy rain.
+可是 他们 每天 都 笑 得 很 开心 。 | But they laughed happily every day.
+十 年 后 ， 他们 都 有 了 自己 的 工作 和 家庭 。 | Ten years on they all have jobs and families.
+每次 见面 ， 大家 说 的 最 多 的 ， 还是 那 次 旅行 。 | Whenever they meet, that trip is what they talk about most.
+# 帮 爷爷 用 微信 | Helping Grandpa with WeChat
+@ 4
+爷爷 八十 岁 了 ， 最近 也 想 学 用 微信 。 | Grandpa is eighty and recently wanted to learn WeChat.
+小月 教 他 怎么 发 消息 、 怎么 打 视频 电话 。 | Xiaoyue taught him to send messages and make video calls.
+爷爷 学 得 很 慢 ， 常常 刚 学 会 就 忘 了 。 | Grandpa learned slowly and often forgot right after.
+小月 就 把 每 一 步 都 写 在 一 张 纸 上 ， 贴 在 他 的 桌子 旁边 。 | So Xiaoyue wrote every step on paper and stuck it by his desk.
+一 个 星期 后 ， 小月 的 手机 突然 响 了 。 | A week later Xiaoyue's phone suddenly rang.
+是 爷爷 打 来 的 视频 电话 ， 他 在 屏幕 那边 笑 得 像 个 孩子 。 | It was Grandpa video-calling, laughing like a child on the screen.
+# 地铁 上 的 书 | The book on the metro
+@ 4
+每天 坐 地铁 的 时候 ， 小李 都 会 看到 一 个 女孩儿 在 看 书 。 | Every day on the metro Xiao Li saw a girl reading.
+别人 都 在 看 手机 ， 只有 她 拿 着 一 本 纸 书 。 | Everyone else looked at phones; only she held a paper book.
+小李 很 好奇 她 在 看 什么 ， 可是 一直 不好意思 问 。 | Xiao Li was curious what she read but too shy to ask.
+有 一 天 ， 女孩儿 下 车 的 时候 ， 把 书 忘 在 了 座位 上 。 | One day the girl left the book on her seat when she got off.
+小李 拿 起 书 ， 在 下 一 站 下 车 ， 跑 回去 还 给 了 她 。 | Xiao Li grabbed it, got off at the next stop and ran back to return it.
+那 本 书 ， 成 了 他们 第一 次 聊天 的 原因 。 | That book became the reason for their first chat.
