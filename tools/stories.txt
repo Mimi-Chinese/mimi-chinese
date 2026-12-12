@@ -18999,3 +18999,159 @@
 奶奶 站 在 沙滩 上 ， 看 着 很 大 很 大 的 海 ， 很 久 都 没有 说话 。 | Grandma stood on the beach gazing at the vast sea, silent for a long time.
 然后 ， 她 脱 了 鞋 ， 慢慢 地 走 进 了 水 里 ， 像 一 个 小 女孩儿 一样 笑 了 。 | Then she took off her shoes, slowly walked into the water, and laughed like a little girl.
 她 说 ： “ 活 了 八十 年 ， 今天 才 知道 ， 世界 原来 这么 大 。 ” | She said: "Eighty years alive, and only today do I know the world is this big."
+# 今天 星期几 | What day is it today
+@ 1
+“ 今天 星期几 ？ ” | "What day is it today?"
+“ 今天 星期五 。 ” | "Today is Friday."
+“ 明天 是 星期六 吗 ？ ” | "Is tomorrow Saturday?"
+“ 是 ， 明天 不 去 学校 。 ” | "Yes, no school tomorrow."
+“ 太 好 了 ！ 明天 我们 去 看 电影 吧 ！ ” | "Great! Let's go see a movie tomorrow!"
+“ 好 ！ ” | "OK!"
+# 小 白 的 名字 | Xiaobai's name
+@ 1
+我 家 有 一 只 小 狗 。 | My family has a puppy.
+它 很 小 ， 也 很 白 。 | It's small and very white.
+我们 叫 它 小 白 。 | We call it Xiaobai.
+小 白 喜欢 叫 。 | Xiaobai likes barking.
+我 回家 的 时候 ， 它 叫 得 很 高兴 。 | When I come home, it barks happily.
+我 也 很 高兴 。 | I'm happy too.
+# 我 的 老师 | My teacher
+@ 1
+我 的 老师 姓 王 。 | My teacher's surname is Wang.
+王 老师 是 北京 人 。 | Teacher Wang is from Beijing.
+他 很 喜欢 说 话 。 | He likes talking a lot.
+他 的 课 很 有意思 。 | His classes are interesting.
+我们 都 喜欢 王 老师 。 | We all like Teacher Wang.
+# 买 水果 | Buying fruit
+@ 1
+“ 你好 ， 苹果 多少 钱 ？ ” | "Hello, how much are the apples?"
+“ 五 块 钱 。 ” | "Five kuai."
+“ 我 买 三 个 。 ” | "I'll buy three."
+“ 好 ， 十五 块 。 ” | "OK, fifteen kuai."
+“ 给 你 钱 。 谢谢 ！ ” | "Here's the money. Thanks!"
+“ 不 客气 ， 再见 ！ ” | "You're welcome, bye!"
+# 下雨 了 | It's raining
+@ 1
+今天 下雨 了 。 | It rained today.
+我 没有 去 外面 。 | I didn't go outside.
+我 在 家 看 书 。 | I read at home.
+米米 在 我 前面 睡觉 。 | Mimi sleeps in front of me.
+下雨 的 时候 ， 家 里 很 好 。 | When it rains, it's nice at home.
+# 我 想 喝 茶 | I want some tea
+@ 1
+“ 妈妈 ， 我 想 喝 茶 。 ” | "Mom, I want some tea."
+“ 好 ， 你 想 喝 什么 茶 ？ ” | "OK, what tea do you want?"
+“ 中国 茶 。 ” | "Chinese tea."
+“ 这 是 中国 茶 ， 很 热 。 ” | "Here's Chinese tea; it's hot."
+“ 谢谢 妈妈 ！ ” | "Thanks, Mom!"
+# 爸爸 的 车 | Dad's car
+@ 1
+爸爸 有 一 个 新 车 。 | Dad has a new car.
+车 很 大 ， 也 很 漂亮 。 | The car is big and pretty.
+星期天 ， 爸爸 开 车 ， 我们 去 机场 。 | On Sunday Dad drives us to the airport.
+奶奶 坐 飞机 来 北京 了 ！ | Grandma flew to Beijing!
+我们 都 很 高兴 。 | We're all happy.
+# 小星 认识 字 | Xiaoxing knows characters
+@ 1
+小星 七 岁 了 。 | Xiaoxing is seven.
+他 认识 很 多 字 。 | He knows lots of characters.
+“ 这 是 ‘ 人 ’ ， 这 是 ‘ 大 ’ 。 ” | "This is 'person', this is 'big'."
+“ 这 是 ‘ 天 ’ ！ ” | "This is 'sky'!"
+妈妈 说 ： “ 你 太 好 了 ！ ” | Mom says: "You're so good!"
+# 在 医院 | At the hospital
+@ 1
+我 的 朋友 在 医院 。 | My friend is in hospital.
+她 病 了 。 | She's sick.
+我 去 医院 看 她 。 | I go to the hospital to see her.
+我 给 她 买 了 一 些 水果 。 | I bought her some fruit.
+她 说 ： “ 谢谢 你 来 看 我 ！ ” | She says: "Thanks for coming to see me!"
+# 晚上 吃 什么 | What's for dinner
+@ 1
+“ 晚上 我们 吃 什么 ？ ” | "What are we eating tonight?"
+“ 吃 米饭 和 菜 ， 好 吗 ？ ” | "Rice and vegetables, OK?"
+“ 我 想 吃 饺子 。 ” | "I want dumplings."
+“ 饺子 ？ 好 ， 我们 去 饭馆 吃 吧 。 ” | "Dumplings? OK, let's eat at a restaurant."
+“ 太 好 了 ！ ” | "Great!"
+# 搬家 以后 的 第一 个 晚上 | The first night after moving
+@ 4
+小月 终于 搬 进 了 自己 的 新 房子 。 | Xiaoyue finally moved into her own new home.
+房子 不 大 ， 但是 阳光 很 好 。 | It isn't big, but it gets lots of sun.
+箱子 还 没 打开 ， 到处 都 很 乱 。 | The boxes weren't open yet; everything was a mess.
+小 白 紧张 地 在 每 个 房间 里 闻 来 闻 去 。 | Xiaobai nervously sniffed every room.
+晚上 ， 小月 坐 在 地上 吃 方便面 。 | In the evening Xiaoyue sat on the floor eating instant noodles.
+小 白 靠 在 她 身边 ， 慢慢 地 放松 了 。 | Xiaobai leaned against her and slowly relaxed.
+小月 想 ： 只要 有 它 在 ， 这里 就 是 家 。 | Xiaoyue thought: as long as it's here, this is home.
+# 一 次 失败 的 面试 | A failed interview
+@ 4
+小李 去 一 家 大 公司 面试 。 | Xiao Li went for an interview at a big company.
+他 准备 了 很 久 ， 可是 一 进 门 就 紧张 了 。 | He'd prepared a long time, but got nervous as soon as he walked in.
+面试 的 人 问 了 一 个 简单 的 问题 ， 他 却 回答 错 了 。 | They asked a simple question, but he answered it wrong.
+回家 的 路上 ， 他 心情 非常 差 。 | On the way home he felt terrible.
+他 的 父亲 说 ： “ 失败 一 次 没 关系 ， 重要 的 是 你 学 到 了 什么 。 ” | His father said: "Failing once is fine; what matters is what you learned."
+第二 次 面试 ， 小李 轻松 多 了 。 | At the second interview Xiao Li was much more relaxed.
+这 次 ， 他 成功 了 。 | This time he succeeded.
+# 老 邻居 的 礼物 | The old neighbour's gift
+@ 4
+楼下 住 着 一 位 老 奶奶 ， 她 一个人 生活 。 | An old lady lived downstairs, alone.
+小星 每 个 周末 都 帮 她 拿 东西 。 | Every weekend Xiaoxing helped her carry things.
+有 一 天 ， 老 奶奶 送 给 他 一 本 旧 书 。 | One day the old lady gave him an old book.
+“ 这 是 我 丈夫 年轻 时候 最 喜欢 的 书 。 ” | "This was my husband's favourite book when he was young."
+小星 不好意思 收 ， 可是 奶奶 坚持 要 给 他 。 | Xiaoxing felt bad taking it, but she insisted.
+那 天 晚上 ， 他 认真 地 读 了 起来 。 | That night he read it carefully.
+他 觉得 自己 好像 认识 了 那 位 爷爷 。 | He felt as though he'd come to know that grandfather.
+# 米米 不 吃 饭 | Mimi won't eat
+@ 4
+最近 几 天 ， 米米 突然 不 吃 饭 了 。 | For the last few days Mimi suddenly stopped eating.
+小月 很 担心 ， 马上 给 它 做 了 检查 。 | Xiaoyue was worried and examined her right away.
+原来 米米 的 牙 有 问题 ， 吃 东西 的 时候 很 疼 。 | It turned out Mimi had a tooth problem; eating hurt.
+小月 给 它 换 了 软 一点 的 猫粮 。 | Xiaoyue switched her to softer cat food.
+第二 天 早上 ， 米米 把 碗 里 的 饭 吃 得 干干净净 。 | The next morning Mimi licked her bowl clean.
+小月 终于 放心 了 。 | Xiaoyue was finally at ease.
+# 城市 和 农村 | City and countryside
+@ 4
+安娜 来 中国 以后 ， 一直 住 在 大 城市 。 | Since coming to China, Anna had always lived in a big city.
+今年 春节 ， 她 跟 朋友 去 了 农村 。 | This Spring Festival she went to the countryside with a friend.
+那里 没有 高 楼 ， 也 没有 地铁 。 | There were no tall buildings and no metro.
+可是 空气 很 新鲜 ， 晚上 能 看 到 很 多 星星 。 | But the air was fresh and at night you could see lots of stars.
+朋友 的 家人 非常 热情 ， 每天 都 给 她 做 好 吃 的 。 | Her friend's family was very warm and cooked great food every day.
+安娜 发现 ， 农村 的 生活 虽然 简单 ， 却 很 让 人 放松 。 | Anna found country life simple but very relaxing.
+# 第一 份 工资 | The first paycheck
+@ 4
+小星 大学 毕业 以后 ， 找 到 了 第一 份 工作 。 | After university Xiaoxing found his first job.
+一 个 月 以后 ， 他 拿 到 了 第一 份 工资 。 | A month later he got his first pay.
+钱 不 多 ， 可是 他 非常 激动 。 | It wasn't much, but he was very excited.
+他 给 妈妈 买 了 一 件 暖和 的 大衣 。 | He bought his mom a warm coat.
+妈妈 嘴 上 说 “ 太 贵 了 ” ， 心里 却 很 高兴 。 | Mom said "too expensive," but was happy inside.
+她 每天 都 穿 着 它 去 上班 。 | She wore it to work every day.
+# 堵车 | Traffic jam
+@ 4
+星期一 早上 ， 路上 堵车 堵 得 很 厉害 。 | Monday morning the traffic was terrible.
+王 先生 看 了 看 手表 ， 越 来 越 着急 。 | Mr. Wang looked at his watch, more and more anxious.
+九 点 他 要 参加 一 个 重要 的 会议 。 | At nine he had an important meeting.
+他 只好 下 车 ， 换 坐 地铁 。 | He had to get out and take the metro.
+他 跑 进 会议室 的 时候 ， 正好 九 点 。 | He ran into the meeting room at exactly nine.
+同事 们 都 笑 了 ： “ 你 怎么 出 了 这么 多 汗 ？ ” | His colleagues laughed: "Why are you so sweaty?"
+# 小 白 学 新 东西 | Xiaobai learns something new
+@ 4
+大家 都 说 ， 老 狗 学 不 会 新 东西 。 | Everyone says old dogs can't learn new things.
+小月 不 相信 。 | Xiaoyue didn't believe it.
+她 每天 花 十 分钟 教 小 白 把 鞋 拿 过来 。 | Every day she spent ten minutes teaching Xiaobai to bring her shoes.
+开始 的 时候 ， 小 白 只 会 把 鞋 咬 坏 。 | At first Xiaobai only chewed them up.
+两 个 星期 以后 ， 它 真的 学 会 了 。 | Two weeks later it really learned.
+现在 ， 小月 一 回家 ， 小 白 就 把 拖鞋 送 过来 。 | Now as soon as Xiaoyue comes home, Xiaobai brings her slippers.
+# 节约 用 水 | Saving water
+@ 4
+今年 夏天 很 长 时间 没有 下雨 。 | This summer it didn't rain for a long time.
+城市 里 的 水 越 来 越 少 。 | Water in the city got scarcer and scarcer.
+学校 的 老师 让 大家 想 办法 节约 用 水 。 | The school asked everyone to think of ways to save water.
+小星 把 洗 菜 的 水 拿 去 浇 花 。 | Xiaoxing used the water from washing vegetables to water flowers.
+他 的 同学 洗澡 的 时间 从 二十 分钟 减少 到 了 五 分钟 。 | His classmate cut showers from twenty minutes to five.
+一 个 月 以后 ， 学校 用 的 水 少 了 很 多 。 | A month later the school used much less water.
+# 迷路 | Lost
+@ 4
+安娜 第一 次 一个人 去 爬 山 。 | Anna went hiking alone for the first time.
+天 快 黑 的 时候 ， 她 发现 自己 迷路 了 。 | As it grew dark she realised she was lost.
+手机 也 没有 信号 。 | Her phone had no signal either.
+她 让 自己 冷静 下来 ， 往 有 声音 的 地方 走 。 | She made herself calm down and walked towards the sound.
+原来 那 是 一 条 小 河 。 | It turned out to be a small river.
+她 沿着 河 一直 往 下 走 ， 终于 看 到 了 村子 的 灯 。 | She followed the river down and finally saw the village lights.
