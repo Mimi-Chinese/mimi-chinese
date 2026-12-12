@@ -11499,3 +11499,160 @@
 专家 不但 认真 回答 了 她 的 问题 ， 还 推荐 了 几 本 书 。 | The expert carefully answered her questions and recommended some books.
 专家 在 最后 写 道 ： “ 保持 好奇心 ， 你 一定 会 成为 一 名 好 兽医 。 ” | At the end the expert wrote: "Stay curious, and you'll surely become a good vet."
 小月 把 这 封 信 打印 出来 ， 一直 放 在 书桌 上 。 | Xiaoyue printed the letter and keeps it on her desk.
+# 米米 的 椅子 | Mimi's chair
+@ 1
+家 里 有 四 个 椅子 。 | There are four chairs at home.
+一 个 是 爸爸 的 ， 一 个 是 妈妈 的 ， 一 个 是 小月 的 。 | One is Dad's, one is Mom's, one is Xiaoyue's.
+还 有 一 个 是 谁 的 ？ | Whose is the other one?
+是 米米 的 ！ | It's Mimi's!
+吃饭 的 时候 ， 米米 也 坐 在 椅子 上 。 | At mealtimes, Mimi sits on a chair too.
+她 看 着 大家 吃饭 。 | She watches everyone eat.
+# 去 商店 | Going to the shop
+@ 1
+小星 和 妈妈 去 商店 。 | Xiaoxing and Mom go to the shop.
+妈妈 买 了 米 和 水果 。 | Mom buys rice and fruit.
+小星 想 买 一 个 小 车 。 | Xiaoxing wants to buy a toy car.
+妈妈 说 ： “ 多少 钱 ？ ” | Mom says: "How much is it?"
+“ 三十 块 。 ” | "Thirty yuan."
+妈妈 说 ： “ 好 吧 ， 你 今天 很 好 ， 买 吧 。 ” | Mom says: "OK, you've been good today, buy it."
+# 天 很 热 | It's very hot
+@ 1
+今天 天 很 热 。 | It's very hot today.
+大白 不 想 出去 。 | Dabai doesn't want to go out.
+它 在 家 里 睡觉 。 | He sleeps at home.
+米米 也 不 想 出去 。 | Mimi doesn't want to go out either.
+她 在 桌子 下面 睡觉 。 | She sleeps under the table.
+小月 说 ： “ 你们 都 在 睡觉 ， 我 也 睡 吧 ！ ” | Xiaoyue says: "You're all sleeping, I'll sleep too!"
+# 安娜 的 电话 | Anna's call
+@ 1
+安娜 给 妈妈 打 电话 。 | Anna calls her mom.
+“ 妈妈 ， 你 好 吗 ？ ” | "Mom, how are you?"
+“ 我 很 好 。 你 在 中国 好 吗 ？ ” | "I'm fine. Are you well in China?"
+“ 很 好 ！ 我 会 说 很 多 汉语 了 。 ” | "Very! I can speak lots of Chinese now."
+“ 你 说 一 个 吧 ！ ” | "Say something!"
+安娜 说 ： “ 我 爱 你 ， 妈妈 ！ ” | Anna says: "I love you, Mom!"
+# 早上 八 点 | Eight in the morning
+@ 1
+早上 八 点 ， 学校 开 门 了 。 | At eight in the morning, the school opens.
+学生 们 都 来 了 。 | All the students come.
+王 老师 也 来 了 。 | Teacher Wang comes too.
+小星 没 来 。 | Xiaoxing doesn't come.
+八 点 十 分 ， 小星 来 了 。 | At ten past eight, Xiaoxing arrives.
+他 说 ： “ 对不起 ， 老师 ， 我 的 狗 吃 了 我 的 书 ！ ” | He says: "Sorry, teacher, my dog ate my book!"
+# 一 个 大 苹果 | A big apple
+@ 1
+爷爷 给 小月 一 个 大 苹果 。 | Grandpa gives Xiaoyue a big apple.
+苹果 很 大 ， 也 很 红 。 | The apple is big and red.
+小月 说 ： “ 爷爷 ， 我们 一起 吃 吧 。 ” | Xiaoyue says: "Grandpa, let's eat it together."
+爷爷 说 ： “ 好 ！ ” | Grandpa says: "OK!"
+他们 一 人 吃 了 一半 。 | They each eat half.
+# 下 午 三 点 | Three in the afternoon
+@ 1
+下午 三 点 ， 妈妈 在 做 什么 ？ | At three in the afternoon, what is Mom doing?
+她 在 工作 。 | She's working.
+爸爸 在 做 什么 ？ | What is Dad doing?
+他 也 在 工作 。 | He's working too.
+小月 在 做 什么 ？ | What is Xiaoyue doing?
+她 在 学校 学习 。 米米 呢 ？ 她 在 睡觉 ！ | She's studying at school. And Mimi? She's sleeping!
+# 小黑 在 哪儿 ？ | Where is Xiaohei?
+@ 1
+小星 回 家 了 。 | Xiaoxing comes home.
+“ 小黑 ， 我 回来 了 ！ ” | "Xiaohei, I'm back!"
+小黑 不 来 。 | Xiaohei doesn't come.
+小星 去 厨房 看 ， 小黑 不 在 。 | Xiaoxing looks in the kitchen; Xiaohei isn't there.
+小星 去 房间 看 ， 小黑 在 床 上 睡觉 。 | He looks in the bedroom; Xiaohei is asleep on the bed.
+小星 说 ： “ 你 睡 得 很 好 啊 ！ ” | Xiaoxing says: "You're sleeping well!"
+# 我 想 喝 茶 | I want tea
+@ 1
+爸爸 说 ： “ 我 想 喝 茶 。 ” | Dad says: "I want some tea."
+小月 说 ： “ 我 给 你 做 。 ” | Xiaoyue says: "I'll make it for you."
+小月 做 了 一 杯 茶 。 | Xiaoyue makes a cup of tea.
+茶 很 热 。 | The tea is hot.
+爸爸 说 ： “ 谢谢 ！ 你 做 的 茶 很 好 喝 。 ” | Dad says: "Thanks! The tea you make is delicious."
+# 小月 的 朋友 们 | Xiaoyue's friends
+@ 1
+小月 有 很 多 朋友 。 | Xiaoyue has lots of friends.
+小星 是 她 的 朋友 。 | Xiaoxing is her friend.
+安娜 是 她 的 朋友 。 | Anna is her friend.
+大白 和 米米 也 是 她 的 朋友 。 | Dabai and Mimi are her friends too.
+她 说 ： “ 我 的 朋友 都 很 好 ！ ” | She says: "My friends are all great!"
+# 时间 管理 | Time management
+@ 5
+小月 上 大学 后 ， 课程 、 社团 、 兼职 让 她 忙 得 喘 不 过 气 。 | At university, classes, clubs and a part-time job left Xiaoyue breathless with busyness.
+她 经常 熬夜 赶 作业 ， 第二 天 上 课 时 却 没有 精神 。 | She often stayed up late on assignments and was sluggish in class the next day.
+一 位 学姐 建议 她 每天 早上 花 五 分钟 列 一 个 计划 ， 把 事情 按 重要 程度 排序 。 | An older student suggested she spend five minutes each morning listing tasks by importance.
+小月 试 了 一 个 月 ， 发现 很 多 看 起来 紧急 的 事 其实 并 不 重要 。 | After a month, Xiaoyue found many seemingly urgent things weren't important.
+她 退出 了 两 个 社团 ， 把 时间 留 给 真正 喜欢 的 事情 。 | She quit two clubs to leave time for what she truly enjoyed.
+她 说 ： “ 忙 不 等于 有 效率 ， 学会 放弃 也 是 一 种 能力 。 ” | She says: "Busy doesn't mean efficient; knowing what to drop is a skill too."
+# 爸爸 的 退休 生活 | Dad's retirement
+@ 5
+爸爸 退休 以后 ， 一 开始 很 不 适应 ， 每天 早上 还是 六 点 就 醒 。 | After Dad retired, he struggled at first, still waking at six every morning.
+他 在 家 里 走 来 走 去 ， 不 知道 该 做 什么 ， 心情 也 变 得 很 差 。 | He wandered around the house not knowing what to do, and his mood worsened.
+妈妈 建议 他 去 老年 大学 报名 ， 学 一些 以前 没 时间 学 的 东西 。 | Mom suggested he enrol at a seniors' college to learn things he'd never had time for.
+他 选 了 书法 和 摄影 两 门 课 ， 还 认识 了 一 群 志同道合 的 朋友 。 | He chose calligraphy and photography and met a group of like-minded friends.
+现在 他 每 周 都 和 朋友 们 出去 拍照 ， 比 上 班 的 时候 还 忙 。 | Now he goes out shooting with friends every week, busier than when he worked.
+他 说 ： “ 退休 不 是 结束 ， 而 是 另 一 种 生活 的 开始 。 ” | He says: "Retirement isn't an end, it's the start of another life."
+# 网络 购物 节 | The online shopping festival
+@ 5
+每 年 十一 月 ， 网上 都 有 一 个 大型 购物 节 ， 很 多 商品 都 打折 。 | Every November there's a huge online shopping festival with big discounts.
+小李 往年 总是 买 一 大 堆 东西 ， 结果 很 多 都 用 不 上 。 | In past years Xiao Li always bought a heap of things, many never used.
+今年 他 吸取 了 教训 ， 提前 列 好 清单 ， 只 买 真正 需要 的 。 | This year he learned his lesson, made a list in advance, and bought only what he needed.
+他 发现 ， 很 多 所谓 的 “ 优惠 ” ， 其实 并 没有 便宜 多少 。 | He found many so-called "deals" weren't much cheaper at all.
+最后 他 只 花 了 往年 三分之一 的 钱 ， 却 买 到 了 所有 需要 的 东西 。 | In the end he spent a third of what he used to and got everything he needed.
+他 说 ： “ 省钱 最 好 的 办法 ， 就是 不 买 不 需要 的 东西 。 ” | He says: "The best way to save money is not to buy what you don't need."
+# 小星 的 实习 | Xiaoxing's internship
+@ 5
+大三 暑假 ， 小星 在 一 家 科技 公司 实习 ， 负责 测试 一 个 新 软件 。 | In the summer of his third year, Xiaoxing interned at a tech company, testing new software.
+第一 周 ， 他 发现 了 一 个 严重 的 问题 ， 可是 不 敢 告诉 经理 。 | In week one he found a serious problem but didn't dare tell the manager.
+他 担心 自己 只 是 一 个 实习生 ， 说 错 了 会 很 丢脸 。 | He worried that as an intern, being wrong would be embarrassing.
+犹豫 了 两 天 ， 他 还是 鼓起 勇气 把 问题 报告 了 上去 。 | After two days of hesitation, he plucked up the courage to report it.
+经理 检查 后 发现 他 是 对 的 ， 在 全 组 会议 上 表扬 了 他 。 | The manager checked, found he was right, and praised him at the team meeting.
+小星 明白 了 ， 在 工作 中 ， 说 出 真话 比 害怕 犯错 更 重要 。 | Xiaoxing learned that at work, speaking up matters more than fear of mistakes.
+# 一 条 老 街 | An old street
+@ 5
+城市 东边 有 一 条 几百 年 的 老 街 ， 两边 都 是 传统 的 房子 。 | In the east of the city is a centuries-old street lined with traditional houses.
+前 几 年 ， 政府 打算 把 它 拆 了 ， 建 新 的 商业 中心 。 | A few years ago, the government planned to demolish it for a new shopping centre.
+很 多 居民 和 学者 都 表示 反对 ， 认为 老 街 是 城市 的 记忆 。 | Many residents and scholars objected, seeing the street as the city's memory.
+经过 讨论 ， 政府 最后 决定 保护 老 街 ， 只 做 一些 必要 的 修缮 。 | After discussion, the government decided to preserve it with only necessary repairs.
+现在 ， 老 街 成 了 有名 的 旅游 景点 ， 每天 都 有 很 多 游客 。 | Now the old street is a famous tourist spot with many visitors daily.
+奶奶 常 说 ： “ 新 的 东西 可以 建 ， 老 的 东西 没 了 就 再 也 回 不 来 了 。 ” | Grandma often says: "New things can be built, but once old things are gone they never come back."
+# 小黑 的 新 家 | Xiaohei's new home
+@ 5
+小星 要 去 外地 工作 两 年 ， 不 能 带 小黑 一起 去 。 | Xiaoxing was going to work elsewhere for two years and couldn't take Xiaohei.
+他 犹豫 了 很 久 ， 最后 决定 把 小黑 交给 爷爷 奶奶 照顾 。 | After long hesitation he decided to leave Xiaohei with his grandparents.
+离开 那 天 ， 小黑 好像 知道 了 什么 ， 一直 跟 在 他 后面 。 | On the day he left, Xiaohei seemed to sense something and kept following him.
+小星 蹲 下来 ， 摸 着 它 的 头 说 ： “ 我 会 回来 的 ， 你 要 乖 。 ” | Xiaoxing crouched, stroked his head and said: "I'll be back, be good."
+后来 ， 奶奶 每 周 都 给 他 发 小黑 的 视频 ， 小黑 在 院子 里 过 得 很 开心 。 | Later Grandma sent him videos of Xiaohei every week, happy in the courtyard.
+两 年 后 小星 回来 ， 小黑 远远 地 就 认 出 了 他 ， 飞快 地 跑 了 过来 。 | When Xiaoxing returned two years later, Xiaohei recognised him from afar and raced over.
+# 学 做 父母 | Learning to be parents
+@ 5
+小李 和 妻子 有 了 第一 个 孩子 ， 两 个 人 既 兴奋 又 紧张 。 | Xiao Li and his wife had their first child, both excited and nervous.
+孩子 晚上 经常 哭 ， 他们 几乎 没 睡 过 一 个 好 觉 。 | The baby often cried at night, and they barely got a good night's sleep.
+小李 的 妈妈 来 帮忙 ， 教 他们 很 多 照顾 孩子 的 经验 。 | Xiao Li's mother came to help and taught them a lot about childcare.
+可是 有时候 ， 老人 的 方法 和 年轻人 的 想法 不 一样 ， 难免 会 有 矛盾 。 | But sometimes the older generation's methods differed from the young couple's ideas, causing friction.
+小李 学 会 了 在 中间 沟通 ， 让 双方 都 能 理解 对方 。 | Xiao Li learned to mediate so both sides understood each other.
+他 说 ： “ 当 了 父母 以后 ， 才 真正 明白 父母 当年 的 不 容易 。 ” | He says: "Only after becoming a parent do you truly understand what your parents went through."
+# 一 次 地震 演习 | An earthquake drill
+@ 5
+学校 组织 了 一 次 地震 演习 ， 让 学生 们 学习 怎么 在 地震 时 保护 自己 。 | The school held an earthquake drill to teach students how to protect themselves.
+警报 一 响 ， 大家 马上 躲 到 桌子 下面 ， 用 手 保护 头部 。 | When the alarm sounded, everyone ducked under their desks, protecting their heads.
+一 分钟 后 ， 老师 带 着 学生 们 按照 规定 的 路线 有 秩序 地 离开 教室 。 | A minute later, teachers led students out in order along the set route.
+有 几 个 同学 觉得 好玩 ， 一边 走 一边 说笑 ， 被 老师 严肃 地 批评 了 。 | A few students treated it as a game, joking as they walked, and were sternly told off.
+老师 说 ： “ 演习 的 时候 认真 ， 真正 遇到 危险 时 才 能 不 慌 。 ” | The teacher said: "Take drills seriously, and you won't panic in real danger."
+小月 回 家 后 ， 还 跟 爸爸 妈妈 一起 制定 了 家庭 应急 计划 。 | At home, Xiaoyue even made a family emergency plan with her parents.
+# 安娜 回 国 | Anna goes home
+@ 5
+在 中国 生活 了 五 年 以后 ， 安娜 决定 回 国 了 。 | After five years in China, Anna decided to go home.
+走 之前 ， 她 把 朋友 们 请 到 家 里 ， 做 了 一 大 桌 中国 菜 。 | Before leaving, she invited friends over and cooked a big table of Chinese food.
+大家 一边 吃 一边 回忆 ， 她 刚 来 时 连 “ 你好 ” 都 说 得 不 标准 。 | Eating, they reminisced about how she couldn't even say "你好" properly when she arrived.
+现在 ， 她 已经 能 用 中文 讲 笑话 ， 甚至 还 会 说 一点儿 方言 。 | Now she can tell jokes in Chinese and even speaks a bit of dialect.
+小月 送 了 她 一 本 相册 ， 里面 是 这 五 年 大家 一起 的 照片 。 | Xiaoyue gave her an album of photos of them all over those five years.
+安娜 说 ： “ 中国 已经 成 了 我 的 第二 个 家 ， 我 一定 会 回来 的 。 ” | Anna said: "China has become my second home; I'll definitely be back."
+# 故事 的 力量 | The power of stories
+@ 5
+小月 当 了 兽医 以后 ， 开始 在 业余 时间 给 孩子 们 写 关于 动物 的 小 故事 。 | After becoming a vet, Xiaoyue began writing short animal stories for children in her spare time.
+故事 的 主角 是 一 只 叫 米米 的 猫 和 一 只 叫 大白 的 狗 。 | The heroes are a cat named Mimi and a dog named Dabai.
+她 把 故事 放 在 网上 ， 没 想到 很 多 家长 都 给 孩子 读 。 | She posted them online, and to her surprise many parents read them to their children.
+有 一 位 妈妈 留言 说 ， 她 的 孩子 本来 怕 狗 ， 读 了 故事 以后 开始 喜欢 动物 了 。 | One mother commented that her child, once afraid of dogs, began to love animals after reading them.
+还 有 外国 读者 说 ， 他们 用 这些 故事 学习 中文 。 | Foreign readers said they used the stories to learn Chinese.
+小月 觉得 ， 一 个 简单 的 故事 ， 也 能 改变 一 个 人 。 | Xiaoyue feels even a simple story can change someone.
