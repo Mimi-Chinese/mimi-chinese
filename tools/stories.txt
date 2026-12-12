@@ -6606,3 +6606,191 @@
 两 个 月 以后 ， 她 请 小月 一家 来 吃 饭 。 | Two months later, she invited Xiaoyue's family to dinner.
 小月 的 爸爸 吃 了 一 口 ， 说 ： “ 比 饭馆 的 还 好吃 ！ ” | Xiaoyue's dad took a bite: "Better than the restaurant's!"
 安娜 说 ： “ 这 句 话 ， 我 不 会 告诉 老板 的 。 ” | Anna said: "I won't tell the owner you said that."
+# 米米 想 出去 | Mimi wants to go out
+@ 1
+米米 坐 在 门 前 。 | Mimi sits in front of the door.
+她 想 出去 。 | She wants to go out.
+她 叫 ： “ 喵 ！ ” | She calls: "Meow!"
+小月 开 了 门 。 | Xiaoyue opens the door.
+外面 下 雨 了 。 | It's raining outside.
+米米 看 了 看 ， 不 出去 了 。 | Mimi takes a look and doesn't go out.
+她 回 到 床 上 ， 睡觉 了 。 | She goes back to bed and sleeps.
+# 爸爸 回来 了 | Dad is back
+@ 1
+爸爸 去 北京 了 ， 三 天 没有 在 家 。 | Dad went to Beijing and wasn't home for three days.
+今天 晚上 ， 他 回来 了 。 | Tonight, he came back.
+大白 听 见 了 ， 马上 跑 到 门 前 。 | Dabai heard and ran straight to the door.
+小月 也 跑 过去 。 | Xiaoyue ran over too.
+爸爸 说 ： “ 我 回来 了 ！ ” | Dad said: "I'm back!"
+他 给 小月 买 了 一 本 书 ， 给 大白 买 了 一 个 球 。 | He bought Xiaoyue a book and Dabai a ball.
+米米 问 ： “ 我 的 呢 ？ ” | Mimi asked: "Where's mine?"
+# 小星 的 汉字 | Xiaoxing's characters
+@ 1
+今天 ， 小星 学 了 三 个 字 。 | Today Xiaoxing learned three characters.
+“ 大 ” 、 “ 小 ” 和 “ 人 ” 。 | "Big", "small" and "person".
+他 回 家 写 给 妈妈 看 。 | He went home and wrote them for Mom.
+妈妈 说 ： “ 很 好 ！ ” | Mom said: "Very good!"
+他 又 写 给 小黑 看 。 | Then he wrote them for Xiaohei.
+小黑 看 了 看 ， 叫 了 一 声 。 | Xiaohei looked and barked once.
+小星 说 ： “ 小黑 也 说 很 好 ！ ” | Xiaoxing said: "Xiaohei says very good too!"
+# 喝 茶 还是 喝 水 ？ | Tea or water?
+@ 1
+安娜 来 小月 家 。 | Anna comes to Xiaoyue's home.
+小月 问 ： “ 你 想 喝 什么 ？ 茶 还是 水 ？ ” | Xiaoyue asks: "What would you like? Tea or water?"
+安娜 说 ： “ 我 想 喝 茶 。 ” | Anna says: "I'd like tea."
+小月 的 妈妈 做 了 茶 。 | Xiaoyue's mom makes tea.
+安娜 喝 了 一 口 ， 说 ： “ 很 好 喝 ！ ” | Anna takes a sip: "Very nice!"
+她 喝 了 三 杯 。 | She drinks three cups.
+# 大 和 小 | Big and small
+@ 1
+大白 很 大 ， 小黑 很 小 。 | Dabai is big, Xiaohei is small.
+大白 吃 得 很 多 ， 小黑 吃 得 很 少 。 | Dabai eats a lot, Xiaohei eats a little.
+大白 跑 得 不 快 ， 小黑 跑 得 很 快 。 | Dabai doesn't run fast, Xiaohei runs very fast.
+可是 他们 是 好 朋友 。 | But they're good friends.
+他们 每天 都 一起 玩儿 。 | They play together every day.
+# 小月 在 哪儿 ？ | Where's Xiaoyue?
+@ 1
+妈妈 回 家 了 。 | Mom came home.
+她 问 ： “ 小月 在 哪儿 ？ ” | She asked: "Where's Xiaoyue?"
+爸爸 说 ： “ 她 不 在 家 。 ” | Dad said: "She's not home."
+妈妈 打 电话 ， 小月 没有 听 。 | Mom called; Xiaoyue didn't answer.
+这 时候 ， 米米 叫 了 一 声 。 | Just then, Mimi meowed.
+妈妈 去 看 ， 小月 在 床 下面 睡觉 ！ | Mom went to look: Xiaoyue was asleep under the bed!
+# 下午 的 茶 | Afternoon tea
+@ 1
+下午 三 点 ， 奶奶 做 了 茶 。 | At three in the afternoon, Grandma made tea.
+她 叫 爷爷 ： “ 来 喝 茶 ！ ” | She called Grandpa: "Come have tea!"
+爷爷 在 看 书 ， 没有 听 见 。 | Grandpa was reading and didn't hear.
+奶奶 又 叫 ： “ 茶 好 了 ！ ” | Grandma called again: "The tea's ready!"
+爷爷 还是 没有 听 见 。 | Grandpa still didn't hear.
+奶奶 一个人 喝 了 茶 。 | Grandma drank the tea alone.
+五 点 ， 爷爷 来 了 ， 说 ： “ 茶 呢 ？ ” | At five, Grandpa came: "Where's the tea?"
+# 我 会 做 饭 | I can cook
+@ 1
+今天 ， 我 做 饭 。 | Today, I'm cooking.
+我 做 了 米饭 和 一 个 菜 。 | I made rice and one dish.
+菜 有点儿 少 ， 可是 很 好吃 。 | There wasn't much, but it was tasty.
+爸爸 吃 了 ， 说 ： “ 好吃 ！ ” | Dad ate it and said: "Delicious!"
+妈妈 吃 了 ， 也 说 ： “ 好吃 ！ ” | Mom ate it and also said: "Delicious!"
+我 很 高兴 ， 明天 我 还 做 饭 。 | I'm happy; I'll cook again tomorrow.
+# 大白 的 朋友 们 | Dabai's friends
+@ 1
+大白 有 很 多 朋友 。 | Dabai has lots of friends.
+小黑 是 他 的 朋友 。 | Xiaohei is his friend.
+米米 也 是 他 的 朋友 。 | Mimi is his friend too.
+小区 里 的 小 朋友 都 是 他 的 朋友 。 | All the kids in the estate are his friends.
+大白 说 ： “ 我 喜欢 我 的 朋友 们 。 ” | Dabai says: "I love my friends."
+米米 说 ： “ 你 的 朋友 太 多 了 ！ ” | Mimi says: "You have too many friends!"
+# 去 北京 | Going to Beijing
+@ 1
+明天 我们 去 北京 。 | Tomorrow we're going to Beijing.
+我们 坐 飞机 去 。 | We're flying.
+北京 很 大 ， 有 很 多 人 。 | Beijing is big, with lots of people.
+我 想 去 看 天安门 。 | I want to see Tiananmen.
+妈妈 想 去 买 东西 。 | Mom wants to go shopping.
+爸爸 说 ： “ 我 想 吃 北京 的 饭 ！ ” | Dad says: "I want to eat Beijing food!"
+# 城市 里 的 鸟 | Birds in the city
+@ 5
+小月 的 爷爷 退休 以后 ， 迷上 了 观察 鸟 。 | After retiring, Xiaoyue's grandpa became hooked on birdwatching.
+他 每天 早上 五 点 就 带 着 望远镜 去 公园 ， 一 待 就是 三 个 小时 。 | He goes to the park at five every morning with binoculars and stays three hours.
+他 把 看到 的 每 一 种 鸟 都 记 在 本子 上 ， 一 年 下来 ， 竟然 记 了 六十 多 种 。 | He records every species he sees; in a year, he'd noted over sixty.
+小月 很 吃惊 ， 她 一直 以为 城市 里 只 有 麻雀 和 鸽子 。 | Xiaoyue was amazed; she'd thought the city only had sparrows and pigeons.
+爷爷 说 ， 这些 年 城市 的 环境 越来越 好 ， 鸟 的 种类 也 越来越 多 。 | Grandpa said the city environment had been improving, and so had the variety of birds.
+有 一 次 ， 他 拍 到 了 一 种 很少 见 的 鸟 ， 照片 还 被 报纸 登 了 出来 。 | Once he photographed a rare bird, and the photo was published in the paper.
+从 那 以后 ， 小区 里 好几 个 老人 都 跟 着 他 一起 去 看 鸟 。 | Since then, several old people in the estate have joined him birdwatching.
+爷爷 说 ： “ 看 鸟 要 有 耐心 ， 着急 是 看 不 到 的 ， 生活 也 一样 。 ” | Grandpa says: "Birdwatching needs patience; rush and you'll see nothing. Life's the same."
+# 大白 和 机器 狗 | Dabai and the robot dog
+@ 5
+小区 的 一 个 孩子 收到 了 一 只 机器 狗 当 生日 礼物 。 | A kid in the estate got a robot dog for his birthday.
+机器 狗 会 走路 、 会 叫 ， 还 能 听懂 简单 的 命令 。 | It could walk, bark and understand simple commands.
+孩子 们 都 围 着 它 ， 没有 人 再 来 找 大白 玩儿 了 。 | The kids all crowded round it, and nobody came to play with Dabai any more.
+大白 心里 很 不 是 滋味 ， 一个人 趴 在 门口 。 | Dabai felt bitter and lay alone by the door.
+米米 难得 安慰 他 ： “ 机器 再 好 ， 也 只是 机器 。 ” | Mimi, unusually, comforted him: "However good a machine is, it's still a machine."
+过 了 一 个 星期 ， 机器 狗 的 电池 坏 了 ， 不 能 动 了 。 | A week later, the robot dog's battery died and it stopped moving.
+那 个 孩子 有点儿 不好意思 地 来 敲门 ： “ 大白 ， 你 能 陪 我 玩儿 吗 ？ ” | The kid came knocking, a bit embarrassed: "Dabai, will you play with me?"
+大白 马上 跑 了 出去 ， 好像 什么 都 没有 发生 过 。 | Dabai ran straight out as if nothing had happened.
+米米 摇 了 摇 头 ： “ 狗 就是 不 会 记仇 。 ” | Mimi shook her head: "Dogs just can't hold a grudge."
+# 一 次 面试 的 失误 | An interview slip-up
+@ 5
+表哥 去 一 家 外国 公司 面试 ， 面试 官 是 一 位 外国 经理 。 | Her cousin interviewed at a foreign company; the interviewer was a foreign manager.
+为了 表现 自己 的 英语 水平 ， 表哥 准备 了 很 多 复杂 的 句子 。 | To show off his English, he'd prepared lots of complex sentences.
+可是 经理 一 开口 ， 说 的 竟然 是 非常 流利 的 汉语 。 | But the manager opened with remarkably fluent Chinese.
+表哥 一下子 愣住 了 ， 准备 好 的 话 全 忘 了 。 | Her cousin froze and forgot everything he'd prepared.
+他 只好 诚实 地 说 ： “ 对不起 ， 我 准备 的 都 是 英语 ， 没想到 您 的 汉语 这么 好 。 ” | He had to say honestly: "Sorry, I only prepared in English; I didn't expect your Chinese to be this good."
+经理 笑 了 ， 说 ： “ 我 在 中国 生活 了 十五 年 ， 这 是 我 的 第二 个 家 。 ” | The manager laughed: "I've lived in China fifteen years; it's my second home."
+接下来 的 谈话 变 得 很 轻松 ， 两 个 人 聊 了 很 多 关于 文化 的 话题 。 | The rest of the talk was relaxed, and they discussed lots of cultural topics.
+一 个 星期 以后 ， 表哥 收到 了 录取 通知 。 | A week later, her cousin got an offer.
+经理 后来 告诉 他 ， 选择 他 的 原因 ， 正是 因为 他 的 诚实 。 | The manager later told him he was chosen precisely because of his honesty.
+# 节日 的 意义 | What festivals mean
+@ 5
+小星 问 爷爷 ： “ 现在 什么 都 能 在 网上 买 ， 为什么 过 节 还 要 那么 麻烦 ？ ” | Xiaoxing asked Grandpa: "You can buy anything online now, so why go to so much trouble for festivals?"
+爷爷 没有 直接 回答 ， 而是 问 他 ： “ 你 还 记得 去年 春节 吃 了 什么 吗 ？ ” | Grandpa didn't answer directly but asked: "Do you remember what you ate last Spring Festival?"
+小星 想 了 想 ， 记得 很 清楚 ： 奶奶 包 的 饺子 ， 爸爸 做 的 鱼 ， 还 有 全家 一起 看 的 晚会 。 | Xiaoxing thought and remembered clearly: Grandma's dumplings, Dad's fish, and the gala they all watched.
+“ 那 你 还 记得 去年 三月 十五 号 吃 了 什么 吗 ？ ” | "And do you remember what you ate on March 15th last year?"
+小星 摇 了 摇 头 ， 一点儿 印象 也 没有 。 | Xiaoxing shook his head; no idea at all.
+爷爷 说 ： “ 这 就是 节日 的 意义 。 它 让 普通 的 日子 变 得 特别 ， 让 一家人 有 理由 坐 在 一起 。 ” | Grandpa said: "That's what festivals are for. They make ordinary days special and give the family a reason to sit together."
+“ 麻烦 是 麻烦 ， 可是 正是 这些 麻烦 ， 让 我们 记住 了 彼此 。 ” | "Yes, it's trouble, but it's exactly that trouble that makes us remember each other."
+小星 明白 了 。 那 年 中秋 ， 他 主动 提出 要 帮 奶奶 做 月饼 。 | Xiaoxing understood. That Mid-Autumn, he offered to help Grandma make mooncakes.
+# 共享 厨房 | The shared kitchen
+@ 5
+安娜 住 的 公寓 有 一 个 共享 厨房 ， 住 在 这里 的 人 来自 七八 个 不同 的 国家 。 | Anna's apartment block has a shared kitchen, used by people from seven or eight countries.
+刚 搬 来 的 时候 ， 大家 各 做 各 的 饭 ， 见面 只是 点点头 。 | When she moved in, everyone cooked separately and only nodded when they met.
+有 一 天 ， 安娜 做 了 一 大 锅 饺子 ， 一个人 吃 不 完 ， 就 请 大家 一起 吃 。 | One day Anna made a huge pot of dumplings, too many for one, so she invited everyone.
+没想到 ， 第二 天 ， 一 个 印度 女孩儿 做 了 咖喱 ， 也 请 大家 尝尝 。 | The next day, an Indian girl made curry and invited everyone to try it.
+后来 ， 每 个 星期五 晚上 都 变成 了 “ 世界 美食 之 夜 ” ， 每 个 人 做 一 道 自己 国家 的 菜 。 | Later, every Friday night became "World Food Night", with everyone cooking a dish from home.
+大家 一边 吃 ， 一边 用 汉语 聊天 ， 因为 汉语 是 他们 唯一 的 共同 语言 。 | They chatted in Chinese while eating, because it was the only language they shared.
+安娜 发现 ， 她 的 汉语 在 厨房 里 进步 得 比 在 教室 里 还 快 。 | Anna found her Chinese improved faster in the kitchen than in the classroom.
+她 说 ： “ 好吃 的 东西 ， 能 让 陌生人 变成 朋友 。 ” | She says: "Good food can turn strangers into friends."
+# 慢慢 变老 | Growing old slowly
+@ 5
+小月 发现 ， 奶奶 最近 走路 越来越 慢 ， 说话 也 常常 重复 。 | Xiaoyue noticed Grandma walking slower and slower lately and often repeating herself.
+以前 ， 奶奶 能 一个人 去 市场 买 很 多 东西 ， 现在 走 一会儿 就 要 休息 。 | Grandma used to go to the market alone and carry lots; now she needs to rest after a short walk.
+小月 心里 有点儿 难过 ， 好像 第一 次 意识到 ， 奶奶 真的 老 了 。 | Xiaoyue felt sad, as if realising for the first time that Grandma really was old.
+她 决定 每 个 周末 都 去 陪 奶奶 ， 不 玩儿 手机 ， 就 陪 她 说话 。 | She decided to spend every weekend with Grandma, no phone, just talking.
+奶奶 讲 的 故事 ， 有些 小月 已经 听 过 很 多 遍 了 。 | Some of Grandma's stories Xiaoyue had heard many times.
+可是 她 每 次 都 认真 地 听 ， 好像 第一 次 听 一样 。 | But she listened carefully every time, as if hearing them for the first time.
+有 一 次 ， 奶奶 说 ： “ 我 知道 这 个 故事 我 讲 过 ， 你 怎么 不 告诉 我 ？ ” | Once Grandma said: "I know I've told this story before, why didn't you tell me?"
+小月 笑 着 说 ： “ 因为 我 喜欢 听 你 讲 。 ” | Xiaoyue smiled: "Because I like hearing you tell it."
+奶奶 没有 说话 ， 只是 紧紧 地 握住 了 她 的 手 。 | Grandma said nothing, just held her hand tight.
+# 网购 的 烦恼 | Online shopping woes
+@ 5
+小星 的 妈妈 是 一 个 网购 迷 ， 家里 的 快递 盒子 堆 得 像 小 山 一样 。 | Xiaoxing's mom is an online shopping addict; delivery boxes pile up like a little mountain.
+很 多 东西 买 回来 以后 ， 她 发现 根本 用 不 上 。 | Many things she buys turn out to be useless.
+比如 一 个 会 唱歌 的 杯子 ， 一 双 发光 的 拖鞋 ， 还 有 三 个 不同 颜色 的 雨伞 。 | Like a singing cup, glowing slippers, and three umbrellas in different colours.
+爸爸 算 了 一下 ， 她 一 年 在 网上 花 了 两万 多 块 钱 。 | Dad worked out she spent over twenty thousand yuan online in a year.
+妈妈 自己 也 吓 了 一 跳 ， 决定 改变 。 | Mom was shocked herself and decided to change.
+她 给 自己 定 了 一 个 规则 ： 想 买 的 东西 ， 先 放 在 购物车 里 ， 三 天 以后 再 决定 。 | She set a rule: put anything she wants in the cart and decide three days later.
+结果 发现 ， 三 天 以后 ， 大部分 东西 她 都 不 想 要 了 。 | She found that after three days, she didn't want most things any more.
+一 年 下来 ， 她 省 了 一 万 多 块 钱 ， 全家 用 这些 钱 去 海边 旅行 了 一 次 。 | Over a year, she saved over ten thousand yuan, and the family used it for a seaside trip.
+# 安静 的 力量 | The power of silence
+@ 5
+小月 班 里 有 一 个 女生 ， 叫 小雨 ， 平时 很少 说话 。 | There's a girl in Xiaoyue's class called Xiaoyu who rarely speaks.
+有些 同学 觉得 她 很 奇怪 ， 甚至 有点儿 看不起 她 。 | Some classmates think she's odd, even look down on her.
+有 一 次 ， 班 里 要 选 一 个 人 去 参加 全市 的 作文 比赛 。 | Once, the class had to pick someone for the city essay contest.
+大家 都 以为 会 选 那 个 最 会 说话 的 男生 ， 没想到 老师 选 了 小雨 。 | Everyone thought the most talkative boy would be chosen, but the teacher picked Xiaoyu.
+老师 把 小雨 的 一 篇 作文 读 给 大家 听 ， 教室 里 一下子 安静 了 。 | The teacher read one of Xiaoyu's essays aloud, and the classroom fell silent.
+文章 写 的 是 她 和 生病 的 妈妈 之间 的 小事 ， 很 多 同学 听 得 眼睛 都 红 了 。 | It was about small moments with her sick mother, and many classmates' eyes went red.
+最后 ， 小雨 在 比赛 中 得 了 一等奖 。 | In the end, Xiaoyu won first prize.
+从 那 以后 ， 大家 明白 了 ， 安静 的 人 ， 心里 往往 有 很 多 话 。 | From then on, everyone understood: quiet people often have a lot to say inside.
+# 外卖 的 秘密 | The takeaway secret
+@ 5
+小星 发现 ， 每 个 星期三 晚上 ， 爸爸 都 说 加班 ， 很 晚 才 回家 。 | Xiaoxing noticed that every Wednesday night Dad said he was working late and came home very late.
+可是 有 一 次 ， 小星 在 爸爸 的 手机 上 看到 了 一 条 外卖 订单 ， 地址 不 是 公司 。 | But once he saw a takeaway order on Dad's phone, and the address wasn't the office.
+小星 很 担心 ， 不 知道 该 不 该 告诉 妈妈 。 | Xiaoxing was worried and didn't know whether to tell Mom.
+他 决定 先 自己 调查 一下 。 | He decided to investigate himself first.
+下 一 个 星期三 ， 他 按照 地址 找 了 过去 ， 发现 是 一 个 养老院 。 | The next Wednesday he went to the address and found a care home.
+原来 ， 爸爸 小 时候 的 老师 住 在 这里 ， 没有 孩子 ， 也 很少 有人 来 看 她 。 | It turned out Dad's childhood teacher lived there, with no children and few visitors.
+爸爸 每 个 星期三 都 来 陪 她 吃 一 顿 饭 ， 已经 坚持 了 三 年 。 | Dad had come every Wednesday for three years to have dinner with her.
+小星 问 爸爸 为什么 不 告诉 家里 ， 爸爸 说 ： “ 这 是 我 应该 做 的 ， 不 需要 说 。 ” | Xiaoxing asked why he never told the family; Dad said: "It's what I should do, no need to talk about it."
+从 那 以后 ， 每 个 星期三 ， 小星 也 跟 着 去 了 。 | Since then, Xiaoxing goes along every Wednesday.
+# 改变 的 勇气 | The courage to change
+@ 5
+三十五 岁 那年 ， 小月 的 姑姑 决定 去 读 研究生 。 | At thirty-five, Xiaoyue's aunt decided to do a master's degree.
+周围 的 人 都 觉得 她 疯 了 ： 工作 稳定 ， 为什么 要 重新 当 学生 ？ | People around her thought she was mad: a stable job, why become a student again?
+可是 姑姑 一直 对 心理学 很 感 兴趣 ， 她 不 想 一辈子 都 后悔 。 | But she'd always been interested in psychology and didn't want lifelong regrets.
+准备 考试 的 那 一 年 ， 她 白天 上班 ， 晚上 学习 到 半夜 。 | In the year preparing for the exam, she worked by day and studied until midnight.
+第一 次 考试 ， 她 差 了 三 分 ， 没有 考上 。 | The first time, she missed by three points.
+她 哭 了 一 个 晚上 ， 第二 天 早上 又 打开 了 书 。 | She cried one night, and the next morning opened her books again.
+第二 年 ， 她 终于 考上 了 ， 成 了 班 里 年纪 最 大 的 学生 。 | The next year she got in, the oldest student in her class.
+现在 ， 她 是 一 名 心理 咨询师 ， 每天 帮助 很 多 有 烦恼 的 人 。 | Now she's a counsellor, helping many troubled people every day.
+她 常常 说 ： “ 什么 时候 开始 都 不 晚 ， 晚 的 是 永远 不 开始 。 ” | She often says: "It's never too late to start; what's too late is never starting."
