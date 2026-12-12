@@ -101,7 +101,7 @@ function home() {
    ${testDue() ? `<a class="due" href="#test"><b>${lastTest() ? 'Monthly level check is due' : 'Find your level'}</b><span>10 minutes · reading and listening</span></a>` : ''}
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : 'Up next'} · story ${nx.id}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
-   ${[1, 2, 3].map(lv => { const L = S.filter(s => (s.lv || 1) === lv && !s.kind); return `<div class="shelfhead"><h3>Level ${lv}</h3><span>${L.filter(s => st.done[s.id]).length} of ${L.length} read</span></div>
+   ${[...new Set(S.filter(s => !s.kind).map(s => s.lv || 1))].sort().map(lv => { const L = S.filter(s => (s.lv || 1) === lv && !s.kind); return `<div class="shelfhead"><h3>Level ${lv}</h3><span>${L.filter(s => st.done[s.id]).length} of ${L.length} read</span></div>
    <div class="shelf" aria-label="Level ${lv} stories">${L.map(s => { const i = s.id - 1, c = SPINE[i % SPINE.length], h = 240 + (i * 53 % 6) * 14, t = s.title.replace(/[，？！]/g, '');
      return `<button class="spine ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}" aria-label="Story ${s.id}: ${esc(s.en)}"
      style="background:${c};color:${['#e9b949', '#c9c2b8', '#9cc0ee'].includes(c) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${h}px"><b style="font-size:${Math.min(30, Math.floor((h - 80) / [...t].length))}px">${esc(t)}</b><small>${s.id}</small></button>`; }).join('')}</div>`; }).join('')}

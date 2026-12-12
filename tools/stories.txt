@@ -471,3 +471,147 @@
 ! 你 明天 有 时间 吗 ？ | Are you free tomorrow?
 ! 我们 一起 去 看 电影 吧 ！ | Let's go see a movie together!
 ! 我们 在 哪儿 见面 ？ | Where shall we meet?
+# 暑假 打工 | A summer job
+@ 4
+暑假 到 了 ， 米米 决定 去 打工 。 | Summer vacation arrived, and Mimi decided to get a part-time job.
+她 在 网上 看到 一 个 广告 ： 一 家 咖啡馆 需要 服务员 。 | She saw an ad online: a café needed servers.
+广告 上 写 着 ： “ 要求 ： 认真 、 热情 ， 会 说 汉语 。 ” | The ad said: "Requirements: hardworking, friendly, speaks Chinese."
+米米 想 ： “ 这些 要求 我 都 符合 。 ” | Mimi thought: "I meet all these requirements."
+她 马上 给 咖啡馆 打 了 电话 ， 约 了 面试 的 时间 。 | She immediately called the café and arranged a time for an interview.
+小月 有点儿 担心 ： “ 他们 会 让 一 只 猫 工作 吗 ？ ” | Xiaoyue was a little worried: "Will they let a cat work?"
+米米 说 ： “ 试试 吧 ， 不 试 怎么 知道 呢 ？ ” | Mimi said: "Let's try; how will we know if we don't try?"
+# 面试 | The interview
+@ 4
+面试 那 天 ， 米米 穿 了 一 件 干净 的 白 衬衫 。 | On the day of the interview, Mimi wore a clean white shirt.
+经理 是 一 位 年轻 的 女士 ， 姓 李 。 | The manager was a young woman whose surname was Li.
+李 经理 看到 米米 ， 吃惊 得 说 不 出 话 来 。 | When Manager Li saw Mimi, she was so surprised she couldn't speak.
+米米 很 有 礼貌 地 说 ： “ 您好 ， 我 是 来 面试 的 。 ” | Mimi said very politely: "Hello, I'm here for the interview."
+李 经理 问 了 她 几 个 问题 ： 为什么 想 来 这里 工作 ， 有 什么 经验 。 | Manager Li asked her a few questions: why she wanted to work here, and what experience she had.
+米米 回答 得 很 好 ： “ 我 没有 经验 ， 但是 我 学 东西 很 快 ， 而且 我 对 客人 很 热情 。 ” | Mimi answered well: "I have no experience, but I learn quickly, and I'm very friendly to customers."
+李 经理 笑 了 ： “ 那 你 明天 来 试 一 天 吧 。 ” | Manager Li smiled: "Then come tomorrow for a trial day."
+# 第一 天 上班 | First day at work
+@ 4
+第二 天 早上 七 点 ， 米米 准时 到 了 咖啡馆 。 | At seven the next morning, Mimi arrived at the café on time.
+同事 小王 教 她 怎么 做 咖啡 ， 怎么 收 钱 。 | Her coworker Xiao Wang taught her how to make coffee and how to take payment.
+刚 开始 ， 米米 总是 忘记 客人 点 的 东西 。 | At first, Mimi kept forgetting what customers had ordered.
+有 一 位 客人 要 了 一 杯 热 咖啡 ， 她 却 给 了 他 一 杯 冰 牛奶 。 | One customer asked for a hot coffee, but she gave him a cup of iced milk.
+客人 不但 没有 生气 ， 反而 笑 着 说 ： “ 没关系 ， 我 也 喜欢 牛奶 。 ” | The customer wasn't angry; instead he laughed and said: "It's fine, I like milk too."
+下午 ， 米米 慢慢 习惯 了 。 | By the afternoon, Mimi had slowly got used to it.
+下班 的 时候 ， 李 经理 说 ： “ 你 今天 表现 得 不错 ， 明天 继续 来 吧 。 ” | When she got off work, Manager Li said: "You did well today, keep coming tomorrow."
+# 会 说话 的 猫 | The talking cat
+@ 4
+没 过 多久 ， 咖啡馆 里 有 一 只 会 说话 的 猫 的 消息 就 传 开 了 。 | Before long, the news of a talking cat in the café spread.
+很 多 人 专门 来 喝 咖啡 ， 就是 为了 看 米米 。 | Lots of people came especially to drink coffee, just to see Mimi.
+有 的 人 跟 她 拍照 ， 有 的 人 问 她 各种 问题 。 | Some took photos with her, and some asked her all kinds of questions.
+一 个 记者 还 想 采访 她 ， 可是 米米 拒绝 了 。 | A reporter even wanted to interview her, but Mimi refused.
+她 说 ： “ 我 只是 一 个 普通 的 服务员 ， 没什么 特别 的 。 ” | She said: "I'm just an ordinary server; there's nothing special about me."
+李 经理 很 高兴 ， 因为 咖啡馆 的 生意 比 以前 好 多 了 。 | Manager Li was very happy, because the café's business was much better than before.
+她 给 米米 涨 了 工资 。 | She gave Mimi a raise.
+# 大白 的 烦恼 | Dabai's worry
+@ 4
+米米 工作 越来越 忙 ， 陪 大白 的 时间 越来越 少 。 | As Mimi's work got busier, she spent less and less time with Dabai.
+大白 心 里 有点儿 难过 ， 但是 他 什么 也 没 说 。 | Dabai felt a bit sad inside, but he didn't say anything.
+一 天 晚上 ， 米米 回家 很 晚 ， 发现 大白 一 个 人 坐 在 门口 。 | One night, Mimi came home very late and found Dabai sitting alone at the door.
+“ 你 怎么 还 不 睡 ？ ” 米米 问 。 | "Why aren't you asleep yet?" Mimi asked.
+大白 说 ： “ 我 在 等 你 。 你 现在 有 新 的 朋友 了 ， 是不是 不 需要 我 了 ？ ” | Dabai said: "I'm waiting for you. You have new friends now; don't you need me anymore?"
+米米 这 才 明白 ， 自己 忽视 了 老 朋友 。 | Only then did Mimi realize she had neglected her old friend.
+她 抱 着 大白 说 ： “ 对不起 。 不管 多 忙 ， 你 永远 是 我 最 好 的 朋友 。 ” | She hugged Dabai and said: "Sorry. No matter how busy I am, you'll always be my best friend."
+# 周末 的 约定 | The weekend promise
+@ 4
+从 那 以后 ， 米米 和 大白 有 了 一 个 约定 。 | From then on, Mimi and Dabai had a promise.
+每个 星期六 ， 不管 发生 什么 事 ， 他们 都 要 一起 过 。 | Every Saturday, no matter what happened, they would spend it together.
+有时候 他们 去 爬 山 ， 有时候 去 河 边 散步 。 | Sometimes they went hiking, sometimes for a walk by the river.
+天气 不 好 的 时候 ， 他们 就 在 家 里 看 电影 、 做 饭 。 | When the weather was bad, they watched movies and cooked at home.
+大白 的 厨艺 很 一般 ， 但是 他 做 的 鸡蛋 面 米米 每次 都 吃 光 。 | Dabai's cooking was pretty average, but Mimi always finished the egg noodles he made.
+米米 发现 ， 工作 虽然 重要 ， 但是 生活 中 还有 更 重要 的 东西 。 | Mimi realized that although work is important, there are more important things in life.
+# 去 西安 旅游 | A trip to Xi'an
+@ 4
+十月 有 七 天 假期 ， 米米 和 大白 打算 去 西安 旅游 。 | There was a seven-day holiday in October, and Mimi and Dabai planned to travel to Xi'an.
+西安 是 一 座 历史 很 长 的 城市 ， 以前 叫 长安 。 | Xi'an is a city with a long history; it used to be called Chang'an.
+他们 提前 一 个 月 就 买 好 了 高铁 票 。 | They had bought their high-speed train tickets a month in advance.
+坐 高铁 从 北京 到 西安 只要 五 个 多 小时 ， 又 快 又 舒服 。 | The high-speed train from Beijing to Xi'an takes just over five hours; it's fast and comfortable.
+到 了 西安 ， 他们 先 去 看 了 古老 的 城墙 。 | When they got to Xi'an, they first went to see the ancient city wall.
+他们 在 城墙 上 骑 自行车 ， 一边 骑 一边 看 风景 。 | They rode bicycles on the city wall, enjoying the view as they rode.
+晚上 ， 他们 去 了 有名 的 小吃 街 ， 吃 了 很 多 当地 的 美食 。 | In the evening, they went to the famous snack street and ate lots of local food.
+# 兵马俑 | The Terracotta Warriors
+@ 4
+第二 天 ， 他们 去 参观 兵马俑 。 | The next day, they went to visit the Terracotta Warriors.
+兵马俑 已经 有 两千 多 年 的 历史 了 。 | The Terracotta Warriors are over two thousand years old.
+那里 人 特别 多 ， 他们 排 了 一 个 小时 的 队 。 | There were especially many people, and they queued for an hour.
+进去 以后 ， 米米 被 眼前 的 景象 吸引 住 了 。 | Once inside, Mimi was captivated by the sight before her.
+几千 个 士兵 整齐 地 站 着 ， 每 个 人 的 脸 都 不 一样 。 | Thousands of soldiers stood in neat rows, and every face was different.
+大白 小声 说 ： “ 他们 好像 随时 会 走 过来 。 ” | Dabai said quietly: "It looks like they could walk over at any moment."
+米米 想 ， 两千 年 前 的 人 真 了不起 。 | Mimi thought the people of two thousand years ago were truly amazing.
+# 丢 了 钱包 | The lost wallet
+@ 4
+从 西安 回来 的 路 上 ， 大白 突然 发现 钱包 不 见 了 。 | On the way back from Xi'an, Dabai suddenly found his wallet was gone.
+里面 有 身份证 、 银行卡 和 一些 现金 。 | Inside were his ID card, bank card and some cash.
+他 急 得 不 知道 怎么办 。 | He was so anxious he didn't know what to do.
+米米 让 他 先 冷静 下来 ， 想想 最后 一 次 用 钱包 是 在 哪里 。 | Mimi told him to calm down first and think about where he last used the wallet.
+大白 想 起来 ， 他 在 车站 的 商店 买 过 一 瓶 水 。 | Dabai remembered he had bought a bottle of water at the station shop.
+他们 给 那 家 商店 打 了 电话 。 | They called that shop.
+店员 说 ： “ 对 ， 有 一 个 钱包 ， 我们 帮 你 放 好 了 。 ” | The clerk said: "Yes, there's a wallet; we've kept it safe for you."
+大白 终于 放心 了 ， 他 说 ： “ 世界 上 还是 好 人 多 。 ” | Dabai was finally relieved and said: "There are still more good people in the world."
+# 米米 的 计划 | Mimi's plan
+@ 4
+新年 快 到 了 ， 米米 开始 考虑 明年 的 计划 。 | New Year was approaching, and Mimi began to think about next year's plans.
+她 在 本子 上 写 下 了 三 个 目标 。 | She wrote down three goals in her notebook.
+第一 ， 通过 汉语 四 级 考试 。 | First, pass the level four Chinese exam.
+第二 ， 每个 月 读 一 本 中文 书 。 | Second, read one Chinese book every month.
+第三 ， 存 够 钱 ， 带 小月 和 大白 去 海边 旅行 。 | Third, save enough money to take Xiaoyue and Dabai on a trip to the seaside.
+小月 看 了 以后 说 ： “ 你 的 目标 都 很 实际 。 ” | After reading it, Xiaoyue said: "Your goals are all very realistic."
+米米 说 ： “ 目标 太 大 容易 放弃 ， 小 一点儿 才 能 坚持 下去 。 ” | Mimi said: "Goals that are too big are easy to give up; smaller ones are what you can stick with."
+# 一 封 信 | A letter
+@ 5
+春天 的 一 个 早晨 ， 米米 收到 了 一 封 信 。 | One spring morning, Mimi received a letter.
+信封 上 没有 寄信人 的 名字 ， 只 有 一 个 上海 的 地址 。 | There was no sender's name on the envelope, only a Shanghai address.
+信 里 写 着 ： “ 米米 ， 你 还 记得 外滩 上 那 个 请 你 拍照 的 外国 人 吗 ？ ” | The letter read: "Mimi, do you still remember the foreigner on the Bund who asked you to take a photo?"
+“ 我 是 一 名 导演 ， 正在 拍 一 部 关于 动物 的 纪录片 。 ” | "I'm a director, and I'm making a documentary about animals."
+“ 我 一直 忘 不 了 你 ， 想 邀请 你 来 参加 拍摄 。 ” | "I've never been able to forget you, and I'd like to invite you to take part in the filming."
+米米 读 完 信 ， 心 跳 得 很 快 。 | When Mimi finished reading the letter, her heart was beating fast.
+这 是 一 个 难得 的 机会 ， 可是 她 也 有 不少 顾虑 。 | It was a rare opportunity, but she also had quite a few concerns.
+# 犹豫 | Hesitation
+@ 5
+米米 把 信 给 小月 和 大白 看 ， 想 听听 他们 的 意见 。 | Mimi showed the letter to Xiaoyue and Dabai, wanting to hear their opinions.
+小月 很 支持 ： “ 这么 好 的 机会 ， 错过 就 太 可惜 了 。 ” | Xiaoyue was very supportive: "Such a good chance; it would be a pity to miss it."
+大白 却 有些 担心 ： “ 拍 电影 很 辛苦 ， 而且 你 要 离开 家 很 长 时间 。 ” | Dabai, however, was a bit worried: "Filming is hard work, and you'd be away from home for a long time."
+米米 也 害怕 ， 出名 以后 自己 的 生活 会 完全 改变 。 | Mimi was also afraid that after becoming famous her life would completely change.
+那 天 晚上 ， 她 一直 睡 不 着 ， 反复 思考 这 件 事 。 | That night she couldn't sleep, turning the matter over and over.
+最后 她 想 明白 了 ： 与其 以后 后悔 ， 不如 现在 勇敢 地 试一试 。 | In the end she figured it out: rather than regret it later, it's better to bravely give it a try now.
+# 拍摄 | Filming
+@ 5
+到 了 上海 ， 米米 才 发现 ， 拍 纪录片 比 她 想象 的 复杂 得 多 。 | When she got to Shanghai, Mimi found that making a documentary was much more complicated than she had imagined.
+每天 早上 五 点 就 要 起床 ， 一 个 镜头 常常 要 拍 十 几 遍 。 | Every day she had to get up at five, and one shot often had to be filmed a dozen times.
+导演 对 每 个 细节 都 要求 很 严格 。 | The director was very strict about every detail.
+有 一 次 ， 米米 实在 太 累 了 ， 忍不住 发 了 脾气 。 | Once, Mimi was so exhausted she couldn't help losing her temper.
+导演 并 没有 批评 她 ， 而是 给 她 放 了 一 天 假 。 | The director didn't criticize her; instead he gave her a day off.
+那 天 ， 米米 一 个 人 在 江 边 走 了 很 久 。 | That day, Mimi walked alone by the river for a long time.
+她 意识到 ， 每 份 工作 背后 都 有 别人 看 不 到 的 努力 。 | She realized that behind every job there is effort that other people don't see.
+# 回到 原来 的 生活 | Back to normal life
+@ 5
+三 个 月 以后 ， 拍摄 终于 结束 了 。 | Three months later, the filming finally ended.
+纪录片 播出 后 ， 米米 一下子 成 了 名人 。 | After the documentary aired, Mimi became famous overnight.
+很 多 公司 想 请 她 做 广告 ， 报酬 都 很 高 。 | Many companies wanted her for advertisements, all offering high pay.
+可是 米米 一 个 都 没有 接受 。 | But Mimi didn't accept a single one.
+她 回到 了 北京 ， 回到 了 咖啡馆 ， 回到 了 朋友们 身边 。 | She went back to Beijing, back to the café, back to her friends.
+有 人 问 她 为什么 放弃 这么 多 机会 。 | Someone asked her why she gave up so many opportunities.
+她 回答 ： “ 名气 来 得 快 ， 去 得 也 快 。 对 我 来说 ， 平凡 的 幸福 更 珍贵 。 ” | She answered: "Fame comes fast and goes fast. For me, ordinary happiness is more precious."
+# 环保 | Protecting the environment
+@ 5
+最近 ， 米米 注意到 咖啡馆 每天 都 会 扔掉 很 多 塑料 杯 。 | Recently, Mimi noticed that the café threw away lots of plastic cups every day.
+她 觉得 这样 太 浪费 了 ， 对 环境 也 不 好 。 | She felt this was too wasteful and bad for the environment.
+于是 她 向 李 经理 提出 了 一 个 建议 ： | So she made a suggestion to Manager Li:
+自己 带 杯子 来 的 客人 ， 每 杯 咖啡 便宜 三 块 钱 。 | Customers who bring their own cup get three yuan off each coffee.
+刚 开始 ， 只有 少数 客人 这样 做 。 | At first, only a few customers did this.
+后来 ， 越来越 多 的 人 养成 了 带 杯子 的 习惯 。 | Later, more and more people got into the habit of bringing a cup.
+一 年 下来 ， 咖啡馆 少 用 了 一万 多 个 塑料 杯 。 | Over a year, the café used over ten thousand fewer plastic cups.
+米米 说 ： “ 改变 世界 不 一定 要 做 大事 ， 从 身边 的 小事 做起 就 可以 。 ” | Mimi said: "Changing the world doesn't have to mean doing big things; you can start with the small things around you."
+# 两 年 以后 | Two years later
+@ 5
+时间 过 得 真 快 ， 米米 学 汉语 已经 两 年 了 。 | Time flies; Mimi had been learning Chinese for two years.
+她 不但 通过 了 汉语 五 级 考试 ， 还 能 看懂 中文 小说 和 新闻 。 | Not only had she passed HSK level five, she could also understand Chinese novels and the news.
+有 一 天 ， 王老师 请 她 给 新 学生 讲讲 学习 经验 。 | One day, Teacher Wang asked her to share her learning experience with new students.
+米米 站 在 讲台 上 ， 看着 下面 一 张 张 紧张 的 脸 。 | Mimi stood at the podium, looking at the nervous faces below.
+她 想 起 了 两 年 前 的 自己 ， 连 “ 猫 ” 字 都 写 不 好 。 | She remembered herself two years ago, unable to even write the character for "cat".
+她 说 ： “ 我 的 方法 很 简单 ： 每天 听 ， 每天 读 ， 每天 开口 说 。 ” | She said: "My method is simple: listen every day, read every day, speak every day."
+“ 不要 怕 犯 错误 ， 也 不要 跟 别人 比 。 只要 不 停下来 ， 你 一定 会 到达 。 ” | "Don't be afraid of making mistakes, and don't compare yourself with others. As long as you don't stop, you will get there."

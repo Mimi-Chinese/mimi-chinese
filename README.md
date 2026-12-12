@@ -2,7 +2,7 @@
 
 A free, input-first Chinese app for English speakers. Static PWA, progress stays on your device.
 
-- **Stories**: 47 stories in 3 levels (HSK 3.0 levels 1-3), each checked by `tools/build_data.py` for ≥95% known words. Listen mode plays them hands free. about Mimi the cat. Tap a word for pinyin and meaning, save it to review. Pinyin can be on, new words only, or off.
+- **Stories**: 63 stories in 5 levels (HSK 3.0 levels 1-5) plus 6 real-life task units, each checked by `tools/build_data.py` for ≥95% known words. Listen mode plays them hands free. about Mimi the cat. Tap a word for pinyin and meaning, save it to review. Pinyin can be on, new words only, or off.
 - **Review**: sentence cards scheduled with FSRS (`ts-fsrs`).
 - **Tones**: hear a syllable or word, draw its pitch shape.
 - **Speak**: shadowing. Record a line; your pitch (YIN, in the browser) is drawn over target tone shapes with tone sandhi applied.
