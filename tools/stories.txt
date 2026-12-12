@@ -15319,3 +15319,163 @@
 老人 笑 着 说 ： “ 谢谢 ， 你 让 我 扶 着 你 就 行 。 ” | He smiled: "Thanks, just let me hold on to you."
 过 了 马路 以后 ， 他 告诉 小月 ， 帮助 看 不 见 的 人 最 好 先 问 ， 不 要 直接 拉 。 | After crossing, he told Xiaoyue it's best to ask before helping a blind person, not just pull them.
 小月 记 住 了 这 句 话 ， 觉得 自己 又 学 到 了 一 件 重要 的 事 。 | Xiaoyue remembered it, feeling she'd learned something important.
+# 好 朋友 来 了 | A good friend comes
+@ 1
+今天 我 的 好 朋友 来 我 家 。 | Today my good friend comes to my home.
+她 叫 小 雨 。 | Her name is Xiaoyu.
+我们 一起 看 电视 。 | We watch TV together.
+我们 也 一起 吃 饭 。 | We eat together too.
+小 雨 很 喜欢 米米 。 | Xiaoyu really likes Mimi.
+她 说 ： “ 明天 我 还 想 来 ！ ” | She says: "I want to come again tomorrow!"
+# 爸爸 回来 了 | Dad is back
+@ 1
+爸爸 在 北京 工作 。 | Dad works in Beijing.
+他 很 少 回家 。 | He rarely comes home.
+今天 爸爸 回来 了 ！ | Today Dad came back!
+我 很 高兴 。 | I'm very happy.
+爸爸 给 我 买 了 一 本 书 。 | Dad bought me a book.
+晚上 ， 我们 一起 看 书 。 | In the evening we read together.
+# 小 白 看 书 | Xiaobai reads
+@ 1
+小月 在 看 书 。 | Xiaoyue is reading.
+小 白 也 来 了 。 | Xiaobai comes too.
+它 在 小月 前面 坐 下 。 | He sits down in front of Xiaoyue.
+它 看 着 书 。 | He looks at the book.
+小月 说 ： “ 你 能 看 书 吗 ？ ” | Xiaoyue says: "Can you read?"
+小 白 不 说话 ， 它 睡 了 。 | Xiaobai says nothing; he falls asleep.
+# 买 衣服 | Buying clothes
+@ 1
+我 想 买 衣服 。 | I want to buy clothes.
+我 和 妈妈 去 商店 。 | Mom and I go to the shop.
+这 件 衣服 很 漂亮 。 | This piece of clothing is very pretty.
+“ 多少 钱 ？ ” | "How much?"
+“ 二百 块 。 ” | "Two hundred kuai."
+妈妈 说 ： “ 太 多 了 ！ ” 我们 没有 买 。 | Mom says: "Too much!" We didn't buy it.
+# 星期天 | Sunday
+@ 1
+今天 是 星期天 。 | Today is Sunday.
+我 不 去 学校 。 | I don't go to school.
+上午 我 在 家 睡觉 。 | In the morning I sleep at home.
+下午 我 和 朋友 去 看 电影 。 | In the afternoon I see a film with a friend.
+晚上 我 在 家 看 书 。 | In the evening I read at home.
+我 很 喜欢 星期天 ！ | I love Sunday!
+# 米米 想 吃 鱼 | Mimi wants fish
+@ 1
+妈妈 买 了 一 条 鱼 。 | Mom bought a fish.
+鱼 在 桌子 上 。 | The fish is on the table.
+米米 看 见 了 鱼 。 | Mimi sees the fish.
+米米 想 吃 。 | Mimi wants to eat it.
+妈妈 说 ： “ 不 行 ， 这 是 我们 的 ！ ” | Mom says: "No, this is ours!"
+晚上 ， 妈妈 给 了 米米 一点儿 。 | In the evening Mom gave Mimi a little.
+# 我 会 说 汉语 | I can speak Chinese
+@ 1
+我 是 美国 人 。 | I'm American.
+我 在 学 汉语 。 | I'm learning Chinese.
+我 的 老师 是 中国 人 。 | My teacher is Chinese.
+我 会 说 “ 你 好 ” 和 “ 谢谢 ” 。 | I can say "hello" and "thank you".
+我 也 会 说 “ 我 爱 你 ” 。 | I can also say "I love you".
+我 想 去 中国 ！ | I want to go to China!
+# 很 多 猫 | Lots of cats
+@ 1
+王 老师 家 有 三 只 猫 。 | Teacher Wang has three cats.
+一 只 是 白 的 。 | One is white.
+一 只 是 黑 的 。 | One is black.
+还 有 一 只 很 小 。 | And one is very small.
+小 猫 很 喜欢 睡觉 。 | The kitten loves sleeping.
+王 老师 很 爱 她 的 猫 。 | Teacher Wang loves her cats.
+# 下午 喝 茶 | Afternoon tea
+@ 1
+下午 三 点 ， 奶奶 喝 茶 。 | At three in the afternoon, Grandma drinks tea.
+我 也 喝 一 杯 。 | I drink a cup too.
+奶奶 说 ： “ 茶 好 喝 吗 ？ ” | Grandma says: "Is the tea good?"
+我 说 ： “ 很 好 喝 ！ ” | I say: "Very good!"
+我们 喝 茶 ， 也 吃 一点儿 东西 。 | We drink tea and eat a little.
+我 很 喜欢 和 奶奶 在 一起 。 | I love being with Grandma.
+# 他 是 谁 | Who is he
+@ 1
+“ 他 是 谁 ？ ” | "Who is he?"
+“ 他 是 我 的 同学 。 ” | "He's my classmate."
+“ 他 叫 什么 名字 ？ ” | "What's his name?"
+“ 他 叫 大明 。 ” | "He's called Daming."
+“ 他 是 中国 人 吗 ？ ” | "Is he Chinese?"
+“ 是 ， 他 是 北京 人 。 ” | "Yes, he's from Beijing."
+# 慢慢 来 | Take it slow
+@ 5
+小星 学 中文 的 外国 同事 有 一 段 时间 非常 焦虑 ， 觉得 自己 进步 太 慢 。 | Xiaoxing's foreign colleague learning Chinese went through a very anxious phase, feeling he was progressing too slowly.
+他 每天 学 四 五 个 小时 ， 却 还是 听 不 懂 同事 们 午饭 时 的 聊天 。 | He studied four or five hours a day yet still couldn't follow lunchtime chatter.
+小星 告诉 他 ， 语言 的 进步 不 是 一 条 直线 ， 而是 像 楼梯 一样 。 | Xiaoxing told him language progress isn't a straight line but like a staircase.
+很 长 时间 好像 没有 变化 ， 然后 突然 有 一 天 ， 你 会 发现 自己 上 了 一 个 台阶 。 | For ages nothing seems to change, then suddenly one day you find you've gone up a step.
+同事 有点儿 不 相信 ， 但是 还是 坚持 了 下来 。 | The colleague wasn't quite convinced but persisted.
+三 个 月 以后 的 一 天 ， 他 在 午饭 时 突然 笑 了 ， 因为 他 听 懂 了 一 个 笑话 。 | One day three months later he suddenly laughed at lunch, because he understood a joke.
+# 一 份 特别 的 工作 | An unusual job
+@ 5
+小月 的 一 个 高中 同学 做 的 是 一 份 很 少 有 人 了解 的 工作 ： 帮 主人 跟 去世 的 宠物 告别 。 | One of Xiaoyue's high school classmates does a little-known job: helping owners say goodbye to pets that have died.
+很 多 人 听到 以后 都 觉得 奇怪 ， 甚至 有点儿 害怕 。 | Many find it strange, even a bit frightening.
+可是 她 说 ， 对 很 多 主人 来说 ， 宠物 是 家 人 ， 告别 也 应该 认真 对待 。 | But she says for many owners pets are family, and goodbyes deserve to be taken seriously.
+她 会 帮 主人 准备 一 个 简单 的 告别 会 ， 让 他们 好好 地 说 再见 。 | She helps owners prepare a simple farewell so they can say goodbye properly.
+小月 作为 兽医 ， 也 经常 要 面对 动物 的 离开 ， 所以 很 理解 她 的 工作 。 | As a vet, Xiaoyue often faces animals passing too, so she understands her work well.
+两 个 人 常常 聊 到 ， 怎样 才 能 让 主人 更 快 地 从 悲伤 中 走 出来 。 | The two often discuss how to help owners come through grief sooner.
+# 公平 的 问题 | A question of fairness
+@ 5
+小星 的 公司 要 提拔 一 名 部门 经理 ， 候选人 是 他 和 另 一 位 同事 。 | Xiaoxing's company was promoting a department manager, and the candidates were him and another colleague.
+那 位 同事 工作 能力 很 强 ， 但是 平时 不 太 会 跟 领导 打交道 。 | That colleague was very capable but not good at dealing with bosses.
+小星 知道 ， 如果 他 多 请 领导 吃 几 次 饭 ， 机会 会 更 大 。 | Xiaoxing knew that if he took the bosses to dinner a few times, his chances would improve.
+可是 他 觉得 这样 对 同事 不 公平 ， 决定 只 靠 自己 的 工作 成绩 。 | But he felt that was unfair to his colleague and decided to rely only on his work results.
+最后 ， 公司 选择 了 那 位 同事 ， 小星 虽然 有点儿 失望 ， 但是 并 不 后悔 。 | In the end the company chose the colleague; Xiaoxing was a bit disappointed but had no regrets.
+一 年 以后 ， 新 经理 推荐 小星 负责 一 个 重要 的 项目 ， 说 他 是 最 值得 信任 的 人 。 | A year later the new manager recommended Xiaoxing to lead a key project, calling him the most trustworthy person.
+# 城市 里 的 野生 动物 | Wildlife in the city
+@ 5
+最近 ， 小月 住 的 城市 里 经常 有 人 看到 野生 的 动物 ， 比如 狐狸 和 刺猬 。 | Lately people in Xiaoyue's city keep seeing wild animals, like foxes and hedgehogs.
+有些 居民 很 害怕 ， 要求 政府 把 它们 赶 走 。 | Some residents were scared and demanded the government drive them away.
+小月 在 电视 上 解释 说 ， 这些 动物 一般 不 会 伤害 人 ， 只是 它们 的 家 越来越 小 了 。 | Xiaoyue explained on TV that these animals generally don't harm people; their habitats are just shrinking.
+她 建议 大家 不 要 喂 它们 ， 也 不 要 靠 得 太 近 ， 保持 距离 就 好 。 | She advised not feeding them or getting too close; just keep your distance.
+后来 ， 城市 在 公园 里 留 出 了 一些 没有 人 管 的 草地 ， 给 动物 们 一 个 安全 的 地方 。 | Later the city left some untended meadows in parks to give animals a safe place.
+现在 ， 晚上 在 公园 散步 ， 偶尔 能 看到 刺猬 慢慢 地 走 过 ， 大家 都 觉得 很 可爱 。 | Now on evening walks in the park you occasionally see a hedgehog ambling past, and everyone finds it adorable.
+# 家 的 味道 | The taste of home
+@ 5
+小星 在 国外 留学 的 第一 年 ， 最 想念 的 不 是 家 人 ， 而是 妈妈 做 的 红烧肉 。 | In his first year studying abroad, what Xiaoxing missed most wasn't family but Mom's braised pork.
+他 给 妈妈 打 视频 电话 ， 让 她 一 步 一 步 地 教 自己 做 。 | He video-called Mom and had her teach him step by step.
+可是 不管 他 怎么 做 ， 味道 总是 差 了 一点儿 。 | But however he made it, the taste was always slightly off.
+后来 他 发现 ， 是 当地 的 酱油 跟 国内 的 不 一样 。 | Later he found the local soy sauce differed from back home.
+他 跑 了 好 几 家 亚洲 超市 ， 终于 找到 了 同 一 个 牌子 的 酱油 。 | He went to several Asian supermarkets and finally found the same brand.
+那 天 晚上 ， 他 吃 着 红烧肉 ， 想起 了 家 里 的 餐桌 ， 眼睛 有点儿 湿 了 。 | That night, eating the pork and remembering the family table, his eyes grew a little wet.
+# 米米 的 黄昏 | Mimi's twilight
+@ 5
+米米 十四 岁 了 ， 最近 吃 得 越来越 少 ， 小月 心里 有 一点儿 担心 。 | Mimi is fourteen and eating less and less, and Xiaoyue is a little worried.
+她 给 米米 做 了 全面 的 检查 ， 发现 它 的 肾 有 问题 ， 是 老年 猫 常见 的 病 。 | She gave Mimi a full check-up and found a kidney problem, common in old cats.
+医生 说 ， 只要 好好 照顾 ， 米米 还 可以 舒服 地 生活 很 长 时间 。 | The vet said with good care Mimi could live comfortably for a long time yet.
+小月 开始 给 米米 准备 特别 的 食物 ， 每天 按时 喂 药 。 | Xiaoyue began preparing special food for Mimi and giving medicine on time daily.
+米米 不 喜欢 吃 药 ， 每 次 都 要 跟 小月 “ 打 ” 一会儿 ， 但是 最后 总是 吃 下去 。 | Mimi hates medicine and "fights" Xiaoyue each time but always swallows it in the end.
+一 个 月 以后 再 检查 ， 米米 的 情况 稳定 了 ， 小月 终于 松 了 一 口 气 。 | At a recheck a month later Mimi was stable, and Xiaoyue could finally breathe again.
+# 理想 与 现实 | Ideals and reality
+@ 5
+小星 大学 学 的 是 历史 ， 毕业 后 很 想 当 一 名 历史 老师 。 | Xiaoxing studied history and after graduating dearly wanted to be a history teacher.
+可是 学校 的 职位 很 少 ， 他 申请 了 二十 多 所 学校 ， 都 没有 成功 。 | But school posts were scarce; he applied to over twenty schools without success.
+为了 生活 ， 他 只 好 先 去 一 家 公司 做 销售 。 | To make a living, he had to take a sales job first.
+下班 以后 ， 他 开始 在 网上 讲 历史 故事 ， 没想到 很 受 欢迎 。 | In his spare time he started telling history stories online, and unexpectedly they became popular.
+几 年 以后 ， 他 的 视频 已经 有 了 几十 万 观众 ， 还 出版 了 一 本 书 。 | Years later his videos had hundreds of thousands of viewers, and he'd published a book.
+他 说 ： “ 我 没有 走 上 原来 计划 的 路 ， 可是 我 还是 成 了 一 名 历史 老师 。 ” | He said: "I didn't take the path I planned, but I still became a history teacher."
+# 一 场 争论 | An argument
+@ 5
+小月 和 小星 在 一 次 聚会 上 ， 就 “ 养 宠物 是 不 是 应该 有 门槛 ” 争论 了 起来 。 | At a gathering Xiaoyue and Xiaoxing argued over whether pet ownership should have requirements.
+小月 认为 ， 很 多 人 一时 冲动 养 了 宠物 ， 后来 又 不 负责 ， 应该 有 一 些 规定 。 | Xiaoyue felt many people get pets on impulse and then neglect them, so there should be rules.
+小星 却 觉得 ， 规定 太 多 会 让 普通 人 养 不 起 宠物 ， 对 动物 也 未必 是 好 事 。 | Xiaoxing felt too many rules would price ordinary people out, which isn't necessarily good for animals either.
+两 个 人 谁 也 说服 不 了 谁 ， 声音 越来越 大 。 | Neither could convince the other, and their voices grew louder.
+这时 ， 一 位 朋友 说 ： “ 你们 其实 都 是 为了 动物 好 ， 只是 方法 不 同 。 ” | Then a friend said: "You both want what's best for animals; your methods just differ."
+两 个 人 愣 了 一下 ， 都 笑 了 ， 后来 还 一起 写 了 一 篇 文章 ， 讨论 两 种 观点 。 | They paused, laughed, and later co-wrote an article discussing both views.
+# 被 改变 的 街道 | A changed street
+@ 5
+小星 长大 的 那 条 老 街 要 拆 了 ， 准备 建 一 个 大 型 商场 。 | The old street where Xiaoxing grew up was to be demolished for a big mall.
+街 上 有 他 上 过 的 小学 、 常 去 的 面馆 ， 还 有 认识 他 二十 年 的 邻居 。 | It held his primary school, his regular noodle shop, and neighbours who'd known him twenty years.
+拆 之前 ， 他 拿 着 相机 ， 把 每 一 个 角落 都 拍 了 下来 。 | Before demolition, he photographed every corner.
+很 多 老 邻居 看到 他 在 拍 照 ， 都 过来 跟 他 讲 自己 的 故事 。 | Many old neighbours saw and came to tell him their stories.
+他 把 照片 和 故事 做 成 了 一 个 展览 ， 在 新 商场 开业 的 时候 展出 。 | He made the photos and stories into an exhibition shown when the new mall opened.
+很 多 年轻人 看 了 展览 以后 说 ， 原来 他们 每天 走 过 的 地方 ， 有 这么 多 故事 。 | Many young visitors said they never knew the place they walked through daily held so many stories.
+# 感恩 的 练习 | A gratitude practice
+@ 5
+小月 有 一 段 时间 情绪 很 低 ， 每天 都 觉得 什么 都 不 顺 。 | For a while Xiaoyue was very low, feeling nothing went right.
+一 位 朋友 建议 她 每天 睡觉 前 写 下 三 件 值得 感谢 的 小事 。 | A friend suggested writing down three small things to be thankful for each night.
+她 一 开始 觉得 很 难 ， 想 了 半天 只 写 出 了 “ 今天 没有 下雨 ” 。 | At first it was hard; after much thought she wrote only "It didn't rain today".
+慢慢 地 ， 她 开始 注意 到 更 多 ： 同事 帮 她 带 了 咖啡 ， 米米 在 她 腿 上 睡 着 了 。 | Gradually she noticed more: a colleague brought her coffee, Mimi fell asleep on her lap.
+一 个 月 以后 ， 她 发现 自己 看 事情 的 角度 变 了 ， 心情 也 好 了 很 多 。 | A month later she found her perspective had shifted and her mood had greatly improved.
+她 说 ： “ 生活 并 没有 变 ， 变 的 是 我 看 生活 的 眼睛 。 ” | She said: "Life didn't change; the eyes I see it with did."

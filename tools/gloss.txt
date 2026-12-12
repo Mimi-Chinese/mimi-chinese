@@ -1038,3 +1038,6 @@
 艺术家 artist
 发霉 to go mouldy
 水坑 puddle
+亚洲 Asia
+刺猬 hedgehog
+狐狸 fox
