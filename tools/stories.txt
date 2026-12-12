@@ -22038,3 +22038,150 @@
 司机 听说 她 是 去 救 小 猫 的 ， 开 得 又 快 又 稳 。 | Hearing she was going to save a kitten, the driver drove fast but steady.
 到 了 以后 ， 司机 说 什么 也 不 收 钱 。 | When they arrived he refused any money.
 “ 我 家 也 有 一 只 猫 ， 快 去 吧 ！ ” | "I have a cat at home too. Go on, quick!"
+# 我 有 一 个 妹妹 | I have a little sister
+@ 1
+我 有 一 个 妹妹 。 | I have a little sister.
+她 六 岁 了 。 | She's six.
+她 很 喜欢 说 话 。 | She loves talking.
+她 也 很 喜欢 米米 。 | She also loves Mimi.
+每天 ， 她 和 米米 说 很 多 话 。 | Every day she talks a lot to Mimi.
+米米 都 在 听 。 | Mimi listens to it all.
+# 你 去 哪儿 | Where are you going
+@ 1
+“ 你 去 哪儿 ？ ” | "Where are you going?"
+“ 我 去 商店 。 ” | "To the shop."
+“ 买 什么 ？ ” | "To buy what?"
+“ 买 水果 和 茶 。 ” | "Fruit and tea."
+“ 我 能 和 你 一起 去 吗 ？ ” | "Can I come with you?"
+“ 能 ， 走 吧 ！ ” | "Sure, let's go!"
+# 小 白 在 前面 | Xiaobai in front
+@ 1
+我 和 小 白 出去 。 | Xiaobai and I go out.
+小 白 在 前面 ， 我 在 后面 。 | Xiaobai is in front and I'm behind.
+它 走 得 很 快 。 | It walks fast.
+我 说 ： “ 小 白 ， 你 等 一下 ！ ” | I say: "Xiaobai, wait!"
+小 白 看 了 看 我 ， 坐 下 了 。 | Xiaobai looks at me and sits down.
+# 冷 不 冷 | Cold or not
+@ 1
+“ 今天 冷 不 冷 ？ ” | "Is it cold today?"
+“ 很 冷 。 ” | "Very cold."
+“ 我 想 出去 。 ” | "I want to go out."
+“ 你 要 多 穿 衣服 。 ” | "You need to wear more clothes."
+“ 好 ， 谢谢 妈妈 ！ ” | "OK, thanks, Mom!"
+# 我 的 老师 很 好 | My teacher is nice
+@ 1
+我 的 老师 是 女 的 。 | My teacher is a woman.
+她 很 漂亮 ， 也 很 好 。 | She's pretty and very nice.
+她 喜欢 我们 ， 我们 也 喜欢 她 。 | She likes us and we like her.
+她 每天 都 说 ： “ 你们 好 ！ ” | Every day she says: "Hello, everyone!"
+我们 说 ： “ 老师 好 ！ ” | We say: "Hello, teacher!"
+# 爸爸 不 在 家 | Dad isn't home
+@ 1
+爸爸 去 北京 了 。 | Dad went to Beijing.
+他 在 北京 工作 。 | He works in Beijing.
+我 很 想 他 。 | I miss him.
+晚上 ， 他 给 我 打 电话 。 | In the evening he calls me.
+他 说 ： “ 星期六 我 回家 。 ” | He says: "I'll come home on Saturday."
+# 中午 吃 什么 | What's for lunch
+@ 1
+中午 了 ， 我 想 吃 饭 。 | It's noon and I want to eat.
+家 里 没有 米饭 。 | There's no rice at home.
+也 没有 菜 。 | No vegetables either.
+我 只 有 两 个 苹果 。 | I only have two apples.
+我 吃 了 苹果 ， 喝 了 茶 。 | I ate the apples and drank tea.
+# 安娜 是 我 的 朋友 | Anna is my friend
+@ 1
+安娜 是 美国 人 。 | Anna is American.
+她 在 中国 学习 汉语 。 | She studies Chinese in China.
+她 会 说 很 多 汉语 。 | She can speak a lot of Chinese.
+她 也 会 写 汉字 。 | She can write characters too.
+我们 是 好 朋友 。 | We're good friends.
+# 小 猫 睡觉 了 | The kitten is asleep
+@ 1
+十 点 了 。 | It's ten o'clock.
+米米 睡觉 了 。 | Mimi is asleep.
+我 不 说 话 了 。 | I stop talking.
+我 也 不 看 电视 了 。 | I stop watching TV.
+我 也 去 睡觉 了 。 | I go to sleep too.
+# 一 个 大 西瓜 | A big watermelon
+@ 1
+爸爸 买 了 一 个 大 西瓜 。 | Dad bought a big watermelon.
+西瓜 很 大 ， 我们 吃 不 了 。 | It's so big we can't finish it.
+我们 给 了 前面 的 邻居 一 些 。 | We gave the neighbours in front some.
+也 给 了 后面 的 邻居 一 些 。 | And the neighbours behind some.
+大家 都 很 高兴 。 | Everyone is happy.
+# 第一 次 见 女朋友 的 父母 | Meeting the girlfriend's parents
+@ 2
+今天 小星 要 去 女朋友 家 吃 饭 。 | Today Xiaoxing is going to his girlfriend's home for dinner.
+他 非常 紧张 ， 换 了 三 次 衣服 。 | He's very nervous and changed clothes three times.
+他 买 了 水果 和 茶 ， 送 给 她 的 父母 。 | He bought fruit and tea for her parents.
+她 爸爸 不 太 说话 ， 她 妈妈 一直 给 他 夹 菜 。 | Her dad didn't say much; her mom kept putting food on his plate.
+吃 完 饭 ， 她 爸爸 说 ： “ 下次 再 来 。 ” | After dinner her dad said: "Come again next time."
+小星 终于 放心 了 。 | Xiaoxing could finally relax.
+# 米米 的 声音 | Mimi's voice
+@ 2
+米米 的 声音 很 小 。 | Mimi has a small voice.
+它 饿 的 时候 ， 会 小声 地 叫 。 | When she's hungry she meows softly.
+它 想 出去 的 时候 ， 会 叫 得 大 一点儿 。 | When she wants out she meows a bit louder.
+小月 都 听 得 懂 。 | Xiaoyue understands them all.
+有 一 天 ， 米米 叫 了 一 种 新 的 声音 。 | One day Mimi made a new kind of sound.
+原来 ， 它 是 想 让 小月 陪 它 玩 。 | It turned out she wanted Xiaoyue to play with her.
+# 下雨 了 ， 没 带 伞 | Rain and no umbrella
+@ 2
+下午 下 起 了 大雨 。 | Heavy rain started in the afternoon.
+我 没有 带 伞 ， 只好 在 学校 门口 等 。 | I had no umbrella so I waited at the school gate.
+等 了 半 个 小时 ， 雨 还 没 停 。 | After half an hour it still hadn't stopped.
+这 时候 ， 我 看 到 爸爸 拿 着 伞 来 了 。 | Then I saw Dad coming with an umbrella.
+他 的 衣服 都 湿 了 。 | His clothes were soaked.
+我 说 ： “ 爸爸 ， 谢谢 你 ！ ” | I said: "Dad, thank you!"
+# 在 公园 跑步 | Running in the park
+@ 2
+小李 每天 早上 都 去 公园 跑步 。 | Xiao Li runs in the park every morning.
+他 每次 都 会 看 到 一 位 老 奶奶 在 跳舞 。 | Every time he sees an old lady dancing.
+有 一 天 ， 老 奶奶 不 在 。 | One day she wasn't there.
+第二 天 ， 她 也 不 在 。 | The next day she wasn't there either.
+第三 天 ， 她 回来 了 ， 小李 很 高兴 。 | On the third day she was back, and Xiao Li was happy.
+他 第一 次 跟 她 说 ： “ 奶奶 ， 早上 好 ！ ” | For the first time he said: "Good morning, Grandma!"
+# 我 的 新 朋友 | My new friend
+@ 2
+上 个 星期 ， 我 认识 了 一 个 新 朋友 。 | Last week I made a new friend.
+他 叫 小 东 ， 住 在 我 家 旁边 。 | He's called Xiaodong and lives next door.
+他 也 喜欢 踢 足球 。 | He likes football too.
+我们 每天 下午 都 在 一起 踢 球 。 | We play football together every afternoon.
+他 踢 得 比 我 好 ， 他 说 他 会 教 我 。 | He plays better than me and says he'll teach me.
+# 去 动物园 | Going to the zoo
+@ 2
+星期六 ， 我们 去 了 动物园 。 | On Saturday we went to the zoo.
+动物园 里 有 很 多 动物 。 | There are lots of animals in the zoo.
+我 最 喜欢 熊猫 ， 它 一直 在 吃 东西 。 | I like the panda best; it kept eating.
+妹妹 最 喜欢 小 鸟 。 | My sister liked the birds best.
+我们 在 动物园 里 玩 了 一 天 ， 都 很 累 ， 也 很 开心 。 | We spent all day at the zoo, tired but happy.
+# 坏 了 的 电视 | The broken TV
+@ 2
+家 里 的 电视 坏 了 。 | The TV at home broke.
+爸爸 说 ： “ 明天 我 去 买 一 个 新 的 。 ” | Dad said: "I'll buy a new one tomorrow."
+那 天 晚上 ， 我们 没有 看 电视 。 | That night we didn't watch TV.
+我们 一起 唱歌 ， 一起 玩 游戏 。 | We sang and played games together.
+妹妹 说 ： “ 没有 电视 也 很 好 ！ ” | My sister said: "It's nice without TV too!"
+# 送 小 白 去 医院 | Taking Xiaobai to the vet
+@ 2
+小 白 的 脚 有点儿 问题 ， 走路 不 太 好 。 | Xiaobai has a problem with its foot and isn't walking well.
+小月 带 它 去 了 医院 。 | Xiaoyue took it to the clinic.
+医生 看 了 看 ， 说 ： “ 没 什么 大 问题 。 ” | The doctor looked and said: "Nothing serious."
+“ 让 它 多 休息 几 天 就 好 了 。 ” | "Just let it rest a few days."
+回家 以后 ， 小 白 一直 在 床 上 睡觉 。 | At home Xiaobai slept in bed the whole time.
+一 个 星期 以后 ， 它 又 能 跑 了 。 | A week later it could run again.
+# 写 汉字 | Writing characters
+@ 2
+安娜 觉得 写 汉字 很 难 。 | Anna finds writing characters hard.
+有 的 汉字 有 很 多 笔 。 | Some characters have lots of strokes.
+她 的 老师 说 ： “ 每天 写 十 个 ， 一 年 就 是 三千 多 个 。 ” | Her teacher said: "Ten a day is over three thousand a year."
+安娜 想 了 想 ， 觉得 很 对 。 | Anna thought about it and agreed.
+从 那 天 开始 ， 她 每天 都 写 十 个 。 | From that day she wrote ten a day.
+# 一起 吃 早饭 | Breakfast together
+@ 2
+我们 家 每天 早上 都 一起 吃 早饭 。 | Our family eats breakfast together every morning.
+妈妈 做 饭 ， 爸爸 准备 牛奶 。 | Mom cooks and Dad gets the milk ready.
+我 和 妹妹 把 碗 和 筷子 放 好 。 | My sister and I set out the bowls and chopsticks.
+吃饭 的 时候 ， 大家 说 一 说 今天 要 做 什么 。 | While eating everyone says what they'll do today.
+这 是 我 一 天 里 最 喜欢 的 时间 。 | It's my favourite time of the day.
