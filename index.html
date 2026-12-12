@@ -50,6 +50,6 @@
 <script src="stories.js"></script>
 <script src="fsrs.js"></script>
 <script src="app.js"></script>
-<script>if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai'))navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).catch(()=>{})</script>
 </body>
 </html>
