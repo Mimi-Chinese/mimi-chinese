@@ -29,18 +29,23 @@ function say(text, {rate = st.rate, voice = 0, pitch = 1} = {}) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'zh-CN'; u.rate = rate; u.pitch = pitch;
     if (voices.length) u.voice = voices[voice % voices.length];
-    speaking = true; u.onend = u.onerror = () => { speaking = false; res(); };
+    stopAll(); speaking = true; u.onend = u.onerror = () => { speaking = false; res(); };
     speechSynthesis.speak(u);
   });
 }
 let AUD = null, cur_a = null;
+// a new sound always cuts the previous one, so the tail of the last word never overlaps the next
+function stopAll() { if (cur_a) { const o = cur_a; cur_a = null; o.onpause = o.onended = o.onerror = null; o.pause(); o.removeAttribute('src'); o.load(); o._done?.(); } if ('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); }
 if (document.querySelector('script[src="app.js"]')) fetch('audio/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) AUD = {s: new Set(j.s), w: new Set(j.w), t: new Set(j.t), n: j.voices.length}; }).catch(() => {});
 const hexn = w => [...w].map(c => c.codePointAt(0).toString(16)).join('_');
 function playFile(src, text) {
   return new Promise(res => {
-    const a = new Audio(src); cur_a = a; a.playbackRate = .5 + st.rate * .5;
-    speaking = true; const end = () => { speaking = false; if (cur_a === a) cur_a = null; res(); };
-    a.onended = a.onpause = end; const fb = () => { if (cur_a !== a) return res(); cur_a = null; speaking = false; text ? say(text).then(res) : res(); }; a.onerror = fb; a.play().catch(e => e.name === 'NotAllowedError' ? end() : fb());
+    stopAll(); const a = new Audio(navigator.onLine ? src : undefined); cur_a = a; a.playbackRate = .5 + st.rate * .5;
+    speaking = true; const end = () => { speaking = false; if (cur_a === a) cur_a = null; res(); }; a._done = res;
+    a.onended = a.onpause = end; const fb = () => { if (cur_a !== a) return res(); cur_a = null; speaking = false; text ? say(text).then(res) : res(); }; a.onerror = fb;
+    const go = () => { if (cur_a !== a) return res(); a.defaultPlaybackRate = a.playbackRate = .5 + st.rate * .5; return a.play().catch(e => e.name === 'NotAllowedError' ? end() : fb()); };
+    // offline: play the saved copy as a blob (Safari can't stream media from the service worker cache)
+    if (!navigator.onLine && 'caches' in window) caches.match(src, {ignoreSearch: true}).then(r => r ? r.blob() : null).then(b => { if (b) a.src = URL.createObjectURL(b); go(); }, go); else go();
   });
 }
 // recorded audio when the app has it, device voice otherwise
@@ -89,6 +94,16 @@ function moon(f) {
   <circle cx="50" cy="50" r="46" fill="none" stroke="#fff8f0" stroke-width="3"/></svg>`;
 }
 const SPINE = ['#1f45c8', '#e9b949', '#1b1613', '#13a37c', '#c9c2b8', '#9cc0ee', '#6b4fd8', '#1f45c8', '#e9b949', '#13a37c'];
+// three small things for today; each ticks itself off from what you actually did
+function planBox(nx) {
+  const today = dk(new Date()), due = dueList().length, readToday = Object.values(st.done).some(t => typeof t === 'number' && dk(new Date(t)) === today);
+  const nc = Object.keys(st.cards).length;
+  const items = [nc ? [due === 0, due ? `Review ${due} word${due > 1 ? 's' : ''}` : 'Reviews done', 'review', '~5 min'] : [false, 'Save a word while reading', `story-${nx.id}`, 'tap any word'],
+    [readToday, readToday ? 'Read a story' : `Read “${nx.en}”`, `story-${nx.id}`, '~5 min'],
+    [st.toneDay === today, 'One tone set', 'tones', '~2 min']];
+  const n = items.filter(x => x[0]).length;
+  return `<section class="plan"><div class="k">Today · ${n === 3 ? 'all done, nice work' : `${n} of 3 done`}</div>${items.map(([ok, l, g, t]) => `<button class="pl ${ok ? 'ok' : ''}" data-go="${g}"><i aria-hidden="true">${ok ? '✓' : ''}</i><b>${esc(l)}</b><small>${t}</small></button>`).join('')}</section>`;
+}
 function home() {
   const w = week(), hr = new Date().getHours();
   const greet = hr < 11 ? ['早上好', 'Good morning'] : hr < 18 ? ['下午好', 'Good afternoon'] : ['晚上好', 'Good evening'];
@@ -100,6 +115,7 @@ function home() {
    <p>this week. The moon fills as you read and listen.</p>
    <div class="days">${w.days.map((d, i) => `<i class="${d.s >= 60 ? 'on' : ''} ${d.today ? 'today' : ''}" title="${'MTWTFSS'[i]}"><b>${'MTWTFSS'[i]}</b></i>`).join('')}</div></div></div></header>
    ${testDue() ? `<a class="due" href="#test"><b>${lastTest() ? 'Monthly level check is due' : 'Find your level'}</b><span>10 minutes · reading and listening · start →</span></a>` : ''}
+   ${planBox(nx)}
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : sm.p ? `Picked for you · you've met ${Math.round(sm.p * 100)}% of its words` : 'Up next'} · level ${nx.lv || 1}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
    ${[...new Set(S.filter(s => !s.kind).map(s => s.lv || 1))].sort().map(lv => { const L = S.filter(s => (s.lv || 1) === lv && !s.kind); return `<div class="shelfhead"><h3>Level ${lv}</h3><span>${L.filter(s => st.done[s.id]).length} of ${L.length} read</span></div>
@@ -127,9 +143,49 @@ function reader(id) {
    <article class="story ${st.tint ? 'tint' : ''}"><h1>${esc(s.title)}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
    ${s.s.map((x, i) => `${x.task && !s.s[i - 1]?.task ? '<h2 class="yt">Your turn</h2><p class="sub">Say each line, then check your tones in Speak.</p>' : ''}<div class="sent ${st.en ? 'open' : ''} ${x.task ? 'task' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
      <div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div>${x.en ? `<button class="tr" data-tr="${i}">EN</button>` : ''}${x.task ? `<button class="tr prac" data-prac="${i}">Practice in Speak</button>` : ''}<span class="en">${esc(x.en)}</span></div>`).join('')}
+   ${gramBox(s)}
    ${s.own ? '' : `<div class="done"><button class="stamp ${st.done[s.id] ? '' : 'pending'}" id="fin" style="${st.done[s.id] ? '' : 'opacity:.35'}">读<small>${st.done[s.id] ? 'Read' : 'Mark as read'}</small></button><div id="after">${st.done[s.id] ? afterRead() : ''}</div></div>`}</article>`;
   studying = true;
 }
+/* ---------- grammar patterns: found automatically in each story, so new stories get notes too ---------- */
+// re runs on "|word|word|…|"; lv = highest story level that still shows it (basics stop showing once you are past them)
+const GRAM = [
+  ['了', /\|了\|/, 2, ['了'], 'After a verb: the action is done (我吃了 = I ate). At the end of a sentence: something has changed (下雨了 = it\'s raining now).'],
+  ['过', /\|[一-鿿]+\|过\|/, 3, ['过'], 'Verb + 过 = you have done it at some time (我去过北京 = I have been to Beijing).'],
+  ['着', /\|着\|/, 4, ['着'], 'Verb + 着 = a lasting state or something going on in the background (门开着 = the door is open).'],
+  ['得', /\|得\|/, 4, ['得'], 'Verb + 得 + description = how well or how much (说得很好 = speaks very well).'],
+  ['正在 / 在 + verb', /\|正在\|/, 3, ['正在'], '正在 before a verb = doing it right now (他正在吃饭).'],
+  ['已经…了', /\|已经\|.*\|了\|/, 4, ['已经', '了'], 'Already (我已经吃了 = I already ate).'],
+  ['要…了 / 快…了', /(\|要\||\|快要\||(?<!很)\|快\|)(?!就)[^。！？，]*\|了\|[。！？]/, 3, ['快', '要', '快要', '了'], 'About to happen (要下雨了 = it\'s about to rain).'],
+  ['比', /\|比\|[^。！？，”|]/, 5, ['比'], 'A 比 B + adjective = A is more … than B (猫比狗小 = cats are smaller than dogs).'],
+  ['跟…一样', /\|(跟|和)\|.*\|一样\|/, 5, ['跟', '一样'], 'A 跟 B 一样 = A is the same as B.'],
+  ['把', /\|把\|/, 5, ['把'], '把 + thing + verb = do something to that thing (把门打开 = open the door). The thing comes before the verb.'],
+  ['被', /\|被\|/, 5, ['被'], '被 = passive: the subject has something done to it (鱼被猫吃了 = the fish was eaten by the cat).'],
+  ['因为…所以', /\|因为\|.*\|所以\|/, 5, ['因为', '所以'], 'Because … so … Chinese often uses both halves.'],
+  ['虽然…但是', /\|虽然\|.*\|(但是|可是|但)\|/, 5, ['虽然', '但是', '可是', '但'], 'Although … (but) … Chinese keeps the "but".'],
+  ['如果…就', /\|如果\|/, 5, ['如果', '就'], 'If … then … (如果下雨，我就不去).'],
+  ['一…就', /\|一\|(?!(只|个|本|张|件|位|次|天|年|条|杯|碗|块|点|下|些|种|家|起|样|直|定|共|会儿|半|边|片)\|)[一-鿿]+\|[^，。！？]*\|就\|/, 5, ['一', '就'], 'As soon as … (他一回家就睡觉 = he sleeps as soon as he gets home).'],
+  ['先…再 / 然后', /\|先\|.*\|(再|然后)\|/, 5, ['先', '再', '然后'], 'First … then …'],
+  ['一边…一边', /\|一边\|.*\|一边\|/, 5, ['一边'], 'Doing two things at once (一边吃一边说).'],
+  ['又…又', /\|又\|.*\|又\|/, 5, ['又'], 'Both … and … for two qualities (又便宜又好吃).'],
+  ['越来越', /越\|?来\|?越/, 5, ['越来越', '越', '来'], 'More and more (天气越来越冷).'],
+  ['越…越', /\|越\|[^来].*\|越\|/, 5, ['越'], 'The more … the more … (越学越喜欢).'],
+  ['不但…而且', /\|不但\|.*\|而且\|/, 5, ['不但', '而且'], 'Not only … but also …'],
+  ['只要…就', /\|只要\|.*\|(就|都|也|会)\|/, 5, ['只要', '就'], 'As long as … then …'],
+  ['连…都 / 也', /\|连\|.*\|(都|也)\|/, 5, ['连', '都', '也'], 'Even … (连猫都知道 = even the cat knows).'],
+  ['除了…以外', /\|除了\|/, 5, ['除了', '以外', '还', '都'], 'Except … / besides … (除了米米，大家都来了).'],
+  ['是…的', /\|是\|[^。！？]*\|(坐|从|在|跟|和|昨天|去年)\|[^。！？]*\|的\|[。！？]/, 5, ['是', '的'], 'Stresses when, where or how something happened (我是坐火车来的 = I came by train).'],
+];
+function grammarNotes(s) {
+  const lv = s.kind ? 3 : s.lv || 1, out = [];
+  for (const [name, re, max, keys, note] of GRAM) {
+    if (lv > max) continue;
+    const x = s.s.find(x => re.test('|' + x.t.map(t => t[0]).join('|') + '|'));
+    if (x) out.push({name, keys, note, x});
+  }
+  return out.slice(0, 4);
+}
+const gramBox = s => { const g = grammarNotes(s); return g.length ? `<section class="gram"><h2>Patterns in this story</h2>${g.map(({name, keys, note, x}) => `<details><summary><b>${esc(name)}</b></summary><p>${esc(note)}</p><p class="gx">${x.t.map(t => keys.includes(t[0]) ? `<mark>${esc(t[0])}</mark>` : esc(t[0])).join('')}<br><small>${esc(x.en)}</small></p></details>`).join('')}</section>` : ''; };
 function afterRead() {
   const nx = smartNext().s, d = dueList().length;
   return `${nx ? `<button class="btn red" data-story="${nx.id}">Next story →</button>` : ''}${d ? `<button class="btn ghost2" data-go="review">Review ${d} word${d > 1 ? 's' : ''}</button>` : ''}`;
@@ -156,11 +212,12 @@ function strokeSvg(g) {
 }
 function charBlocks(w) {
   const C = window.CHARS || {};
-  return [...new Set(w)].filter(c => C[c]).map(c => { const x = C[c];
+  return [...new Set(w)].filter(c => C[c]).map(c => { const x = C[c], auto = /hints at the meaning|gives the sound/.test(x.h || '');
     return `<div class="cb"><button class="cstk" data-ch="${esc(c)}" aria-label="Replay stroke order of ${esc(c)}"><span class="hzph">${esc(c)}</span></button>
      <div class="cinfo"><div class="cdef"><b>${esc(c)}</b> ${esc(x.d)}</div>
-     <div class="parts">${x.p.map(p => `<span class="part ${p[3]}"><b>${esc(p[0])}</b>${p[1] ? ' ' + esc(p[1]) : ''}${p[3] === 'sound' ? ' · ' + esc(p[2]) : ''}</span>`).join('<i>+</i>')}</div>
-     ${x.h ? `<p class="hint">${esc(x.h)}</p>` : ''}</div></div>`; }).join('');
+     <div class="parts">${x.p.map(p => { const hg = auto && (x.h.match(new RegExp(`${p[0]} \\(([^)]+)\\) hints at the meaning`)) || [])[1];
+       return `<span class="part ${p[3]}"><b>${esc(p[0])}</b>${p[3] === 'sound' ? ' ' + esc(p[2]) : (hg || p[1]) ? ' ' + esc(hg || p[1]) : ''}${p[3] ? `<small> · ${p[3]}</small>` : ''}</span>`; }).join('<i>+</i>')}</div>
+     ${x.h && !auto ? `<p class="hint">${esc(x.h)}</p>` : ''}</div></div>`; }).join('');
 }
 async function fillStrokes(root) {
   const G = await strokes();
@@ -187,7 +244,7 @@ function saveWord() {
   if (st.cards[pick.w]) { delete st.cards[pick.w]; save(); $('#chop').style.opacity = 0; $('#dsave').textContent = 'Save to review';
     document.querySelectorAll(`.w[data-w="${CSS.escape(pick.w)}"]`).forEach(e => e.classList.remove('saved')); return badge(); }
   const sent = cur.s[pick.si];
-  st.cards[pick.w] = {...pick, sent: sent.t, en: sent.en, card: FSRS.createEmptyCard(new Date())};
+  st.cards[pick.w] = {...pick, sent: sent.t, en: sent.en, card: FSRS.createEmptyCard(new Date()), at: Date.now()};
   save(); $('#chop').style.opacity = ''; $('#chop').classList.add('hit');
   $('#dsave').textContent = 'Saved ✓ (tap to remove)';
   document.querySelectorAll(`.w[data-w="${CSS.escape(pick.w)}"]`).forEach(e => e.classList.add('saved'));
@@ -274,7 +331,7 @@ function answer(t) {
   const it = tg.item; if (!it || it.got.length >= it.want.length) return;
   it.got.push(t); drawSyl();
   if (it.got.length < it.want.length) { $('#hint').textContent = 'Now the next syllable'; return; }
-  const ok = it.got.every((g, i) => g === it.want[i]); tg.res[tg.round++] = ok;
+  const ok = it.got.every((g, i) => g === it.want[i]); tg.res[tg.round++] = ok; if (tg.round >= 10) { st.toneDay = dk(new Date()); save(); }
   // paint the right contour
   const r = cv.getBoundingClientRect(), n = it.want.length, W = r.width / n, H = r.height;
   it.want.forEach((t, i) => { const c = CHAO[t]; cx.strokeStyle = col('--t' + t); cx.lineWidth = 10; cx.lineCap = 'round'; cx.globalAlpha = .55;
@@ -303,13 +360,25 @@ function listen() {
   studying = true;
   if (!ls) { const nx = S.find(s => !st.done[s.id]) || S[0]; ls = {id: nx.id, i: 0, on: false}; }
   const s = S.find(x => x.id === ls.id), x = s.s[ls.i];
-  app.innerHTML = `<div class="radio"><div class="k">Story ${s.id} · ${esc(s.en)} · line ${ls.i + 1} of ${s.s.length}</div>
+  app.innerHTML = `<div class="radio"><label class="k" for="rpick">Playing</label><select id="rpick" class="rpick">${S.map(x => `<option value="${x.id}" ${x.id === s.id ? 'selected' : ''}>${x.kind ? 'Unit' : `L${x.lv || 1}`} · ${esc(x.title.replace(/ /g, ''))} · ${esc(x.en)}${st.done[x.id] ? ' ✓' : ''}</option>`).join('')}</select>
+   <div class="k">Line ${ls.i + 1} of ${s.s.length}</div>
    <div class="rline">${x.t.map(t => word(t)).join('')}</div><p class="ren">${esc(x.en)}</p>
    <div class="rbar"><span style="width:${(ls.i + 1) / s.s.length * 100}%"></span></div>
    <div class="rctl"><button class="icon" id="rprev" aria-label="Previous story">${ico.back}</button>
    <button class="listen" id="rplay" aria-label="${ls.on ? 'Pause' : 'Play'}">${ls.on ? ico.stop : ico.play.replace('width="20" height="20"', 'width="40" height="40"')}</button>
    <button class="icon" id="rnext" aria-label="Next story" style="transform:scaleX(-1)">${ico.back}</button></div>
-   <p class="note">Keep this screen open. Each line plays twice.</p></div>`;
+   <p class="note">Keep this screen open. Each line plays twice.</p>
+   ${'caches' in window && AUD ? `<button class="btn ghost2" id="offl" data-lv="${s.kind ? 'u' : s.lv || 1}" style="margin-top:12px">${(st.off || {})[s.kind ? 'u' : s.lv || 1] ? '✓ Saved for offline · update' : `Save ${s.kind ? 'all units' : `Level ${s.lv || 1}`} for offline`}</button>` : ''}</div>`;
+}
+// store the app and one level's recorded lines so Listen mode works with no signal (subway, flights)
+async function saveOffline(lv, btn) {
+  const L = S.filter(x => lv === 'u' ? x.kind : !x.kind && String(x.lv || 1) === String(lv));
+  const urls = ['./', 'index.html', 'app.js', 'style.css', 'stories.js', 'fsrs.js', 'chars.js', 'audio/index.json', 'manifest.webmanifest', 'icon.svg', 'firebase-config.js',
+    ...L.flatMap(x => x.s.map((_, i) => `audio/s/${x.id}-${i}.mp3`)).filter(u => AUD.s.has(u.slice(8, -4)))];
+  const c = await caches.open('mimi-audio'); let n = 0, fail = 0;
+  for (let i = 0; i < urls.length; i += 6) await Promise.all(urls.slice(i, i + 6).map(u => c.add(u).then(() => n++, () => fail++)).concat([Promise.resolve(btn.textContent = `Saving… ${Math.round((i / urls.length) * 100)}%`)]));
+  if (!fail) { st.off = {...(st.off || {}), [lv]: Date.now()}; save(); }
+  btn.textContent = fail ? `${fail} files failed. Tap to try again.` : '✓ Saved for offline · update';
 }
 async function radio() {
   while (ls.on && location.hash === '#listen') {
@@ -317,7 +386,7 @@ async function radio() {
     await sayLine(s.id, ls.i); if (!ls.on) break;
     await new Promise(r => setTimeout(r, 500)); await sayLine(s.id, ls.i); if (!ls.on) break;
     await new Promise(r => setTimeout(r, 900));
-    if (++ls.i >= s.s.length) { st.done[s.id] = true; save(); ls.i = 0; ls.id = ls.id % S.length + 1; }
+    if (++ls.i >= s.s.length) { st.done[s.id] ||= Date.now(); save(); ls.i = 0; ls.id = ls.id % S.length + 1; }
   }
   if (location.hash === '#listen') listen();
 }
@@ -387,7 +456,7 @@ function speak() {
   const res = sp.res, ok = res ? res.filter(r => r.ok).length : 0;
   app.innerHTML = `<div class="tones"><h1>Say it back. <button class="qa" data-guide="g-speak" aria-label="How to use" style="vertical-align:middle">?</button></h1>
    <p class="sub">Listen, then record yourself saying the same line.</p>
-   <div class="lnav"><button class="icon" id="sprev" aria-label="Previous line">${ico.back}</button><span>Story ${s.id} · line ${sp.i + 1} of ${s.s.length}</span><button class="icon" id="snext" aria-label="Next line" style="transform:scaleX(-1)">${ico.back}</button></div>
+   <div class="lnav"><button class="icon" id="sprev" aria-label="Previous line">${ico.back}</button><span>${s.kind ? `Unit: ${esc(s.en)}` : `Story: ${esc(s.en)}`} · line ${sp.i + 1} of ${s.s.length}</span><button class="icon" id="snext" aria-label="Next line" style="transform:scaleX(-1)">${ico.back}</button></div>
    <div class="rline" style="min-height:0;margin:18px 0 6px">${x.t.map(t => word(t)).join('')}</div><p class="ren" style="text-align:center">${esc(x.en)}</p>
    <div class="rctl"><button class="btn ghost2" id="slisten">${ico.play}Listen</button>
     <button class="listen ${rec ? 'ping' : ''}" id="srec" aria-label="${rec ? 'Stop' : 'Record'}" style="width:84px;height:84px;background:${rec ? 'var(--t1)' : 'var(--brand)'};color:#fff">${rec ? ico.stop : ico.mic}</button>
@@ -444,7 +513,7 @@ function merge(r) {
   // keep the most progress from both devices
   Object.entries(r.cards || {}).forEach(([w, c]) => { const l = st.cards[w];
     if (!l || (c.card.reps || 0) > (l.card.reps || 0)) st.cards[w] = {...c, card: revive(c.card)}; });
-  Object.assign(st.done, r.done || {});
+  Object.entries(r.done || {}).forEach(([k, v]) => { if (!st.done[k] || (typeof v === 'number' && (st.done[k] === true || v < st.done[k]))) st.done[k] = v; });
   Object.entries(r.time || {}).forEach(([k, s]) => st.time[k] = Math.max(st.time[k] || 0, s));
   ['name', 'goal'].forEach(k => { if (r[k] && !st[k + 'Set']) st[k] = r[k]; });
   if (r.tests) { const at = new Set((st.tests || []).map(x => x.at)); st.tests = [...(st.tests || []), ...r.tests.filter(x => !at.has(x.at))].sort((p, q) => p.at - q.at); }
@@ -460,6 +529,18 @@ async function push() {
   catch (e) { syncMsg = 'Sync failed: ' + e.message; }
 }
 const pushSoon = () => { clearTimeout(pushT); pushT = setTimeout(push, 4000); };
+// this month vs last month, from day keys, finish dates and save dates (older data has no dates and is left out)
+function monthCard() {
+  const now = new Date(), m0 = new Date(now.getFullYear(), now.getMonth(), 1), m1 = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+  const mk = d => dk(d).slice(0, 7), cm = mk(m0), lm = mk(m1);
+  const hrs = k => Object.entries(st.time).filter(([d]) => d.startsWith(k)).reduce((a, [, v]) => a + v, 0) / 3600;
+  const inM = (t, a, b) => typeof t === 'number' && t >= +a && t < +b, next = new Date(now.getFullYear(), now.getMonth() + 1, 1);
+  const rows = [[hrs(cm), hrs(lm), 'hours', 1], [Object.values(st.done).filter(t => inM(t, m0, next)).length, Object.values(st.done).filter(t => inM(t, m1, m0)).length, 'stories finished', 0],
+    [Object.values(st.cards).filter(c => inM(c.at, m0, next)).length, Object.values(st.cards).filter(c => inM(c.at, m1, m0)).length, 'words saved', 0]];
+  const T = (st.tests || []), a = T[T.length - 1], b = T[T.length - 2];
+  const test = a ? `<p class="k">Level check: about ${a.words} words${b ? ` (${a.words >= b.words ? '+' : ''}${a.words - b.words} since the one before)` : ''}.</p>` : '';
+  return `<h3 class="ph">${now.toLocaleDateString(undefined, {month: 'long'})} so far</h3><div class="month">${rows.map(([c, l, n, dp]) => `<div><b>${c.toFixed(dp)}</b><small>${n}</small><em>${l ? `last month ${l.toFixed(dp)}` : '&nbsp;'}</em></div>`).join('')}</div>${test}`;
+}
 function me() {
   studying = false;
   const tot = Object.values(st.time).reduce((a, b) => a + b, 0) / 3600, w = week(), learned = Object.values(st.cards).filter(x => x.card.state === 2).length;
@@ -473,6 +554,7 @@ function me() {
   app.innerHTML = `<div class="tones"><div class="avatar" aria-hidden="true">${esc([...(name || '我')][0].toUpperCase())}</div>
    <label class="k" for="pname">Your name</label><input id="pname" class="pname" value="${esc(name)}" placeholder="Your name" maxlength="24" autocomplete="nickname">
    <div class="pstats">${[[tot.toFixed(1), 'hours in total'], [w.h.toFixed(1), 'hours this week'], [Object.keys(st.done).length, 'stories read'], [Object.keys(st.cards).length, 'words saved'], [learned, 'words learned']].map(([n, l]) => [n, +n === 1 ? l.replace('hours', 'hour').replace('stories', 'story').replace('words', 'word') : l]).map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
+   ${monthCard()}
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
    <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 42.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
@@ -643,7 +725,7 @@ function rpListen() {
 
 /* ---------- review games ---------- */
 let rmode = 'cards', gm = null;
-const MODES = [['cards', 'Cards'], ['choose', 'Meaning'], ['hear', 'Listen'], ['type', 'Pinyin'], ['build', 'Build']];
+const MODES = [['cards', 'Cards'], ['choose', 'Meaning'], ['hear', 'Listen'], ['type', 'Pinyin'], ['gap', 'Gap'], ['build', 'Build'], ['write', 'Write']];
 const modePills = () => `<div class="pills gm" role="group" aria-label="Review game">${MODES.map(([k, l]) => `<button class="pill ${rmode === k ? 'on' : ''}" data-rmode="${k}" aria-pressed="${rmode === k}">${l}</button>`).join('')}</div>`;
 const allTok = () => { const m = new Map(); S.forEach(s => s.s.forEach(x => x.t.forEach(t => { if (t.length > 1 && t[2] && !m.has(t[0]) && !/^\(/.test(t[2])) m.set(t[0], {w: t[0], p: t[1], g: t[2], lv: s.lv || 1}); }))); return [...m.values()]; };
 const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -651,6 +733,8 @@ function newGame() {
   const due = dueList(), rest = shuf(Object.values(st.cards).filter(x => !due.includes(x)));
   let items = [...due, ...rest].filter(x => !/\bname\b/i.test(x.g)).slice(0, 10);
   if (rmode === 'build') items = items.filter(x => x.sent.filter(t => t.length > 1).length >= 3);
+  if (rmode === 'gap') items = items.filter(x => x.sent.some(t => t[0] === x.w) && x.sent.filter(t => t.length > 1).length >= 3);
+  if (rmode === 'write') items = items.filter(x => [...x.w].some(c => /[一-鿿]/.test(c))).slice(0, 6);
   gm = {mode: rmode, items, i: 0, ok: 0, picked: [], done: false};
 }
 function game() {
@@ -671,7 +755,11 @@ function game() {
   if (rmode === 'build') { const ws = gm.tiles || (gm.tiles = shuf(it.sent.map((t, i) => ({t, i})).filter(x => x.t.length > 1)));
     body = `<p class="gq">Put the words in order.</p><p class="k" style="text-align:center">${esc(it.en)}</p><div class="built">${gm.picked.map(k => `<span>${esc(ws[k].t[0])}</span>`).join('') || '<i>tap the words below</i>'}</div>
      <div class="tiles">${ws.map((x, k) => `<button class="tile" data-tile="${k}" ${gm.picked.includes(k) || A ? 'disabled' : ''}>${esc(x.t[0])}</button>`).join('')}</div>${A ? '' : `<button class="btn ghost2" id="gundo" style="margin:10px auto;display:flex">Undo</button>`}`; }
+  if (rmode === 'gap') body = `<p class="gq">Which word fills the gap?</p><p class="gap">${it.sent.map(t => t[0] === it.w ? `<span class="hole">${A ? esc(it.w) : '＿'.repeat(it.w.length)}</span>` : esc(t[0])).join('')}</p><p class="k" style="text-align:center">${esc(it.en)}</p>
+    <div class="opts hzopts">${opts.map((o, i) => `<button class="opt ${A ? (o.w === it.w ? 'right' : A.pick === i ? 'wrong' : '') : ''}" data-opt="${i}" ${A ? 'disabled' : ''}>${esc(o.w)}</button>`).join('')}</div>`;
+  if (rmode === 'write') body = writeBody(it, A);
   app.innerHTML = `${head}${prog}${body}${fb}</div>`;
+  if (rmode === 'write' && !A) bindWrite(it);
   if (rmode === 'hear' && !A) sayWord(it.w);
   if (rmode === 'type' && !A) $('#gin').focus();
 }
@@ -680,7 +768,7 @@ function gAnswer(ok, msg, pick) {
   const c = st.cards[it.w]; if (c && c.card.due <= new Date()) { c.card = F.repeat(c.card, new Date())[ok ? R.Good : R.Again].card; save(); badge(); }
   game(); sayWord(it.w);
 }
-const gNext = () => { gm.i++; gm.ans = null; gm.opts = null; gm.tiles = null; gm.picked = []; game(); };
+const gNext = () => { gm.i++; gm.ans = null; gm.opts = null; gm.tiles = null; gm.picked = []; gm.wr = null; game(); };
 const noTone = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ü/g, 'v').toLowerCase();
 function checkType(v) {
   const it = gm.items[gm.i], want = it.p.map(p => noTone(p)), wantT = it.p.map(tone);
@@ -688,6 +776,48 @@ function checkType(v) {
   const okL = letters === want.join(''), nums = raw.match(/\d/g);
   const okT = !nums || nums.length !== want.length || nums.every((n, i) => +n === wantT[i] || (wantT[i] === 5 && n === '5'));
   gAnswer(okL && okT, !okL ? `It's ${it.p.join(' ')}.` : `Right sounds, check the tones: ${it.p.join(' ')}.`);
+}
+
+/* ---------- Write: draw each stroke in order; checked against Make Me a Hanzi stroke medians ---------- */
+function writeBody(it, A) {
+  if (A) return '';
+  const chars = [...it.w].filter(c => /[一-鿿]/.test(c));
+  if (!gm.wr) { gm.wr = {chars, ci: 0, si: 0, miss: 0, bad: 0, G: null}; strokes().then(G => { gm.wr.G = G; if (rmode === 'write' && !gm.ans) game(); }); }
+  const w = gm.wr, G = w.G;
+  if (!G) return `<p class="gq">Loading strokes…</p>`;
+  const c = w.chars[w.ci], g = G[c];
+  if (!g) { setTimeout(() => wrNextChar(), 0); return ''; }
+  const outline = st.wOut !== false, hint = w.miss >= 2;
+  return `<p class="gq">Write it, one stroke at a time.</p><p class="k" style="text-align:center">${esc(it.p.join(' '))} · ${esc(it.g)}${w.chars.length > 1 ? ` · character ${w.ci + 1} of ${w.chars.length}` : ''}</p>
+   <div class="wbox" id="wbox"><svg viewBox="0 0 1024 1024" aria-hidden="true"><path d="M0 512H1024M512 0V1024M0 0L1024 1024M1024 0L0 1024" class="wgrid"/><g transform="scale(1,-1) translate(0,-900)">
+    ${g[0].map((d, i) => `<path d="${d}" class="${i < w.si ? 'wdone' : i === w.si && hint ? 'whint' : outline ? 'wghost' : 'wnone'}"/>`).join('')}</g></svg><canvas id="wcv"></canvas></div>
+   <p class="k" id="wmsg" style="text-align:center">${hint ? 'Follow the blue stroke.' : `Stroke ${w.si + 1} of ${g[0].length}`}</p>
+   ${A ? '' : `<div class="row2"><button class="btn ghost2" id="wout">${outline ? 'Hide outline' : 'Show outline'}</button><button class="btn ghost2" id="wskip">Show me</button></div>`}`;
+}
+function wrNextChar() { const w = gm.wr; w.ci++; w.si = 0; w.miss = 0; if (w.ci >= w.chars.length) { return gAnswer(w.bad <= w.chars.length, w.bad ? `${w.bad} stroke${w.bad > 1 ? 's' : ''} needed help.` : ''); } game(); }
+const resample = (P, n = 16) => { const d = [0]; for (let i = 1; i < P.length; i++) d.push(d[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
+  const L = d[d.length - 1] || 1, out = []; let j = 0; for (let k = 0; k < n; k++) { const t = L * k / (n - 1); while (j < d.length - 2 && d[j + 1] < t) j++;
+    const f = d[j + 1] > d[j] ? (t - d[j]) / (d[j + 1] - d[j]) : 0, a = P[j], b = P[j + 1] || a; out.push([a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]); } return {pts: out, len: L}; };
+function strokeOk(user, median) {
+  const m = resample(median.map(([x, y]) => [x, 900 - y])), u = resample(user);
+  if (u.len < 40) return false;
+  const avg = u.pts.reduce((a, p, i) => a + Math.hypot(p[0] - m.pts[i][0], p[1] - m.pts[i][1]), 0) / u.pts.length;
+  const dir = (a, b) => [b[0] - a[0], b[1] - a[1]], du = dir(u.pts[0], u.pts[15]), dm = dir(m.pts[0], m.pts[15]);
+  const cos = (du[0] * dm[0] + du[1] * dm[1]) / ((Math.hypot(...du) * Math.hypot(...dm)) || 1);
+  return avg < 150 && (Math.hypot(...dm) < 120 || cos > .5) && u.len > m.len * .4 && u.len < m.len * 2.5;
+}
+function bindWrite(it) {
+  const box = $('#wbox'), cv = $('#wcv'); if (!box || !cv) return;
+  const r = box.getBoundingClientRect(), k = devicePixelRatio || 1; cv.width = r.width * k; cv.height = r.height * k;
+  const cx = cv.getContext('2d'); cx.scale(k, k); cx.lineWidth = 10; cx.lineCap = cx.lineJoin = 'round'; cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--ink') || '#222';
+  let pts = null;
+  const at = e => { const b = cv.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * 1024, (e.clientY - b.top) / b.height * 1024, e.clientX - b.left, e.clientY - b.top]; };
+  cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); const p = at(e); pts = [p]; cx.beginPath(); cx.moveTo(p[2], p[3]); };
+  cv.onpointermove = e => { if (!pts) return; const p = at(e); pts.push(p); cx.lineTo(p[2], p[3]); cx.stroke(); };
+  cv.onpointerup = () => { if (!pts) return; const w = gm.wr, g = w.G[w.chars[w.ci]], user = pts.map(p => [p[0], p[1]]); pts = null;
+    if (strokeOk(user, g[1][w.si])) { w.si++; w.miss = 0; if (w.si >= g[0].length) return setTimeout(wrNextChar, 350); }
+    else { w.miss++; if (w.miss === 2) w.bad++; }
+    game(); };
 }
 
 /* ---------- routing & events ---------- */
@@ -708,6 +838,8 @@ document.addEventListener('click', e => {
   if (t.dataset.tile) { gm.picked.push(+t.dataset.tile); if (gm.picked.length === gm.tiles.length) { const ok = gm.picked.map(k => gm.tiles[k].t[0]).join('') === gm.tiles.slice().sort((a, b) => a.i - b.i).map(x => x.t[0]).join(''); return gAnswer(ok, `It goes: ${sentText({t: gm.items[gm.i].sent})}`); } return game(); }
   if (t.id === 'gundo') { gm.picked.pop(); return game(); }
   if (t.id === 'gnext') return gNext();
+  if (t.id === 'wout') { st.wOut = st.wOut === false; save(); return game(); }
+  if (t.id === 'wskip') { const w = gm.wr; if (w.miss < 2) { w.miss = 2; w.bad++; } return game(); }
   if (t.id === 'gnew') { gm = null; return game(); }
   if (t.id === 'oread') { const v = $('#otext').value.trim(); if (!v) return; const o = {title: v.replace(/\s+/g, '').slice(0, 14) + (v.length > 14 ? '…' : ''), text: v}; st.own = [o, ...(st.own || []).filter(x => x.text !== v)].slice(0, 20); save(); return openOwn(o); }
   if (t.dataset.own) return openOwn(st.own[+t.dataset.own]);
@@ -731,7 +863,7 @@ document.addEventListener('click', e => {
   if (t.dataset.say) { stopPlay(); const i = +t.dataset.say; document.querySelector(`.sent[data-i="${i}"]`).classList.add('live'); return sayLine(cur.id, i).then(() => document.querySelector(`.sent[data-i="${i}"]`)?.classList.remove('live')); }
   if (t.classList.contains('w') && t.closest('.story')) return openWord(t);
   if (t.classList.contains('w') && t.closest('.slip')) return sayWord(t.dataset.w);
-  if (t.id === 'fin') { st.done[cur.id] = true; save(); t.style.opacity = 1; t.classList.add('hit'); t.querySelector('small').textContent = 'Read'; $('#after').innerHTML = afterRead(); return; }
+  if (t.id === 'fin') { st.done[cur.id] ||= Date.now(); save(); t.style.opacity = 1; t.classList.add('hit'); t.querySelector('small').textContent = 'Read'; $('#after').innerHTML = afterRead(); return; }
   if (t.id === 'dx') return closeWord();
   if (t.dataset.ch) { const s = t.querySelector('svg'); if (s) { const c = s.cloneNode(true); s.replaceWith(c); } return; }
   if (t.id === 'dplay') return sayWord(pick.w);
@@ -739,6 +871,8 @@ document.addEventListener('click', e => {
   if (t.id === 'show') { $('.note')?.classList.add('hide'); $('#ans').classList.remove('hide'); $('.slip').classList.remove('nopy'); $('#act').classList.add('hide'); $('#gr').classList.remove('hide'); return sayWord(rv.w); }
   if (t.dataset.rate) return grade(+t.dataset.rate);
   if (t.id === 'rplay') { ls.on = !ls.on; if (ls.on) radio(); else { hush(); listen(); } return; }
+  if (t.id === 'rpick') return;
+  if (t.id === 'offl') { if (!t.disabled) { t.disabled = true; saveOffline(t.dataset.lv, t).finally(() => t.disabled = false); } return; }
   if (t.id === 'rnext' || t.id === 'rprev') { const on = ls.on; ls.on = false; hush(); ls.i = 0; ls.id = t.id === 'rnext' ? ls.id % S.length + 1 : (ls.id + S.length - 2) % S.length + 1; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } return; }
   if (t.classList.contains('w') && t.closest('.radio')) return sayWord(t.dataset.w);
   if (t.id === 'slisten') return sayLine(sp.id, sp.i);
@@ -770,7 +904,7 @@ padEvents();
 addEventListener('keydown', e => { if (e.key === 'Escape') { closeWord(); $('#guide').classList.remove('up'); } });
 document.addEventListener('pointerdown', e => { if ($('#drawer').classList.contains('up') && !e.target.closest('#drawer') && !e.target.closest('.w')) closeWord(); });
 app.addEventListener('submit', e => { if (e.target.id === 'pform') { e.preventDefault(); authDo('in'); } if (e.target.id === 'gform') { e.preventDefault(); checkType($('#gin').value); } });
-app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); if (e.target.id === 'ophoto' && e.target.files[0]) ocr(e.target.files[0]); });
+app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); if (e.target.id === 'ophoto' && e.target.files[0]) ocr(e.target.files[0]); if (e.target.id === 'rpick') { const on = ls.on; ls.on = false; hush(); ls = {id: +e.target.value, i: 0, on: false}; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } } });
 addEventListener('resize', () => { if (location.hash === '#speak') drawChart(); });
 addEventListener('hashchange', route); route();
 if (window.FB_CONFIG) fbInit().catch(() => {});

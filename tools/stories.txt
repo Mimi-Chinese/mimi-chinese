@@ -615,3 +615,61 @@
 她 想 起 了 两 年 前 的 自己 ， 连 “ 猫 ” 字 都 写 不 好 。 | She remembered herself two years ago, unable to even write the character for "cat".
 她 说 ： “ 我 的 方法 很 简单 ： 每天 听 ， 每天 读 ， 每天 开口 说 。 ” | She said: "My method is simple: listen every day, read every day, speak every day."
 “ 不要 怕 犯 错误 ， 也 不要 跟 别人 比 。 只要 不 停下来 ， 你 一定 会 到达 。 ” | "Don't be afraid of making mistakes, and don't compare yourself with others. As long as you don't stop, you will get there."
+# 看 病 | At the doctor's
+@ 2
+% unit
+医生 ： “ 你好 ， 你 哪儿 不 舒服 ？ ” | Doctor: "Hello, what's wrong?"
+小月 ： “ 我 头 疼 ， 还 有点儿 发烧 。 ” | Xiaoyue: "I have a headache and a bit of a fever."
+医生 ： “ 什么 时候 开始 的 ？ ” | Doctor: "When did it start?"
+小月 ： “ 昨天 晚上 。 我 一 晚上 都 没 睡 好 。 ” | Xiaoyue: "Last night. I didn't sleep well all night."
+医生 ： “ 我 看看 。 你 感冒 了 ， 不 要紧 。 ” | Doctor: "Let me see. You have a cold; it's nothing serious."
+医生 ： “ 这 是 药 ， 一 天 吃 三 次 ， 一 次 两 片 。 ” | Doctor: "Here's medicine: three times a day, two tablets each time."
+医生 ： “ 多 喝 水 ， 好好 休息 。 ” | Doctor: "Drink plenty of water and rest well."
+小月 ： “ 好 的 ， 谢谢 医生 ！ ” | Xiaoyue: "OK, thank you, doctor!"
+! 我 头 疼 ， 还 有点儿 发烧 。 | I have a headache and a bit of a fever.
+! 一 天 吃 几 次 ？ | How many times a day?
+! 谢谢 医生 ！ | Thank you, doctor!
+# 打 电话 | On the phone
+@ 2
+% unit
+米米 ： “ 喂 ， 你好 ！ 请问 王老师 在 吗 ？ ” | Mimi: "Hello! Is Teacher Wang there, please?"
+女人 ： “ 他 不 在 ， 出去 了 。 你 是 哪 位 ？ ” | Woman: "He's not in, he went out. Who's calling?"
+米米 ： “ 我 是 他 的 学生 米米 。 ” | Mimi: "I'm his student, Mimi."
+女人 ： “ 你 要 给 他 留言 吗 ？ ” | Woman: "Would you like to leave him a message?"
+米米 ： “ 好 。 请 他 给 我 回 电话 。 ” | Mimi: "Yes. Please ask him to call me back."
+女人 ： “ 你 的 手机 号 是 多少 ？ ” | Woman: "What's your mobile number?"
+米米 ： “ 一 三 八 ， 六 七 九 二 ， 五 四 零 一 。 ” | Mimi: "138, 6792, 5401."
+女人 ： “ 好 ， 我 会 告诉 他 的 。 ” | Woman: "OK, I'll tell him."
+米米 ： “ 谢谢 您 ， 再见 ！ ” | Mimi: "Thank you, goodbye!"
+! 请问 王老师 在 吗 ？ | Is Teacher Wang there, please?
+! 请 他 给 我 回 电话 。 | Please ask him to call me back.
+! 你 的 手机 号 是 多少 ？ | What is your mobile number?
+# 在 银行 | At the bank
+@ 3
+% unit
+大白 ： “ 你好 ， 我 想 换 钱 。 ” | Dabai: "Hello, I'd like to change money."
+银行 ： “ 您 要 换 什么 钱 ？ ” | Bank clerk: "Which currency would you like?"
+大白 ： “ 我 想 把 美元 换 成 人民币 。 ” | Dabai: "I'd like to change US dollars into RMB."
+银行 ： “ 换 多少 ？ 请 给 我 看 一下 您 的 护照 。 ” | Bank clerk: "How much? Please show me your passport."
+大白 ： “ 换 五百 美元 。 今天 的 汇率 是 多少 ？ ” | Dabai: "Five hundred dollars. What's today's exchange rate?"
+银行 ： “ 一 美元 换 七 块 一 。 请 在 这儿 写 上 您 的 名字 。 ” | Bank clerk: "One dollar is 7.1 yuan. Please write your name here."
+大白 ： “ 好 的 。 我 还 想 办 一 张 银行卡 。 ” | Dabai: "OK. I'd also like to open a bank card."
+银行 ： “ 没 问题 ， 请 先 拿 一 个 号 ， 在 那边 等 一下 。 ” | Bank clerk: "No problem, please take a number first and wait over there."
+! 我 想 换 钱 。 | I'd like to change money.
+! 今天 的 汇率 是 多少 ？ | What's today's exchange rate?
+! 我 想 办 一 张 银行卡 。 | I'd like to open a bank card.
+# 租 房子 | Renting a flat
+@ 3
+% unit
+小星 ： “ 你好 ， 我 想 租 一 个 房子 ， 离 地铁站 近 一点儿 。 ” | Xiaoxing: "Hello, I'd like to rent a flat close to the subway."
+中介 ： “ 这 个 怎么样 ？ 一 室 一 厅 ， 走 路 五 分钟 到 地铁 。 ” | Agent: "How about this one? One bedroom and a living room, five minutes' walk to the subway."
+小星 ： “ 一 个 月 多少 钱 ？ ” | Xiaoxing: "How much per month?"
+中介 ： “ 三千 五 ， 水电 费 不 包括 。 ” | Agent: "Three thousand five, water and electricity not included."
+小星 ： “ 有点儿 贵 。 能 便宜 一点儿 吗 ？ ” | Xiaoxing: "That's a bit expensive. Can it be a bit cheaper?"
+中介 ： “ 如果 你 租 一 年 ， 可以 三千 二 。 ” | Agent: "If you rent for a year, it can be three thousand two."
+小星 ： “ 房间 里 有 洗衣机 和 空调 吗 ？ ” | Xiaoxing: "Does the flat have a washing machine and air conditioning?"
+中介 ： “ 都 有 。 你 什么 时候 想 去 看看 ？ ” | Agent: "It has both. When would you like to go and see it?"
+小星 ： “ 明天 下午 可以 吗 ？ ” | Xiaoxing: "Is tomorrow afternoon OK?"
+! 我 想 租 一 个 房子 。 | I'd like to rent a flat.
+! 一 个 月 多少 钱 ？ | How much per month?
+! 能 便宜 一点儿 吗 ？ | Can it be a bit cheaper?
