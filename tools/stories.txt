@@ -8158,3 +8158,166 @@
 爸爸 遵守 约定 ， 给 他 买 了 手机 。 | Dad kept his promise and bought him the phone.
 可是 小星 说 ： “ 爸爸 ， 其实 我 现在 更 想 要 的 ， 是 一 套 新 的 参考书 。 ” | But Xiaoxing said: "Dad, actually what I want more now is a new set of study books."
 爸爸 愣 了 一下 ， 然后 笑 了 ： “ 两 个 都 买 ！ ” | Dad paused, then laughed: "I'll buy both!"
+# 我 的 一 天 | My day
+@ 1
+我 叫 小星 。 | My name is Xiaoxing.
+我 每天 七 点 起床 。 | I get up at seven every day.
+我 八 点 去 学校 。 | I go to school at eight.
+我 中午 在 学校 吃 饭 。 | I eat at school at noon.
+我 下午 四 点 回 家 。 | I come home at four in the afternoon.
+我 晚上 九 点 睡觉 。 | I go to bed at nine at night.
+# 小黑 喜欢 什么 ？ | What does Xiaohei like?
+@ 1
+小黑 喜欢 跑 。 | Xiaohei likes running.
+小黑 喜欢 吃 肉 。 | Xiaohei likes eating meat.
+小黑 喜欢 和 小星 玩儿 。 | Xiaohei likes playing with Xiaoxing.
+小黑 不 喜欢 下 雨 。 | Xiaohei doesn't like rain.
+小黑 也 不 喜欢 米米 吃 他 的 东西 。 | Xiaohei also doesn't like Mimi eating his food.
+# 去 饭店 | Going to a restaurant
+@ 1
+今天 是 星期六 ， 我们 去 饭店 。 | Today is Saturday; we're going to a restaurant.
+饭店 里 人 很 多 。 | The restaurant is crowded.
+我们 等 了 二十 分钟 。 | We waited twenty minutes.
+爸爸 说 ： “ 我们 要 一 个 鱼 ， 两 个 菜 。 ” | Dad said: "We'd like a fish and two vegetable dishes."
+菜 很 好吃 ， 我 吃 了 两 碗 米饭 。 | The food was delicious; I had two bowls of rice.
+# 米米 和 大白 | Mimi and Dabai
+@ 1
+米米 是 猫 ， 大白 是 狗 。 | Mimi is a cat, Dabai is a dog.
+米米 很 小 ， 大白 很 大 。 | Mimi is small, Dabai is big.
+米米 喜欢 睡觉 ， 大白 喜欢 跑 。 | Mimi likes sleeping, Dabai likes running.
+他们 都 喜欢 小月 。 | They both love Xiaoyue.
+小月 也 很 喜欢 他们 。 | Xiaoyue loves them too.
+# 下 课 了 | After class
+@ 1
+下 课 了 ， 安娜 想 喝 水 。 | Class is over and Anna wants water.
+她 没有 水 。 | She has no water.
+小月 说 ： “ 我 有 ， 你 喝 吧 。 ” | Xiaoyue says: "I have some, drink it."
+安娜 说 ： “ 谢谢 你 ！ ” | Anna says: "Thank you!"
+小月 说 ： “ 不 客气 。 ” | Xiaoyue says: "You're welcome."
+# 爸爸 的 车 很 小 | Dad's car is small
+@ 1
+爸爸 的 车 很 小 。 | Dad's car is small.
+爸爸 、 妈妈 和 我 在 车 里 。 | Dad, Mom and I are in the car.
+大白 也 想 来 。 | Dabai wants to come too.
+可是 大白 太 大 了 。 | But Dabai is too big.
+妈妈 说 ： “ 我们 走 路 吧 。 ” | Mom says: "Let's walk."
+我们 和 大白 一起 走 路 去 了 公园 。 | We walked to the park with Dabai.
+# 我 想 买 一 本 书 | I want to buy a book
+@ 1
+我 想 买 一 本 书 。 | I want to buy a book.
+我 有 二十 块 钱 。 | I have twenty yuan.
+书 三十 块 钱 。 | The book is thirty yuan.
+我 的 钱 不 多 。 | I don't have enough money.
+我 回 家 问 妈妈 。 | I go home and ask Mom.
+妈妈 给 了 我 十 块 钱 。 | Mom gives me ten yuan.
+我 买 了 那 本 书 ， 很 高兴 ！ | I buy the book and I'm very happy!
+# 星期天 下午 | Sunday afternoon
+@ 1
+星期天 下午 ， 我们 都 在 家 。 | On Sunday afternoon, we're all at home.
+爸爸 在 看 书 。 | Dad is reading.
+妈妈 在 做 饭 。 | Mom is cooking.
+我 在 写 字 。 | I'm writing characters.
+米米 在 睡觉 。 | Mimi is sleeping.
+大白 在 看 我们 。 | Dabai is watching us.
+# 好 朋友 | Good friends
+@ 1
+小星 和 小明 是 好 朋友 。 | Xiaoxing and Xiaoming are good friends.
+他们 每天 一起 去 学校 。 | They go to school together every day.
+他们 一起 吃 饭 ， 一起 打 球 。 | They eat together and play ball together.
+今天 小明 没有 来 学校 。 | Today Xiaoming didn't come to school.
+小星 很 想 他 。 | Xiaoxing missed him.
+下午 ， 小星 去 小明 家 看 他 。 | In the afternoon, Xiaoxing went to Xiaoming's home to see him.
+# 太 热 了 ！ | It's too hot!
+@ 1
+今天 太 热 了 ！ | It's too hot today!
+小月 喝 了 很 多 水 。 | Xiaoyue drank lots of water.
+大白 在 树 下 睡觉 。 | Dabai slept under a tree.
+米米 在 家 里 不 出来 。 | Mimi stayed indoors.
+晚上 ， 天气 不 热 了 。 | In the evening, it wasn't hot any more.
+大家 都 出来 了 ， 在 外面 吃 西瓜 。 | Everyone came out and ate watermelon outside.
+# 学 做 面条 | Learning to make noodles
+@ 2
+爷爷 做 的 面条 非常 好吃 。 | Grandpa's noodles are delicious.
+小星 说 ： “ 爷爷 ， 教 我 做 面条 吧 ！ ” | Xiaoxing said: "Grandpa, teach me to make noodles!"
+爷爷 先 和 面 ， 然后 把 面 切 成 一 条 一 条 的 。 | Grandpa first made the dough, then cut it into strips.
+小星 也 试 了 试 ， 可是 他 切 的 面条 有 的 很 粗 ， 有 的 很 细 。 | Xiaoxing tried too, but his noodles were thick and thin.
+爷爷 说 ： “ 没 关系 ， 都 能 吃 。 ” | Grandpa said: "Never mind, they're all edible."
+晚上 ， 全家 一起 吃 面条 。 | In the evening, the whole family ate noodles together.
+妈妈 吃 到 一 根 很 粗 的 ， 笑 着 问 ： “ 这 是 谁 做 的 ？ ” | Mom got a very thick one and asked laughing: "Who made this?"
+# 送 奶奶 回 家 | Taking Grandma home
+@ 2
+奶奶 来 小月 家 住 了 一 个 星期 。 | Grandma stayed at Xiaoyue's for a week.
+今天 她 要 回 家 了 。 | Today she's going home.
+小月 和 爸爸 送 她 去 火车站 。 | Xiaoyue and Dad took her to the station.
+奶奶 说 ： “ 你们 回去 吧 ， 我 自己 可以 。 ” | Grandma said: "Go back, I can manage myself."
+小月 不 想 走 ， 一直 拉 着 奶奶 的 手 。 | Xiaoyue didn't want to go and kept holding Grandma's hand.
+火车 开 了 ， 奶奶 在 窗户 里 一直 看 着 她们 。 | The train left, and Grandma kept watching them from the window.
+小月 说 ： “ 爸爸 ， 我们 下 个 月 去 看 奶奶 吧 。 ” | Xiaoyue said: "Dad, let's visit Grandma next month."
+# 米米 的 新 玩具 | Mimi's new toy
+@ 2
+小月 给 米米 买 了 一 个 新 玩具 ， 是 一 只 小 鱼 。 | Xiaoyue bought Mimi a new toy, a little fish.
+小 鱼 会 动 ， 也 会 叫 。 | The fish moves and makes sounds.
+米米 第一 次 看见 ， 吓 得 跳 了 起来 。 | Mimi saw it for the first time and jumped in fright.
+后来 ， 她 慢慢 地 走 过去 ， 用 手 打 了 一下 。 | Later, she crept over and swatted it once.
+小 鱼 又 动 了 ， 米米 又 跳 了 起来 。 | The fish moved again, and Mimi jumped again.
+玩儿 了 一 个 小时 ， 米米 累 了 ， 在 小 鱼 旁边 睡着 了 。 | After an hour of play, Mimi got tired and fell asleep next to the fish.
+# 大白 等 小月 | Dabai waits for Xiaoyue
+@ 2
+每天 下午 四 点 ， 大白 都 在 门口 等 小月 。 | Every afternoon at four, Dabai waits at the door for Xiaoyue.
+今天 四 点 了 ， 小月 没有 回来 。 | Today it was four, and Xiaoyue hadn't come back.
+五 点 了 ， 小月 还 没有 回来 。 | Five o'clock, and she still wasn't back.
+大白 很 着急 ， 在 门口 走 来 走 去 。 | Dabai was anxious and paced at the door.
+六 点 ， 门 开 了 ， 小月 回来 了 ！ | At six, the door opened: Xiaoyue was back!
+原来 ， 她 今天 去 了 安娜 家 。 | It turned out she'd gone to Anna's today.
+大白 高兴 得 一直 跳 ， 小月 说 ： “ 对不起 ， 让 你 等 了 。 ” | Dabai jumped for joy, and Xiaoyue said: "Sorry I kept you waiting."
+# 买 新 床 | Buying a new bed
+@ 2
+小星 长 高 了 ， 他 的 床 太 小 了 。 | Xiaoxing has grown, and his bed is too small.
+爸爸 妈妈 带 他 去 买 新 床 。 | Mom and Dad took him to buy a new bed.
+商店 里 有 很 多 床 ， 有 大 的 ， 也 有 小 的 。 | The shop had lots of beds, big and small.
+小星 在 每 张 床 上 都 躺 了 一下 。 | Xiaoxing lay on every bed.
+最后 ， 他 选 了 一 张 蓝色 的 床 。 | In the end, he chose a blue bed.
+新 床 到 家 的 第一 天 晚上 ， 小黑 先 躺 了 上去 。 | On the new bed's first night at home, Xiaohei lay on it first.
+小星 说 ： “ 这 是 我 的 床 ！ ” | Xiaoxing said: "That's my bed!"
+# 去 看 爷爷 | Visiting Grandpa
+@ 2
+爷爷 住 在 一 个 小 村子 里 ， 离 城市 很 远 。 | Grandpa lives in a little village far from the city.
+放假 的 时候 ， 小月 一家 开车 去 看 他 。 | In the holidays, Xiaoyue's family drove to see him.
+路 上 要 四 个 小时 ， 小月 在 车 上 睡着 了 。 | The drive took four hours, and Xiaoyue fell asleep in the car.
+到 了 村子 ， 爷爷 已经 在 门口 等 了 。 | When they arrived, Grandpa was already waiting at the door.
+爷爷 家 有 很 多 鸡 ， 还 有 一 只 大 黄 狗 。 | Grandpa had lots of chickens and a big yellow dog.
+大白 和 大 黄 狗 很 快 就 成 了 朋友 。 | Dabai and the yellow dog quickly became friends.
+晚上 ， 爷爷 做 了 很 多 好吃 的 菜 。 | In the evening, Grandpa cooked lots of tasty dishes.
+# 小月 的 画儿 | Xiaoyue's picture
+@ 2
+王 老师 让 学生 们 画 “ 我 的 家 ” 。 | Teacher Wang asked the students to draw "My Family".
+小月 画 了 爸爸 、 妈妈 和 自己 。 | Xiaoyue drew Dad, Mom and herself.
+她 还 画 了 米米 和 大白 。 | She also drew Mimi and Dabai.
+米米 在 床 上 睡觉 ， 大白 在 门口 等 。 | Mimi is asleep on the bed; Dabai is waiting at the door.
+王 老师 看 了 ， 说 ： “ 画 得 很 好 ！ 你 家 很 热闹 。 ” | Teacher Wang looked and said: "Very good! Your home is lively."
+小月 说 ： “ 是 的 ， 每天 都 很 热闹 ！ ” | Xiaoyue said: "Yes, every day is lively!"
+# 小星 洗 衣服 | Xiaoxing does the laundry
+@ 2
+妈妈 说 ： “ 小星 ， 你 长 大 了 ， 自己 洗 衣服 吧 。 ” | Mom said: "Xiaoxing, you're grown up; wash your own clothes."
+小星 把 所有 的 衣服 都 放 进 了 洗衣机 。 | Xiaoxing put all his clothes in the washing machine.
+有 白色 的 ， 也 有 红色 的 。 | Some white, some red.
+一 个 小时 以后 ， 衣服 洗 好 了 。 | An hour later, the clothes were washed.
+小星 拿 出来 一 看 ， 白色 的 衣服 都 变成 了 红色 ！ | Xiaoxing took them out: all the white clothes had turned red!
+妈妈 笑 着 说 ： “ 下 次 白色 的 和 红色 的 要 分开 洗 。 ” | Mom laughed: "Next time wash whites and reds separately."
+# 学校 的 树 | The school tree
+@ 2
+学校 门口 有 一 棵 很 大 的 树 。 | There's a big tree at the school gate.
+春天 ， 树 上 开 满 了 白色 的 花 。 | In spring, it's covered in white blossoms.
+夏天 ， 学生 们 在 树 下面 休息 。 | In summer, students rest under it.
+秋天 ， 叶子 变 黄 了 ， 一 片 一 片 地 掉 下来 。 | In autumn, the leaves turn yellow and fall one by one.
+冬天 ， 树 上 都 是 雪 。 | In winter, it's covered in snow.
+王 老师 说 ： “ 这 棵 树 比 学校 还 老 。 ” | Teacher Wang says: "This tree is older than the school."
+# 打 电话 给 姐姐 | Calling my sister
+@ 2
+姐姐 在 外国 学习 ， 已经 半 年 没有 回 家 了 。 | My sister is studying abroad and hasn't been home for half a year.
+今天 晚上 ， 我们 给 她 打 电话 。 | Tonight we called her.
+姐姐 说 ， 她 那里 现在 是 早上 。 | My sister said it was morning where she was.
+她 说 她 很 好 ， 可是 很 想 家 。 | She said she was fine but very homesick.
+妈妈 问 她 吃 得 好 不 好 。 | Mom asked if she was eating well.
+姐姐 说 ： “ 这里 的 菜 没有 妈妈 做 的 好吃 。 ” | My sister said: "The food here isn't as good as Mom's."
+妈妈 笑 了 ， 可是 眼睛 有点儿 红 。 | Mom smiled, but her eyes were a little red.
