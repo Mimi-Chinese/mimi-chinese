@@ -13564,3 +13564,158 @@
 有 一 天 ， 小 白 偷偷 跟 在 米米 后面 ， 小月 又 跟 在 小 白 后面 。 | One day Xiaobai secretly followed Mimi, and Xiaoyue followed Xiaobai.
 原来 ， 米米 每天 都 躺 在 书架 最 上面 一 层 ， 那里 正好 能 晒 到 下午 的 太阳 。 | It turned out Mimi lay on the top shelf of the bookcase every day, right where the afternoon sun falls.
 小月 笑 了 ， 在 那里 放 了 一 个 软 软 的 垫子 ， 这 个 秘密 从此 成 了 她们 两 个 的 秘密 。 | Xiaoyue laughed and put a soft cushion there, and from then on it was their shared secret.
+# 小 白 的 早饭 | Xiaobai's breakfast
+@ 1
+早上 ， 小 白 很 饿 。 | In the morning, Xiaobai is hungry.
+它 去 小月 的 床 前 叫 。 | It goes to Xiaoyue's bed and barks.
+小月 不 起来 。 | Xiaoyue doesn't get up.
+小 白 又 叫 了 。 | Xiaobai barks again.
+小月 起来 了 ， 给 小 白 做 了 早饭 。 | Xiaoyue gets up and makes Xiaobai breakfast.
+小 白 吃 得 很 快 。 | Xiaobai eats very fast.
+# 去 朋友 家 | Visiting a friend
+@ 1
+星期六 ， 小月 去 安娜 家 。 | On Saturday, Xiaoyue goes to Anna's home.
+安娜 的 家 不 大 ， 很 好看 。 | Anna's home isn't big but it's pretty.
+安娜 做 了 茶 。 | Anna makes tea.
+她们 一边 喝 茶 ， 一边 看 电视 。 | They drink tea and watch TV.
+下午 五 点 ， 小月 回 家 了 。 | At five in the afternoon, Xiaoyue goes home.
+# 小星 的 猫 | Xiaoxing's cat
+@ 1
+小星 没有 猫 。 | Xiaoxing has no cat.
+他 很 想 要 一 只 猫 。 | He really wants a cat.
+他 每天 去 小月 家 看 米米 。 | He goes to Xiaoyue's every day to see Mimi.
+米米 很 喜欢 他 。 | Mimi likes him a lot.
+小月 说 ： “ 米米 也 是 你 的 猫 ！ ” | Xiaoyue says: "Mimi is your cat too!"
+小星 很 高兴 。 | Xiaoxing is very happy.
+# 冷 了 | It's cold
+@ 1
+今天 很 冷 。 | It's cold today.
+小月 穿 了 很 多 衣服 。 | Xiaoyue wears lots of clothes.
+小 白 也 穿 了 一 件 小 衣服 。 | Xiaobai wears a little coat too.
+米米 不 穿 衣服 ， 她 在 家 里 。 | Mimi doesn't wear clothes; she stays home.
+她 在 床 上 睡觉 ， 一点儿 也 不 冷 。 | She sleeps on the bed and isn't cold at all.
+# 爸爸 的 生日 | Dad's birthday
+@ 1
+今天 是 爸爸 的 生日 。 | Today is Dad's birthday.
+妈妈 买 了 一 个 大 蛋糕 。 | Mom buys a big cake.
+小月 给 爸爸 一 本 书 。 | Xiaoyue gives Dad a book.
+爸爸 很 高兴 。 | Dad is very happy.
+他 说 ： “ 谢谢 ！ 我 爱 你们 ！ ” | He says: "Thank you! I love you!"
+# 下 雨 了 | It's raining
+@ 1
+下午 ， 下 雨 了 。 | In the afternoon, it rains.
+小星 在 学校 ， 没有 伞 。 | Xiaoxing is at school with no umbrella.
+王 老师 有 两 把 伞 。 | Teacher Wang has two umbrellas.
+他 给 了 小星 一 把 。 | He gives Xiaoxing one.
+小星 说 ： “ 谢谢 老师 ！ 明天 我 给 您 。 ” | Xiaoxing says: "Thank you, teacher! I'll give it back tomorrow."
+# 吃 苹果 | Eating an apple
+@ 1
+小月 想 吃 苹果 。 | Xiaoyue wants an apple.
+家 里 没有 苹果 了 。 | There are no apples left at home.
+她 去 商店 买 。 | She goes to the shop to buy some.
+一 个 苹果 两 块 钱 。 | One apple is two yuan.
+她 买 了 五 个 。 | She buys five.
+回 家 ， 她 吃 了 一 个 ， 很 好吃 。 | At home she eats one; it's delicious.
+# 小 白 和 球 | Xiaobai and the ball
+@ 1
+小 白 有 一 个 小 球 。 | Xiaobai has a little ball.
+球 是 红 的 。 | The ball is red.
+小 白 每天 和 球 一起 玩儿 。 | Xiaobai plays with the ball every day.
+今天 ， 球 不 见 了 。 | Today the ball is gone.
+小 白 不 高兴 。 | Xiaobai is unhappy.
+米米 在 椅子 下面 看见 了 球 ， 她 给 了 小 白 。 | Mimi sees the ball under a chair and gives it to Xiaobai.
+# 安娜 去 北京 | Anna goes to Beijing
+@ 1
+安娜 要 去 北京 。 | Anna is going to Beijing.
+她 坐 火车 去 。 | She goes by train.
+火车 上 人 很 多 。 | The train is crowded.
+她 前面 是 一 个 老 爷爷 。 | In front of her is an old grandpa.
+老 爷爷 说 ： “ 你 的 汉语 很 好 ！ ” | The grandpa says: "Your Chinese is very good!"
+安娜 说 ： “ 谢谢 您 ！ ” | Anna says: "Thank you!"
+# 小月 的 一 天 | Xiaoyue's day
+@ 1
+早上 七 点 ， 小月 起床 。 | At seven, Xiaoyue gets up.
+八 点 ， 她 去 学校 。 | At eight, she goes to school.
+中午 ， 她 在 学校 吃饭 。 | At noon, she eats at school.
+下午 五 点 ， 她 回 家 。 | At five, she goes home.
+晚上 ， 她 看 书 ， 十 点 睡觉 。 | In the evening she reads and sleeps at ten.
+# 学 做 饭 的 小星 | Xiaoxing learns to cook
+@ 3
+小星 一个人 住 以后 ， 才 发现 自己 什么 菜 都 不 会 做 。 | Living alone, Xiaoxing discovered he couldn't cook anything.
+他 每天 都 在 外面 吃 ， 一 个 月 花 了 很 多 钱 。 | He ate out every day and spent a lot of money in a month.
+他 给 妈妈 打 电话 ， 让 妈妈 教 他 做 几 个 简单 的 菜 。 | He called Mom and asked her to teach him a few simple dishes.
+妈妈 在 视频 里 一 步 一 步 地 教 ， 他 在 厨房 里 跟 着 做 。 | Mom taught step by step on video while he followed along in the kitchen.
+第一 次 做 的 鸡蛋 有点儿 糊 ， 可是 他 还是 都 吃 完 了 。 | His first eggs were a bit burnt, but he ate them all anyway.
+一 个 月 以后 ， 他 已经 会 做 五 个 菜 了 ， 还 请 朋友 来 家 里 吃饭 。 | A month later he could make five dishes and even invited friends over.
+# 公园 里 的 老人 | The old man in the park
+@ 3
+每天 早上 ， 小月 带 小 白 去 公园 的 时候 ， 都 会 看见 一 位 老人 。 | Every morning when Xiaoyue walks Xiaobai in the park, she sees an old man.
+他 总是 一个人 坐 在 同 一 个 地方 ， 给 小 鸟 喂 吃 的 。 | He always sits alone in the same spot, feeding the birds.
+有 一 天 ， 小 白 跑 过去 ， 跟 老人 玩儿 了 起来 。 | One day Xiaobai ran over and started playing with him.
+老人 笑 得 很 开心 ， 说 他 以前 也 有 一 只 白 狗 。 | The man laughed happily and said he'd once had a white dog too.
+从 那 以后 ， 小月 每天 都 会 跟 他 聊 几 句 。 | Since then, Xiaoyue chats with him a little every day.
+老人 说 ， 每天 早上 见到 小 白 ， 是 他 一 天 最 高兴 的 时候 。 | He says seeing Xiaobai each morning is the happiest part of his day.
+# 安娜 的 新 工作 | Anna's new job
+@ 3
+安娜 找到 了 一 份 新 工作 ， 在 一 家 中国 公司 当 翻译 。 | Anna found a new job as a translator at a Chinese company.
+第一 天 上 班 ， 她 很 紧张 ， 担心 自己 的 中文 不 够 好 。 | On her first day she was nervous, worried her Chinese wasn't good enough.
+可是 同事 们 都 很 友好 ， 有 不 懂 的 地方 ， 大家 都 愿意 帮助 她 。 | But her colleagues were friendly and happy to help with anything she didn't understand.
+中午 ， 同事 们 带 她 去 吃 了 一 家 很 有名 的 面馆 。 | At noon they took her to a famous noodle shop.
+下午 ， 她 第一 次 在 会议 上 当 翻译 ， 表现 得 很 好 。 | In the afternoon she interpreted at a meeting for the first time and did well.
+晚上 ， 她 给 小月 发 消息 ： “ 今天 是 很 好 的 开始 ！ ” | That night she messaged Xiaoyue: "Today was a great start!"
+# 小 白 洗澡 | Xiaobai's bath
+@ 3
+小 白 在 公园 里 玩儿 了 一 个 下午 ， 身上 都 是 泥 。 | Xiaobai played in the park all afternoon and was covered in mud.
+回 家 以后 ， 小月 说 ： “ 你 必须 洗澡 了 ！ ” | Back home, Xiaoyue said: "You need a bath!"
+小 白 一 听 到 “ 洗澡 ” ， 马上 跑 到 床 下面 去 了 。 | As soon as Xiaobai heard "bath", it ran under the bed.
+小月 拿 了 一 块 饼干 ， 小 白 才 慢慢 地 出来 。 | Xiaoyue held out a biscuit, and only then did Xiaobai slowly come out.
+洗澡 的 时候 ， 小 白 一直 在 动 ， 小月 身上 也 都 是 水 。 | During the bath Xiaobai wriggled constantly, and Xiaoyue got soaked.
+洗 完 以后 ， 小 白 又 白 又 香 ， 米米 走 过来 闻 了 闻 ， 好像 很 满意 。 | Afterwards Xiaobai was white and sweet-smelling, and Mimi came over to sniff, seemingly approving.
+# 爷爷 的 手机 | Grandpa's phone
+@ 3
+爷爷 买 了 一 个 新 手机 ， 可是 他 不 太 会 用 。 | Grandpa bought a new phone but couldn't really use it.
+他 常常 不 小心 给 别 人 打 电话 ， 自己 还 不 知道 。 | He often called people by accident without knowing.
+有 一 天 晚上 ， 小月 接到 了 爷爷 的 电话 ， 可是 那边 没有 人 说话 。 | One night Xiaoyue got a call from Grandpa, but no one spoke.
+她 只 听到 爷爷 和 奶奶 在 聊天 ， 说 想 她 了 。 | She only heard Grandpa and Grandma chatting, saying they missed her.
+小月 笑 了 ， 第二 天 就 去 看 他们 了 。 | Xiaoyue smiled and went to visit them the next day.
+她 还 教 爷爷 怎么 锁 手机 ， 可是 她 心里 有点儿 希望 爷爷 学 不 会 。 | She taught Grandpa to lock his phone, though part of her hoped he wouldn't learn.
+# 一 次 爬 山 | A hike
+@ 3
+周末 ， 小月 、 小星 和 几 个 朋友 一起 去 爬 山 。 | At the weekend, Xiaoyue, Xiaoxing and some friends went hiking.
+山 很 高 ， 路 也 很 难 走 ， 大家 走 得 很 慢 。 | The mountain was high and the path hard, so they went slowly.
+爬 到 一半 ， 下 起 了 雨 ， 大家 只 好 在 一 个 小 房子 里 等 。 | Halfway up it started raining, and they had to wait in a small hut.
+雨 停 以后 ， 他们 继续 往 上 爬 。 | When the rain stopped, they kept climbing.
+到 了 山 上 ， 太阳 出来 了 ， 天 上 还 有 一 条 彩虹 。 | At the top the sun came out, and there was a rainbow in the sky.
+小星 说 ： “ 要是 没有 那 场 雨 ， 我们 就 看 不 到 彩虹 了 。 ” | Xiaoxing said: "Without that rain, we'd never have seen the rainbow."
+# 新 邻居 的 狗 | The new neighbour's dog
+@ 3
+小月 的 新 邻居 有 一 只 很 大 的 黑 狗 ， 看 起来 有点儿 吓人 。 | Xiaoyue's new neighbour had a big black dog that looked a bit scary.
+小 白 每 次 看见 它 ， 都 躲 在 小月 后面 。 | Every time Xiaobai saw it, it hid behind Xiaoyue.
+有 一 天 ， 小 白 的 球 掉 到 了 邻居 家 门 口 。 | One day Xiaobai's ball rolled to the neighbour's door.
+大 黑 狗 把 球 咬 起来 ， 慢慢 地 走 过来 ， 放 在 了 小 白 面前 。 | The big black dog picked it up, walked over slowly, and set it in front of Xiaobai.
+小 白 看 了 看 它 ， 摇 了 摇 尾巴 。 | Xiaobai looked at it and wagged its tail.
+从 那 天 起 ， 它们 成 了 好 朋友 ， 每天 一起 在 楼 下 玩儿 。 | From that day they became good friends, playing downstairs together every day.
+# 小星 的 礼物 | Xiaoxing's gift
+@ 3
+妈妈 的 生日 快 到 了 ， 小星 不 知道 送 什么 好 。 | Mom's birthday was coming, and Xiaoxing didn't know what to give.
+他 想 起 妈妈 以前 说 过 ， 很 想 再 去 一 次 她 小时候 住 的 地方 。 | He remembered Mom once saying she'd love to revisit where she grew up.
+他 偷偷 买 了 两 张 火车票 ， 准备 带 妈妈 回 老家 看看 。 | He secretly bought two train tickets to take her back to her hometown.
+生日 那 天 ， 妈妈 看到 火车票 ， 吃惊 得 说 不 出 话 来 。 | On her birthday, Mom saw the tickets and was too surprised to speak.
+在 老家 ， 妈妈 带 小星 去 了 她 小时候 上 学 的 地方 ， 讲 了 很 多 以前 的 故事 。 | In her hometown, Mom showed him her old school and told lots of old stories.
+回来 的 路 上 ， 妈妈 说 ： “ 这 是 我 收到 的 最 好 的 生日 礼物 。 ” | On the way back Mom said: "This is the best birthday present I've ever had."
+# 一 个 下雨 的 周末 | A rainy weekend
+@ 3
+这 个 周末 一直 在 下 雨 ， 小月 哪儿 也 不 能 去 。 | It rained all weekend, and Xiaoyue couldn't go anywhere.
+她 决定 打扫 房间 ， 把 不 用 的 东西 都 整理 出来 。 | She decided to clean and sort out things she didn't use.
+她 找到 了 很 多 小时候 的 东西 ： 旧 照片 、 旧 书 ， 还 有 一 个 大白 的 小 球 。 | She found many childhood things: old photos, old books, and a little ball of Dabai's.
+她 拿 着 那 个 球 ， 想 起 了 很 多 和 大白 在 一起 的 日子 。 | Holding the ball, she remembered many days with Dabai.
+小 白 走 过来 ， 用 头 碰 了 碰 她 的 手 。 | Xiaobai came over and nudged her hand with its head.
+小月 笑 了 ， 把 球 给 了 小 白 ， 说 ： “ 现在 它 是 你 的 了 。 ” | Xiaoyue smiled and gave Xiaobai the ball: "Now it's yours."
+# 早 起 的 一 天 | An early day
+@ 3
+小月 平时 七 点 起床 ， 可是 今天 五 点 就 醒 了 。 | Xiaoyue usually gets up at seven, but today she woke at five.
+她 睡 不 着 ， 就 带 着 小 白 出去 散步 。 | Unable to sleep, she took Xiaobai for a walk.
+外面 很 安静 ， 路 上 几乎 没有 人 。 | Outside it was quiet, with almost nobody on the streets.
+她 看到 了 很 美 的 日出 ， 天 慢慢 地 从 黑 变成 红 ， 又 变成 蓝 。 | She saw a beautiful sunrise as the sky turned from black to red to blue.
+她 还 看到 了 打扫 马路 的 阿姨 和 送 牛奶 的 叔叔 。 | She also saw the street sweeper and the milkman.
+她 想 ， 原来 城市 在 大家 还 在 睡觉 的 时候 ， 就 已经 开始 忙 了 。 | She thought: so the city is already busy while everyone's still asleep.
