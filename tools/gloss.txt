@@ -1041,3 +1041,5 @@
 亚洲 Asia
 刺猬 hedgehog
 狐狸 fox
+蜗牛 snail
+金鱼 goldfish
