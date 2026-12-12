@@ -1031,3 +1031,8 @@
 音箱 speaker (audio)
 鹦鹉 parrot
 卖家 seller
+中式 Chinese-style
+西式 Western-style
+星 star
+礼节 etiquette
+艺术家 artist
