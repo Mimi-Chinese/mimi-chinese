@@ -69,8 +69,8 @@ svg{display:block}
 .qa{color:var(--soft);font-weight:600;font-size:18px;border:2px solid currentColor;width:36px;height:36px;border-radius:50%;margin:4px}
 /* ---------- dock ---------- */
 .dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;
- display:flex;gap:10px;padding:8px;background:var(--ink);border-radius:999px;box-shadow:0 12px 30px #0003}
-.dock button{min-width:64px;height:56px;border-radius:999px;color:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;gap:3px;position:relative}
+ display:flex;gap:4px;padding:6px;background:var(--ink);border-radius:999px;box-shadow:0 12px 30px #0003}
+.dock button{min-width:58px;height:56px;border-radius:999px;color:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;gap:3px;position:relative}
 .dock b{font:24px/1 var(--brush);font-weight:400}
 .dock small{font-size:11px;opacity:.75}
 .dock button.on{background:var(--red);color:#fff}
@@ -193,3 +193,16 @@ button.w:hover{background:var(--wash)}
 .lnav{display:flex;align-items:center;justify-content:center;gap:6px;color:var(--soft);font-size:14px}
 .tones .rctl{flex-wrap:nowrap}
 .tones .rctl .btn{padding:0 16px}
+.avatar{width:96px;height:96px;margin:26px 0 18px;display:grid;place-items:center;background:var(--brand);color:#fff;font:48px/1 var(--brush);border-radius:46% 54% 50% 50%/55% 45% 55% 45%}
+.pname{display:block;width:100%;font:600 28px var(--ui);color:var(--ink);background:none;border:0;border-bottom:2px solid var(--wash);padding:6px 0;margin:2px 0 8px}
+.pname:focus{outline:none;border-color:var(--brand)}
+.pstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:18px;margin:24px 0}
+.pstats b{display:block;font:600 30px/1 var(--ui)}
+.pstats small{color:var(--soft);font-size:13px}
+.ph{font:600 20px var(--ui);margin:26px 0 10px}
+.k{color:var(--soft);font-size:14px}
+.gbtn{width:100%;justify-content:center}
+.pform{display:grid;gap:10px;margin-top:14px}
+.pform input{height:52px;border-radius:16px;border:2px solid var(--wash);background:var(--bg);color:var(--ink);font:16px var(--ui);padding:0 16px}
+.pform input:focus{outline:none;border-color:var(--brand)}
+.row2{display:flex;gap:10px;flex-wrap:wrap}.row2 .btn{flex:1}

@@ -7,7 +7,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const KEY = 'mimi-zh-v1';
 let st = {cards:{}, done:{}, time:{}, py:'all', tint:false, rate:0.8, goal:10};
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} if (typeof pushSoon === 'function' && user) pushSoon(); };
 const revive = c => { c.due = new Date(c.due); if (c.last_review) c.last_review = new Date(c.last_review); return c; };
 Object.values(st.cards).forEach(x => revive(x.card));
 
@@ -395,13 +395,68 @@ async function toggleRec() {
   } catch (e) { rec = null; sp.res = null; sp.err = 'The microphone is blocked here. In this preview that\'s expected; it works in the installed app. You can also use a recording.'; speak(); }
 }
 
+/* ---------- profile, sign-in and sync (Firebase, free Spark plan) ---------- */
+let fb = null, user = null, syncMsg = '';
+const loadJs = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
+async function fbInit() {
+  if (fb || !window.FB_CONFIG) return fb;
+  const v = 'https://www.gstatic.com/firebasejs/13.4.0/';
+  await loadJs(v + 'firebase-app-compat.js'); await Promise.all([loadJs(v + 'firebase-auth-compat.js'), loadJs(v + 'firebase-firestore-compat.js')]);
+  firebase.initializeApp(window.FB_CONFIG); fb = {auth: firebase.auth(), db: firebase.firestore()};
+  fb.auth.onAuthStateChanged(async u => { user = u; if (u) await pull(); if (location.hash === '#me') me(); });
+  return fb;
+}
+function merge(r) {
+  // keep the most progress from both devices
+  Object.entries(r.cards || {}).forEach(([w, c]) => { const l = st.cards[w];
+    if (!l || (c.card.reps || 0) > (l.card.reps || 0)) st.cards[w] = {...c, card: revive(c.card)}; });
+  Object.assign(st.done, r.done || {});
+  Object.entries(r.time || {}).forEach(([k, s]) => st.time[k] = Math.max(st.time[k] || 0, s));
+  ['name', 'goal'].forEach(k => { if (r[k] && !st[k + 'Set']) st[k] = r[k]; });
+}
+async function pull() {
+  try { const d = await fb.db.collection('users').doc(user.uid).get(); if (d.exists) merge(JSON.parse(d.data().state)); if (!st.name) st.name = user.displayName || ''; save(); await push(); syncMsg = 'Synced'; }
+  catch (e) { syncMsg = 'Sync failed: ' + e.message; }
+}
+let pushT;
+async function push() {
+  if (!user) return;
+  try { const {cards, done, time, name, goal} = st; await fb.db.collection('users').doc(user.uid).set({state: JSON.stringify({cards, done, time, name, goal}), updated: Date.now()}); syncMsg = 'Synced'; }
+  catch (e) { syncMsg = 'Sync failed: ' + e.message; }
+}
+const pushSoon = () => { clearTimeout(pushT); pushT = setTimeout(push, 4000); };
+function me() {
+  studying = false;
+  const tot = Object.values(st.time).reduce((a, b) => a + b, 0) / 3600, w = week(), learned = Object.values(st.cards).filter(x => x.card.state === 2).length;
+  const name = st.name || (user && user.displayName) || '';
+  const box = !window.FB_CONFIG ? `<p class="k">Sign-in isn't switched on yet. Until it is, your progress stays on this device.</p>`
+    : user ? `<p class="k">Signed in as ${esc(user.email || '')}. ${esc(syncMsg)}</p><div class="row2"><button class="btn ghost2" id="psync">Sync now</button><button class="btn ghost2" id="pout">Sign out</button></div>`
+    : `<button class="btn red gbtn" id="pgoogle"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#fff" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>Continue with Google</button>
+       <form id="pform" class="pform"><input id="pemail" type="email" autocomplete="email" placeholder="Email" required><input id="ppass" type="password" autocomplete="current-password" placeholder="Password (6+ characters)" minlength="6" required>
+       <div class="row2"><button class="btn ghost2" type="submit">Sign in</button><button class="btn ghost2" type="button" id="pnew">Create account</button></div></form>
+       <p class="k">${esc(syncMsg)}</p>`;
+  app.innerHTML = `<div class="tones"><div class="avatar" aria-hidden="true">${esc([...(name || '我')][0].toUpperCase())}</div>
+   <label class="k" for="pname">Your name</label><input id="pname" class="pname" value="${esc(name)}" placeholder="Choose a username" maxlength="24" autocomplete="nickname">
+   <div class="pstats">${[[tot.toFixed(1), 'hours in total'], [w.h.toFixed(1), 'hours this week'], [Object.keys(st.done).length, 'stories read'], [Object.keys(st.cards).length, 'words saved'], [learned, 'words learned']].map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
+   <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
+   <h3 class="ph">Account</h3>${box}</div>`;
+  if (window.FB_CONFIG) fbInit().catch(() => { syncMsg = 'Sign-in couldn\'t load. Check your connection.'; });
+}
+async function authDo(kind) {
+  try { await fbInit();
+    if (kind === 'google') await fb.auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());
+    else { const e = $('#pemail').value.trim(), p = $('#ppass').value; if (!e || p.length < 6) { syncMsg = 'Enter an email and a password of 6+ characters.'; return me(); }
+      await (kind === 'new' ? fb.auth.createUserWithEmailAndPassword(e, p) : fb.auth.signInWithEmailAndPassword(e, p)); }
+  } catch (err) { syncMsg = (err.message || 'Sign-in failed').replace(/^Firebase: /, ''); me(); }
+}
+
 /* ---------- routing & events ---------- */
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
   document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen'))));
   if (ls) ls.on = false; if (rec) rec.stop();
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h === 'listen') listen(); else if (h === 'speak') speak(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h === 'listen') listen(); else if (h === 'speak') speak(); else if (h === 'me') me(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 document.addEventListener('click', e => {
@@ -430,6 +485,11 @@ document.addEventListener('click', e => {
   if (t.classList.contains('w') && t.closest('.radio')) return sayWord(t.dataset.w);
   if (t.id === 'slisten') return sayLine(sp.id, sp.i);
   if (t.id === 'srec') return toggleRec();
+  if (t.dataset.goal) { st.goal = +t.dataset.goal; st.goalSet = true; save(); return me(); }
+  if (t.id === 'pgoogle') return authDo('google');
+  if (t.id === 'pnew') return authDo('new');
+  if (t.id === 'pout') { fb.auth.signOut(); syncMsg = ''; return; }
+  if (t.id === 'psync') { syncMsg = 'Syncing…'; me(); return pull().then(me); }
   if (t.id === 'smine') return sp.url && new Audio(sp.url).play().catch(() => {});
   if (t.id === 'snext' || t.id === 'sprev') { const s = S.find(x => x.id === sp.id), d = t.id === 'snext' ? 1 : -1; sp.i += d;
     if (sp.i >= s.s.length) { sp.id = sp.id % S.length + 1; sp.i = 0; } else if (sp.i < 0) { sp.id = (sp.id + S.length - 2) % S.length + 1; sp.i = S.find(x => x.id === sp.id).s.length - 1; }
@@ -446,7 +506,9 @@ let lp; app.addEventListener('pointerdown', e => { const s = e.target.closest('.
 ['pointerup', 'pointerleave', 'pointercancel', 'pointermove'].forEach(ev => app.addEventListener(ev, () => clearTimeout(lp)));
 app.addEventListener('contextmenu', e => { if (e.target.closest('.story .sent')) e.preventDefault(); });
 padEvents();
-app.addEventListener('change', e => { if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); });
+app.addEventListener('submit', e => { if (e.target.id === 'pform') { e.preventDefault(); authDo('in'); } });
+app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); });
 addEventListener('resize', () => { if (location.hash === '#speak') drawChart(); });
 addEventListener('hashchange', route); route();
+if (window.FB_CONFIG) fbInit().catch(() => {});
 }
