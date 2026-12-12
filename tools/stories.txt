@@ -18359,3 +18359,163 @@
 阿姨 带 他 去 了 医院 ， 回来 以后 ， 每天 给 他 煮 一 碗 鸡 汤 ， 一直 到 他 好 了 。 | She took him to hospital and afterwards cooked him chicken soup daily until he recovered.
 毕业 很 多 年 了 ， 小星 每 年 春节 都 会 给 阿姨 打 一 个 电话 ， 寄 一些 家乡 的 特产 。 | Years after graduating, Xiaoxing still calls her every Spring Festival and sends hometown specialties.
 他 说 ， 那 碗 汤 的 温度 ， 他 一辈子 都 不 会 忘记 。 | He says he'll never forget the warmth of that soup.
+# 我 的 老师 很 好 | My teacher is nice
+@ 1
+我 的 老师 姓 王 。 | My teacher's surname is Wang.
+她 是 北京 人 。 | She's from Beijing.
+她 每天 都 很 高兴 。 | She's happy every day.
+她 说 汉语 说 得 很 好 。 | She speaks Chinese very well.
+我们 不 会 ， 她 就 教 我们 。 | When we don't know, she teaches us.
+我们 都 爱 王 老师 。 | We all love Teacher Wang.
+# 星期天 去 哪儿 | Where to go on Sunday
+@ 1
+“ 星期天 你 想 去 哪儿 ？ ” | "Where do you want to go on Sunday?"
+“ 我 想 去 商店 。 ” | "I want to go to the shops."
+“ 你 想 买 什么 ？ ” | "What do you want to buy?"
+“ 我 想 买 衣服 。 ” | "I want to buy clothes."
+“ 我 也 想 去 ， 我们 一起 去 吧 ！ ” | "I want to go too; let's go together!"
+“ 好 ， 星期天 见 ！ ” | "OK, see you Sunday!"
+# 小 白 睡觉 | Xiaobai sleeps
+@ 1
+小 白 很 累 。 | Xiaobai is very tired.
+它 今天 跑 了 很 多 。 | He ran a lot today.
+它 在 我 的 床 前面 睡觉 。 | He sleeps in front of my bed.
+米米 也 来 了 。 | Mimi comes too.
+米米 在 小 白 的 旁边 睡觉 。 | Mimi sleeps beside Xiaobai.
+它们 都 睡 了 。 | They're both asleep.
+# 很 多 书 | Lots of books
+@ 1
+我 家 有 很 多 书 。 | We have lots of books at home.
+爸爸 的 书 很 大 。 | Dad's books are big.
+妈妈 的 书 很 多 。 | Mom has lots of books.
+我 的 书 很 小 。 | My books are small.
+我 每天 看 一 本 书 。 | I read a book every day.
+我 很 喜欢 看 书 。 | I really like reading.
+# 喝 茶 吗 | Some tea?
+@ 1
+“ 你 喝 茶 吗 ？ ” | "Would you like tea?"
+“ 我 不 喝 茶 ， 谢谢 。 ” | "No tea, thanks."
+“ 你 喝 什么 ？ ” | "What will you drink?"
+“ 我 喝 水 。 ” | "I'll have water."
+“ 好 ， 给 你 。 ” | "OK, here you are."
+“ 谢谢 ！ ” | "Thanks!"
+# 我 去 医院 | I go to the hospital
+@ 1
+我 的 朋友 在 医院 。 | My friend is in hospital.
+今天 我 去 看 他 。 | Today I'm visiting him.
+我 给 他 买 了 苹果 。 | I bought him apples.
+他 说 ： “ 谢谢 你 ！ ” | He says: "Thank you!"
+我们 说 了 很 多 话 。 | We talked a lot.
+他 很 高兴 。 | He's very happy.
+# 下雨 了 ， 怎么 办 | It's raining, what now
+@ 1
+下午 ， 下雨 了 。 | In the afternoon it rains.
+我 没有 伞 。 | I don't have an umbrella.
+我 不 能 回家 。 | I can't go home.
+妈妈 来 了 ， 她 有 伞 ！ | Mom comes; she has an umbrella!
+我们 一起 回家 。 | We go home together.
+我 很 高兴 。 | I'm very happy.
+# 爷爷 喜欢 什么 | What Grandpa likes
+@ 1
+我 的 爷爷 喜欢 喝 茶 。 | My grandpa likes drinking tea.
+他 也 喜欢 看 书 。 | He also likes reading.
+他 不 喜欢 看 电视 。 | He doesn't like watching TV.
+他 喜欢 和 我 说话 。 | He likes talking with me.
+他 也 喜欢 米米 。 | He also likes Mimi.
+米米 也 喜欢 爷爷 。 | Mimi likes Grandpa too.
+# 这 是 谁 的 | Whose is this
+@ 1
+“ 这 是 谁 的 书 ？ ” | "Whose book is this?"
+“ 是 我 的 。 ” | "It's mine."
+“ 那 是 谁 的 杯子 ？ ” | "Whose cup is that?"
+“ 是 我 妈妈 的 。 ” | "It's my mom's."
+“ 这 是 谁 的 猫 ？ ” | "Whose cat is this?"
+“ 是 我们 家 的 ， 她 叫 米米 ！ ” | "It's our family's; her name is Mimi!"
+# 我 想 去 中国 | I want to go to China
+@ 1
+我 是 美国 人 。 | I'm American.
+我 在 学 汉语 。 | I'm learning Chinese.
+我 很 想 去 中国 。 | I really want to go to China.
+我 想 去 北京 。 | I want to go to Beijing.
+我 也 想 吃 中国 菜 。 | I also want to eat Chinese food.
+明年 ， 我 去 中国 ！ | Next year I'm going to China!
+# 失败 的 蛋糕 | The failed cake
+@ 3
+小月 想 给 妈妈 做 一 个 生日 蛋糕 ， 在 网上 找 了 一 个 方法 。 | Xiaoyue wanted to make Mom a birthday cake and found a recipe online.
+她 买 了 鸡蛋 、 牛奶 和 面 ， 在 厨房 里 忙 了 一 个 下午 。 | She bought eggs, milk and flour and spent the afternoon in the kitchen.
+可是 蛋糕 做 出来 以后 ， 一点儿 也 不 高 ， 像 一 块 饼 。 | But the cake came out flat as a pancake.
+小月 很 难过 ， 想 去 商店 买 一 个 。 | Xiaoyue was upset and wanted to buy one instead.
+爸爸 说 ： “ 你 自己 做 的 ， 妈妈 一定 更 喜欢 。 ” 他 帮 小月 在 上面 放 了 很 多 水果 。 | Dad said: "Mom will like one you made more." He helped her top it with lots of fruit.
+妈妈 看到 蛋糕 ， 高兴 得 拍 了 很 多 照片 ， 说 这 是 世界 上 最 好看 的 蛋糕 。 | Seeing it, Mom happily took lots of photos and called it the prettiest cake in the world.
+# 新 来 的 老师 | The new teacher
+@ 3
+王 老师 退休 了 ， 学校 来 了 一 位 新 的 汉语 老师 ， 姓 张 。 | Teacher Wang retired, and a new Chinese teacher, surnamed Zhang, came.
+张 老师 很 年轻 ， 说话 很 快 ， 刚 开始 同学 们 都 有点儿 不 习惯 。 | Teacher Zhang was young and spoke fast, and at first students found it hard.
+有 的 同学 说 ， 还是 王 老师 好 ， 不 想 上 张 老师 的 课 。 | Some said Teacher Wang was better and didn't want Teacher Zhang's classes.
+张 老师 知道 了 以后 ， 没有 生气 ， 而是 问 大家 喜欢 什么 样 的 课 。 | Learning this, Teacher Zhang wasn't angry but asked what kind of class they liked.
+后来 ， 她 上课 的 时候 说 得 慢 了 ， 还 常常 带 大家 做 游戏 、 唱歌 。 | Afterwards she spoke slower and often led games and songs in class.
+一 个 学期 以后 ， 同学 们 都 喜欢 上 了 张 老师 ， 还 一起 去 看 了 王 老师 ， 告诉 她 新 老师 也 很 好 。 | A term later everyone loved Teacher Zhang and visited Teacher Wang together to tell her the new teacher was great too.
+# 好 心 的 小 狗 | The kind puppy
+@ 3
+小 白 在 公园 里 发现 了 一 只 受伤 的 小 鸟 ， 一直 站 在 旁边 叫 。 | In the park Xiaobai found an injured little bird and stood barking beside it.
+小月 走 过去 一 看 ， 小 鸟 的 翅膀 受 了 伤 ， 飞 不 起来 了 。 | Xiaoyue went over and saw its wing was hurt; it couldn't fly.
+她 小心 地 把 小 鸟 放 进 帽子 里 ， 带 回 了 家 。 | She carefully put it in her hat and took it home.
+小 白 一直 跟 在 她 后面 ， 好像 很 担心 。 | Xiaobai followed her the whole way, seeming worried.
+小月 每天 给 小 鸟 喂 水 、 喂 吃 的 ， 小 白 就 在 旁边 看 着 。 | Xiaoyue fed the bird water and food daily while Xiaobai watched.
+两 个 星期 以后 ， 小 鸟 好 了 ， 飞 走 的 时候 ， 在 小 白 的 头 上 转 了 一 圈 。 | Two weeks later it recovered and, flying away, circled once over Xiaobai's head.
+# 爸爸 的 自行车 | Dad's bicycle
+@ 3
+小星 的 爸爸 每天 骑 自行车 上班 ， 已经 骑 了 二十 年 了 。 | Xiaoxing's dad has cycled to work every day for twenty years.
+别人 都 开车 ， 他 却 说 ， 骑 车 又 健康 又 环保 。 | Others drive, but he says cycling is healthy and green.
+有 一 天 下 大 雨 ， 爸爸 还是 骑 车 去 了 ， 回来 的 时候 全身 都 湿 了 。 | One day it poured, but Dad still cycled and came home soaked.
+妈妈 说 ： “ 下雨 天 就 坐 公共 汽车 吧 。 ” | Mom said: "Take the bus on rainy days."
+爸爸 笑 着 说 ： “ 雨 天 骑 车 ， 也 很 有 意思 。 ” | Dad laughed: "Cycling in the rain is fun too."
+现在 ， 小星 也 开始 骑 车 上学 了 ， 他 跟 爸爸 每天 早上 一起 出发 。 | Now Xiaoxing cycles to school too, setting off with Dad every morning.
+# 第一 次 去 外国 | First time abroad
+@ 3
+暑假 ， 小月 跟 爸爸 妈妈 去 日本 旅行 ， 这 是 她 第一 次 出国 。 | In the summer holidays Xiaoyue went to Japan with her parents, her first time abroad.
+在 飞机 上 ， 她 一直 看 着 窗户 外面 ， 非常 兴奋 。 | On the plane she kept looking out the window, very excited.
+日本 的 街道 很 干净 ， 人们 说话 声音 很 小 ， 也 很 有 礼貌 。 | Japan's streets were clean, and people spoke quietly and politely.
+她 发现 很 多 汉字 她 都 认识 ， 可是 读 音 完全 不 一样 。 | She recognised many characters, but they were pronounced completely differently.
+她 最 喜欢 的 是 日本 的 小 猫 咖啡馆 ， 在 那里 坐 了 一 个 下午 。 | Her favourite was a cat café, where she spent a whole afternoon.
+回家 以后 ， 她 第一 件 事 就是 抱 着 米米 说 ： “ 日本 的 猫 很 可爱 ， 可是 你 最 可爱 ！ ” | Home again, the first thing she did was hug Mimi: "Japanese cats are cute, but you're the cutest!"
+# 一 个 小 秘密 | A little secret
+@ 3
+小星 发现 ， 妈妈 每天 晚上 都 在 房间 里 写 东西 ， 写 到 很 晚 。 | Xiaoxing noticed Mom wrote in her room late every night.
+他 问 妈妈 写 什么 ， 妈妈 只 笑 着 说 ： “ 以后 你 就 知道 了 。 ” | He asked what she was writing; Mom just smiled: "You'll find out later."
+半 年 以后 ， 小星 生日 那 天 ， 妈妈 给 了 他 一 本 很 厚 的 本子 。 | Six months later, on his birthday, Mom gave him a thick notebook.
+本子 里 写 的 都 是 小星 从 出生 到 现在 的 小 故事 ， 有 第一 次 走 路 ， 第一 次 上学 。 | It held little stories of Xiaoxing from birth until now: first steps, first day of school.
+还 有 很 多 小星 自己 都 忘 了 的 事情 ， 每 一 页 都 有 妈妈 写 的 话 。 | And many things he'd forgotten himself, with Mom's words on every page.
+小星 一 页 一 页 地 看 ， 看 着 看 着 就 哭 了 ， 他 说 这 是 他 收到 过 最 好 的 礼物 。 | Xiaoxing read page by page and ended up in tears, calling it the best present he'd ever received.
+# 不 喜欢 的 菜 | A disliked dish
+@ 3
+小月 从小 就 不 喜欢 吃 青菜 ， 每 次 吃 饭 都 把 青菜 放 到 一边 。 | Since childhood Xiaoyue has disliked green vegetables, always pushing them aside.
+妈妈 试 了 很 多 办法 ， 都 没有 用 。 | Mom tried many ways, none worked.
+有 一 次 ， 小月 去 奶奶 家 ， 奶奶 带 她 去 菜 园 里 摘 了 一些 青菜 。 | Once at Grandma's, Grandma took her to the garden to pick some greens.
+奶奶 让 她 自己 洗 菜 ， 自己 炒 ， 小月 觉得 很 有意思 。 | Grandma had her wash and stir-fry them herself, which Xiaoyue found fun.
+菜 炒 好 了 ， 小月 尝 了 一 口 ， 没想到 非常 好吃 ！ | When the dish was done, Xiaoyue tasted it: surprisingly delicious!
+从那以后 ， 她 不但 吃 青菜 了 ， 还 常常 自己 做 ， 她 说 自己 做 的 菜 最 香 。 | Since then she not only eats greens but often cooks them herself, saying homemade tastes best.
+# 迷路 的 老人 | The lost old man
+@ 3
+小星 放学 回家 的 路 上 ， 看到 一 位 老 爷爷 站 在 路 边 ， 看 起来 很 着急 。 | On the way home from school, Xiaoxing saw an old man by the road looking anxious.
+他 走 过去 问 ： “ 爷爷 ， 您 需要 帮助 吗 ？ ” | He went over: "Grandpa, do you need help?"
+老 爷爷 说 ， 他 出来 买 东西 ， 可是 忘 了 回家 的 路 。 | The old man said he'd come out shopping but forgotten the way home.
+小星 发现 爷爷 的 衣服 上 有 一 张 卡片 ， 上面 写 着 地址 和 电话 。 | Xiaoxing found a card on his clothes with an address and phone number.
+他 给 那 个 电话 打 了 过去 ， 是 爷爷 的 女儿 ， 她 正在 到处 找 爷爷 。 | He called; it was the old man's daughter, searching everywhere for him.
+半 个 小时 以后 ， 女儿 来 了 ， 抱 着 爷爷 哭 了 ， 一直 跟 小星 说 谢谢 。 | Half an hour later she arrived, hugged her father in tears, and thanked Xiaoxing over and over.
+# 米米 和 鱼 缸 | Mimi and the fish tank
+@ 3
+小月 的 爸爸 买 了 一 个 鱼 缸 ， 里面 有 几 条 漂亮 的 小 鱼 。 | Xiaoyue's dad bought a fish tank with some pretty little fish.
+米米 一 看到 鱼 缸 ， 眼睛 就 亮 了 ， 每天 都 坐 在 旁边 看 。 | Mimi's eyes lit up at the sight of it, and she sat watching every day.
+有 一 次 ， 它 把 头 伸 进 了 鱼 缸 ， 想 抓 一 条 鱼 ， 结果 掉 了 进去 ！ | Once she put her head into the tank to catch a fish and fell in!
+米米 全身 都 湿 了 ， 吓 得 跳 了 出来 ， 在 地上 留 下 了 很 多 水 。 | Soaked and terrified, she leapt out, leaving water all over the floor.
+从那以后 ， 米米 再 也 不 敢 靠近 鱼 缸 了 。 | After that Mimi never dared go near the tank.
+爸爸 笑 着 说 ： “ 这 是 最 好 的 教育 。 ” | Dad laughed: "That's the best lesson there is."
+# 种子 的 故事 | The story of a seed
+@ 3
+王 老师 给 每个 学生 一 颗 种子 ， 让 大家 带 回家 种 。 | Teacher Wang gave each student a seed to plant at home.
+一 个 月 以后 ， 大家 都 把 自己 的 花 带 到 学校 ， 有 的 很 高 ， 有 的 已经 开 了 花 。 | A month later everyone brought their plants to school; some were tall, some already flowering.
+只 有 一 个 女孩儿 拿 着 一 个 空 的 盆 ， 里面 什么 都 没有 。 | Only one girl held an empty pot with nothing in it.
+她 很 不好意思 ， 说 ： “ 我 每天 都 浇 水 ， 可是 它 一直 没有 长 出来 。 ” | Embarrassed, she said: "I watered it every day, but it never grew."
+王 老师 笑 了 ， 告诉 大家 ， 那些 种子 都 是 煮 过 的 ， 根本 不 可能 长 出来 。 | Teacher Wang smiled and told everyone the seeds had all been boiled and couldn't possibly grow.
+“ 只 有 她 一个人 说 了 真话 ， 诚实 比 漂亮 的 花 更 重要 。 ” | "She alone told the truth; honesty matters more than pretty flowers."
