@@ -1,0 +1,46 @@
+"""Generate MP3s for every story line, every word and the tone drills with Kokoro-82M-v1.1-zh
+(Apache-2.0). Runs in GitHub Actions (.github/workflows/audio.yml). Existing files are kept,
+so a rerun only adds what is new. Writes audio/index.json for the app."""
+import json, os, re, subprocess, sys
+import numpy as np, soundfile as sf
+from huggingface_hub import list_repo_files
+from kokoro import KPipeline
+
+REPO = 'hexgrad/Kokoro-82M-v1.1-zh'
+root = sys.argv[1] if len(sys.argv) > 1 else '.'
+out = os.path.join(root, 'audio')
+for d in 's', 'w', 't': os.makedirs(os.path.join(out, d), exist_ok=True)
+S = json.loads(open(os.path.join(root, 'stories.js'), encoding='utf8').read().strip()[len('window.STORIES='):-1])
+app = open(os.path.join(root, 'app.js'), encoding='utf8').read()
+drills = re.findall(r"\['([一-鿿]+)', '[^']+'\]", app[app.index('const SINGLES'):app.index('const CHAO')])
+voices = sorted(f[7:-3] for f in list_repo_files(REPO) if f.startswith('voices/z'))
+fem, mal = [v for v in voices if v.startswith('zf')], [v for v in voices if v.startswith('zm')]
+V = [fem[0], mal[0], fem[len(fem) // 2], mal[len(mal) // 2]]  # 2 women, 2 men
+print('voices', V, flush=True)
+pipe = KPipeline(lang_code='z', repo_id=REPO)
+hexname = lambda w: '_'.join(f'{ord(c):x}' for c in w)
+def make(text, voice, path, speed):
+    if os.path.exists(path): return
+    audio = [r.audio.numpy() for r in pipe(text, voice=voice, speed=speed) if r.audio is not None]
+    if not audio: print('no audio for', text); return
+    a = np.concatenate([np.zeros(2400, dtype=np.float32)] + audio + [np.zeros(3600, dtype=np.float32)])
+    sf.write('/tmp/x.wav', a, 24000)
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/x.wav', '-ac', '1', '-b:a', '48k', path], check=True)
+idx = {'voices': V, 's': [], 'w': [], 't': []}
+words = {}
+for s in S:
+    v = V[(s['id'] - 1) % 2]  # stories alternate a woman's and a man's voice
+    for i, x in enumerate(s['s']):
+        make(''.join(t[0] for t in x['t']), v, f'{out}/s/{s["id"]}-{i}.mp3', .9)
+        idx['s'].append(f'{s["id"]}-{i}')
+        for t in x['t']:
+            if len(t) > 1: words[t[0]] = 1
+    print('story', s['id'], flush=True)
+for w in words:
+    make(w + '。', V[0], f'{out}/w/{hexname(w)}.mp3', .85); idx['w'].append(w)
+print('words', len(words), flush=True)
+for hz in dict.fromkeys(drills):
+    for k, v in enumerate(V): make(hz + '。', v, f'{out}/t/{hexname(hz)}-{k}.mp3', .85)
+    idx['t'].append(hz)
+json.dump(idx, open(f'{out}/index.json', 'w'), ensure_ascii=False)
+print('done', len(idx['s']), 'lines', len(idx['w']), 'words', len(idx['t']), 'drills')

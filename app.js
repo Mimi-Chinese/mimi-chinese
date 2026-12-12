@@ -32,7 +32,21 @@ function say(text, {rate = st.rate, voice = 0, pitch = 1} = {}) {
     speechSynthesis.speak(u);
   });
 }
-const hush = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); speaking = false; };
+let AUD = null, cur_a = null;
+if (document.querySelector('script[src="app.js"]')) fetch('audio/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) AUD = {s: new Set(j.s), w: new Set(j.w), t: new Set(j.t), n: j.voices.length}; }).catch(() => {});
+const hexn = w => [...w].map(c => c.codePointAt(0).toString(16)).join('_');
+function playFile(src) {
+  return new Promise(res => {
+    const a = new Audio(src); cur_a = a; a.playbackRate = .5 + st.rate * .5;
+    speaking = true; const end = () => { speaking = false; if (cur_a === a) cur_a = null; res(); };
+    a.onended = a.onerror = a.onpause = end; a.play().catch(end);
+  });
+}
+// recorded audio when the app has it, device voice otherwise
+const sayLine = (id, i) => AUD?.s.has(`${id}-${i}`) ? playFile(`audio/s/${id}-${i}.mp3`) : say(sentText(S.find(s => s.id === id).s[i]));
+const sayWord = w => AUD?.w.has(w) ? playFile(`audio/w/${hexn(w)}.mp3`) : say(w);
+const sayDrill = (hz, v, o) => AUD?.t.has(hz) ? playFile(`audio/t/${hexn(hz)}-${v % AUD.n}.mp3`) : say(hz, o);
+const hush = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (cur_a) cur_a.pause(); speaking = false; };
 
 /* ---------- study time (weekly hours, no streak) ---------- */
 const dk = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -117,7 +131,7 @@ async function playFrom(i) {
   for (; i < cur.s.length && playing; i++) {
     document.querySelectorAll('.sent').forEach(e => e.classList.toggle('live', +e.dataset.i === i));
     document.querySelector(`.sent[data-i="${i}"]`)?.scrollIntoView({block: 'center', behavior: 'smooth'});
-    await say(sentText(cur.s[i]));
+    await sayLine(cur.id, i);
   }
   stopPlay();
 }
@@ -134,7 +148,7 @@ function openWord(btn) {
   $('#dsave').textContent = has ? 'Saved' : 'Save to review'; $('#dsave').disabled = has;
   $('#chop').classList.toggle('hit', false); $('#chop').style.opacity = has ? 1 : 0;
   $('#drawer').classList.add('up');
-  say(tok[0]);
+  sayWord(tok[0]);
 }
 const closeWord = () => $('#drawer').classList.remove('up');
 function saveWord() {
@@ -165,7 +179,7 @@ function review() {
    <div id="act"><button class="reveal" id="show">Show meaning</button></div>
    <div class="grades hide" id="gr">${[[R.Again, 'Again', 't1'], [R.Hard, 'Hard', 't2'], [R.Good, 'Good', 't3'], [R.Easy, 'Easy', 't4']].map(([r, l, c]) => `<button data-rate="${r}" style="background:var(--${c})">${l}<small>${ival(prev[r].card.due)}</small></button>`).join('')}</div>
    <p class="note">Say the sentence out loud before you reveal it. Tap the red word to hear it.</p></div>`;
-  say(sentText({t: rv.sent}));
+  rv.story ? sayLine(rv.story, rv.si) : say(sentText({t: rv.sent}));
 }
 function grade(r) {
   st.cards[rv.w].card = F.repeat(rv.card, new Date())[r].card; save(); badge(); review();
@@ -191,7 +205,7 @@ function tones() {
    <div class="pad"><canvas id="cv"></canvas><div class="syl" id="syl"></div><div class="hint" id="hint">Swipe left to right</div></div>
    <div class="taps" aria-label="Or tap a tone">${[1, 2, 3, 4].map(t => `<button data-tone="${t}" aria-label="Tone ${t}">${glyph(t)}</button>`).join('')}</div>
    <div class="result" id="res"></div>
-   <p class="note">Voices come from your device for now${voices.length > 1 ? ` (${voices.length} found, they rotate)` : ''}. Recorded voices come next.</p></div>`;
+   <p class="note">${AUD ? `${AUD.n} recorded voices rotate.` : 'Using your device\'s voice until the recorded audio loads.'}</p></div>`;
   nextItem();
 }
 function nextItem() {
@@ -201,7 +215,7 @@ function nextItem() {
   tg.item = {hz: it[0], py: it[1].split(' '), want: it[1].split(' ').map(tone), got: []}; tg.voice = (tg.voice || 0) + 1;
   $('#res').innerHTML = ''; padReset(); setTimeout(hear, 250);
 }
-const hear = () => { $('#hear')?.classList.remove('ping'); void $('#hear')?.offsetWidth; $('#hear')?.classList.add('ping'); say(tg.item.hz, {rate: .75, voice: tg.voice, pitch: .9 + (tg.voice % 3) * .1}); };
+const hear = () => { $('#hear')?.classList.remove('ping'); void $('#hear')?.offsetWidth; $('#hear')?.classList.add('ping'); sayDrill(tg.item.hz, tg.voice, {rate: .75, voice: tg.voice, pitch: .9 + (tg.voice % 3) * .1}); };
 let cv, cx, pts = [];
 const col = v => { const p = document.createElement('i'); p.style.color = `var(${v})`; document.body.append(p); const c = getComputedStyle(p).color; p.remove(); return c; };
 function padReset() {
@@ -239,7 +253,7 @@ function answer(t) {
   document.querySelectorAll('.score i').forEach((e, i) => e.className = tg.res[i] === true ? 'ok' : tg.res[i] === false ? 'no' : '');
   $('#hint').textContent = '';
   $('#res').scrollIntoView({block: 'center', behavior: 'smooth'});
-  say(it.hz, {rate: .75});
+  sayDrill(it.hz, tg.voice, {rate: .75});
 }
 function padEvents() {
   app.addEventListener('pointerdown', e => { if (e.target.id !== 'cv' || !tg?.item || tg.item.got.length >= tg.item.want.length) return;
@@ -261,13 +275,13 @@ function listen() {
    <div class="rctl"><button class="icon" id="rprev" aria-label="Previous story">${ico.back}</button>
    <button class="listen" id="rplay" aria-label="${ls.on ? 'Pause' : 'Play'}">${ls.on ? ico.stop : ico.play.replace('width="20" height="20"', 'width="40" height="40"')}</button>
    <button class="icon" id="rnext" aria-label="Next story" style="transform:scaleX(-1)">${ico.back}</button></div>
-   <p class="note">Keep this screen open. Each line plays twice: once at your speed, once a little faster.</p></div>`;
+   <p class="note">Keep this screen open. Each line plays twice.</p></div>`;
 }
 async function radio() {
   while (ls.on && location.hash === '#listen') {
     const s = S.find(x => x.id === ls.id); listen();
-    await say(sentText(s.s[ls.i])); if (!ls.on) break;
-    await new Promise(r => setTimeout(r, 500)); await say(sentText(s.s[ls.i]), {rate: Math.min(1, st.rate + .15)}); if (!ls.on) break;
+    await sayLine(s.id, ls.i); if (!ls.on) break;
+    await new Promise(r => setTimeout(r, 500)); await sayLine(s.id, ls.i); if (!ls.on) break;
     await new Promise(r => setTimeout(r, 900));
     if (++ls.i >= s.s.length) { st.done[s.id] = true; save(); ls.i = 0; ls.id = ls.id % S.length + 1; }
   }
@@ -402,25 +416,25 @@ document.addEventListener('click', e => {
   if (t.id === 'tint') { st.tint = !st.tint; save(); return reader(cur.id); }
   if (t.id === 'rate') { st.rate = st.rate < .8 ? .8 : st.rate < 1 ? 1 : .6; save(); return reader(cur.id); }
   if (t.id === 'all') return playing ? stopPlay() : playFrom(0);
-  if (t.dataset.say) { stopPlay(); const i = +t.dataset.say; document.querySelector(`.sent[data-i="${i}"]`).classList.add('live'); return say(sentText(cur.s[i])).then(() => document.querySelector(`.sent[data-i="${i}"]`)?.classList.remove('live')); }
+  if (t.dataset.say) { stopPlay(); const i = +t.dataset.say; document.querySelector(`.sent[data-i="${i}"]`).classList.add('live'); return sayLine(cur.id, i).then(() => document.querySelector(`.sent[data-i="${i}"]`)?.classList.remove('live')); }
   if (t.classList.contains('w') && t.closest('.story')) return openWord(t);
-  if (t.classList.contains('w') && t.closest('.slip')) return say(t.dataset.w);
+  if (t.classList.contains('w') && t.closest('.slip')) return sayWord(t.dataset.w);
   if (t.id === 'fin') { st.done[cur.id] = true; save(); t.style.opacity = 1; t.classList.add('hit'); t.querySelector('small').textContent = 'Read'; return; }
   if (t.id === 'dx') return closeWord();
-  if (t.id === 'dplay') return say(pick.w);
+  if (t.id === 'dplay') return sayWord(pick.w);
   if (t.id === 'dsave') return saveWord();
-  if (t.id === 'show') { $('#ans').classList.remove('hide'); $('.slip').classList.remove('nopy'); $('#act').classList.add('hide'); $('#gr').classList.remove('hide'); return say(rv.w); }
+  if (t.id === 'show') { $('#ans').classList.remove('hide'); $('.slip').classList.remove('nopy'); $('#act').classList.add('hide'); $('#gr').classList.remove('hide'); return sayWord(rv.w); }
   if (t.dataset.rate) return grade(+t.dataset.rate);
   if (t.id === 'rplay') { ls.on = !ls.on; if (ls.on) radio(); else { hush(); listen(); } return; }
   if (t.id === 'rnext' || t.id === 'rprev') { const on = ls.on; ls.on = false; hush(); ls.i = 0; ls.id = t.id === 'rnext' ? ls.id % S.length + 1 : (ls.id + S.length - 2) % S.length + 1; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } return; }
-  if (t.classList.contains('w') && t.closest('.radio')) return say(t.dataset.w);
-  if (t.id === 'slisten') return say(sentText(S.find(x => x.id === sp.id).s[sp.i]));
+  if (t.classList.contains('w') && t.closest('.radio')) return sayWord(t.dataset.w);
+  if (t.id === 'slisten') return sayLine(sp.id, sp.i);
   if (t.id === 'srec') return toggleRec();
   if (t.id === 'smine') return sp.url && new Audio(sp.url).play().catch(() => {});
   if (t.id === 'snext' || t.id === 'sprev') { const s = S.find(x => x.id === sp.id), d = t.id === 'snext' ? 1 : -1; sp.i += d;
     if (sp.i >= s.s.length) { sp.id = sp.id % S.length + 1; sp.i = 0; } else if (sp.i < 0) { sp.id = (sp.id + S.length - 2) % S.length + 1; sp.i = S.find(x => x.id === sp.id).s.length - 1; }
     sp.res = null; sp.err = ''; return speak(); }
-  if (t.classList.contains('w') && t.closest('.tones')) return say(t.dataset.w);
+  if (t.classList.contains('w') && t.closest('.tones')) return sayWord(t.dataset.w);
   if (t.id === 'hear') return hear();
   if (t.dataset.tone) return answer(+t.dataset.tone);
   if (t.id === 'nxt') return nextItem();
