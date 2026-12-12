@@ -10701,3 +10701,163 @@
 镜子 里 的 猫 也 在 叫 ， 她 更 生气 了 。 | The cat in the mirror hisses too, which makes her angrier.
 她 跑 到 镜子 后面 去 找 ， 可是 什么 也 没有 。 | She runs behind the mirror to look, but there's nothing.
 最后 ， 她 决定 不 理 那 只 猫 了 ， 回去 睡觉 。 | In the end, she decides to ignore that cat and goes back to sleep.
+# 小月 去 银行 | Xiaoyue goes to the bank
+@ 2
+小月 和 妈妈 去 银行 。 | Xiaoyue and Mom go to the bank.
+银行 里 人 很 多 ， 她们 等 了 很 长 时间 。 | The bank is crowded, and they wait a long time.
+小月 问 ： “ 妈妈 ， 银行 里 的 钱 是 谁 的 ？ ” | Xiaoyue asks: "Mom, whose money is in the bank?"
+妈妈 说 ： “ 是 很 多 人 的 。 ” | Mom says: "Lots of people's."
+小月 说 ： “ 那 我 也 想 有 银行 卡 ！ ” | Xiaoyue says: "Then I want a bank card too!"
+妈妈 笑 了 ： “ 等 你 长大 了 再 说 吧 。 ” | Mom laughs: "Wait until you're grown up."
+# 大白 洗澡 | Dabai's bath
+@ 2
+大白 在 外面 玩儿 了 一 天 ， 身上 很 脏 。 | Dabai played outside all day and is very dirty.
+小月 说 ： “ 大白 ， 你 要 洗澡 了 。 ” | Xiaoyue says: "Dabai, you need a bath."
+大白 和 米米 不 一样 ， 它 很 喜欢 洗澡 。 | Dabai isn't like Mimi; he loves baths.
+洗澡 的 时候 ， 它 一直 在 水 里 玩儿 。 | During his bath he keeps playing in the water.
+洗 完 了 ， 小月 的 衣服 也 都 湿 了 。 | When it's done, Xiaoyue's clothes are soaked too.
+妈妈 说 ： “ 现在 你 也 要 洗澡 了 ！ ” | Mom says: "Now you need a bath too!"
+# 安娜 去 朋友 家 | Anna visits a friend
+@ 2
+星期六 ， 安娜 去 小月 家 吃饭 。 | On Saturday, Anna goes to Xiaoyue's home for dinner.
+她 给 小月 的 妈妈 买 了 一些 水果 。 | She buys some fruit for Xiaoyue's mom.
+小月 的 妈妈 做 了 很 多 菜 。 | Xiaoyue's mom made lots of dishes.
+安娜 说 ： “ 这些 菜 太 好吃 了 ！ ” | Anna says: "These dishes are delicious!"
+妈妈 一直 给 她 菜 ， 说 ： “ 多 吃 一点儿 。 ” | Mom keeps giving her food and saying: "Eat a bit more."
+最后 ， 安娜 吃 得 走 不 动 了 。 | In the end, Anna is too full to walk.
+# 我 的 房间 | My room
+@ 2
+这 是 小星 的 房间 。 | This is Xiaoxing's room.
+房间 不 大 ， 可是 很 干净 。 | The room isn't big, but it's clean.
+窗户 旁边 有 一 张 桌子 ， 桌子 上 有 电脑 和 书 。 | By the window is a desk with a computer and books.
+床 在 门 的 旁边 。 | The bed is by the door.
+小黑 的 床 在 小星 的 床 下面 。 | Xiaohei's bed is under Xiaoxing's bed.
+可是 小黑 每天 晚上 都 去 小星 的 床 上 睡觉 。 | But every night Xiaohei sleeps on Xiaoxing's bed.
+# 买 西瓜 | Buying a watermelon
+@ 2
+夏天 到 了 ， 天气 很 热 。 | Summer has come, and it's hot.
+爸爸 买 了 一 个 很 大 的 西瓜 。 | Dad bought a very big watermelon.
+西瓜 太 大 了 ， 爸爸 拿 得 很 累 。 | It was so big that Dad got tired carrying it.
+回 家 以后 ， 大家 一起 吃 西瓜 。 | At home, everyone eats watermelon together.
+西瓜 又 红 又 甜 。 | The watermelon is red and sweet.
+小月 吃 了 三 块 ， 说 ： “ 夏天 最 好 的 东西 就是 西瓜 ！ ” | Xiaoyue eats three slices and says: "Watermelon is the best thing about summer!"
+# 小星 的 考试 | Xiaoxing's exam
+@ 2
+明天 小星 有 一 个 考试 。 | Xiaoxing has an exam tomorrow.
+晚上 ， 他 一直 在 看 书 。 | In the evening he studies the whole time.
+妈妈 说 ： “ 很 晚 了 ， 快 睡觉 吧 。 ” | Mom says: "It's late, go to sleep."
+小星 说 ： “ 我 还 有 一点儿 没 看 完 。 ” | Xiaoxing says: "I still have a bit left to read."
+第二 天 ， 他 考 得 很 好 。 | The next day he does well in the exam.
+王 老师 说 ： “ 小星 ， 你 进步 了 ！ ” | Teacher Wang says: "Xiaoxing, you've improved!"
+# 打 错 电话 | Wrong number
+@ 2
+晚上 ， 爸爸 的 手机 响 了 。 | In the evening, Dad's phone rings.
+一 个 女 人 说 ： “ 小 王 ， 你 明天 来 吗 ？ ” | A woman says: "Xiao Wang, are you coming tomorrow?"
+爸爸 说 ： “ 对不起 ， 我 不 是 小 王 。 ” | Dad says: "Sorry, I'm not Xiao Wang."
+女 人 说 ： “ 啊 ， 对不起 ， 我 打 错 了 。 ” | The woman says: "Oh, sorry, wrong number."
+过 了 五 分钟 ， 她 又 打 来 了 。 | Five minutes later she calls again.
+爸爸 笑 着 说 ： “ 我 还是 不 是 小 王 。 ” | Dad laughs: "I'm still not Xiao Wang."
+# 米米 吃 药 | Mimi takes medicine
+@ 2
+米米 生病 了 ， 医生 给 了 她 一些 药 。 | Mimi is sick, and the vet gave her some medicine.
+可是 米米 不 想 吃 药 。 | But Mimi doesn't want to take it.
+小月 把 药 放 在 鱼 里 。 | Xiaoyue puts the medicine in some fish.
+米米 吃 了 鱼 ， 可是 把 药 留 下 了 。 | Mimi eats the fish but leaves the medicine.
+小月 说 ： “ 米米 ， 你 太 聪明 了 ！ ” | Xiaoyue says: "Mimi, you're too clever!"
+最后 ， 爸爸 和 小月 一起 ， 才 让 米米 吃 了 药 。 | In the end, it takes Dad and Xiaoyue together to get Mimi to take it.
+# 去 书店 | Going to the bookshop
+@ 2
+星期天 ， 安娜 和 小月 去 书店 。 | On Sunday, Anna and Xiaoyue go to the bookshop.
+书店 很 大 ， 有 很 多 书 。 | The bookshop is big, with lots of books.
+安娜 想 买 一 本 学 汉语 的 书 。 | Anna wants to buy a book for learning Chinese.
+小月 给 她 找 了 一 本 小 故事 书 。 | Xiaoyue finds her a little storybook.
+安娜 说 ： “ 这 本 书 不 太 难 ， 我 能 看 懂 。 ” | Anna says: "This book isn't too hard; I can understand it."
+她们 在 书店 里 坐 了 一 个 下午 。 | They spend the whole afternoon sitting in the bookshop.
+# 爷爷 的 生日 | Grandpa's birthday
+@ 2
+今天 是 爷爷 八十 岁 的 生日 。 | Today is Grandpa's eightieth birthday.
+家 里 来 了 很 多 人 。 | Lots of people come to the house.
+大家 一起 吃 了 面条 ， 还 吃 了 蛋糕 。 | Everyone eats noodles and cake together.
+小星 给 爷爷 唱 了 一 个 歌 。 | Xiaoxing sings Grandpa a song.
+爷爷 很 高兴 ， 说 ： “ 有 你们 在 ， 我 很 快乐 。 ” | Grandpa is very happy and says: "With you all here, I'm so happy."
+晚上 ， 大家 照 了 一 张 很 大 的 照片 。 | In the evening, everyone takes a big group photo.
+# 公司 的 年会 | The company's annual party
+@ 4
+每 年 年底 ， 爸爸 的 公司 都 要 举行 年会 。 | Every year-end, Dad's company holds an annual party.
+今年 ， 经理 要求 每 个 部门 都 准备 一 个 节目 。 | This year the manager asked every department to prepare an act.
+爸爸 的 部门 决定 表演 一 个 小 话剧 。 | Dad's department decided to perform a short play.
+爸爸 演 一 个 总是 迟到 的 职员 ， 大家 都 说 他 演 得 很 像 。 | Dad played an employee who's always late, and everyone said he was convincing.
+演出 的 时候 ， 台 下 的 同事 们 笑 得 停 不 下来 。 | During the show, his colleagues couldn't stop laughing.
+最后 他们 的 节目 得 了 一 等 奖 ， 奖品 是 一 台 新 电脑 。 | Their act won first prize: a new computer.
+# 安娜 学 做 中国 菜 | Anna learns Chinese cooking
+@ 4
+安娜 特别 喜欢 吃 中国 菜 ， 尤其 是 宫保鸡丁 。 | Anna loves Chinese food, especially kung pao chicken.
+她 决定 跟 小月 的 妈妈 学 做 这 个 菜 。 | She decided to learn the dish from Xiaoyue's mom.
+妈妈 告诉 她 ， 做 中国 菜 最 重要 的 是 火候 。 | Mom told her the most important thing in Chinese cooking is heat control.
+第一 次 ， 安娜 的 火 太 大 ， 鸡肉 都 炒 糊 了 。 | The first time, Anna's heat was too high and the chicken burned.
+第二 次 ， 她 小心 多 了 ， 味道 也 好 了 很 多 。 | The second time she was more careful, and it tasted much better.
+现在 ， 她 经常 请 朋友 们 来 家 里 尝 她 做 的 中国 菜 。 | Now she often invites friends over to taste her Chinese cooking.
+# 一 场 足球 比赛 | A football match
+@ 4
+小星 的 学校 和 隔壁 学校 举行 了 一 场 足球 比赛 。 | Xiaoxing's school played a football match against the school next door.
+上半场 结束 时 ， 小星 的 学校 输 了 两 个 球 。 | At half time, Xiaoxing's school was down two goals.
+休息 的 时候 ， 教练 鼓励 大家 ： “ 不要 放弃 ， 还 有 机会 ！ ” | During the break, the coach encouraged them: "Don't give up, there's still a chance!"
+下半场 ， 队员 们 互相 配合 ， 连续 进 了 三 个 球 。 | In the second half, the players worked together and scored three in a row.
+比赛 结束 的 时候 ， 他们 以 三 比 二 赢 了 。 | When the match ended, they had won three-two.
+小星 说 ， 这 场 比赛 让 他 明白 了 团队 合作 有 多 重要 。 | Xiaoxing says the match taught him the importance of teamwork.
+# 奶奶 学 上网 | Grandma learns to use the internet
+@ 4
+奶奶 退休 以后 ， 觉得 生活 有点儿 无聊 。 | After retiring, Grandma found life a bit dull.
+小月 建议 她 学 上网 ， 还 耐心 地 教 她 怎么 用 。 | Xiaoyue suggested she learn to go online and patiently taught her.
+奶奶 学 会 了 在 网上 看 新闻 、 听 京剧 ， 还 学 会 了 视频 聊天 。 | Grandma learned to read news online, listen to Beijing opera, and video chat.
+现在 ， 她 每天 晚上 都 跟 远方 的 老 朋友 们 视频 。 | Now she video-chats with distant old friends every evening.
+有时候 ， 她 还 在 网上 买 东西 ， 比 小月 还 会 找 便宜 的 。 | Sometimes she even shops online, better at finding bargains than Xiaoyue.
+她 说 ： “ 活 到 老 ， 学 到 老 。 ” | She says: "Keep learning as long as you live."
+# 大白 救 人 | Dabai saves someone
+@ 4
+一 个 冬天 的 早上 ， 小月 带 大白 去 河边 散步 。 | One winter morning, Xiaoyue took Dabai for a walk by the river.
+突然 ， 大白 停 了 下来 ， 对 着 一 个 方向 大 声 叫 。 | Suddenly Dabai stopped and barked loudly in one direction.
+小月 走 过去 一 看 ， 原来 有 一 位 老人 摔倒 在 地上 ， 起 不 来 了 。 | Going over, Xiaoyue found an old man who had fallen and couldn't get up.
+她 马上 打 电话 叫 了 救护车 ， 又 把 自己 的 衣服 盖 在 老人 身上 。 | She called an ambulance at once and put her coat over him.
+医生 说 ， 幸亏 发现 得 早 ， 老人 没有 大 问题 。 | The doctor said that luckily he was found early and wasn't seriously hurt.
+后来 ， 老人 的 家 人 专门 送 来 了 一 面 锦旗 ， 感谢 大白 和 小月 。 | Later his family sent a silk banner to thank Dabai and Xiaoyue.
+# 小李 的 旅行 计划 | Xiao Li's travel plan
+@ 4
+小李 工作 了 一 整 年 ， 终于 可以 休 一 个 长 假 了 。 | After a full year of work, Xiao Li could finally take a long holiday.
+他 打算 一个人 去 西南 旅行 ， 看看 那里 的 山 和 少数民族 文化 。 | He planned to travel alone in the southwest to see the mountains and minority cultures.
+出发 前 ， 他 查 了 很 多 资料 ， 做 了 一 个 详细 的 计划 。 | Before leaving, he researched a lot and made a detailed plan.
+可是 旅行 中 ， 计划 经常 被 打乱 ： 下 雨 、 堵 车 、 买 不 到 票 。 | But during the trip his plans were often disrupted: rain, traffic, sold-out tickets.
+他 慢慢 学 会 了 随机应变 ， 反而 发现 了 很 多 计划 外 的 美 景 。 | He gradually learned to adapt and instead found many beautiful sights he hadn't planned.
+回来 以后 ， 他 说 ： “ 最 好 的 风景 ， 往往 在 计划 之外 。 ” | Back home he said: "The best views are often outside the plan."
+# 小星 的 零花钱 | Xiaoxing's pocket money
+@ 4
+小星 每 个 月 有 一百 块 零花钱 。 | Xiaoxing gets 100 yuan pocket money a month.
+以前 他 总是 一 拿到 钱 就 买 零食 和 游戏 ， 月底 就 没 钱 了 。 | He used to spend it on snacks and games right away and be broke by month-end.
+爸爸 教 他 把 钱 分 成 三 部分 ： 一 部分 花 ， 一 部分 存 ， 一 部分 帮助 别 人 。 | Dad taught him to split it into three parts: spend, save, and help others.
+小星 试 了 半 年 ， 存 了 三百 块 钱 。 | Xiaoxing tried it for half a year and saved 300 yuan.
+他 用 这些 钱 给 妈妈 买 了 一 条 围巾 作为 生日 礼物 。 | He used the money to buy Mom a scarf for her birthday.
+妈妈 感动 得 说 不 出 话 来 。 | Mom was so moved she couldn't speak.
+# 打 太极拳 | Doing tai chi
+@ 4
+安娜 每天 早上 在 公园 里 看见 很 多 老人 打 太极拳 。 | Every morning in the park, Anna sees many old people doing tai chi.
+他们 的 动作 又 慢 又 稳 ， 看 起来 非常 放松 。 | Their movements are slow and steady and look very relaxed.
+安娜 好奇 地 问 一 位 阿姨 ： “ 我 可以 跟 你们 一起 学 吗 ？ ” | Curious, Anna asked an auntie: "Can I learn with you?"
+阿姨 热情 地 说 ： “ 当然 可以 ， 明天 早上 六 点 来 吧 。 ” | The auntie warmly said: "Of course, come at six tomorrow morning."
+刚 开始 ， 安娜 怎么 也 记 不 住 动作 ， 还 常常 做 反 。 | At first, Anna couldn't remember the moves and often did them backwards.
+三 个 月 后 ， 她 已经 能 跟 大家 一起 打 完 整 套 了 。 | Three months later, she could do the whole routine with everyone.
+# 一 次 停电 | A power cut
+@ 4
+一 天 晚上 ， 小区 突然 停电 了 ， 到处 都 很 黑 。 | One night the estate suddenly lost power, and everything went dark.
+没有 电视 ， 没有 网络 ， 手机 也 快 没 电 了 。 | No TV, no internet, and phones were almost dead.
+爸爸 找 出 了 几 根 蜡烛 ， 全家 人 坐 在 一起 。 | Dad found some candles, and the family sat together.
+奶奶 开始 讲 她 小时候 的 故事 ， 大家 都 听 得 很 入迷 。 | Grandma began telling stories from her childhood, and everyone was spellbound.
+米米 和 大白 也 安静 地 躺 在 旁边 。 | Mimi and Dabai lay quietly nearby too.
+来 电 的 时候 ， 小月 竟然 有点儿 失望 ： “ 再 停 一会儿 就 好 了 。 ” | When the power came back, Xiaoyue was actually a bit disappointed: "If only it had stayed off a bit longer."
+# 新 同事 | A new colleague
+@ 4
+小李 的 部门 来 了 一 位 新 同事 ， 是 从 国外 回来 的 。 | A new colleague joined Xiao Li's department, back from abroad.
+她 能力 很 强 ， 可是 对 公司 的 情况 不 太 了解 。 | She was very capable but didn't know much about the company.
+小李 主动 帮助 她 ， 给 她 介绍 同事 和 工作 流程 。 | Xiao Li took the initiative to help, introducing colleagues and workflows.
+有 一 次 ， 小李 的 项目 遇到 了 技术 问题 ， 是 她 帮 他 解决 的 。 | Once Xiao Li's project hit a technical problem, and she solved it for him.
+两 个 人 互相 学习 ， 合作 得 非常 愉快 。 | They learned from each other and worked together very happily.
+经理 说 ， 他们 是 部门 里 最 好 的 搭档 。 | The manager says they're the best partners in the department.
