@@ -16759,3 +16759,163 @@
 他 还 在 信 里 画 了 一 张 画 ， 画 上 是 小月 、 他 和 他 的 狗 。 | He'd also drawn a picture in the letter of Xiaoyue, himself and his dog.
 小月 把 信 和 画 都 贴 在 了 办公室 的 墙 上 。 | Xiaoyue pinned the letter and drawing on her office wall.
 每 当 工作 很 累 的 时候 ， 她 就 看看 这 封 信 ， 又 有 了 力气 。 | Whenever work is exhausting, she looks at the letter and finds her strength again.
+# 早上 好 | Good morning
+@ 1
+“ 早上 好 ， 妈妈 ！ ” | "Good morning, Mom!"
+“ 早上 好 ！ 你 想 吃 什么 ？ ” | "Good morning! What do you want to eat?"
+“ 我 想 吃 米饭 。 ” | "I want rice."
+“ 好 ， 你 喝 茶 吗 ？ ” | "OK. Do you want tea?"
+“ 不 喝 ， 我 喝 水 。 ” | "No, I'll have water."
+我们 一起 吃 了 早饭 。 | We ate breakfast together.
+# 米米 和 我 | Mimi and me
+@ 1
+米米 是 我 的 猫 。 | Mimi is my cat.
+我 去 学校 ， 米米 在 家 。 | I go to school; Mimi stays home.
+我 回家 ， 米米 很 高兴 。 | When I come home, Mimi is happy.
+我 看 书 ， 米米 看 我 。 | I read; Mimi watches me.
+我 睡觉 ， 米米 也 睡觉 。 | I sleep, and Mimi sleeps too.
+我们 是 好 朋友 。 | We're good friends.
+# 在 饭馆 吃 饭 | Eating at a restaurant
+@ 1
+今天 我们 在 饭馆 吃 饭 。 | Today we're eating at a restaurant.
+爸爸 想 吃 鱼 。 | Dad wants fish.
+妈妈 想 吃 菜 。 | Mom wants vegetables.
+我 想 吃 面条 。 | I want noodles.
+饭 很 好吃 。 | The food is delicious.
+我们 都 吃 了 很 多 。 | We all ate a lot.
+# 下雨 了 吗 | Is it raining
+@ 1
+“ 外面 下雨 了 吗 ？ ” | "Is it raining outside?"
+“ 没有 ， 今天 天气 很 好 。 ” | "No, the weather's nice today."
+“ 我们 去 公园 吧 ！ ” | "Let's go to the park!"
+“ 好 ， 小 白 也 去 。 ” | "OK, Xiaobai's coming too."
+“ 米米 呢 ？ ” | "What about Mimi?"
+“ 米米 不 去 ， 她 想 睡觉 。 ” | "Mimi's not coming; she wants to sleep."
+# 我 的 朋友 大明 | My friend Daming
+@ 1
+大明 是 我 的 朋友 。 | Daming is my friend.
+他 很 高 ， 也 很 好 。 | He's tall and very nice.
+他 喜欢 打 球 。 | He likes playing ball.
+我 也 喜欢 打 球 。 | I like playing ball too.
+我们 每天 下午 一起 打 球 。 | We play ball together every afternoon.
+他 打 得 比 我 好 。 | He plays better than me.
+# 买 苹果 | Buying apples
+@ 1
+妈妈 说 ： “ 你 去 买 苹果 吧 。 ” | Mom says: "Go buy some apples."
+我 去 了 商店 。 | I went to the shop.
+“ 苹果 多少 钱 一 个 ？ ” | "How much is one apple?"
+“ 两 块 钱 一 个 。 ” | "Two kuai each."
+我 买 了 六 个 。 | I bought six.
+我 给 了 他 十二 块 钱 。 | I gave him twelve kuai.
+# 我 会 写 汉字 | I can write characters
+@ 1
+我 在 学 写 汉字 。 | I'm learning to write characters.
+我 会 写 “ 人 ” 。 | I can write "person".
+我 会 写 “ 大 ” 。 | I can write "big".
+我 也 会 写 “ 小 ” 。 | I can also write "small".
+老师 说 ： “ 你 写 得 很 好 ！ ” | The teacher says: "You write well!"
+我 很 高兴 。 | I'm very happy.
+# 小 白 的 家 | Xiaobai's home
+@ 1
+小 白 有 一 个 小 家 。 | Xiaobai has a little home.
+它 的 家 在 门 旁边 。 | His home is by the door.
+它 每天 在 家 里 睡觉 。 | He sleeps there every day.
+米米 也 想 去 小 白 的 家 。 | Mimi wants to go into Xiaobai's home too.
+小 白 说 ： “ 来 吧 ！ ” | Xiaobai says: "Come on in!"
+它们 一起 睡 在 小 家 里 。 | They sleep together in the little home.
+# 今天 我 很 忙 | I'm busy today
+@ 1
+今天 我 很 忙 。 | I'm busy today.
+上午 我 去 学校 。 | In the morning I go to school.
+中午 我 去 看 爷爷 。 | At noon I visit Grandpa.
+下午 我 去 买 东西 。 | In the afternoon I go shopping.
+晚上 我 写 字 。 | In the evening I write characters.
+我 太 累 了 ！ | I'm so tired!
+# 妈妈 的 猫 | Mom's cat
+@ 1
+妈妈 小时候 也 有 一 只 猫 。 | When Mom was little she had a cat too.
+那 只 猫 是 黑 的 。 | That cat was black.
+它 叫 小黑 。 | It was called Xiaohei.
+妈妈 很 爱 小黑 。 | Mom loved Xiaohei very much.
+现在 妈妈 有 米米 。 | Now Mom has Mimi.
+她 也 很 爱 米米 。 | She loves Mimi very much too.
+# 慢 慢 变 老 | Growing old slowly
+@ 5
+小月 的 爷爷 奶奶 结婚 已经 六十 年 了 ， 每天 早上 还是 一起 去 公园 散步 。 | Xiaoyue's grandparents have been married sixty years and still walk in the park together every morning.
+爷爷 的 耳朵 不 太 好 了 ， 奶奶 说话 的 时候 ， 总是 要 凑 到 他 耳朵 旁边 。 | Grandpa's hearing is failing, so Grandma always leans close to his ear when speaking.
+奶奶 的 眼睛 也 不 太 好 了 ， 爷爷 就 每天 给 她 读 报纸 。 | Grandma's eyesight is failing too, so Grandpa reads her the paper every day.
+小月 问 他们 ， 一起 生活 了 这么 久 ， 有 什么 秘诀 。 | Xiaoyue asked their secret to living together so long.
+奶奶 想 了 想 说 ： “ 年轻 的 时候 吵 了 很 多 架 ， 后来 发现 ， 输 给 对方 也 没 什么 。 ” | Grandma thought and said: "We fought a lot when young; later we found losing to each other was no big deal."
+爷爷 在 旁边 笑 ， 他 其实 没 听 清楚 ， 但是 他 知道 奶奶 说 的 一定 是 对 的 。 | Grandpa smiled beside her; he hadn't heard clearly, but he knew whatever she said was right.
+# 被 遗弃 的 猫 | The abandoned cat
+@ 5
+一 个 冬天 的 早上 ， 小月 在 医院 门 口 发现 了 一 个 纸 箱子 ， 里面 是 一 只 生病 的 老 猫 。 | One winter morning Xiaoyue found a cardboard box at the clinic door with a sick old cat inside.
+箱子 上 贴 着 一 张 纸条 ： “ 对不起 ， 我 实在 没有 钱 给 它 治病 了 。 ” | A note was taped on: "Sorry, I truly can't afford its treatment."
+小月 很 生气 ， 也 很 心疼 ， 她 不 明白 有人 怎么 能 这样 做 。 | Xiaoyue was angry and heartbroken, not understanding how someone could do this.
+可是 冷静 下来 以后 ， 她 想 ， 也许 主人 真的 遇到 了 很 大 的 困难 。 | But calming down, she thought perhaps the owner really had met great hardship.
+她 给 猫 治好 了 病 ， 还 在 网上 发 了 一 条 消息 ： 如果 有人 养 不 起 宠物 ， 可以 来 医院 找 她 ， 她 会 想 办法 。 | She cured the cat and posted online: anyone who can't afford pet care can come to her; she'll find a way.
+几 天 以后 ， 一 位 老人 来到 医院 ， 哭 着 说 ， 那 只 猫 是 他 的 。 | Days later an old man came to the clinic in tears, saying the cat was his.
+# 二十 年 后 的 同学 会 | A reunion after twenty years
+@ 5
+小星 参加 了 高中 毕业 二十 年 的 同学 会 ， 很 多 人 他 都 快 认 不 出来 了 。 | Xiaoxing went to a twenty-year high school reunion and barely recognised many people.
+当年 的 班长 现在 是 一 家 大 公司 的 老板 ， 当年 成绩 最 差 的 同学 成 了 有名 的 厨师 。 | The old class monitor now ran a big company, and the worst student had become a famous chef.
+最 让 他 惊讶 的 是 ， 那 个 总是 一个人 坐 在 角落 的 女孩儿 ， 现在 是 一 名 心理 医生 。 | Most surprising was that the girl who always sat alone in the corner was now a psychologist.
+她 说 ， 正是 因为 当年 的 孤独 ， 她 才 想 帮助 那些 跟 她 一样 的 人 。 | She said it was her loneliness back then that made her want to help people like her.
+大家 聊 着 聊 着 ， 发现 每个 人 的 人生 都 跟 当年 想象 的 完全 不 一样 。 | As they talked, everyone found their lives completely different from what they'd imagined.
+小星 想 ， 人生 最 有意思 的 地方 ， 也许 就是 它 永远 不 按照 计划 走 。 | Xiaoxing thought perhaps life's most interesting thing is that it never follows the plan.
+# 小 白 的 工作 | Xiaobai's job
+@ 5
+小月 带 小 白 参加 了 一 个 训练 ， 让 它 成为 一 只 “ 治疗 犬 ” 。 | Xiaoyue took Xiaobai through training to become a "therapy dog".
+治疗 犬 的 工作 是 去 医院 和 养老院 ， 陪 病人 和 老人 。 | A therapy dog's job is visiting hospitals and care homes to keep patients and elderly people company.
+训练 很 严格 ， 小 白 要 学 会 不管 遇到 什么 情况 都 保持 冷静 。 | Training was strict; Xiaobai had to learn to stay calm whatever happened.
+第一 次 去 养老院 的 时候 ， 一 位 很 久 不 说话 的 老 爷爷 看到 小 白 ， 竟然 笑 了 。 | On the first care home visit, an old man who hadn't spoken in ages saw Xiaobai and actually smiled.
+他 摸 着 小 白 的 头 ， 开始 讲 自己 小时候 养 的 一 只 狗 。 | Stroking Xiaobai's head, he began talking about a dog he had as a boy.
+护士 告诉 小月 ， 那 是 老 爷爷 这 半 年 来 说 的 最 多 的 一 次 话 。 | A nurse told Xiaoyue it was the most the old man had said in six months.
+# 一 个 人 的 旅行 | Travelling alone
+@ 5
+小月 三十 岁 生日 那 天 ， 决定 第一 次 一个人 去 旅行 。 | On her thirtieth birthday, Xiaoyue decided to travel alone for the first time.
+朋友 们 都 劝 她 ， 说 一个人 旅行 太 孤单 ， 也 不 安全 。 | Friends tried to talk her out of it, saying solo travel was lonely and unsafe.
+她 去 了 西南 的 一 个 小 城 ， 每天 没有 计划 ， 想 去 哪儿 就 去 哪儿 。 | She went to a small southwestern town, with no plans, going wherever she liked each day.
+她 在 一 家 小 咖啡馆 里 坐 了 一 整 个 下午 ， 跟 老板 聊 了 很 多 。 | She spent a whole afternoon in a little café chatting with the owner.
+她 还 跟 着 当地 的 老人 学 了 一 种 传统 的 手工 。 | She also learned a traditional handicraft from local elders.
+回来 以后 她 说 ， 一个人 旅行 并 不 孤单 ， 反而 让 她 第一 次 好好 地 跟 自己 相处 。 | Back home she said solo travel wasn't lonely; it let her properly spend time with herself for the first time.
+# 科技 与 亲情 | Technology and family
+@ 5
+小星 的 爷爷 住 在 农村 ， 以前 一 年 只 能 见 一 两 次 面 。 | Xiaoxing's grandpa lives in the countryside, and they used to meet only once or twice a year.
+现在 有 了 视频 电话 ， 他们 几乎 每天 都 能 见面 。 | Now with video calls they can see each other almost daily.
+可是 小星 发现 ， 视频 里 的 爷爷 总是 说 “ 我 很 好 ” ， 从来 不 说 自己 的 困难 。 | But Xiaoxing found Grandpa on video always said "I'm fine" and never mentioned his troubles.
+春节 回家 ， 他 才 发现 ， 爷爷 的 腿 已经 很 不 方便 了 ， 家 里 的 很 多 东西 也 坏 了 。 | Home for Spring Festival, he found Grandpa's legs were bad and many things at home were broken.
+他 明白 了 ， 科技 可以 拉 近 距离 ， 但是 有些 东西 ， 只 有 亲自 回去 才 能 看到 。 | He understood that technology can shorten distance, but some things you only see by going back yourself.
+从那以后 ， 他 每 个 季度 都 回去 一 次 ， 帮 爷爷 修 东西 、 买 东西 ， 陪 他 住 几 天 。 | Since then he goes back every quarter to fix and buy things for Grandpa and stay a few days.
+# 规则 与 人情 | Rules and kindness
+@ 5
+小月 的 医院 有 一 条 规定 ： 晚上 八 点 以后 不 允许 看 住院 的 动物 。 | Xiaoyue's clinic has a rule: no visits to hospitalised animals after eight in the evening.
+有 一 天 晚上 九 点 ， 一 个 小 女孩儿 哭 着 求 小月 ， 让 她 看看 自己 的 狗 。 | One night at nine a little girl tearfully begged Xiaoyue to let her see her dog.
+那 只 狗 刚 做 完 手术 ， 女孩儿 说 ， 她 怕 狗 醒 来 看 不 到 她 会 害怕 。 | The dog had just had surgery, and the girl said she feared it would be scared waking without her.
+小月 犹豫 了 一下 ， 还是 带 她 进去 了 ， 只 给 了 她 五 分钟 。 | Xiaoyue hesitated, then took her in, allowing five minutes.
+女孩儿 轻轻 地 摸 了 摸 狗 的 头 ， 小 声 地 说 ： “ 我 明天 再 来 。 ” 狗 的 尾巴 轻轻 地 动 了 一下 。 | The girl gently stroked the dog's head and whispered: "I'll come back tomorrow." Its tail moved slightly.
+小月 想 ， 规则 是 为了 保护 动物 ， 但是 有时候 ， 爱 也 是 一 种 治疗 。 | Xiaoyue thought: rules protect animals, but sometimes love is a treatment too.
+# 一 本 书 的 旅行 | A book's journey
+@ 5
+小星 几 年 前 在 地铁 上 留 下 了 一 本 书 ， 书 里 夹 着 一 张 纸条 ， 请 看 完 的 人 留 给 下 一 个 人 。 | Years ago Xiaoxing left a book on the metro with a note asking each reader to pass it on.
+他 在 纸条 上 留 了 自己 的 邮箱 ， 请 大家 写 下 自己 在 哪里 看 完 的 。 | He'd left his email on the note, asking people to write where they'd finished it.
+这 几 年 ， 他 断断续续 地 收到 了 二十 多 封 邮件 。 | Over the years he's received over twenty emails on and off.
+这 本 书 去 过 上海 、 成都 、 西安 ， 后来 竟然 被 一 个 留学生 带 到 了 法国 。 | The book went to Shanghai, Chengdu, Xi'an, and was eventually taken to France by a student.
+每 一 封 邮件 都 写 着 一 个 小 故事 ： 有人 在 医院 陪 病人 时 看 完 了 它 ， 有人 在 失恋 后 被 它 安慰 。 | Each email told a story: someone finished it while caring for a patient, someone was comforted by it after a breakup.
+小星 把 这些 邮件 整理 成 了 一 篇 文章 ， 他 写 道 ： 一 本 书 可以 走 得 比 我们 想象 的 更 远 。 | Xiaoxing compiled the emails into an article, writing: a book can travel further than we imagine.
+# 米米 的 冬天 | Mimi's winter
+@ 5
+米米 十五 岁 了 ， 这 是 它 最 怕 冷 的 一 个 冬天 。 | Mimi is fifteen, and this is the winter she feels the cold most.
+它 每天 都 要 找 家 里 最 暖和 的 地方 ， 有时候 是 暖气 旁边 ， 有时候 是 小月 的 被子 里 。 | Every day she seeks the warmest spot: sometimes by the radiator, sometimes under Xiaoyue's duvet.
+小月 给 它 买 了 一 个 热 的 垫子 ， 放 在 它 最 喜欢 的 纸 箱子 里 。 | Xiaoyue bought her a heated pad and put it in her favourite cardboard box.
+米米 第一 次 躺 上去 的 时候 ， 舒服 得 闭 上 了 眼睛 ， 发出 了 很 舒服 的 声音 。 | The first time Mimi lay on it, she shut her eyes in bliss and made a contented sound.
+小 白 也 想 挤 进去 ， 可是 箱子 太 小 了 ， 只 能 把 头 放 在 箱子 边 上 。 | Xiaobai wanted to squeeze in too, but the box was too small, so he rested his head on the edge.
+小月 看 着 它们 ， 想 ： 只要 它们 在 ， 再 冷 的 冬天 也 是 暖 的 。 | Watching them, Xiaoyue thought: as long as they're here, even the coldest winter is warm.
+# 别人 的 眼光 | What others think
+@ 5
+小星 一直 很 在意 别人 怎么 看 他 ， 穿 什么 衣服 、 说 什么 话 都 要 想 很 久 。 | Xiaoxing always cared what others thought, agonising over what to wear and say.
+有 一 次 ， 他 在 会议 上 说错 了 一 句 话 ， 回家 以后 想 了 整整 一 个 晚上 。 | Once he misspoke in a meeting and spent the whole night dwelling on it.
+第二 天 ， 他 小心 地 问 同事 ， 同事 却 说 ： “ 哪 句 话 ？ 我 根本 没 注意 。 ” | The next day he cautiously asked a colleague, who said: "What remark? I didn't even notice."
+他 突然 明白 了 ， 每个 人 都 忙 着 想 自己 的 事 ， 根本 没有 那么 多 人 在 看 他 。 | He suddenly realised everyone is busy with their own concerns; few are really watching him.
+心理学 上 把 这 叫 “ 焦点 效应 ” ： 我们 总 以为 自己 是 别人 关注 的 中心 。 | Psychology calls this the "spotlight effect": we always think we're the centre of attention.
+从那以后 ， 小星 轻松 了 很 多 ， 他 开始 做 自己 真正 想 做 的 事 。 | After that Xiaoxing relaxed a lot and began doing what he truly wanted.
