@@ -190,7 +190,7 @@ function grammarNotes(s) {
 const gramBox = s => { const g = grammarNotes(s); return g.length ? `<section class="gram"><h2>Patterns in this story</h2>${g.map(({name, keys, note, x}) => `<details><summary><b>${esc(name)}</b></summary><p>${esc(note)}</p><p class="gx">${x.t.map(t => keys.includes(t[0]) ? `<mark>${esc(t[0])}</mark>` : esc(t[0])).join('')}<br><small>${esc(x.en)}</small></p></details>`).join('')}</section>` : ''; };
 function afterRead() {
   const nx = smartNext().s, d = dueList().length;
-  return `${nx ? `<button class="btn red" data-story="${nx.id}">Next story →</button>` : ''}${d ? `<button class="btn ghost2" data-go="review">Review ${d} word${d > 1 ? 's' : ''}</button>` : ''}`;
+  return `${cur && !cur.own && cur.s.filter(x => !x.task).length >= 4 ? `<button class="btn ghost2" data-go="quiz-${cur.id}">${ico.ear.replace('width="40" height="40"', 'width="22" height="22"')}Listening check</button>` : ''}${nx ? `<button class="btn red" data-story="${nx.id}">Next story →</button>` : ''}${d ? `<button class="btn ghost2" data-go="review">Review ${d} word${d > 1 ? 's' : ''}</button>` : ''}`;
 }
 async function playFrom(i) {
   playing = true; $('#all').innerHTML = ico.stop + 'Stop';
@@ -822,13 +822,34 @@ function bindWrite(it) {
     game(); };
 }
 
+/* ---------- listening check: hear a line from the story with no text, pick what it meant ---------- */
+let qz = null;
+function quiz(id) {
+  studying = true;
+  const s = S.find(x => x.id === id); if (!s) return go('home');
+  const lines = s.s.map((x, i) => ({x, i})).filter(o => !o.x.task && o.x.en);
+  if (!qz || qz.id !== id) qz = {id, items: shuf(lines).slice(0, Math.min(5, lines.length)).map(o => ({...o, opts: shuf([o, ...shuf(lines.filter(y => y.i !== o.i && y.x.en !== o.x.en)).slice(0, 3)])})), k: 0, ok: 0, pick: null};
+  const it = qz.items[qz.k];
+  if (!it) { const all = qz.ok === qz.items.length; if (all) { st.quiz = {...(st.quiz || {}), [id]: Date.now()}; save(); }
+    app.innerHTML = `<div class="tones"><div class="lnav"><button class="icon" data-story="${id}" aria-label="Back">${ico.back}</button><span>Listening check</span><span></span></div>
+     <div class="empty"><b>${all ? '好' : '听'}</b>${qz.ok} of ${qz.items.length} understood by ear.<br>${all ? 'You can follow this story without reading it.' : 'Listen to the story again with the text, then try once more.'}
+     <div class="row2" style="margin-top:16px"><button class="btn ghost2" id="qagain">Try again</button>${(() => { const nx = smartNext().s; return nx ? `<button class="btn red" data-story="${nx.id}">Next story →</button>` : ''; })()}</div></div></div>`; return; }
+  const P = qz.pick;
+  app.innerHTML = `<div class="tones"><div class="lnav"><button class="icon" data-story="${id}" aria-label="Back">${ico.back}</button><span>${esc(s.en)} · ${qz.k + 1} of ${qz.items.length}</span><span></span></div>
+   <p class="gq">Listen. What does it mean?</p><button class="listen" id="qplay" aria-label="Play again" style="margin:14px auto">${ico.ear}</button>
+   ${P !== null ? `<div class="rline" style="min-height:0;margin:8px 0">${it.x.t.map(t => word(t)).join('')}</div>` : ''}
+   <div class="opts one">${it.opts.map((o, j) => `<button class="opt ${P !== null ? (o.i === it.i ? 'right' : P === j ? 'wrong' : '') : ''}" data-qz="${j}" ${P !== null ? 'disabled' : ''}>${esc(o.x.en)}</button>`).join('')}</div>
+   ${P !== null ? `<button class="btn red" id="qnext" style="margin-top:12px">Next</button>` : ''}</div>`;
+  if (P === null) setTimeout(() => sayLine(id, it.i), 250);
+}
+
 /* ---------- routing & events ---------- */
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
-  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk')))));
+  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk') || h.startsWith('quiz')))));
   if (ls) ls.on = false; if (rec) rec.stop();
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'speak') speak(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'speak') speak(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 document.addEventListener('click', e => {
@@ -840,6 +861,10 @@ document.addEventListener('click', e => {
   if (t.dataset.tile) { gm.picked.push(+t.dataset.tile); if (gm.picked.length === gm.tiles.length) { const ok = gm.picked.map(k => gm.tiles[k].t[0]).join('') === gm.tiles.slice().sort((a, b) => a.i - b.i).map(x => x.t[0]).join(''); return gAnswer(ok, `It goes: ${sentText({t: gm.items[gm.i].sent})}`); } return game(); }
   if (t.id === 'gundo') { gm.picked.pop(); return game(); }
   if (t.id === 'gnext') return gNext();
+  if (t.dataset.qz) { const it = qz.items[qz.k]; qz.pick = +t.dataset.qz; if (it.opts[qz.pick].i === it.i) qz.ok++; return quiz(qz.id); }
+  if (t.id === 'qnext') { qz.k++; qz.pick = null; return quiz(qz.id); }
+  if (t.id === 'qplay') return sayLine(qz.id, qz.items[qz.k].i);
+  if (t.id === 'qagain') { qz = null; return quiz(+location.hash.slice(6)); }
   if (t.id === 'wout') { st.wOut = st.wOut === false; save(); return game(); }
   if (t.id === 'wskip') { const w = gm.wr; if (w.miss < 2) { w.miss = 2; w.bad++; } return game(); }
   if (t.id === 'gnew') { gm = null; return game(); }

@@ -308,3 +308,4 @@ a.btn{text-decoration:none}
 .pl{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 14px;margin-top:6px;border-radius:14px;background:var(--wash);text-align:left;font-size:16px}
 .pl i{width:24px;height:24px;border-radius:50%;border:2px solid var(--brand);display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff;flex:none}
 .pl.ok i{background:var(--brand)}.pl.ok b{opacity:.55;text-decoration:line-through}.pl small{margin-left:auto;opacity:.6;font-size:13px}
+.opts.one{grid-template-columns:1fr}.opts.one .opt{text-align:left;min-height:52px;padding:10px 14px;font-size:15px;line-height:1.35}
