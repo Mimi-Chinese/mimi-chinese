@@ -13879,3 +13879,163 @@
 原来 老 奶奶 一个人 住 ， 米米 每天 去 陪 她 晒 太阳 。 | It turned out the old woman lived alone, and Mimi went every day to sit in the sun with her.
 老 奶奶 告诉 小月 ， 自从 米米 来 了 以后 ， 她 不 再 觉得 寂寞 了 。 | The old woman told Xiaoyue that since Mimi started coming, she no longer felt lonely.
 从那以后 ， 小月 也 经常 去 看 她 ， 还 带 着 自己 做 的 点心 。 | After that Xiaoyue often visited too, bringing homemade snacks.
+# 我 的 杯子 | My cup
+@ 1
+这 是 我 的 杯子 。 | This is my cup.
+我 的 杯子 很 大 。 | My cup is big.
+我 喜欢 用 它 喝 茶 。 | I like drinking tea from it.
+妈妈 的 杯子 很 小 。 | Mom's cup is small.
+妈妈 喜欢 喝 水 。 | Mom likes drinking water.
+我们 一起 喝 ， 很 高兴 。 | We drink together and are happy.
+# 米米 在 哪儿 | Where is Mimi
+@ 1
+米米 在 哪儿 ？ | Where is Mimi?
+米米 不 在 桌子 上 。 | Mimi is not on the table.
+米米 也 不 在 椅子 上 。 | Mimi is not on the chair either.
+小月 看 了 看 床 下面 。 | Xiaoyue looked under the bed.
+米米 在 这儿 ！ 它 在 睡觉 。 | Mimi's here! She's sleeping.
+小月 笑 了 。 | Xiaoyue laughed.
+# 去 商店 | Going to the shop
+@ 1
+今天 我 去 商店 。 | Today I'm going to the shop.
+我 想 买 苹果 。 | I want to buy apples.
+苹果 多少 钱 ？ | How much are the apples?
+一 个 三 块 钱 。 | Three kuai each.
+我 买 五 个 。 | I'll buy five.
+我 给 了 他 十五 块 钱 。 | I gave him fifteen kuai.
+# 下雨 了 | It's raining
+@ 1
+今天 下雨 了 。 | It's raining today.
+我 没有 去 学校 ， 今天 是 星期天 。 | I didn't go to school; today is Sunday.
+我 在 家 看 书 。 | I read at home.
+米米 在 我 前面 睡觉 。 | Mimi sleeps in front of me.
+下午 ， 爸爸 回来 了 。 | In the afternoon Dad came back.
+他 的 衣服 都 是 水 ！ | His clothes were all wet!
+# 王 老师 的 家 | Teacher Wang's home
+@ 1
+王 老师 的 家 很 大 。 | Teacher Wang's home is big.
+她 家 有 一 只 猫 。 | She has a cat at home.
+猫 是 白 的 ， 很 漂亮 。 | The cat is white and very pretty.
+王 老师 也 喜欢 狗 。 | Teacher Wang also likes dogs.
+可是 她 没有 狗 。 | But she has no dog.
+她 说 ： “ 我 想 买 一 只 狗 。 ” | She said: "I want to get a dog."
+# 小星 的 朋友 | Xiaoxing's friend
+@ 1
+小星 有 一 个 朋友 。 | Xiaoxing has a friend.
+他 的 朋友 叫 大明 。 | His friend is called Daming.
+大明 是 中国 人 ， 他 很 高 。 | Daming is Chinese, and he's tall.
+他们 是 同学 。 | They're classmates.
+他们 都 喜欢 打 球 。 | They both like playing ball.
+今天 下午 ， 他们 一起 去 打 球 。 | This afternoon they're going to play ball together.
+# 几 点 了 | What time is it
+@ 1
+“ 现在 几 点 ？ ” 小月 问 。 | "What time is it?" Xiaoyue asked.
+“ 七 点 了 。 ” 妈妈 说 。 | "It's seven," Mom said.
+“ 我 要 去 学校 了 ！ ” | "I need to go to school!"
+“ 你 吃 饭 了 吗 ？ ” | "Have you eaten?"
+“ 没有 ， 我 不 想 吃 。 ” | "No, I don't want to eat."
+“ 不 行 ， 吃 一点儿 再 走 。 ” | "No way, eat a little before you go."
+# 爸爸 做 饭 | Dad cooks
+@ 1
+今天 妈妈 不 在 家 。 | Mom isn't home today.
+爸爸 说 ： “ 我 来 做 饭 ！ ” | Dad said: "I'll cook!"
+他 做 了 米饭 ， 还 有 菜 。 | He made rice and vegetables.
+米饭 很 好 ， 菜 不 太 好吃 。 | The rice was good; the vegetables weren't very tasty.
+我 没 说 ， 我 都 吃 了 。 | I didn't say anything and ate it all.
+爸爸 很 高兴 。 | Dad was very happy.
+# 冷 的 天 | A cold day
+@ 1
+今天 很 冷 。 | Today is very cold.
+小月 不 想 出去 。 | Xiaoyue doesn't want to go out.
+她 在 家 喝 热 茶 。 | She drinks hot tea at home.
+米米 在 她 的 身边 。 | Mimi is beside her.
+米米 也 不 想 出去 。 | Mimi doesn't want to go out either.
+她们 都 很 喜欢 在 家 。 | They both like being at home.
+# 看 电影 | Watching a film
+@ 1
+星期五 晚上 ， 我 和 朋友 去 看 电影 。 | On Friday evening, my friend and I went to see a film.
+电影 是 七 点 的 。 | The film was at seven.
+我们 六 点 吃 了 饭 。 | We ate at six.
+电影 很 好看 。 | The film was very good.
+我 的 朋友 说 ： “ 我 还 想 看 ！ ” | My friend said: "I want to see it again!"
+我们 下 个 星期 再 来 。 | We'll come again next week.
+# 慢 生活 | Slow living
+@ 5
+小星 在 大 城市 工作 了 五 年 ， 每天 都 忙 得 喘 不 过 气 来 。 | Xiaoxing worked in a big city for five years, so busy he could barely breathe.
+有 一 天 ， 他 在 地铁 上 突然 意识 到 ， 自己 已经 很 久 没有 认真 看 过 天空 了 。 | One day on the metro he suddenly realised he hadn't properly looked at the sky in ages.
+他 决定 每 个 周末 关掉 手机 ， 去 郊区 走 一 走 。 | He decided to switch off his phone every weekend and walk in the countryside.
+刚 开始 他 很 不 习惯 ， 总 担心 错过 重要 的 消息 。 | At first it felt strange, and he worried about missing important messages.
+可是 慢慢 地 ， 他 发现 世界 并 没有 因为 他 不 看 手机 而 停 下来 。 | But gradually he found the world didn't stop because he wasn't checking his phone.
+他 的 心情 变 得 平静 了 ， 工作 的 时候 反而 更加 专心 了 。 | His mood calmed, and at work he actually became more focused.
+# 失败 的 价值 | The value of failure
+@ 5
+小月 的 一 个 朋友 开 了 一 家 咖啡馆 ， 不 到 一 年 就 关 门 了 。 | A friend of Xiaoyue's opened a café, and it closed within a year.
+她 失去 了 所有 的 积蓄 ， 很 长 一 段 时间 都 不 愿意 见 人 。 | She lost all her savings and for a long time didn't want to see anyone.
+小月 经常 去 陪 她 ， 不 说 什么 大 道理 ， 只是 安静 地 听 她 说话 。 | Xiaoyue often kept her company, not lecturing, just quietly listening.
+后来 ， 朋友 开始 认真 分析 失败 的 原因 ， 发现 主要 是 位置 和 成本 的 问题 。 | Later her friend began seriously analysing why it failed, finding it was mainly location and costs.
+两 年 以后 ， 她 重新 开 了 一 家 店 ， 这 次 非常 成功 。 | Two years later she opened a new shop, and this time it was a great success.
+她 说 ： “ 如果 没有 那 次 失败 ， 我 永远 学 不 会 这些 。 ” | She said: "Without that failure I'd never have learned all this."
+# 网络 与 孤独 | The internet and loneliness
+@ 5
+现在 的 年轻人 在 网上 有 几 百 个 朋友 ， 却 常常 感到 孤独 。 | Young people now have hundreds of friends online yet often feel lonely.
+小星 发现 ， 自己 每天 花 好 几 个 小时 看 别人 的 生活 ， 却 很 少 跟 朋友 面对面 聊天 。 | Xiaoxing realised he spent hours daily watching others' lives but rarely talked to friends face to face.
+网上 的 照片 都 是 经过 挑选 的 ， 看 多 了 ， 难免 觉得 别人 都 比 自己 过 得 好 。 | Online photos are all selected, and after seeing many, you can't help feeling everyone else lives better.
+于是 他 给 自己 定 了 一 个 规矩 ： 每 个 星期 至少 跟 一 个 朋友 见 一 次 面 。 | So he set himself a rule: meet at least one friend in person every week.
+一 杯 咖啡 ， 一 顿 饭 ， 简单 的 聊天 让 他 觉得 比 点 一 百 个 赞 更 真实 。 | A coffee, a meal, a simple chat felt more real to him than a hundred likes.
+他 明白 了 ， 真正 的 关系 需要 时间 和 精力 去 维护 。 | He understood that real relationships take time and energy to maintain.
+# 老 照片 | Old photos
+@ 5
+搬 家 的 时候 ， 小月 在 一 个 旧 箱子 里 发现 了 一 本 相册 。 | While moving, Xiaoyue found a photo album in an old box.
+里面 是 爷爷 奶奶 年轻 时 的 照片 ， 黑白 的 ， 有些 已经 变 黄 了 。 | Inside were Grandpa and Grandma's photos from their youth, black and white, some yellowed.
+她 第一 次 看 到 奶奶 二十 岁 的 样子 ， 没想到 那么 漂亮 。 | It was her first time seeing Grandma at twenty; she hadn't imagined she was so beautiful.
+她 拿 着 相册 去 问 奶奶 ， 奶奶 一边 看 一边 讲 每 张 照片 背后 的 故事 。 | She took the album to Grandma, who told the story behind each photo as she looked.
+那些 故事 里 有 贫穷 ， 有 战争 ， 也 有 很 多 小小 的 幸福 。 | The stories held poverty, war, and many small joys.
+小月 把 这些 故事 都 记 了 下来 ， 她 想 让 下 一代 也 知道 。 | Xiaoyue wrote them all down; she wanted the next generation to know.
+# 志愿者 | Volunteering
+@ 5
+大学 毕业 后 ， 小星 去 西部 的 一 个 山区 当 了 一 年 志愿者 老师 。 | After graduating, Xiaoxing spent a year as a volunteer teacher in a western mountain area.
+学校 条件 很 差 ， 冬天 教室 里 没有 暖气 ， 学生 们 的 手 都 冻 红 了 。 | Conditions were poor: no heating in winter, and the students' hands went red with cold.
+可是 孩子 们 学习 非常 努力 ， 每天 天 不 亮 就 走 很 远 的 路 来 上学 。 | But the children studied very hard, walking far before dawn every day to school.
+小星 除了 教 语文 和 数学 ， 还 教 他们 唱歌 、 画画 。 | Besides teaching Chinese and maths, Xiaoxing taught them singing and drawing.
+离开 的 那 天 ， 孩子 们 送 了 他 一 幅 画 ， 上面 是 全 班 同学 的 笑脸 。 | The day he left, the children gave him a picture of the whole class's smiling faces.
+这 幅 画 一直 挂 在 他 的 房间 里 ， 提醒 他 不 要 忘记 那 一 年 。 | The picture still hangs in his room, reminding him never to forget that year.
+# 米米 当 老师 | Mimi the teacher
+@ 5
+小 白 刚 来 的 时候 ， 什么 规矩 都 不 懂 ， 把 家 里 弄 得 乱七八糟 。 | When Xiaobai first came, he knew no rules and made a mess of the house.
+米米 看 在 眼睛 里 ， 决定 亲自 教育 这 个 新 成员 。 | Mimi saw it all and decided to educate the new member herself.
+每 当 小 白 想 咬 鞋 ， 米米 就 轻轻 地 拍 一下 它 的 鼻子 。 | Whenever Xiaobai went to chew a shoe, Mimi gently tapped his nose.
+小 白 吃 饭 太 急 ， 米米 就 坐 在 旁边 ， 慢慢 地 吃 给 它 看 。 | When Xiaobai ate too fast, Mimi sat beside him and ate slowly as an example.
+几 个 月 以后 ， 小 白 变 得 懂事 多 了 ， 连 小月 都 觉得 不可思议 。 | A few months later Xiaobai was far better behaved; even Xiaoyue found it unbelievable.
+她 笑 着 说 ： “ 米米 ， 你 比 我 更 适合 当 老师 。 ” | She laughed: "Mimi, you're better suited to teaching than me."
+# 一 封 道歉 信 | A letter of apology
+@ 5
+小月 上 中学 时 ， 因为 一 件 小事 跟 最 好 的 朋友 吵 了 架 。 | In middle school, Xiaoyue fell out with her best friend over something small.
+两 个 人 谁 也 不 肯 先 道歉 ， 后来 朋友 搬 去 了 别的 城市 ， 就 再 也 没有 联系 。 | Neither would apologise first; then the friend moved away, and they lost touch.
+十 年 过去 了 ， 小月 一直 后悔 当时 太 骄傲 。 | Ten years passed, and Xiaoyue always regretted being so proud.
+有 一 天 ， 她 在 网上 找 到 了 朋友 的 联系 方式 ， 犹豫 了 很 久 ， 终于 写 了 一 封 信 。 | One day she found her friend's contact online and, after long hesitation, finally wrote a letter.
+没想到 第二 天 就 收到 了 回复 ： “ 我 也 一直 想 跟 你 说 对不起 。 ” | Unexpectedly she got a reply the next day: "I've always wanted to say sorry to you too."
+她们 约 好 了 春节 见面 ， 好像 中间 的 十 年 从来 没有 存在 过 。 | They agreed to meet at Spring Festival, as if those ten years had never existed.
+# 城市 里 的 菜园 | A vegetable garden in the city
+@ 5
+小星 住 的 小区 有 一 块 空地 ， 一直 没有 人 管 ， 到处 是 垃圾 。 | Xiaoxing's estate had a vacant plot no one looked after, full of rubbish.
+几 位 退休 的 老人 提出 ， 把 这 块 地 变成 一 个 公共 菜园 。 | Some retirees proposed turning it into a community vegetable garden.
+居民 们 一起 清理 了 垃圾 ， 分 成 了 几十 小 块 ， 每 家 负责 一 块 。 | Residents cleared the rubbish together and divided it into dozens of small plots, one per family.
+孩子 们 第一 次 知道 ， 原来 西红柿 是 长 在 这样 的 植物 上 的 。 | Children learned for the first time what kind of plant tomatoes grow on.
+收获 的 时候 ， 大家 把 菜 拿 出来 分享 ， 还 一起 做 了 一 顿 大 餐 。 | At harvest everyone shared their vegetables and cooked a big feast together.
+以前 住 了 好 几 年 都 不 认识 的 邻居 ， 现在 见面 都 会 聊 上 几 句 。 | Neighbours who'd lived side by side for years without knowing each other now chat whenever they meet.
+# 语言 背后 的 文化 | The culture behind language
+@ 5
+小星 的 美国 同事 学 了 两 年 中文 ， 说 得 很 流利 ， 却 还是 经常 闹 笑话 。 | Xiaoxing's American colleague had studied Chinese for two years and spoke fluently, yet still often made gaffes.
+有 一 次 ， 别人 夸 他 中文 好 ， 他 马上 说 ： “ 对 ， 我 的 中文 非常 好 。 ” | Once, when praised for his Chinese, he immediately said: "Yes, my Chinese is excellent."
+大家 都 笑 了 ， 小星 后来 告诉 他 ， 中国 人 习惯 谦虚 地 说 “ 哪里 哪里 ” 。 | Everyone laughed; Xiaoxing later told him Chinese people habitually say a modest "not at all".
+同事 恍然大悟 ： 原来 学 语言 不 只 是 学 词语 和 语法 ， 还 要 了解 文化 。 | The colleague suddenly understood: learning a language isn't just words and grammar but culture too.
+从那以后 ， 他 开始 看 中国 电视剧 ， 观察 人们 在 不 同 场合 怎么 说话 。 | After that he started watching Chinese TV dramas, observing how people speak in different situations.
+现在 ， 他 不但 中文 说 得 好 ， 连 开玩笑 都 很 地道 。 | Now he not only speaks well but even jokes like a native.
+# 不 完美 的 父母 | Imperfect parents
+@ 5
+小月 小时候 觉得 爸爸 什么 都 知道 ， 什么 都 能 做 。 | As a child, Xiaoyue thought Dad knew everything and could do anything.
+长大 以后 ， 她 慢慢 发现 ， 爸爸 也 会 犯错 ， 也 有 害怕 的 东西 。 | Growing up, she gradually found Dad made mistakes too and had his own fears.
+有 一 段 时间 ， 她 甚至 对 父母 很 失望 ， 觉得 他们 不 理解 自己 。 | For a while she was even disappointed in her parents, feeling they didn't understand her.
+直到 自己 开始 工作 ， 她 才 明白 养 一 个 家 有 多 不 容易 。 | Only when she started working did she understand how hard it is to support a family.
+爸爸 当年 为了 让 她 上 好 学校 ， 放弃 了 很 多 自己 的 梦想 。 | Back then, Dad gave up many of his own dreams to get her into a good school.
+她 终于 懂 了 ： 父母 不 是 完美 的 ， 但 他们 已经 尽 了 最 大 的 努力 。 | She finally understood: parents aren't perfect, but they did their very best.
