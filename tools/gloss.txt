@@ -1043,3 +1043,4 @@
 狐狸 fox
 蜗牛 snail
 金鱼 goldfish
+勺子 spoon
