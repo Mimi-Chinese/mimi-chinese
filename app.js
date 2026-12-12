@@ -126,6 +126,8 @@ function home() {
    <div class="tickets">${S.filter(s => s.kind === 'unit').map(s => `<button class="ticket ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}"><b>${esc(s.title)}</b><span>${esc(s.en)}</span><small>Level ${s.lv}${st.done[s.id] ? ' · done' : ''}</small></button>`).join('')}</div>
    <section class="next"><div class="row2"><button class="btn ghost2" data-go="own">Read your own text</button><button class="btn ghost2" data-go="listen">${ico.ear.replace('width="40" height="40"', 'width="22" height="22"')}Listen mode</button></div><p class="k" style="margin-top:8px">Paste or photograph any Chinese, or play stories hands free on walks.</p></section>
    <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.values(st.cards).filter(x => x.card.state === 2).length}<small>learned</small></div></div>`;
+  // long shelves: open each one at its first unread story
+  document.querySelectorAll('.shelf').forEach(sh => { const u = sh.querySelector('.spine:not(.read)'); if (u && u.offsetLeft > sh.clientWidth) sh.scrollLeft = u.offsetLeft - 22; });
   if (!st.seenGuide) { st.seenGuide = true; save(); setTimeout(() => guide(), 400); }
 }
 function guide(id) { $('#guide').classList.add('up'); $('#guide').scrollTop = 0; if (id) setTimeout(() => document.getElementById(id)?.scrollIntoView({block: 'start'}), 350); }
