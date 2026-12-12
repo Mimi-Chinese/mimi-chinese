@@ -54,6 +54,7 @@ const ico = {
   back: '<svg width="24" height="24" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   play: '<svg width="20" height="20" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg>',
   stop: '<svg width="20" height="20" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>',
+  mic: '<svg width="34" height="34" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   ear: '<svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 };
 const word = (t, extra = '') => {
@@ -273,13 +274,120 @@ async function radio() {
   if (location.hash === '#listen') listen();
 }
 
+/* ---------- shadowing: record yourself, compare pitch with the tone targets ---------- */
+const CH = {1: [5, 5], 2: [3, 5], 3: [2, 1, 4], 33: [2, 1, 1], 4: [5, 1], 51: [2, 2], 52: [3, 3], 53: [4, 4], 54: [1, 1]};
+function surface(sent) {
+  // syllables with tone changes: 3-3 -> 2-3, 不 before 4 -> 2, 一 before 4 -> 2 / before 1-3 -> 4, half third tone, neutral tone height
+  const out = []; let phrase = [];
+  const flush = () => { phrase.forEach((x, i) => {
+    const nx = phrase[i + 1];
+    if (x.t === 3 && nx && nx.t === 3) x.s = 2;
+    if (x.c === '不' && nx && nx.t === 4) x.s = 2;
+    if (x.c === '一' && x.t === 1 && nx && x.solo) x.s = nx.t === 4 ? 2 : nx.t < 5 ? 4 : 1;
+  });
+  phrase.forEach((x, i) => { const nx = phrase[i + 1], pv = phrase[i - 1]; x.s = x.s || x.t;
+    if (x.s === 3 && nx) x.k = 33; else if (x.s === 5) x.k = 50 + (pv ? pv.s === 5 ? 2 : pv.s : 2); else x.k = x.s; });
+  out.push(...phrase); phrase = []; };
+  for (const t of sent) {
+    if (t.length === 1) { flush(); continue; }
+    [...t[0]].forEach((c, i) => phrase.push({c, p: t[1][i] || '', t: tone(t[1][i] || ''), solo: t[0] === '一'}));
+  }
+  flush(); return out;
+}
+function pitchTrack(x, sr) {
+  const k = Math.max(1, Math.floor(sr / 16000)), r = sr / k, y = new Float32Array(Math.floor(x.length / k));
+  for (let i = 0; i < y.length; i++) { let s = 0; for (let j = 0; j < k; j++) s += x[i * k + j]; y[i] = s / k; }
+  const W = Math.round(r * .025), hop = Math.round(r * .01), tMin = Math.floor(r / 450), tMax = Math.ceil(r / 70), f = [], e = [];
+  const d = new Float32Array(tMax + 1);
+  for (let p = 0; p + W + tMax < y.length; p += hop) {
+    let en = 0; for (let j = 0; j < W; j++) en += y[p + j] ** 2; e.push(Math.sqrt(en / W));
+    d.fill(0); for (let t = 1; t <= tMax; t++) { let s = 0; for (let j = 0; j < W; j++) { const v = y[p + j] - y[p + j + t]; s += v * v; } d[t] = s; }
+    let run = 0, best = 0;
+    for (let t = 1; t <= tMax; t++) { run += d[t]; const c = run ? d[t] * t / run : 1;
+      if (t >= tMin && c < .15) { while (t < tMax && d[t + 1] * (t + 1) / (run + d[t + 1]) < c && d[t + 1] < d[t]) { t++; run += d[t]; } best = t; break; } }
+    if (best) { const a = d[best - 1], b = d[best], c2 = d[best + 1] ?? b, sh = (a - c2) / (2 * (a - 2 * b + c2) || 1); f.push(r / (best + (Math.abs(sh) < 1 ? sh : 0))); } else f.push(0);
+  }
+  const mx = Math.max(...e, 1e-9); f.forEach((v, i) => { if (e[i] < mx * .08) f[i] = 0; });
+  const v = f.filter(Boolean).sort((a, b) => a - b), med = v[v.length >> 1] || 1;
+  return f.map((x, i) => { if (!x || x > med * 1.8 || x < med * .55) return null; return 12 * Math.log2(x / med); })
+    .map((x, i, a) => { if (x == null) return null; const w = a.slice(Math.max(0, i - 2), i + 3).filter(z => z != null).sort((p, q) => p - q); return w[w.length >> 1]; });
+}
+const resamp = (a, n) => [...Array(n)].map((_, i) => { const t = i * (a.length - 1) / (n - 1), lo = Math.floor(t), hi = Math.ceil(t); return a[lo] + (a[hi] - a[lo]) * (t - lo); });
+const STEP = 2.2;
+function compare(syl, st0) {
+  const i0 = st0.findIndex(v => v != null), i1 = st0.length - 1 - [...st0].reverse().findIndex(v => v != null);
+  if (i0 < 0 || i1 - i0 < 8) return null;
+  const span = st0.slice(i0, i1 + 1), n = syl.length, tg = syl.map(s => CH[s.k].map(v => (v - 3) * STEP));
+  const all = span.filter(v => v != null), sd = a => { const m = a.reduce((p, q) => p + q, 0) / a.length; return Math.sqrt(a.reduce((p, q) => p + (q - m) ** 2, 0) / a.length) || 1; };
+  const scale = Math.min(2, Math.max(.5, sd(tg.flat()) / sd(all))), mu = all.reduce((p, q) => p + q, 0) / all.length;
+  return syl.map((s, i) => {
+    const seg = span.slice(Math.floor(i * span.length / n), Math.floor((i + 1) * span.length / n)).filter(v => v != null).map(v => (v - mu) * scale);
+    const t5 = resamp(tg[i], 5);
+    if (s.k > 50) return {u: seg, ok: true};
+    if (seg.length < 3) return {u: seg, ok: false};
+    const u5 = resamp(seg, 5), du = u5.map((v, j) => v - u5[0]), dt = t5.map(v => v - t5[0]);
+    const shape = du.reduce((p, v, j) => p + Math.abs(v - dt[j]), 0) / 5, lvl = Math.abs(u5.reduce((p, q) => p + q, 0) / 5 - t5.reduce((p, q) => p + q, 0) / 5);
+    return {u: seg, ok: shape + lvl * .4 < 2.6};
+  });
+}
+let sp = null, rec = null;
+function speak() {
+  studying = true;
+  if (!sp) { const nx = S.find(s => !st.done[s.id]) || S[0]; sp = {id: nx.id, i: 0}; }
+  const s = S.find(x => x.id === sp.id), x = s.s[sp.i], syl = surface(x.t);
+  sp.syl = syl;
+  const res = sp.res, ok = res ? res.filter(r => r.ok).length : 0;
+  app.innerHTML = `<div class="tones"><h1>Say it back. <button class="qa" data-guide="g-speak" aria-label="How to use" style="vertical-align:middle">?</button></h1>
+   <p class="sub">Listen, then record yourself saying the same line.</p>
+   <div class="lnav"><button class="icon" id="sprev" aria-label="Previous line">${ico.back}</button><span>Story ${s.id} · line ${sp.i + 1} of ${s.s.length}</span><button class="icon" id="snext" aria-label="Next line" style="transform:scaleX(-1)">${ico.back}</button></div>
+   <div class="rline" style="min-height:0;margin:18px 0 6px">${x.t.map(t => word(t)).join('')}</div><p class="ren" style="text-align:center">${esc(x.en)}</p>
+   <div class="rctl"><button class="btn ghost2" id="slisten">${ico.play}Listen</button>
+    <button class="listen ${rec ? 'ping' : ''}" id="srec" aria-label="${rec ? 'Stop' : 'Record'}" style="width:84px;height:84px;background:${rec ? 'var(--t1)' : 'var(--brand)'};color:#fff">${rec ? ico.stop : ico.mic}</button>
+    <button class="btn ghost2" id="smine" ${sp.url ? '' : 'disabled style="opacity:.4"'}>${ico.play}Mine</button></div>
+   <div class="chart" id="chart"></div>
+   <div class="result">${res ? `<div class="pyb">${ok} of ${res.length} syllables close</div><div class="verdict">${ok === res.length ? 'Great match.' : 'The hollow marks show where your pitch went another way. Listen and try again.'}</div>` : sp.err ? `<div class="verdict">${esc(sp.err)}</div>` : '<div class="verdict">Your pitch will appear over the coloured target shapes.</div>'}</div>
+   <p class="note">No microphone here? <label class="file">Use a recording<input type="file" accept="audio/*" id="sfile" hidden></label>. This is a rough guide: it finds your pitch and splits it evenly by syllable.</p></div>`;
+  drawChart();
+}
+function drawChart() {
+  const el = $('#chart'); if (!el) return; const syl = sp.syl, res = sp.res, W = el.clientWidth, H = 190, n = syl.length, cw = W / n, y = v => H / 2 - 22 - v * 9;
+  let g = '';
+  for (let k = -2; k <= 2; k++) g += `<line x1="0" x2="${W}" y1="${y(k * STEP * 1.0)}" y2="${y(k * STEP * 1.0)}" stroke="var(--wash)" stroke-width="1.5"/>`;
+  syl.forEach((s, i) => {
+    const c = CH[s.k], pts = c.map((v, j) => `${i * cw + cw * .18 + cw * .64 * j / (c.length - 1)},${y((v - 3) * STEP)}`).join(' ');
+    g += `<polyline points="${pts}" fill="none" stroke="var(--t${s.s})" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/>`;
+    if (res && res[i].u.length > 1) g += `<polyline points="${res[i].u.map((v, j, a) => `${i * cw + cw * .18 + cw * .64 * j / (a.length - 1)},${y(Math.max(-8, Math.min(8, v)))}`).join(' ')}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>`;
+    g += `<text x="${i * cw + cw / 2}" y="${H - 12}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--t${s.s})" font-family="Nunito,sans-serif">${esc(s.p)}</text>`;
+    if (res && s.k < 50) g += `<circle cx="${i * cw + cw / 2}" cy="${H - 38}" r="6" fill="${res[i].ok ? 'var(--brand)' : 'none'}" stroke="var(--brand)" stroke-width="2"/>`;
+  });
+  el.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="Your pitch compared with the target tones">${g}</svg>`;
+}
+async function analyse(blob) {
+  try {
+    const ac = new (window.AudioContext || window.webkitAudioContext)(), buf = await ac.decodeAudioData(await blob.arrayBuffer());
+    const tr = pitchTrack(buf.getChannelData(0), buf.sampleRate); ac.close?.();
+    sp.res = compare(sp.syl, tr); sp.err = sp.res ? '' : 'I couldn\'t hear a voice. Try again a bit louder and closer.';
+  } catch (e) { sp.res = null; sp.err = 'That recording couldn\'t be read.'; }
+  if (sp.url) URL.revokeObjectURL(sp.url); sp.url = URL.createObjectURL(blob); speak();
+}
+async function toggleRec() {
+  if (rec) { rec.stop(); return; }
+  try {
+    const ms = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: false, noiseSuppression: true}});
+    const chunks = [], r = new MediaRecorder(ms); rec = r;
+    r.ondataavailable = e => chunks.push(e.data);
+    r.onstop = () => { ms.getTracks().forEach(t => t.stop()); rec = null; analyse(new Blob(chunks, {type: r.mimeType})); };
+    r.start(); speak(); setTimeout(() => { if (rec === r) r.stop(); }, 9000);
+  } catch (e) { rec = null; sp.res = null; sp.err = 'The microphone is blocked here. In this preview that\'s expected; it works in the installed app. You can also use a recording.'; speak(); }
+}
+
 /* ---------- routing & events ---------- */
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
   document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen'))));
-  if (ls) ls.on = false;
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h === 'listen') listen(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  if (ls) ls.on = false; if (rec) rec.stop();
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h === 'listen') listen(); else if (h === 'speak') speak(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 document.addEventListener('click', e => {
@@ -306,6 +414,13 @@ document.addEventListener('click', e => {
   if (t.id === 'rplay') { ls.on = !ls.on; if (ls.on) radio(); else { hush(); listen(); } return; }
   if (t.id === 'rnext' || t.id === 'rprev') { const on = ls.on; ls.on = false; hush(); ls.i = 0; ls.id = t.id === 'rnext' ? ls.id % S.length + 1 : (ls.id + S.length - 2) % S.length + 1; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } return; }
   if (t.classList.contains('w') && t.closest('.radio')) return say(t.dataset.w);
+  if (t.id === 'slisten') return say(sentText(S.find(x => x.id === sp.id).s[sp.i]));
+  if (t.id === 'srec') return toggleRec();
+  if (t.id === 'smine') return sp.url && new Audio(sp.url).play().catch(() => {});
+  if (t.id === 'snext' || t.id === 'sprev') { const s = S.find(x => x.id === sp.id), d = t.id === 'snext' ? 1 : -1; sp.i += d;
+    if (sp.i >= s.s.length) { sp.id = sp.id % S.length + 1; sp.i = 0; } else if (sp.i < 0) { sp.id = (sp.id + S.length - 2) % S.length + 1; sp.i = S.find(x => x.id === sp.id).s.length - 1; }
+    sp.res = null; sp.err = ''; return speak(); }
+  if (t.classList.contains('w') && t.closest('.tones')) return say(t.dataset.w);
   if (t.id === 'hear') return hear();
   if (t.dataset.tone) return answer(+t.dataset.tone);
   if (t.id === 'nxt') return nextItem();
@@ -317,5 +432,7 @@ let lp; app.addEventListener('pointerdown', e => { const s = e.target.closest('.
 ['pointerup', 'pointerleave', 'pointercancel', 'pointermove'].forEach(ev => app.addEventListener(ev, () => clearTimeout(lp)));
 app.addEventListener('contextmenu', e => { if (e.target.closest('.story .sent')) e.preventDefault(); });
 padEvents();
+app.addEventListener('change', e => { if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); });
+addEventListener('resize', () => { if (location.hash === '#speak') drawChart(); });
 addEventListener('hashchange', route); route();
 }
