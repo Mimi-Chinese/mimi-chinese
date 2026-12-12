@@ -94,6 +94,16 @@ function moon(f) {
   <circle cx="50" cy="50" r="46" fill="none" stroke="#fff8f0" stroke-width="3"/></svg>`;
 }
 const SPINE = ['#1f45c8', '#e9b949', '#1b1613', '#13a37c', '#c9c2b8', '#9cc0ee', '#6b4fd8', '#1f45c8', '#e9b949', '#13a37c'];
+// three small things for today; each ticks itself off from what you actually did
+function planBox(nx) {
+  const today = dk(new Date()), due = dueList().length, readToday = Object.values(st.done).some(t => typeof t === 'number' && dk(new Date(t)) === today);
+  const nc = Object.keys(st.cards).length;
+  const items = [nc ? [due === 0, due ? `Review ${due} word${due > 1 ? 's' : ''}` : 'Reviews done', 'review', '~5 min'] : [false, 'Save a word while reading', `story-${nx.id}`, 'tap any word'],
+    [readToday, readToday ? 'Read a story' : `Read “${nx.en}”`, `story-${nx.id}`, '~5 min'],
+    [st.toneDay === today, 'One tone set', 'tones', '~2 min']];
+  const n = items.filter(x => x[0]).length;
+  return `<section class="plan"><div class="k">Today · ${n === 3 ? 'all done, nice work' : `${n} of 3 done`}</div>${items.map(([ok, l, g, t]) => `<button class="pl ${ok ? 'ok' : ''}" data-go="${g}"><i aria-hidden="true">${ok ? '✓' : ''}</i><b>${esc(l)}</b><small>${t}</small></button>`).join('')}</section>`;
+}
 function home() {
   const w = week(), hr = new Date().getHours();
   const greet = hr < 11 ? ['早上好', 'Good morning'] : hr < 18 ? ['下午好', 'Good afternoon'] : ['晚上好', 'Good evening'];
@@ -105,6 +115,7 @@ function home() {
    <p>this week. The moon fills as you read and listen.</p>
    <div class="days">${w.days.map((d, i) => `<i class="${d.s >= 60 ? 'on' : ''} ${d.today ? 'today' : ''}" title="${'MTWTFSS'[i]}"><b>${'MTWTFSS'[i]}</b></i>`).join('')}</div></div></div></header>
    ${testDue() ? `<a class="due" href="#test"><b>${lastTest() ? 'Monthly level check is due' : 'Find your level'}</b><span>10 minutes · reading and listening · start →</span></a>` : ''}
+   ${planBox(nx)}
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : sm.p ? `Picked for you · you've met ${Math.round(sm.p * 100)}% of its words` : 'Up next'} · level ${nx.lv || 1}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
    ${[...new Set(S.filter(s => !s.kind).map(s => s.lv || 1))].sort().map(lv => { const L = S.filter(s => (s.lv || 1) === lv && !s.kind); return `<div class="shelfhead"><h3>Level ${lv}</h3><span>${L.filter(s => st.done[s.id]).length} of ${L.length} read</span></div>
@@ -320,7 +331,7 @@ function answer(t) {
   const it = tg.item; if (!it || it.got.length >= it.want.length) return;
   it.got.push(t); drawSyl();
   if (it.got.length < it.want.length) { $('#hint').textContent = 'Now the next syllable'; return; }
-  const ok = it.got.every((g, i) => g === it.want[i]); tg.res[tg.round++] = ok;
+  const ok = it.got.every((g, i) => g === it.want[i]); tg.res[tg.round++] = ok; if (tg.round >= 10) { st.toneDay = dk(new Date()); save(); }
   // paint the right contour
   const r = cv.getBoundingClientRect(), n = it.want.length, W = r.width / n, H = r.height;
   it.want.forEach((t, i) => { const c = CHAO[t]; cx.strokeStyle = col('--t' + t); cx.lineWidth = 10; cx.lineCap = 'round'; cx.globalAlpha = .55;
@@ -714,7 +725,7 @@ function rpListen() {
 
 /* ---------- review games ---------- */
 let rmode = 'cards', gm = null;
-const MODES = [['cards', 'Cards'], ['choose', 'Meaning'], ['hear', 'Listen'], ['type', 'Pinyin'], ['build', 'Build']];
+const MODES = [['cards', 'Cards'], ['choose', 'Meaning'], ['hear', 'Listen'], ['type', 'Pinyin'], ['gap', 'Gap'], ['build', 'Build'], ['write', 'Write']];
 const modePills = () => `<div class="pills gm" role="group" aria-label="Review game">${MODES.map(([k, l]) => `<button class="pill ${rmode === k ? 'on' : ''}" data-rmode="${k}" aria-pressed="${rmode === k}">${l}</button>`).join('')}</div>`;
 const allTok = () => { const m = new Map(); S.forEach(s => s.s.forEach(x => x.t.forEach(t => { if (t.length > 1 && t[2] && !m.has(t[0]) && !/^\(/.test(t[2])) m.set(t[0], {w: t[0], p: t[1], g: t[2], lv: s.lv || 1}); }))); return [...m.values()]; };
 const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -722,6 +733,8 @@ function newGame() {
   const due = dueList(), rest = shuf(Object.values(st.cards).filter(x => !due.includes(x)));
   let items = [...due, ...rest].filter(x => !/\bname\b/i.test(x.g)).slice(0, 10);
   if (rmode === 'build') items = items.filter(x => x.sent.filter(t => t.length > 1).length >= 3);
+  if (rmode === 'gap') items = items.filter(x => x.sent.some(t => t[0] === x.w) && x.sent.filter(t => t.length > 1).length >= 3);
+  if (rmode === 'write') items = items.filter(x => [...x.w].some(c => /[一-鿿]/.test(c))).slice(0, 6);
   gm = {mode: rmode, items, i: 0, ok: 0, picked: [], done: false};
 }
 function game() {
@@ -742,7 +755,11 @@ function game() {
   if (rmode === 'build') { const ws = gm.tiles || (gm.tiles = shuf(it.sent.map((t, i) => ({t, i})).filter(x => x.t.length > 1)));
     body = `<p class="gq">Put the words in order.</p><p class="k" style="text-align:center">${esc(it.en)}</p><div class="built">${gm.picked.map(k => `<span>${esc(ws[k].t[0])}</span>`).join('') || '<i>tap the words below</i>'}</div>
      <div class="tiles">${ws.map((x, k) => `<button class="tile" data-tile="${k}" ${gm.picked.includes(k) || A ? 'disabled' : ''}>${esc(x.t[0])}</button>`).join('')}</div>${A ? '' : `<button class="btn ghost2" id="gundo" style="margin:10px auto;display:flex">Undo</button>`}`; }
+  if (rmode === 'gap') body = `<p class="gq">Which word fills the gap?</p><p class="gap">${it.sent.map(t => t[0] === it.w ? `<span class="hole">${A ? esc(it.w) : '＿'.repeat(it.w.length)}</span>` : esc(t[0])).join('')}</p><p class="k" style="text-align:center">${esc(it.en)}</p>
+    <div class="opts hzopts">${opts.map((o, i) => `<button class="opt ${A ? (o.w === it.w ? 'right' : A.pick === i ? 'wrong' : '') : ''}" data-opt="${i}" ${A ? 'disabled' : ''}>${esc(o.w)}</button>`).join('')}</div>`;
+  if (rmode === 'write') body = writeBody(it, A);
   app.innerHTML = `${head}${prog}${body}${fb}</div>`;
+  if (rmode === 'write' && !A) bindWrite(it);
   if (rmode === 'hear' && !A) sayWord(it.w);
   if (rmode === 'type' && !A) $('#gin').focus();
 }
@@ -751,7 +768,7 @@ function gAnswer(ok, msg, pick) {
   const c = st.cards[it.w]; if (c && c.card.due <= new Date()) { c.card = F.repeat(c.card, new Date())[ok ? R.Good : R.Again].card; save(); badge(); }
   game(); sayWord(it.w);
 }
-const gNext = () => { gm.i++; gm.ans = null; gm.opts = null; gm.tiles = null; gm.picked = []; game(); };
+const gNext = () => { gm.i++; gm.ans = null; gm.opts = null; gm.tiles = null; gm.picked = []; gm.wr = null; game(); };
 const noTone = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ü/g, 'v').toLowerCase();
 function checkType(v) {
   const it = gm.items[gm.i], want = it.p.map(p => noTone(p)), wantT = it.p.map(tone);
@@ -759,6 +776,48 @@ function checkType(v) {
   const okL = letters === want.join(''), nums = raw.match(/\d/g);
   const okT = !nums || nums.length !== want.length || nums.every((n, i) => +n === wantT[i] || (wantT[i] === 5 && n === '5'));
   gAnswer(okL && okT, !okL ? `It's ${it.p.join(' ')}.` : `Right sounds, check the tones: ${it.p.join(' ')}.`);
+}
+
+/* ---------- Write: draw each stroke in order; checked against Make Me a Hanzi stroke medians ---------- */
+function writeBody(it, A) {
+  if (A) return '';
+  const chars = [...it.w].filter(c => /[一-鿿]/.test(c));
+  if (!gm.wr) { gm.wr = {chars, ci: 0, si: 0, miss: 0, bad: 0, G: null}; strokes().then(G => { gm.wr.G = G; if (rmode === 'write' && !gm.ans) game(); }); }
+  const w = gm.wr, G = w.G;
+  if (!G) return `<p class="gq">Loading strokes…</p>`;
+  const c = w.chars[w.ci], g = G[c];
+  if (!g) { setTimeout(() => wrNextChar(), 0); return ''; }
+  const outline = st.wOut !== false, hint = w.miss >= 2;
+  return `<p class="gq">Write it, one stroke at a time.</p><p class="k" style="text-align:center">${esc(it.p.join(' '))} · ${esc(it.g)}${w.chars.length > 1 ? ` · character ${w.ci + 1} of ${w.chars.length}` : ''}</p>
+   <div class="wbox" id="wbox"><svg viewBox="0 0 1024 1024" aria-hidden="true"><path d="M0 512H1024M512 0V1024M0 0L1024 1024M1024 0L0 1024" class="wgrid"/><g transform="scale(1,-1) translate(0,-900)">
+    ${g[0].map((d, i) => `<path d="${d}" class="${i < w.si ? 'wdone' : i === w.si && hint ? 'whint' : outline ? 'wghost' : 'wnone'}"/>`).join('')}</g></svg><canvas id="wcv"></canvas></div>
+   <p class="k" id="wmsg" style="text-align:center">${hint ? 'Follow the blue stroke.' : `Stroke ${w.si + 1} of ${g[0].length}`}</p>
+   ${A ? '' : `<div class="row2"><button class="btn ghost2" id="wout">${outline ? 'Hide outline' : 'Show outline'}</button><button class="btn ghost2" id="wskip">Show me</button></div>`}`;
+}
+function wrNextChar() { const w = gm.wr; w.ci++; w.si = 0; w.miss = 0; if (w.ci >= w.chars.length) { return gAnswer(w.bad <= w.chars.length, w.bad ? `${w.bad} stroke${w.bad > 1 ? 's' : ''} needed help.` : ''); } game(); }
+const resample = (P, n = 16) => { const d = [0]; for (let i = 1; i < P.length; i++) d.push(d[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
+  const L = d[d.length - 1] || 1, out = []; let j = 0; for (let k = 0; k < n; k++) { const t = L * k / (n - 1); while (j < d.length - 2 && d[j + 1] < t) j++;
+    const f = d[j + 1] > d[j] ? (t - d[j]) / (d[j + 1] - d[j]) : 0, a = P[j], b = P[j + 1] || a; out.push([a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]); } return {pts: out, len: L}; };
+function strokeOk(user, median) {
+  const m = resample(median.map(([x, y]) => [x, 900 - y])), u = resample(user);
+  if (u.len < 40) return false;
+  const avg = u.pts.reduce((a, p, i) => a + Math.hypot(p[0] - m.pts[i][0], p[1] - m.pts[i][1]), 0) / u.pts.length;
+  const dir = (a, b) => [b[0] - a[0], b[1] - a[1]], du = dir(u.pts[0], u.pts[15]), dm = dir(m.pts[0], m.pts[15]);
+  const cos = (du[0] * dm[0] + du[1] * dm[1]) / ((Math.hypot(...du) * Math.hypot(...dm)) || 1);
+  return avg < 150 && (Math.hypot(...dm) < 120 || cos > .5) && u.len > m.len * .4 && u.len < m.len * 2.5;
+}
+function bindWrite(it) {
+  const box = $('#wbox'), cv = $('#wcv'); if (!box || !cv) return;
+  const r = box.getBoundingClientRect(), k = devicePixelRatio || 1; cv.width = r.width * k; cv.height = r.height * k;
+  const cx = cv.getContext('2d'); cx.scale(k, k); cx.lineWidth = 10; cx.lineCap = cx.lineJoin = 'round'; cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--ink') || '#222';
+  let pts = null;
+  const at = e => { const b = cv.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * 1024, (e.clientY - b.top) / b.height * 1024, e.clientX - b.left, e.clientY - b.top]; };
+  cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); const p = at(e); pts = [p]; cx.beginPath(); cx.moveTo(p[2], p[3]); };
+  cv.onpointermove = e => { if (!pts) return; const p = at(e); pts.push(p); cx.lineTo(p[2], p[3]); cx.stroke(); };
+  cv.onpointerup = () => { if (!pts) return; const w = gm.wr, g = w.G[w.chars[w.ci]], user = pts.map(p => [p[0], p[1]]); pts = null;
+    if (strokeOk(user, g[1][w.si])) { w.si++; w.miss = 0; if (w.si >= g[0].length) return setTimeout(wrNextChar, 350); }
+    else { w.miss++; if (w.miss === 2) w.bad++; }
+    game(); };
 }
 
 /* ---------- routing & events ---------- */
@@ -779,6 +838,8 @@ document.addEventListener('click', e => {
   if (t.dataset.tile) { gm.picked.push(+t.dataset.tile); if (gm.picked.length === gm.tiles.length) { const ok = gm.picked.map(k => gm.tiles[k].t[0]).join('') === gm.tiles.slice().sort((a, b) => a.i - b.i).map(x => x.t[0]).join(''); return gAnswer(ok, `It goes: ${sentText({t: gm.items[gm.i].sent})}`); } return game(); }
   if (t.id === 'gundo') { gm.picked.pop(); return game(); }
   if (t.id === 'gnext') return gNext();
+  if (t.id === 'wout') { st.wOut = st.wOut === false; save(); return game(); }
+  if (t.id === 'wskip') { const w = gm.wr; if (w.miss < 2) { w.miss = 2; w.bad++; } return game(); }
   if (t.id === 'gnew') { gm = null; return game(); }
   if (t.id === 'oread') { const v = $('#otext').value.trim(); if (!v) return; const o = {title: v.replace(/\s+/g, '').slice(0, 14) + (v.length > 14 ? '…' : ''), text: v}; st.own = [o, ...(st.own || []).filter(x => x.text !== v)].slice(0, 20); save(); return openOwn(o); }
   if (t.dataset.own) return openOwn(st.own[+t.dataset.own]);
