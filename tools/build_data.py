@@ -76,3 +76,15 @@ for s in stories:
 print('\n'.join(report), file=sys.stderr)
 if bad: print('\n'.join(bad), file=sys.stderr); sys.exit(1)
 print('window.STORIES=' + json.dumps(stories, ensure_ascii=False, separators=(',', ':')) + ';')
+# stories.min.js: the same data for the app, with each distinct [word, pinyin, gloss] stored once
+# (tokens become indexes into W). The tools keep reading stories.js.
+W, wi = [], {}
+def ix(t):
+    if len(t) == 1: return t[0]
+    k = json.dumps(t, ensure_ascii=False)
+    if k not in wi: wi[k] = len(W); W.append(t)
+    return wi[k]
+mini = [{**st, 's': [{**x, 't': [ix(t) for t in x['t']]} for x in st['s']]} for st in stories]
+J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
+open(f'{root}/../stories.min.js', 'w', encoding='utf8').write(
+    'window.STORIES=(function(W,S){S.forEach(function(s){s.s.forEach(function(x){x.t=x.t.map(function(t){return typeof t==="number"?W[t]:[t];});});});return S;})(' + J(W) + ',' + J(mini) + ');\n')
