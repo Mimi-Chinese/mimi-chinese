@@ -72,7 +72,7 @@ function moon(f) {
    values="M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y + 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z"/></path>
   <circle cx="50" cy="50" r="46" fill="none" stroke="#fff8f0" stroke-width="3"/></svg>`;
 }
-const SPINE = ['#1f45c8', '#e9b949', '#1b1613', '#13a37c', '#c9c2b8', '#f2553a', '#6b4fd8', '#1f45c8', '#e9b949', '#13a37c'];
+const SPINE = ['#1f45c8', '#e9b949', '#1b1613', '#13a37c', '#c9c2b8', '#9cc0ee', '#6b4fd8', '#1f45c8', '#e9b949', '#13a37c'];
 function home() {
   const w = week(), hr = new Date().getHours();
   const greet = hr < 11 ? ['早上好', 'Good morning'] : hr < 18 ? ['下午好', 'Good afternoon'] : ['晚上好', 'Good evening'];
@@ -85,10 +85,11 @@ function home() {
    <div class="days">${w.days.map(d => `<i class="${d.s >= 60 ? 'on' : ''} ${d.today ? 'today' : ''}"></i>`).join('')}</div></div></div></header>
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : 'Up next'} · story ${nx.id}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
-   <div class="shelfhead"><h3>Your shelf</h3><span>${Object.keys(st.done).length} of ${S.length} read</span></div>
-   <div class="shelf" aria-label="Stories">${S.map((s, i) => `<button class="spine ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}" aria-label="Story ${s.id}: ${esc(s.en)}"
-     style="background:${SPINE[i]};color:${['#e9b949', '#c9c2b8'].includes(SPINE[i]) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${240 + (i * 53 % 6) * 14}px"><b style="font-size:${Math.min(30, Math.floor((200 + (i * 53 % 6) * 14 - 40) / [...s.title.replace(/[，？！]/g, '')].length))}px">${esc(s.title.replace(/[，？！]/g, ''))}</b><small>${s.id}</small></button>`).join('')}
-     <button class="spine lean" data-go="home" tabindex="-1" aria-hidden="true" style="background:var(--wash);color:var(--soft);width:56px;height:230px"><b>更多</b><small>soon</small></button></div>
+   ${[1, 2, 3].map(lv => { const L = S.filter(s => (s.lv || 1) === lv); return `<div class="shelfhead"><h3>Level ${lv}</h3><span>${L.filter(s => st.done[s.id]).length} of ${L.length} read</span></div>
+   <div class="shelf" aria-label="Level ${lv} stories">${L.map(s => { const i = s.id - 1, c = SPINE[i % SPINE.length], h = 240 + (i * 53 % 6) * 14, t = s.title.replace(/[，？！]/g, '');
+     return `<button class="spine ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}" aria-label="Story ${s.id}: ${esc(s.en)}"
+     style="background:${c};color:${['#e9b949', '#c9c2b8', '#9cc0ee'].includes(c) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${h}px"><b style="font-size:${Math.min(30, Math.floor((h - 80) / [...t].length))}px">${esc(t)}</b><small>${s.id}</small></button>`; }).join('')}</div>`; }).join('')}
+   <section class="next"><button class="btn ghost2" data-go="listen">${ico.ear.replace('width="40" height="40"', 'width="22" height="22"')}Listen mode</button><p class="k" style="margin-top:8px">Plays stories back to back, hands free. Good for walks and chores.</p></section>
    <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.values(st.cards).filter(x => x.card.state === 2).length}<small>learned</small></div></div>`;
   if (!st.seenGuide) { st.seenGuide = true; save(); setTimeout(() => guide(), 400); }
 }
@@ -247,12 +248,38 @@ function padEvents() {
   app.addEventListener('pointerup', e => { if (!pts.length) return; const H = cv.getBoundingClientRect().height, p = pts.map(q => [q[0], 1 - q[1] / H]); pts = []; const t = classify(p); if (t) answer(t); else $('#hint').textContent = 'Draw a longer line'; });
 }
 
+/* ---------- listen mode ---------- */
+let ls = null;
+function listen() {
+  studying = true;
+  if (!ls) { const nx = S.find(s => !st.done[s.id]) || S[0]; ls = {id: nx.id, i: 0, on: false}; }
+  const s = S.find(x => x.id === ls.id), x = s.s[ls.i];
+  app.innerHTML = `<div class="radio"><div class="k">Story ${s.id} · ${esc(s.en)} · line ${ls.i + 1} of ${s.s.length}</div>
+   <div class="rline">${x.t.map(t => word(t)).join('')}</div><p class="ren">${esc(x.en)}</p>
+   <div class="rbar"><span style="width:${(ls.i + 1) / s.s.length * 100}%"></span></div>
+   <div class="rctl"><button class="icon" id="rprev" aria-label="Previous story">${ico.back}</button>
+   <button class="listen" id="rplay" aria-label="${ls.on ? 'Pause' : 'Play'}">${ls.on ? ico.stop : ico.play.replace('width="20" height="20"', 'width="40" height="40"')}</button>
+   <button class="icon" id="rnext" aria-label="Next story" style="transform:scaleX(-1)">${ico.back}</button></div>
+   <p class="note">Keep this screen open. Each line plays twice: once at your speed, once a little faster.</p></div>`;
+}
+async function radio() {
+  while (ls.on && location.hash === '#listen') {
+    const s = S.find(x => x.id === ls.id); listen();
+    await say(sentText(s.s[ls.i])); if (!ls.on) break;
+    await new Promise(r => setTimeout(r, 500)); await say(sentText(s.s[ls.i]), {rate: Math.min(1, st.rate + .15)}); if (!ls.on) break;
+    await new Promise(r => setTimeout(r, 900));
+    if (++ls.i >= s.s.length) { st.done[s.id] = true; save(); ls.i = 0; ls.id = ls.id % S.length + 1; }
+  }
+  if (location.hash === '#listen') listen();
+}
+
 /* ---------- routing & events ---------- */
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
-  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && h.startsWith('story'))));
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen'))));
+  if (ls) ls.on = false;
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h === 'listen') listen(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 document.addEventListener('click', e => {
@@ -276,6 +303,9 @@ document.addEventListener('click', e => {
   if (t.id === 'dsave') return saveWord();
   if (t.id === 'show') { $('#ans').classList.remove('hide'); $('.slip').classList.remove('nopy'); $('#act').classList.add('hide'); $('#gr').classList.remove('hide'); return say(rv.w); }
   if (t.dataset.rate) return grade(+t.dataset.rate);
+  if (t.id === 'rplay') { ls.on = !ls.on; if (ls.on) radio(); else { hush(); listen(); } return; }
+  if (t.id === 'rnext' || t.id === 'rprev') { const on = ls.on; ls.on = false; hush(); ls.i = 0; ls.id = t.id === 'rnext' ? ls.id % S.length + 1 : (ls.id + S.length - 2) % S.length + 1; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } return; }
+  if (t.classList.contains('w') && t.closest('.radio')) return say(t.dataset.w);
   if (t.id === 'hear') return hear();
   if (t.dataset.tone) return answer(+t.dataset.tone);
   if (t.id === 'nxt') return nextItem();

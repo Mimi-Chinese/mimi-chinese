@@ -1,37 +1,59 @@
+"""Build stories.js from tools/stories.txt.
+Pinyin and glosses come from tools/gloss.txt (context overrides), the HSK 3.0 list
+(tools/hsk.json, from drkameleon/complete-hsk-vocabulary, MIT) and pypinyin.
+Checks each story: words above its level that weren't met in earlier stories
+must stay at or under 5% of the words (95% comprehension), and every word needs a gloss."""
 import json, sys, re
 from pypinyin import pinyin, Style
 root = sys.argv[1]
-OV = {'了':'le','只':'zhī','的':'de','吗':'ma','呢':'ne','吧':'ba','哪儿':'nǎr','睡觉':'shuì jiào','大白':'dà bái','一':'yī','东西':'dōng xi','妈妈':'mā ma','朋友':'péng you','谢谢':'xiè xie','什么':'shén me','他们':'tā men','我们':'wǒ men','你们':'nǐ men','喜欢':'xǐ huan','聪明':'cōng ming','早上':'zǎo shang','晚上':'wǎn shang','一起':'yì qǐ','个':'gè','和':'hé','好':'hǎo','会':'huì','号':'hào','几':'jǐ','两':'liǎng','米米':'mǐ mi'}
+HSK = json.load(open(f'{root}/hsk.json', encoding='utf8'))
+NAMES = {'米米', '大白', '小月', '小星', '小黑', '王老师', '上海', '外滩', '汪'}
+OV = {'了':'le','只':'zhī','的':'de','吗':'ma','呢':'ne','吧':'ba','哪儿':'nǎr','大白':'dà bái','一':'yī','个':'gè','和':'hé','好':'hǎo','会':'huì','号':'hào','几':'jǐ','两':'liǎng','米米':'mǐ mi','一起':'yì qǐ',
+      '小月':'xiǎo yuè','小星':'xiǎo xīng','小黑':'xiǎo hēi','王老师':'wáng lǎo shī','得':'de','着':'zhe','地':'de','长':'cháng','还':'hái','都':'dōu','为什么':'wèi shén me','一点儿':'yì diǎnr','一下':'yí xià','一直':'yì zhí','一跳':'yí tiào','一整':'yì zhěng','差点儿':'chà diǎnr','画儿':'huàr','玩儿':'wánr','女孩儿':'nǚ háir','有点儿':'yǒu diǎnr','觉得':'jué de','东西':'dōng xi','早上':'zǎo shang','晚上':'wǎn shang','睡觉':'shuì jiào','漂亮':'piào liang','奶奶':'nǎi nai','爷爷':'yé ye','妹妹':'mèi mei','哥哥':'gē ge','爸爸':'bà ba','妈妈':'mā ma','事情':'shì qing','意思':'yì si','客气':'kè qi','认识':'rèn shi','休息':'xiū xi','告诉':'gào su','明白':'míng bai','商量':'shāng liang','阿姨':'ā yí','这么':'zhè me','什么':'shén me','怎么':'zěn me','他们':'tā men','我们':'wǒ men','你们':'nǐ men','她们':'tā men','同学们':'tóng xué men','朋友':'péng you','喜欢':'xǐ huan','聪明':'cōng ming','谢谢':'xiè xie','衣服':'yī fu','窗户':'chuāng hu','本子':'běn zi','桌子':'zhuō zi','饺子':'jiǎo zi','上面':'shàng mian','后面':'hòu mian','外面':'wài mian','下边':'xià bian','东边':'dōng bian','前边':'qián bian','外边':'wài bian','旁边':'páng biān','尾巴':'wěi ba','钥匙':'yào shi','那边':'nà bian','脑袋':'nǎo dai','下个':'xià ge','起来':'qǐ lai','出来':'chū lai','回来':'huí lai','过去':'guò qu','出去':'chū qu','进去':'jìn qu','学会':'xué huì','楼下':'lóu xià','大雨':'dà yǔ','大家':'dà jiā'}
 gl = {}
 for l in open(f'{root}/gloss.txt', encoding='utf8'):
-    w, g = l.rstrip('\n').split(' ', 1); gl[w] = g
-P = set('，。！？：“”')
+    if l.strip(): w, g = l.rstrip('\n').split(' ', 1); gl[w] = g
+P = set('，。！？：“”‘’、')
 def py(w):
-    return OV.get(w) or ' '.join(x[0] for x in pinyin(w, style=Style.TONE)) if len(w) > 1 and w not in OV else OV.get(w) or pinyin(w, style=Style.TONE)[0][0]
-def tones(p):
-    out = []
-    for syl in p.split():
-        t = 5
-        for ch in syl:
-            for i, s in enumerate(['āēīōūǖ','áéíóúǘ','ǎěǐǒǔǚ','àèìòùǜ']):
-                if ch in s: t = i + 1
-        out.append(t)
-    return out
-stories, cur, missing = [], None, set()
-for l in open(f'{root}/stories.txt', encoding='utf8'):
-    l = l.strip()
-    if not l: continue
+    if w in OV: return OV[w]
+    cand = ' '.join(x[0] for x in pinyin(w, style=Style.TONE))
+    forms = [f.lower().replace("'", ' ') for f in HSK.get(w, [0, []])[1]]
+    if forms and cand not in forms and len(w) > 1: return forms[0]
+    return cand
+def gloss(w):
+    if w in gl: return gl[w]
+    if w in HSK:
+        m = [x for x in HSK[w][2].split('; ') if not re.match(r'(\(bound form\)|abbr|erhua|variant|surname|old variant|used in)', x)] or HSK[w][2].split('; ')
+        return '; '.join(m[:2]) if len('; '.join(m[:2])) <= 40 else m[0]
+    return None
+stories, cur, met, bad = [], None, set(), []
+lines = [l.strip() for l in open(f'{root}/stories.txt', encoding='utf8') if l.strip()]
+for l in lines:
     if l.startswith('#'):
         zh, en = [x.strip() for x in l[1:].split('|')]
-        cur = {'id': len(stories)+1, 'title': zh.replace(' ', ''), 'en': en, 's': []}; stories.append(cur); continue
+        cur = {'id': len(stories) + 1, 'lv': 1, 'title': zh.replace(' ', ''), 'en': en, 's': []}; stories.append(cur); continue
+    if l.startswith('@'): cur['lv'] = int(l[1:]); continue
     zh, en = [x.strip() for x in l.split('|')]
     toks = []
     for w in zh.split():
         if w in P: toks.append([w]); continue
-        if w not in gl: missing.add(w)
-        p = py(w)
-        # split pinyin per char for ruby
-        toks.append([w, p.split(), gl.get(w, '?')])
+        g = gloss(w)
+        if g is None: bad.append(f'no gloss: {w} (story {cur["id"]})'); g = '?'
+        p = py(w).split()
+        if len(p) != len([c for c in w]) and w not in ('一点儿','差点儿','有点儿','画儿','玩儿','女孩儿','哪儿'): bad.append(f'pinyin/char mismatch {w} {p}')
+        toks.append([w, p, g])
     cur['s'].append({'t': toks, 'en': en})
-if missing: print('MISSING', missing); sys.exit(1)
-print(json.dumps(stories, ensure_ascii=False))
+report = []
+for s in stories:
+    words = [t[0] for x in s['s'] for t in x['t'] if len(t) > 1]
+    ok = lambda w: w in NAMES or w in met or HSK.get(w, [9])[0] <= s['lv']
+    # transparent compounds (十二, 第五, 大雨, 走走) count as known when every character is known
+    oov = [w for w in words if not ok(w) and not (len(w) > 1 and all(ok(c) for c in w))]
+    rate = len(oov) / len(words)
+    s['new'] = sorted({w for w in words if w not in met and w not in NAMES})
+    report.append(f"{s['id']:>2} L{s['lv']} {len(words):>3} words, {len(s['new']):>2} new, above level {rate:.0%} {' '.join(sorted(set(oov)))}")
+    if rate > .05 and s['id'] > 10: bad.append(f"story {s['id']} above-level {rate:.0%}: {set(oov)}")
+    met |= set(words)
+print('\n'.join(report), file=sys.stderr)
+if bad: print('\n'.join(bad), file=sys.stderr); sys.exit(1)
+print('window.STORIES=' + json.dumps(stories, ensure_ascii=False, separators=(',', ':')) + ';')

@@ -65,3 +65,320 @@
 大白 吃 了 很 多 。 | Dabai ate a lot.
 “ 米米 ， 你 做 的 菜 太 好吃 了 ！ ” | "Mimi, the food you made is so delicious!"
 米米 笑 了 。 | Mimi smiled.
+# 新 朋友 | A new friend
+@ 1
+米米 家 旁边 有 一 个 新 房子 。 | There is a new house next to Mimi's home.
+今天 ， 一 个 女孩儿 来 了 。 | Today, a girl came.
+女孩儿 说 ： “ 你好 ！ 我 叫 小月 。 ” | The girl says: "Hello! My name is Xiaoyue."
+米米 说 ： “ 你好 ！ 我 叫 米米 。 ” | Mimi says: "Hello! My name is Mimi."
+小月 问 ： “ 你 是 猫 吗 ？ ” | Xiaoyue asks: "Are you a cat?"
+“ 是 ， 我 是 一 只 会 说话 的 猫 。 ” | "Yes, I'm a cat who can talk."
+小月 笑 了 ： “ 太 好 了 ！ ” | Xiaoyue laughed: "That's great!"
+# 小月 的 学校 | Xiaoyue's school
+@ 1
+小月 是 小学生 。 | Xiaoyue is a primary school student.
+她 的 学校 不 远 ， 在 马路 东边 。 | Her school isn't far, it's on the east side of the road.
+她 每天 早上 八 点 上学 。 | She goes to school at eight every morning.
+她 喜欢 上 汉语 课 ， 也 喜欢 写 汉字 。 | She likes Chinese class, and she also likes writing characters.
+下午 四 点 ， 她 放学 回家 。 | At four in the afternoon, she gets out of school and goes home.
+米米 在 门口 等 她 。 | Mimi waits for her at the door.
+# 下雨 天 | A rainy day
+@ 1
+今天 天气 不 好 ， 下雨 了 。 | The weather is bad today, it's raining.
+小月 没有 去 外边 玩儿 。 | Xiaoyue didn't go outside to play.
+米米 问 她 ： “ 你 想 做 什么 ？ ” | Mimi asks her: "What do you want to do?"
+“ 我 想 看 电影 。 ” | "I want to watch a movie."
+她们 一起 坐 在 床 上 看 电影 。 | They sit on the bed together and watch a movie.
+电影 很 好看 ， 米米 也 很 喜欢 。 | The movie is very good, and Mimi likes it too.
+# 生病 了 | Sick
+@ 1
+大白 今天 没有 来 。 | Dabai didn't come today.
+米米 打 电话 问 他 ： “ 你 怎么 了 ？ ” | Mimi calls and asks him: "What's wrong?"
+“ 我 生病 了 ， 身体 不 好 。 ” | "I'm sick, I don't feel well."
+“ 你 去 医院 了 吗 ？ ” | "Did you go to the hospital?"
+“ 去 了 。 医生 说 我 要 多 休息 。 ” | "I did. The doctor says I need to rest a lot."
+米米 说 ： “ 好 ， 我 明天 去 看 你 。 ” | Mimi says: "OK, I'll come see you tomorrow."
+# 送 水果 | Bringing fruit
+@ 1
+第二 天 ， 米米 去 商店 买 水果 。 | The next day, Mimi goes to the shop to buy fruit.
+她 买 了 苹果 ， 还 买 了 牛奶 。 | She bought apples, and she also bought milk.
+她 来到 大白 家 ， 打开 门 。 | She arrives at Dabai's home and opens the door.
+大白 在 床 上 睡觉 。 | Dabai is sleeping in bed.
+米米 没有 叫 他 ， 在 桌子 上 放 了 水果 。 | Mimi doesn't wake him; she puts the fruit on the table.
+大白 起床 了 ， 看见 了 水果 ， 非常 高兴 。 | Dabai gets up, sees the fruit and is very happy.
+# 找 书包 | Looking for the backpack
+@ 1
+早上 ， 小月 要 上学 了 。 | In the morning, Xiaoyue has to go to school.
+“ 我 的 书包 呢 ？ ” 她 问 。 | "Where's my backpack?" she asks.
+她 找 了 半 天 ， 没有 找到 。 | She looked for a long time and didn't find it.
+米米 说 ： “ 桌子 下边 有 一 个 包 。 ” | Mimi says: "There's a bag under the table."
+小月 看 了 看 ： “ 对 ！ 是 我 的 书包 ！ ” | Xiaoyue takes a look: "Yes! It's my backpack!"
+“ 谢谢 你 ， 米米 ！ ” | "Thank you, Mimi!"
+“ 不客气 。 快 走 吧 ！ ” | "You're welcome. Hurry up and go!"
+# 米米 的 一 天 | Mimi's day
+@ 1
+米米 早上 九 点 起床 。 | Mimi gets up at nine in the morning.
+她 先 吃 早饭 ， 再 喝 水 。 | She eats breakfast first, then drinks some water.
+上午 ， 她 在 家 看 书 。 | In the morning, she reads at home.
+中午 十二 点 ， 她 吃 午饭 。 | At twelve noon, she eats lunch.
+下午 ， 她 睡觉 。 | In the afternoon, she sleeps.
+晚上 ， 她 和 小月 一起 玩儿 。 | In the evening, she plays with Xiaoyue.
+米米 觉得 ， 做 猫 真 好 ！ | Mimi thinks being a cat is really nice!
+# 坐 火车 | Taking the train
+@ 1
+放假 了 ， 小月 一 家 人 要 去 看 奶奶 。 | The holiday has started; Xiaoyue's family is going to visit grandma.
+奶奶 家 很 远 ， 他们 坐 火车 去 。 | Grandma's home is far, so they go by train.
+米米 也 去 ， 她 在 小月 的 包 里 。 | Mimi goes too; she's in Xiaoyue's bag.
+火车 上 人 很 多 。 | There are many people on the train.
+米米 不 能 说话 ， 也 不 能 出来 。 | Mimi can't talk, and she can't come out.
+五 个 小时 以后 ， 他们 到 了 。 | Five hours later, they arrived.
+米米 说 ： “ 太 累 了 ！ ” | Mimi says: "So tired!"
+# 奶奶 | Grandma
+@ 1
+奶奶 六十 岁 了 ， 身体 很 好 。 | Grandma is sixty years old, and she's very healthy.
+她 的 家 在 山 下 ， 门口 有 很 多 花 。 | Her home is at the foot of a mountain, with lots of flowers by the door.
+奶奶 做 了 很 多 菜 ： 鸡蛋 、 米饭 、 鱼 和 肉 。 | Grandma made lots of food: eggs, rice, fish and meat.
+米米 吃 了 很 多 鱼 。 | Mimi ate a lot of fish.
+奶奶 说 ： “ 这 只 猫 真 能 吃 ！ ” | Grandma says: "This cat can really eat!"
+他们 都 笑 了 。 | They all laughed.
+# 爬 山 | Up the mountain
+@ 1
+第二 天 ， 天气 很 好 。 | The next day, the weather is very good.
+小月 和 爸爸 去 山 上 。 | Xiaoyue and dad go up the mountain.
+米米 走 在 前边 ， 走 得 很 快 。 | Mimi walks in front, walking very fast.
+山 上 有 很 多 树 ， 风 也 很 大 。 | There are many trees on the mountain, and the wind is strong.
+他们 走 了 两 个 小时 。 | They walked for two hours.
+在 山 上 ， 他们 看见 了 奶奶 的 家 ， 很 小 。 | On the mountain, they saw grandma's home; it looked very small.
+# 回家 | Going home
+@ 1
+星期天 ， 他们 要 回家 了 。 | On Sunday, they have to go home.
+奶奶 送 他们 到 车站 。 | Grandma takes them to the station.
+“ 奶奶 ， 再见 ！ 明年 我们 再 来 ！ ” | "Bye, grandma! We'll come again next year!"
+奶奶 给 了 米米 一 条 鱼 。 | Grandma gave Mimi a fish.
+米米 在 火车 上 吃 了 。 | Mimi ate it on the train.
+小月 说 ： “ 米米 ， 你 太 喜欢 吃 了 ！ ” | Xiaoyue says: "Mimi, you love eating too much!"
+# 大白 的 工作 | Dabai's job
+@ 1
+大白 有 一 个 工作 。 | Dabai has a job.
+他 在 一 个 饭店 门口 工作 。 | He works at the door of a restaurant.
+每天 ， 很 多 人 来 饭店 吃饭 。 | Every day, lots of people come to the restaurant to eat.
+大白 说 ： “ 你们 好 ！ 请 进 ！ ” | Dabai says: "Hello! Please come in!"
+很 多 人 都 认识 他 ， 也 都 喜欢 他 。 | Lots of people know him, and they all like him.
+晚上 ， 饭店 的 人 给 他 很 多 肉 。 | In the evening, the restaurant people give him lots of meat.
+# 新年 | New Year
+@ 1
+新年 到 了 ， 外边 很 冷 。 | New Year has come, and it's cold outside.
+小月 一 家 人 在 家 包 饺子 。 | Xiaoyue's family is making dumplings at home.
+大白 也 来 了 ， 他 拿 来 了 水果 。 | Dabai came too, and he brought fruit.
+晚上 十二 点 ， 大家 说 ： “ 新年 好 ！ ” | At midnight, everyone says: "Happy New Year!"
+米米 说 ： “ 今年 我 要 学 写 汉字 ！ ” | Mimi says: "This year I'm going to learn to write characters!"
+大白 说 ： “ 我 要 少 吃 肉 。 ” | Dabai says: "I'm going to eat less meat."
+大家 都 笑 了 。 | Everyone laughed.
+# 写 汉字 | Writing characters
+@ 1
+米米 想 学 写 汉字 。 | Mimi wants to learn to write characters.
+小月 给 了 她 一 个 本子 。 | Xiaoyue gave her a notebook.
+米米 先 写 “ 一 ” ， 写 对 了 。 | Mimi first writes "one" and gets it right.
+再 写 “ 二 ” 和 “ 三 ” ， 也 写 对 了 。 | Then she writes "two" and "three", also right.
+“ 猫 ” 字 太 难 写 了 ！ | The character for "cat" is too hard to write!
+米米 写 了 十 次 ， 还是 写 错 了 。 | Mimi wrote it ten times and still got it wrong.
+她 说 ： “ 没关系 ， 明天 再 写 。 ” | She says: "Never mind, I'll write it again tomorrow."
+# 米米 去 上学 | Mimi goes to school
+@ 2
+一 天 早上 ， 米米 跟 小月 一起 去 学校 。 | One morning, Mimi goes to school with Xiaoyue.
+她 在 小月 的 书包 里 ， 一 句 话 也 不 说 。 | She's in Xiaoyue's backpack and doesn't say a word.
+上课 的 时候 ， 王老师 问 ： “ 谁 知道 这 个 字 ？ ” | During class, Teacher Wang asks: "Who knows this character?"
+没有 人 回答 。 | No one answers.
+书包 里 有 一 个 声音 ： “ 是 ‘ 猫 ’ ！ ” | A voice comes from the backpack: "It's 'cat'!"
+同学们 都 看 小月 ， 小月 的 脸 红 了 。 | The classmates all look at Xiaoyue, and her face turns red.
+王老师 笑 着 说 ： “ 对 ， 很 好 。 ” | Teacher Wang says with a smile: "Correct, very good."
+# 王老师 的 问题 | Teacher Wang's question
+@ 2
+下课 以后 ， 王老师 叫 小月 去 办公室 。 | After class, Teacher Wang calls Xiaoyue to the office.
+“ 刚才 是 谁 在 说话 ？ ” 王老师 问 。 | "Who was talking just now?" Teacher Wang asks.
+小月 不 知道 怎么 回答 。 | Xiaoyue doesn't know how to answer.
+这 时候 ， 米米 从 书包 里 出来 了 。 | At this moment, Mimi comes out of the backpack.
+“ 老师 好 ， 是 我 。 对不起 。 ” | "Hello, teacher, it was me. Sorry."
+王老师 看 了 她 很 长 时间 。 | Teacher Wang looks at her for a long time.
+然后 他 说 ： “ 你 想 上课 吗 ？ ” | Then he says: "Do you want to take classes?"
+# 第一 次 考试 | The first test
+@ 2
+米米 现在 每天 都 去 上课 。 | Mimi now goes to class every day.
+今天 有 一 个 汉语 考试 。 | Today there is a Chinese test.
+考试 前 ， 米米 非常 紧张 。 | Before the test, Mimi is very nervous.
+小月 对 她 说 ： “ 没 问题 ， 你 准备 得 很 好 。 ” | Xiaoyue says to her: "Don't worry, you prepared well."
+考试 不 太 难 ， 可是 米米 写 字 很 慢 。 | The test isn't too hard, but Mimi writes slowly.
+一 个 星期 以后 ， 成绩 出来 了 。 | A week later, the results came out.
+米米 考 了 九十 分 ！ | Mimi scored ninety points!
+# 运动 会 | Sports day
+@ 2
+学校 要 开 运动会 了 。 | The school is going to hold a sports day.
+大白 也 来 看 ， 他 跑 得 最 快 。 | Dabai comes to watch too; he runs the fastest.
+可是 大白 不 是 学生 ， 不 能 参加 。 | But Dabai isn't a student, so he can't take part.
+米米 也 参加 了 ， 她 要 跑 一百 米 。 | Mimi took part too; she's running 100 meters.
+她 的 腿 很 短 ， 跑 得 不 快 。 | Her legs are short, so she doesn't run fast.
+可是 她 一直 跑 ， 没有 停 。 | But she kept running and didn't stop.
+最后 她 是 第五 ， 大家 都 说 ： “ 米米 ， 真 好 ！ ” | She came fifth, and everyone said: "Mimi, well done!"
+# 小月 的 妹妹 | Xiaoyue's little sister
+@ 2
+小月 有 一 个 妹妹 ， 叫 小星 。 | Xiaoyue has a little sister called Xiaoxing.
+小星 三 岁 ， 非常 可爱 。 | Xiaoxing is three and very cute.
+她 最 喜欢 跟 米米 玩儿 。 | She likes playing with Mimi most of all.
+可是 她 常常 拉 米米 的 尾巴 。 | But she often pulls Mimi's tail.
+米米 说 ： “ 小星 ， 别 拉 了 ， 很 疼 ！ ” | Mimi says: "Xiaoxing, stop pulling, it hurts!"
+小星 大叫 ： “ 猫 会 说话 ！ ” | Xiaoxing shouts: "The cat can talk!"
+从 那 天 起 ， 她 再 也 不 拉 了 。 | From that day on, she never pulled it again.
+# 去 公园 | To the park
+@ 2
+周末 天气 很 好 ， 阳光 很 好 。 | The weekend weather is nice and sunny.
+大家 一起 去 公园 。 | Everyone goes to the park together.
+公园 里 有 一 个 湖 ， 湖 边 有 很 多 人 。 | There's a lake in the park, and many people by the lake.
+有 的 人 在 跑步 ， 有 的 人 在 唱歌 。 | Some people are running, some are singing.
+大白 看见 了 一 只 鸟 ， 就 去 追 。 | Dabai saw a bird and went to chase it.
+鸟 飞 走 了 ， 大白 掉 进 了 湖 里 。 | The bird flew off, and Dabai fell into the lake.
+大白 出来 的 时候 ， 一点儿 也 不 白 了 。 | When Dabai came out, he wasn't white at all.
+# 洗澡 | Bath time
+@ 2
+大白 回家 以后 ， 小月 要 给 他 洗澡 。 | After Dabai gets home, Xiaoyue wants to give him a bath.
+大白 不 喜欢 洗澡 ， 他 跑 到 床 下边 。 | Dabai doesn't like baths; he runs under the bed.
+米米 说 ： “ 你 这么 脏 ， 必须 洗 ！ ” | Mimi says: "You're so dirty, you must wash!"
+大白 说 ： “ 那 你 为什么 不 洗 ？ ” | Dabai says: "Then why don't you wash?"
+“ 因为 猫 自己 会 洗 。 ” | "Because cats can wash themselves."
+最后 ， 大白 洗 了 澡 ， 又 白 又 干净 。 | In the end, Dabai had a bath and was white and clean again.
+# 米米 的 手机 | Mimi's phone
+@ 2
+米米 想 要 一 个 手机 。 | Mimi wants a phone.
+“ 猫 要 手机 做 什么 ？ ” 妈妈 问 。 | "What does a cat need a phone for?" Mom asks.
+“ 我 想 给 大白 发 信息 ， 还 想 上网 。 ” | "I want to send Dabai messages, and I want to go online."
+妈妈 想 了 想 ， 给 了 她 一 个 旧 手机 。 | Mom thought about it and gave her an old phone.
+米米 很 快 就 学会 了 。 | Mimi learned very quickly.
+可是 晚上 她 一直 看 手机 ， 不 睡觉 。 | But at night she kept looking at the phone and didn't sleep.
+第二 天 ， 手机 又 回到 了 妈妈 那里 。 | The next day, the phone went back to Mom.
+# 生日 礼物 | The birthday present
+@ 2
+下个 星期 是 小月 的 生日 。 | Next week is Xiaoyue's birthday.
+米米 想 送 她 一 个 礼物 。 | Mimi wants to give her a present.
+可是 米米 没有 钱 。 | But Mimi has no money.
+大白 说 ： “ 你 可以 自己 做 一 个 。 ” | Dabai says: "You can make one yourself."
+米米 画 了 一 张 画儿 ， 上面 有 小月 、 大白 和 她 自己 。 | Mimi drew a picture with Xiaoyue, Dabai and herself in it.
+小月 看见 以后 ， 高兴 得 哭 了 。 | When Xiaoyue saw it, she cried with happiness.
+她 说 ： “ 这 是 我 最 喜欢 的 礼物 ！ ” | She says: "This is my favorite present!"
+# 迷路 | Lost
+@ 2
+一 天 下午 ， 米米 一 个 人 出去 走走 。 | One afternoon, Mimi goes out for a walk alone.
+她 走 了 很 远 ， 到 了 一 条 不 认识 的 街 。 | She walked far and reached a street she didn't know.
+天 黑 了 ， 她 找 不 到 回家 的 路 。 | It got dark, and she couldn't find the way home.
+她 问 一 个 老 爷爷 ： “ 请问 ， 北京 路 怎么 走 ？ ” | She asks an old man: "Excuse me, how do I get to Beijing Road?"
+爷爷 先 没 说话 ， 然后 笑 了 。 | The old man didn't speak at first, then laughed.
+“ 一直 往 前 走 ， 到 第二 个 路口 往 左 。 ” | "Go straight ahead, and at the second crossing turn left."
+米米 回到 家 的 时候 ， 小月 正在 门口 等 她 。 | When Mimi got home, Xiaoyue was waiting for her at the door.
+# 冬天 | Winter
+@ 2
+冬天 来 了 ， 北京 下 雪 了 。 | Winter has come, and it's snowing in Beijing.
+外面 都 是 白色 的 。 | Everything outside is white.
+大白 在 雪 里 跑 来 跑 去 ， 大家 都 看 不 见 他 。 | Dabai runs around in the snow, and nobody can see him.
+米米 怕 冷 ， 不 想 出去 。 | Mimi doesn't like the cold and doesn't want to go out.
+她 坐 在 窗户 旁边 ， 喝 热 牛奶 。 | She sits by the window drinking hot milk.
+“ 冬天 最 好 的 地方 是 家 。 ” 她 说 。 | "The best place in winter is home," she says.
+# 去 上海 | Going to Shanghai
+@ 3
+小月 的 爸爸 要 去 上海 出差 。 | Xiaoyue's dad has to go to Shanghai on a business trip.
+他 说 可以 带 小月 和 米米 一起 去 。 | He says he can take Xiaoyue and Mimi along.
+大白 太 大 了 ， 不 能 坐 飞机 ， 只好 留 在 家 里 。 | Dabai is too big to fly, so he has to stay home.
+在 机场 ， 米米 第一 次 看见 这么 多 飞机 。 | At the airport, Mimi sees so many planes for the first time.
+飞机 起飞 的 时候 ， 她 有点儿 害怕 。 | When the plane takes off, she's a little scared.
+两 个 多 小时 以后 ， 他们 到 了 上海 。 | A little over two hours later, they arrived in Shanghai.
+上海 比 北京 热 ， 而且 有 很 多 高 楼 。 | Shanghai is hotter than Beijing, and it has lots of tall buildings.
+# 宾馆 | The hotel
+@ 3
+他们 住 在 一 个 宾馆 里 ， 房间 在 二十 层 。 | They stay in a hotel, and their room is on the twentieth floor.
+从 窗户 可以 看见 整个 城市 。 | From the window you can see the whole city.
+服务员 说 ： “ 对不起 ， 我们 这里 不 能 带 动物 。 ” | The staff member says: "Sorry, animals aren't allowed here."
+小月 很 着急 。 | Xiaoyue is very worried.
+米米 马上 说 ： “ 我 不 是 动物 ， 我 是 客人 。 ” | Mimi immediately says: "I'm not an animal, I'm a guest."
+服务员 看 了 她 一会儿 ， 然后 说 ： “ 欢迎 ！ ” | The staff member looks at her for a while, then says: "Welcome!"
+# 外滩 | The Bund
+@ 3
+晚上 ， 爸爸 带 她们 去 外滩 。 | In the evening, dad takes them to the Bund.
+河 对面 的 楼 都 亮 了 ， 非常 漂亮 。 | The buildings across the river are all lit up, very beautiful.
+很 多 游客 在 拍照 。 | Many tourists are taking photos.
+一 个 外国 人 用 汉语 问 小月 ： “ 能 帮 我们 拍 一 张 照片 吗 ？ ” | A foreigner asks Xiaoyue in Chinese: "Could you take a photo for us?"
+小月 拍 完 以后 ， 那 个 人 看见 了 米米 。 | After Xiaoyue takes it, the man notices Mimi.
+“ 你 的 猫 也 想 拍照 吗 ？ ” | "Does your cat want a photo too?"
+米米 说 ： “ 当然 ！ ” 那 个 人 的 手机 掉 在 了 地上 。 | Mimi says: "Of course!" The man's phone fell to the ground.
+# 下雨 的 早上 | A rainy morning
+@ 3
+第二 天 早上 ， 上海 下 起 了 大雨 。 | The next morning, it starts pouring in Shanghai.
+爸爸 去 开会 了 ， 小月 和 米米 留 在 宾馆 。 | Dad went to a meeting; Xiaoyue and Mimi stay at the hotel.
+她们 本来 想 出去 玩儿 ， 可是 忘 了 带 伞 。 | They had planned to go out, but they forgot to bring an umbrella.
+小月 去 楼下 的 商店 买 伞 。 | Xiaoyue goes to the shop downstairs to buy an umbrella.
+回来 的 时候 ， 她 发现 米米 不 见 了 ！ | When she comes back, she finds that Mimi is gone!
+桌子 上 只 有 一 张 纸 ： “ 我 去 找 鱼 了 。 ” | On the table there's only a note: "I went to look for fish."
+# 找 米米 | Looking for Mimi
+@ 3
+小月 马上 给 爸爸 打 电话 。 | Xiaoyue immediately calls dad.
+爸爸 说 ： “ 别 着急 ， 她 一定 在 附近 。 ” | Dad says: "Don't worry, she must be nearby."
+小月 拿 着 伞 ， 一 条 街 一 条 街 地 找 。 | Holding the umbrella, Xiaoyue searches street by street.
+她 问 了 很 多 人 ， 都 说 没 看见 。 | She asked many people, and they all said they hadn't seen her.
+最后 ， 一 个 卖 鱼 的 阿姨 说 ： | Finally, a woman selling fish says:
+“ 刚才 有 一 只 猫 问 我 鱼 多少 钱 一 斤 。 ” | "Just now a cat asked me how much the fish was per jin."
+“ 她 往 那边 去 了 ， 去 了 一 个 饭馆 。 ” | "She went that way, into a restaurant."
+# 饭馆 里 | In the restaurant
+@ 3
+小月 跑 进 饭馆 ， 看见 米米 正 坐 在 桌子 旁边 。 | Xiaoyue runs into the restaurant and sees Mimi sitting at a table.
+桌子 上 有 一 大 盘 鱼 。 | There's a big plate of fish on the table.
+老板 说 ： “ 这 只 猫 说 她 的 朋友 会 来 付 钱 。 ” | The owner says: "This cat said her friend would come and pay."
+小月 又 生气 又 想 笑 。 | Xiaoyue is both angry and wants to laugh.
+“ 米米 ， 你 为什么 一 个 人 出来 ？ ” | "Mimi, why did you go out on your own?"
+“ 因为 上海 的 鱼 很 有名 ， 我 必须 尝尝 。 ” | "Because Shanghai fish is famous, I had to try it."
+最后 ， 她们 一起 把 鱼 吃 完 了 。 | In the end, they finished the fish together.
+# 回 北京 | Back to Beijing
+@ 3
+三 天 很 快 就 过去 了 。 | Three days passed quickly.
+回 北京 的 飞机 上 ， 米米 一直 在 睡觉 。 | On the plane back to Beijing, Mimi slept the whole time.
+到 家 的 时候 ， 大白 在 门口 等 她们 。 | When they got home, Dabai was waiting for them at the door.
+他 问 ： “ 上海 怎么样 ？ ” | He asks: "How was Shanghai?"
+米米 说 ： “ 楼 很 高 ， 鱼 很 好吃 ， 可是 没有 你 。 ” | Mimi says: "The buildings are tall and the fish is delicious, but you weren't there."
+大白 听 了 ， 尾巴 一直 动 。 | When Dabai heard that, his tail kept wagging.
+# 米米 的 日记 | Mimi's diary
+@ 3
+米米 决定 每天 写 日记 。 | Mimi decides to write a diary every day.
+她 用 汉字 写 ， 不 会 的 字 就 查 词典 。 | She writes in characters, and looks up the ones she doesn't know in the dictionary.
+第一 天 ， 她 只 写 了 一 句 话 。 | On the first day, she only wrote one sentence.
+一 个 月 以后 ， 她 能 写 一 整 页 了 。 | A month later, she could write a whole page.
+王老师 看 了 她 的 日记 ， 说 ： “ 你 进步 很 大 。 ” | Teacher Wang reads her diary and says: "You've improved a lot."
+米米 发现 ， 只要 每天 坚持 ， 难 的 事情 也 会 变 容易 。 | Mimi realizes that if you keep at it every day, hard things become easy too.
+# 大白 的 秘密 | Dabai's secret
+@ 3
+最近 大白 每天 晚上 都 出去 ， 很 晚 才 回来 。 | Lately Dabai goes out every night and comes back very late.
+米米 觉得 很 奇怪 。 | Mimi finds it very strange.
+一 天 晚上 ， 她 跟 在 大白 后面 。 | One night, she follows Dabai.
+大白 走 进 了 一 个 小 公园 。 | Dabai walks into a small park.
+公园 里 有 一 只 小 狗 ， 又 瘦 又 冷 。 | In the park there's a little dog, thin and cold.
+大白 把 自己 的 晚饭 给 了 它 。 | Dabai gives it his own dinner.
+米米 没有 说话 ， 心 里 很 感动 。 | Mimi didn't say anything, but she was very moved.
+# 新 家人 | A new family member
+@ 3
+第二 天 ， 米米 把 这 件 事 告诉 了 小月 。 | The next day, Mimi told Xiaoyue about it.
+小月 跟 爸爸 妈妈 商量 了 很 久 。 | Xiaoyue talked it over with mom and dad for a long time.
+妈妈 说 ： “ 养 狗 很 累 ， 你 要 负责 。 ” | Mom says: "Raising a dog is tiring; you'll have to be responsible."
+小月 说 ： “ 没 问题 ， 我 每天 带 它 出去 ， 给 它 洗澡 。 ” | Xiaoyue says: "No problem, I'll take it out every day and give it baths."
+那 天 晚上 ， 大家 一起 去 公园 ， 把 小 狗 带 回家 。 | That night, everyone went to the park together and brought the little dog home.
+他们 给 它 起 了 个 名字 ， 叫 “ 小黑 ” 。 | They gave it a name: "Xiaohei".
+大白 说 ： “ 现在 我 是 哥哥 了 。 ” | Dabai says: "Now I'm a big brother."
+# 教 小黑 | Teaching Xiaohei
+@ 3
+小黑 什么 都 不 会 ， 也 不 会 说话 。 | Xiaohei can't do anything, and can't talk either.
+米米 决定 当 它 的 老师 。 | Mimi decides to be its teacher.
+“ 先 学 声调 。 第一 个 声调 是 平 的 ， 第四 个 往 下 。 ” | "First learn the tones. The first tone is flat, the fourth goes down."
+小黑 只 会 说 “ 汪 ” 。 | Xiaohei can only say "woof".
+米米 说 ： “ 很 好 ， ‘ 汪 ’ 是 第一 个 ， 你 说 得 很 对 ！ ” | Mimi says: "Very good, 'wang' is the first one, you said it right!"
+大家 都 笑 了 ， 只有 米米 很 认真 。 | Everyone laughed; only Mimi was serious.
+# 春天 | Spring
+@ 3
+冬天 过去 了 ， 春天 来 了 。 | Winter is over, and spring has come.
+公园 里 的 花 都 开 了 ， 树 也 绿 了 。 | The flowers in the park have all bloomed, and the trees are green.
+小月 、 米米 、 大白 和 小黑 一起 去 公园 散步 。 | Xiaoyue, Mimi, Dabai and Xiaohei go for a walk in the park together.
+米米 想 起 一 年 前 ， 她 一 个 汉字 也 不 会 写 。 | Mimi remembers that a year ago, she couldn't write a single character.
+现在 ， 她 可以 读 书 、 写 日记 ， 还 能 教 小黑 。 | Now she can read books, write a diary, and even teach Xiaohei.
+她 对 自己 说 ： “ 学 东西 ， 慢 一点儿 没关系 ， 重要 的 是 每天 都 学 。 ” | She says to herself: "When learning, going slowly is fine; what matters is learning every day."

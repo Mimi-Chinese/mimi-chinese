@@ -175,3 +175,14 @@ button.w:hover{background:var(--wash)}
 .legend{display:flex;justify-content:center;gap:16px;font-size:13px;color:var(--soft);margin-top:10px;flex-wrap:wrap}
 .note{font-size:13px;color:var(--soft);text-align:center;margin-top:16px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.btn.ghost2{background:var(--wash);color:var(--ink)}
+.radio{max-width:720px;margin:auto;padding:max(28px,env(safe-area-inset-top)) 20px;text-align:center}
+.radio .k{color:var(--soft);font-size:14px}
+.rline{font:clamp(30px,8vw,44px)/1.2 var(--hz);font-weight:500;display:flex;flex-wrap:wrap;justify-content:center;row-gap:12px;margin:40px 0 10px;min-height:30vh;align-content:center}
+.rline .py{font-size:15px}
+.ren{color:var(--soft);font-size:17px;min-height:3em}
+.rbar{height:6px;background:var(--wash);border-radius:3px;overflow:hidden;margin:16px 0 22px}
+.rbar span{display:block;height:100%;background:var(--brand)}
+.rctl{display:flex;align-items:center;justify-content:center;gap:28px}
+.rctl .listen{margin:0}
