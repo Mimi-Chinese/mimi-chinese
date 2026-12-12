@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mimi Chinese</title>
+<meta name="claude:search" content="A Chinese learning app prototype for English speakers. Read short beginner stories about a cat named Mimi with audio and tone-coloured pinyin, tap words to save them as spaced-repetition review cards, and train Mandarin tones by drawing the pitch shape with your finger. Bold vermilion and ink look with brush lettering, a moon that fills with weekly study hours instead of a streak.">
+<meta name="theme-color" content="#ff4b2b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@600;700&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"><div class="empty"><b>读</b>Loading…</div></main>
+
+<nav class="dock" aria-label="Main">
+ <button id="d-home" data-go="home"><b>读</b><small>Stories</small></button>
+ <button id="d-review" data-go="review"><b>记</b><small>Review</small><span class="badge hide" id="due"></span></button>
+ <button id="d-tones" data-go="tones"><b>声</b><small>Tones</small></button>
+</nav>
+
+<aside class="drawer" id="drawer" aria-live="polite">
+ <button class="icon x" id="dx" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+ <div class="chop" id="chop">存</div>
+ <div class="hzbig" id="dhz"></div>
+ <div class="pyb" id="dpy"></div>
+ <div class="gl" id="dgl"></div>
+ <div class="row">
+  <button class="btn ghost" id="dplay"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg>Hear it</button>
+  <button class="btn red" id="dsave">Save to review</button>
+ </div>
+</aside>
+
+<script src="stories.js"></script>
+<script src="fsrs.js"></script>
+<script src="app.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body>
+</html>

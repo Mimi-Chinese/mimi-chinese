@@ -1,0 +1,286 @@
+{
+const S = window.STORIES, $ = s => document.querySelector(s), app = $('#app');
+const COLORS = ['var(--t1)','var(--t2)','var(--t3)','var(--t4)'];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- state (on device) ---------- */
+const KEY = 'mimi-zh-v1';
+let st = {cards:{}, done:{}, time:{}, py:'all', tint:false, rate:0.8, goal:10};
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const revive = c => { c.due = new Date(c.due); if (c.last_review) c.last_review = new Date(c.last_review); return c; };
+Object.values(st.cards).forEach(x => revive(x.card));
+
+/* ---------- FSRS ---------- */
+const F = FSRS.fsrs(), R = FSRS.Rating;
+const known = w => Object.values(st.cards).some(x => x.w === w && x.card.state === 2);
+const dueList = () => Object.values(st.cards).filter(x => x.card.due <= new Date()).sort((a, b) => a.card.due - b.card.due);
+const ival = d => { const m = (d - Date.now()) / 6e4; return m < 60 ? Math.max(1, Math.round(m)) + 'm' : m < 1440 ? Math.round(m / 60) + 'h' : Math.round(m / 1440) + 'd'; };
+
+/* ---------- speech (browser voices for the prototype) ---------- */
+let voices = [];
+const loadV = () => { voices = speechSynthesis.getVoices().filter(v => /^zh(-|_)(CN|TW|Hans)/i.test(v.lang) || v.lang === 'zh'); };
+if ('speechSynthesis' in window) { loadV(); speechSynthesis.onvoiceschanged = loadV; }
+let speaking = false;
+function say(text, {rate = st.rate, voice = 0, pitch = 1} = {}) {
+  return new Promise(res => {
+    if (!('speechSynthesis' in window)) return res();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN'; u.rate = rate; u.pitch = pitch;
+    if (voices.length) u.voice = voices[voice % voices.length];
+    speaking = true; u.onend = u.onerror = () => { speaking = false; res(); };
+    speechSynthesis.speak(u);
+  });
+}
+const hush = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); speaking = false; };
+
+/* ---------- study time (weekly hours, no streak) ---------- */
+const dk = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+let studying = false, lastAct = Date.now();
+['pointerdown', 'keydown', 'scroll'].forEach(e => addEventListener(e, () => lastAct = Date.now(), {passive: true}));
+setInterval(() => {
+  if (!studying || document.hidden || (Date.now() - lastAct > 9e4 && !speaking)) return;
+  const k = dk(new Date()); st.time[k] = (st.time[k] || 0) + 5; save();
+}, 5000);
+function week() {
+  const now = new Date(), mon = new Date(now); mon.setHours(0, 0, 0, 0); mon.setDate(mon.getDate() - (mon.getDay() + 6) % 7);
+  const days = [...Array(7)].map((_, i) => { const d = new Date(mon); d.setDate(d.getDate() + i); return {k: dk(d), s: st.time[dk(d)] || 0, today: dk(d) === dk(now)}; });
+  return {days, h: days.reduce((a, d) => a + d.s, 0) / 3600};
+}
+
+/* ---------- bits ---------- */
+const tone = p => { const m = 'āēīōūǖ|áéíóúǘ|ǎěǐǒǔǚ|àèìòùǜ'.split('|'); for (let i = 0; i < 4; i++) if ([...p].some(c => m[i].includes(c))) return i + 1; return 5; };
+const ico = {
+  back: '<svg width="24" height="24" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  play: '<svg width="20" height="20" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg>',
+  stop: '<svg width="20" height="20" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>',
+  ear: '<svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+};
+const word = (t, extra = '') => {
+  if (t.length === 1) return `<span class="w punc"><span class="py"></span><span class="hz">${esc(t[0])}</span></span>`;
+  const [w, py] = t, hide = st.py === 'off' || (st.py === 'new' && known(w));
+  return `<button class="w ${extra}" data-w="${esc(w)}"><span class="py" ${hide ? 'style="visibility:hidden"' : ''}>${py.map(p => `<span class="c${tone(p)}">${esc(p)}</span>`).join('')}</span><span class="hz">${[...w].map((c, i) => `<span class="c${tone(py[i] || '')}">${esc(c)}</span>`).join('')}</span></button>`;
+};
+const sentText = s => s.t.map(t => t[0]).join('');
+
+/* ---------- home ---------- */
+function moon(f) {
+  f = Math.min(1, f); const y = 100 - f * 100;
+  return `<svg class="moon" viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="mc"><circle cx="50" cy="50" r="46"/></clipPath></defs>
+  <circle cx="50" cy="50" r="46" fill="#fff8f0" opacity=".18"/>
+  <path clip-path="url(#mc)" fill="#fff8f0" d="M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z"><animate attributeName="d" dur="5s" repeatCount="indefinite"
+   values="M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y + 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z"/></path>
+  <circle cx="50" cy="50" r="46" fill="none" stroke="#fff8f0" stroke-width="3"/></svg>`;
+}
+function home() {
+  const w = week(), hr = new Date().getHours();
+  const greet = hr < 11 ? ['早上好', 'Good morning'] : hr < 18 ? ['下午好', 'Good afternoon'] : ['晚上好', 'Good evening'];
+  const met = new Set(S.filter(s => st.done[s.id]).flatMap(s => s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0]))));
+  app.innerHTML = `<header class="hero"><div class="big" aria-hidden="true">月</div>
+   <div class="hello"><b>${greet[0]}</b>${greet[1]}</div>
+   <div class="moonrow">${moon(w.h / st.goal)}<div><h1>${w.h < 10 ? w.h.toFixed(1) : Math.round(w.h)} / ${st.goal} h</h1>
+   <p>this week. The moon fills as you listen and read. Missed days cost nothing.</p>
+   <div class="days">${w.days.map(d => `<i class="${d.s >= 60 ? 'on' : ''} ${d.today ? 'today' : ''}"></i>`).join('')}</div></div></div></header>
+   <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.keys(st.done).length}/${S.length}<small>stories read</small></div></div>
+   <div class="path" id="path"><svg class="river" id="river" aria-hidden="true"></svg>
+   ${S.map((s, i) => `<button class="stop" data-story="${s.id}"><span class="blob" style="background:${COLORS[i % 4]}">${esc([...s.title][0])}</span>
+     <span><span class="n">Story ${s.id}${st.done[s.id] ? '<span class="seal">读</span>' : ''}</span><span class="zh">${esc(s.title)}</span><span class="en">${esc(s.en)}</span></span></button>`).join('')}</div>`;
+  const path = $('#path'), riv = $('#river');
+  const draw = () => {
+    const pr = path.getBoundingClientRect();
+    const pts = [...path.querySelectorAll('.blob')].map(b => { const r = b.getBoundingClientRect(); return [r.left - pr.left + r.width / 2, r.top - pr.top + r.height / 2]; });
+    let d = `M${pts[0][0]} ${pts[0][1]}`;
+    for (let i = 1; i < pts.length; i++) { const [a, b] = pts[i - 1], [c, e] = pts[i], m = (b + e) / 2; d += ` C${a} ${m} ${c} ${m} ${c} ${e}`; }
+    riv.innerHTML = `<path d="${d}" fill="none" stroke="var(--wash)" stroke-width="26" stroke-linecap="round"/><path d="${d}" fill="none" stroke="var(--soft)" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round" opacity=".5"/>`;
+  };
+  draw(); new ResizeObserver(draw).observe(path);
+}
+
+/* ---------- reader ---------- */
+let cur = null, playing = false;
+function reader(id) {
+  const s = S.find(x => x.id === id); if (!s) return go('home'); cur = s;
+  app.innerHTML = `<div class="bar"><button class="icon" data-go="home" aria-label="Back">${ico.back}</button><h2>${esc(s.en)}</h2>
+   <button class="btn red" id="all" style="height:44px">${ico.play}Listen</button></div>
+   <div class="pills" role="group" aria-label="Pinyin">${[['all', 'Pinyin on'], ['new', 'Only new words'], ['off', 'Pinyin off']].map(([k, l]) => `<button class="pill ${st.py === k ? 'on' : ''}" data-py="${k}">${l}</button>`).join('')}
+   <button class="pill ${st.tint ? 'on' : ''}" id="tint">Tone colours</button>
+   <button class="pill" id="rate">${st.rate < .8 ? 'Slow' : st.rate < 1 ? 'Relaxed' : 'Normal'} speed</button></div>
+   <article class="story ${st.tint ? 'tint' : ''}"><h1>${esc(s.title)}</h1><p class="sub">Story ${s.id} · tap any word · tap the play dot for one sentence, long-press a line for English</p>
+   ${s.s.map((x, i) => `<div class="sent" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
+     <div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div><span class="en">${esc(x.en)}</span></div>`).join('')}
+   <div class="done"><button class="stamp ${st.done[s.id] ? '' : 'pending'}" id="fin" style="${st.done[s.id] ? '' : 'opacity:.35'}">读<small>${st.done[s.id] ? 'Read' : 'Mark as read'}</small></button></div></article>`;
+  studying = true;
+}
+async function playFrom(i) {
+  playing = true; $('#all').innerHTML = ico.stop + 'Stop';
+  for (; i < cur.s.length && playing; i++) {
+    document.querySelectorAll('.sent').forEach(e => e.classList.toggle('live', +e.dataset.i === i));
+    document.querySelector(`.sent[data-i="${i}"]`)?.scrollIntoView({block: 'center', behavior: 'smooth'});
+    await say(sentText(cur.s[i]));
+  }
+  stopPlay();
+}
+function stopPlay() { playing = false; hush(); document.querySelectorAll('.sent.live').forEach(e => e.classList.remove('live')); const a = $('#all'); if (a) a.innerHTML = ico.play + 'Listen'; }
+
+/* ---------- word drawer ---------- */
+let pick = null;
+function openWord(btn) {
+  const sEl = btn.closest('.sent'), si = +sEl.dataset.i, tok = cur.s[si].t.find(t => t[0] === btn.dataset.w);
+  pick = {w: tok[0], p: tok[1], g: tok[2], story: cur.id, si};
+  $('#dhz').innerHTML = [...tok[0]].map((c, i) => `<span class="c${tone(tok[1][i] || '')}">${esc(c)}</span>`).join('');
+  $('#dpy').textContent = tok[1].join(''); $('#dgl').textContent = tok[2];
+  const has = !!st.cards[tok[0]];
+  $('#dsave').textContent = has ? 'Saved' : 'Save to review'; $('#dsave').disabled = has;
+  $('#chop').classList.toggle('hit', false); $('#chop').style.opacity = has ? 1 : 0;
+  $('#drawer').classList.add('up');
+  say(tok[0]);
+}
+const closeWord = () => $('#drawer').classList.remove('up');
+function saveWord() {
+  if (!pick || st.cards[pick.w]) return;
+  const sent = S.find(s => s.id === pick.story).s[pick.si];
+  st.cards[pick.w] = {...pick, sent: sent.t, en: sent.en, card: FSRS.createEmptyCard(new Date())};
+  save(); $('#chop').style.opacity = ''; $('#chop').classList.add('hit');
+  $('#dsave').textContent = 'Saved'; $('#dsave').disabled = true;
+  document.querySelectorAll(`.w[data-w="${CSS.escape(pick.w)}"]`).forEach(e => e.classList.add('saved'));
+  badge();
+}
+
+/* ---------- review (FSRS sentence cards) ---------- */
+let rv = null;
+function review() {
+  studying = true;
+  const due = dueList(), total = Object.keys(st.cards).length;
+  if (!due.length) {
+    const next = Object.values(st.cards).sort((a, b) => a.card.due - b.card.due)[0];
+    app.innerHTML = `<div class="deck"><div class="empty"><b>${total ? '空' : '记'}</b>${total ? `All caught up. Next card in ${ival(next.card.due)}.` : 'No cards yet. Tap a word in a story and press Save.'}</div>
+     <div class="count"><span><b>${total}</b> saved</span><span><b>${Object.values(st.cards).filter(x => x.card.state === 2).length}</b> learned</span></div></div>`;
+    return;
+  }
+  rv = due[0]; const prev = F.repeat(rv.card, new Date());
+  app.innerHTML = `<div class="deck"><div class="count"><span><b>${due.length}</b> due</span><span><b>${total}</b> saved</span></div>
+   <div class="slip nopy"><div class="line">${rv.sent.map(t => word(t, t[0] === rv.w ? 'target' : '')).join('')}</div>
+   <div class="ans hide" id="ans"><div class="pyb">${esc(rv.w)} · ${esc(rv.p.join(''))}</div><div class="gl">${esc(rv.g)}</div><span class="en">${esc(rv.en)}</span></div></div>
+   <div id="act"><button class="reveal" id="show">Show meaning</button></div>
+   <div class="grades hide" id="gr">${[[R.Again, 'Again', 't1'], [R.Hard, 'Hard', 't2'], [R.Good, 'Good', 't3'], [R.Easy, 'Easy', 't4']].map(([r, l, c]) => `<button data-rate="${r}" style="background:var(--${c})">${l}<small>${ival(prev[r].card.due)}</small></button>`).join('')}</div>
+   <p class="note">Say the sentence out loud before you reveal it. Tap the red word to hear it.</p></div>`;
+  say(sentText({t: rv.sent}));
+}
+function grade(r) {
+  st.cards[rv.w].card = F.repeat(rv.card, new Date())[r].card; save(); badge(); review();
+}
+function badge() { const n = dueList().length, b = $('#due'); b.textContent = n; b.classList.toggle('hide', !n); }
+
+/* ---------- tone trainer: hear it, draw it ---------- */
+const SINGLES = [['妈', 'mā'], ['麻', 'má'], ['马', 'mǎ'], ['骂', 'mà'], ['汤', 'tāng'], ['糖', 'táng'], ['躺', 'tǎng'], ['烫', 'tàng'], ['衣', 'yī'], ['姨', 'yí'], ['椅', 'yǐ'], ['意', 'yì'],
+  ['诗', 'shī'], ['十', 'shí'], ['使', 'shǐ'], ['是', 'shì'], ['飞', 'fēi'], ['肥', 'féi'], ['匪', 'fěi'], ['费', 'fèi'], ['通', 'tōng'], ['同', 'tóng'], ['桶', 'tǒng'], ['痛', 'tòng']];
+const PAIRS = [['北京', 'běi jīng'], ['中国', 'zhōng guó'], ['苹果', 'píng guǒ'], ['电视', 'diàn shì'], ['医院', 'yī yuàn'], ['明天', 'míng tiān'], ['米饭', 'mǐ fàn'], ['起床', 'qǐ chuáng'],
+  ['高兴', 'gāo xìng'], ['司机', 'sī jī'], ['下午', 'xià wǔ'], ['银行', 'yín háng'], ['学校', 'xué xiào'], ['唱歌', 'chàng gē'], ['大学', 'dà xué'], ['开始', 'kāi shǐ'], ['牛奶', 'niú nǎi'], ['考试', 'kǎo shì'], ['欢迎', 'huān yíng'], ['足球', 'zú qiú']];
+const CHAO = {1: [5, 5], 2: [3, 5], 3: [2, 1, 4], 4: [5, 1]};
+let tg = null;
+const glyph = t => { const p = CHAO[t].map((v, i, a) => [4 + 32 * i / (a.length - 1), 2 + (5 - v) * 6.5]);
+  return `<svg viewBox="0 0 40 30"><path d="M${p[0].join(' ')} ${p.length > 2 ? 'Q' : 'L'}${p.slice(1).map(q => q.join(' ')).join(' ')}" fill="none" stroke="var(--t${t})" stroke-width="4" stroke-linecap="round"/></svg>`; };
+function tones() {
+  studying = true;
+  if (!tg) tg = {mode: 'singles', round: 0, res: []};
+  app.innerHTML = `<div class="tones"><h1>Hear it. Draw it.</h1><p class="sub">Listen, then swipe the pitch shape across the pad: flat, rising, dip, or falling.</p>
+   <div class="pills" style="padding:0"><button class="pill ${tg.mode === 'singles' ? 'on' : ''}" data-mode="singles">Single tones</button><button class="pill ${tg.mode === 'pairs' ? 'on' : ''}" data-mode="pairs">Tone pairs</button></div>
+   <div class="score">${[...Array(10)].map((_, i) => `<i class="${tg.res[i] === true ? 'ok' : tg.res[i] === false ? 'no' : ''}"></i>`).join('')}</div>
+   <button class="listen" id="hear" aria-label="Play again">${ico.ear}</button>
+   <div class="pad"><canvas id="cv"></canvas><div class="syl" id="syl"></div><div class="hint" id="hint">Swipe left to right</div></div>
+   <div class="taps" aria-label="Or tap a tone">${[1, 2, 3, 4].map(t => `<button data-tone="${t}" aria-label="Tone ${t}">${glyph(t)}</button>`).join('')}</div>
+   <div class="result" id="res"></div>
+   <p class="note">Voices come from your device for now${voices.length > 1 ? ` (${voices.length} found, they rotate)` : ''}. Recorded voices come next.</p></div>`;
+  nextItem();
+}
+function nextItem() {
+  if (tg.round >= 10) { const ok = tg.res.filter(Boolean).length;
+    $('#res').innerHTML = `<div class="hzbig">${ok}/10</div><div class="verdict">${ok >= 8 ? 'Sharp ears.' : 'Tones take weeks. Do a set every day.'}</div><button class="btn red" id="again" style="margin-top:10px">New set</button>`; return; }
+  const pool = tg.mode === 'singles' ? SINGLES : PAIRS, it = pool[Math.floor(Math.random() * pool.length)];
+  tg.item = {hz: it[0], py: it[1].split(' '), want: it[1].split(' ').map(tone), got: []}; tg.voice = (tg.voice || 0) + 1;
+  $('#res').innerHTML = ''; padReset(); setTimeout(hear, 250);
+}
+const hear = () => { $('#hear')?.classList.remove('ping'); void $('#hear')?.offsetWidth; $('#hear')?.classList.add('ping'); say(tg.item.hz, {rate: .75, voice: tg.voice, pitch: .9 + (tg.voice % 3) * .1}); };
+let cv, cx, pts = [];
+function padReset() {
+  cv = $('#cv'); const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  cv.width = r.width * dpr; cv.height = r.height * dpr; cx = cv.getContext('2d'); cx.scale(dpr, dpr);
+  const n = tg.item.want.length, W = r.width, H = r.height;
+  cx.clearRect(0, 0, W, H); cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--soft'); cx.globalAlpha = .25; cx.lineWidth = 1;
+  for (let i = 1; i < 5; i++) { cx.beginPath(); cx.moveTo(18, H * i / 5); cx.lineTo(W - 18, H * i / 5); cx.stroke(); }
+  for (let i = 1; i < n; i++) { cx.setLineDash([4, 8]); cx.beginPath(); cx.moveTo(W * i / n, 20); cx.lineTo(W * i / n, H - 20); cx.stroke(); cx.setLineDash([]); }
+  cx.globalAlpha = 1; drawSyl();
+}
+const drawSyl = () => { $('#syl').innerHTML = tg.item.want.map((_, i) => `<span class="${i === tg.item.got.length ? 'now' : ''}"></span>`).join(''); };
+function classify(p) {
+  if (p.length < 4) return 0;
+  if (p[p.length - 1][0] < p[0][0]) p = p.slice().reverse();
+  const v = p.map(q => q[1]), s = v[0], e = v[v.length - 1], mi = Math.min(...v), mx = Math.max(...v), at = v.indexOf(mi) / (v.length - 1);
+  if (mx - mi < .14) return 1;
+  if (s - mi > .1 && e - mi > .1 && at > .15 && at < .85) return 3;
+  return e > s ? 2 : 4;
+}
+function answer(t) {
+  const it = tg.item; if (!it || it.got.length >= it.want.length) return;
+  it.got.push(t); drawSyl();
+  if (it.got.length < it.want.length) { $('#hint').textContent = 'Now the next syllable'; return; }
+  const ok = it.got.every((g, i) => g === it.want[i]); tg.res[tg.round++] = ok;
+  // paint the right contour
+  const r = cv.getBoundingClientRect(), n = it.want.length, W = r.width / n, H = r.height;
+  it.want.forEach((t, i) => { const c = CHAO[t]; cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--t' + t); cx.lineWidth = 10; cx.lineCap = 'round'; cx.globalAlpha = .55;
+    cx.beginPath(); c.forEach((v, j) => { const x = i * W + W * .15 + W * .7 * j / (c.length - 1), y = H * .12 + (5 - v) / 4 * H * .76; j ? cx.lineTo(x, y) : cx.moveTo(x, y); }); cx.stroke(); });
+  cx.globalAlpha = 1;
+  $('#res').innerHTML = `<div class="hzbig">${[...it.hz].map((c, i) => `<span class="c${it.want[i]}">${esc(c)}</span>`).join('')}</div>
+   <div class="pyb">${it.py.map((p, i) => `<span class="c${it.want[i]}">${esc(p)}</span>`).join(' ')}</div>
+   <div class="verdict">${ok ? 'Yes!' : `You drew tone ${it.got.join('-')}, it was tone ${it.want.join('-')}.`}</div>
+   <button class="btn red" id="nxt" style="margin-top:10px">Next</button>`;
+  document.querySelectorAll('.score i').forEach((e, i) => e.className = tg.res[i] === true ? 'ok' : tg.res[i] === false ? 'no' : '');
+  $('#hint').textContent = '';
+  say(it.hz, {rate: .75});
+}
+function padEvents() {
+  app.addEventListener('pointerdown', e => { if (e.target.id !== 'cv' || !tg?.item || tg.item.got.length >= tg.item.want.length) return;
+    cv.setPointerCapture(e.pointerId); const r = cv.getBoundingClientRect(); pts = [[e.clientX - r.left, e.clientY - r.top]];
+    cx.strokeStyle = getComputedStyle(document.body).getPropertyValue('--ink'); cx.lineWidth = 7; cx.lineCap = cx.lineJoin = 'round'; cx.beginPath(); cx.moveTo(...pts[0]); });
+  app.addEventListener('pointermove', e => { if (!pts.length || e.target.id !== 'cv') return; const r = cv.getBoundingClientRect(), q = [e.clientX - r.left, e.clientY - r.top]; pts.push(q); cx.lineTo(...q); cx.stroke(); });
+  app.addEventListener('pointerup', e => { if (!pts.length) return; const H = cv.getBoundingClientRect().height, p = pts.map(q => [q[0], 1 - q[1] / H]); pts = []; const t = classify(p); if (t) answer(t); else $('#hint').textContent = 'Draw a longer line'; });
+}
+
+/* ---------- routing & events ---------- */
+function go(v) { location.hash = v; }
+function route() {
+  stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
+  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && h.startsWith('story'))));
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  scrollTo(0, 0); badge();
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.go) return go(t.dataset.go);
+  if (t.dataset.story) return go('story-' + t.dataset.story);
+  if (t.dataset.py) { st.py = t.dataset.py; save(); return reader(cur.id); }
+  if (t.id === 'tint') { st.tint = !st.tint; save(); return reader(cur.id); }
+  if (t.id === 'rate') { st.rate = st.rate < .8 ? .8 : st.rate < 1 ? 1 : .6; save(); return reader(cur.id); }
+  if (t.id === 'all') return playing ? stopPlay() : playFrom(0);
+  if (t.dataset.say) { stopPlay(); const i = +t.dataset.say; document.querySelector(`.sent[data-i="${i}"]`).classList.add('live'); return say(sentText(cur.s[i])).then(() => document.querySelector(`.sent[data-i="${i}"]`)?.classList.remove('live')); }
+  if (t.classList.contains('w') && t.closest('.story')) return openWord(t);
+  if (t.classList.contains('w') && t.closest('.slip')) return say(t.dataset.w);
+  if (t.id === 'fin') { st.done[cur.id] = true; save(); t.style.opacity = 1; t.classList.add('hit'); t.querySelector('small').textContent = 'Read'; return; }
+  if (t.id === 'dx') return closeWord();
+  if (t.id === 'dplay') return say(pick.w);
+  if (t.id === 'dsave') return saveWord();
+  if (t.id === 'show') { $('#ans').classList.remove('hide'); $('.slip').classList.remove('nopy'); $('#act').classList.add('hide'); $('#gr').classList.remove('hide'); return say(rv.w); }
+  if (t.dataset.rate) return grade(+t.dataset.rate);
+  if (t.id === 'hear') return hear();
+  if (t.dataset.tone) return answer(+t.dataset.tone);
+  if (t.id === 'nxt') return nextItem();
+  if (t.id === 'again') { tg = {mode: tg.mode, round: 0, res: []}; return tones(); }
+  if (t.dataset.mode) { tg = {mode: t.dataset.mode, round: 0, res: []}; return tones(); }
+});
+// long-press a sentence for English
+let lp; app.addEventListener('pointerdown', e => { const s = e.target.closest('.story .sent'); if (!s) return; lp = setTimeout(() => s.classList.toggle('open'), 450); });
+['pointerup', 'pointerleave', 'pointercancel', 'pointermove'].forEach(ev => app.addEventListener(ev, () => clearTimeout(lp)));
+app.addEventListener('contextmenu', e => { if (e.target.closest('.story .sent')) e.preventDefault(); });
+padEvents();
+addEventListener('hashchange', route); route();
+}
