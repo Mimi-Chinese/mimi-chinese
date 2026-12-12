@@ -12455,3 +12455,160 @@
 救助 站 的 人 给 它 洗 了 澡 ， 打 了 针 ， 它 看 起来 完全 不 一样 了 。 | The rescue staff bathed and vaccinated it, and it looked completely different.
 一 个 月 后 ， 一 对 老 夫妻 收养 了 它 ， 还 给 它 起 了 名字 叫 “ 幸运 ” 。 | A month later, an elderly couple adopted it and named it "Lucky".
 小月 去 看 它 的 时候 ， 它 摇 着 尾巴 跑 过来 ， 好像 还 记得 她 。 | When Xiaoyue visited, it ran over wagging its tail as if it remembered her.
+# 小月 的 鞋 | Xiaoyue's shoes
+@ 1
+小月 有 一 双 新 鞋 。 | Xiaoyue has a new pair of shoes.
+鞋 是 白 的 ， 很 好看 。 | The shoes are white and pretty.
+她 穿 着 新 鞋 去 学校 。 | She wears them to school.
+下 雨 了 ， 鞋 都 不 白 了 。 | It rains, and the shoes aren't white anymore.
+小月 很 不 高兴 。 | Xiaoyue is very unhappy.
+妈妈 说 ： “ 没 关系 ， 我们 回 家 洗 。 ” | Mom says: "Never mind, we'll wash them at home."
+# 一 个 电话 | A phone call
+@ 1
+下午 ， 爸爸 的 电话 来 了 。 | In the afternoon, Dad's phone rings.
+“ 你 好 ， 你 是 谁 ？ ” | "Hello, who's this?"
+“ 我 是 你 的 老 朋友 ， 大明 ！ ” | "I'm your old friend Daming!"
+爸爸 很 高兴 ， 说 ： “ 大明 ， 你 好 吗 ？ ” | Dad is happy: "Daming, how are you?"
+“ 我 很 好 。 明天 我 去 你 家 ， 好 吗 ？ ” | "I'm fine. I'll come to your place tomorrow, OK?"
+爸爸 说 ： “ 太 好 了 ！ ” | Dad says: "Great!"
+# 小黑 的 床 | Xiaohei's bed
+@ 1
+小黑 有 一 个 小 床 。 | Xiaohei has a little bed.
+可是 他 不 喜欢 他 的 床 。 | But he doesn't like his bed.
+他 喜欢 小星 的 床 。 | He likes Xiaoxing's bed.
+每天 晚上 ， 他 都 在 小星 的 床 上 睡觉 。 | Every night he sleeps on Xiaoxing's bed.
+小星 说 ： “ 小黑 ， 这 是 我 的 床 ！ ” | Xiaoxing says: "Xiaohei, this is my bed!"
+小黑 不 听 ， 还是 在 那里 睡觉 。 | Xiaohei doesn't listen and keeps sleeping there.
+# 学 汉语 | Learning Chinese
+@ 1
+安娜 在 中国 学 汉语 。 | Anna is learning Chinese in China.
+她 每天 上午 去 学校 。 | She goes to school every morning.
+下午 ， 她 在 家 里 看 书 。 | In the afternoon she studies at home.
+晚上 ， 她 和 中国 朋友 说 汉语 。 | In the evening she speaks Chinese with Chinese friends.
+她 说 ： “ 汉语 很 难 ， 可是 很 有意思 。 ” | She says: "Chinese is hard but interesting."
+# 吃 水果 | Eating fruit
+@ 1
+妈妈 买 了 很 多 水果 。 | Mom bought lots of fruit.
+有 苹果 ， 有 西瓜 。 | There are apples and watermelon.
+小月 吃 了 一 个 苹果 。 | Xiaoyue eats an apple.
+爸爸 吃 了 一 块 西瓜 。 | Dad eats a slice of watermelon.
+大白 也 想 吃 。 | Dabai wants some too.
+小月 给 了 大白 一 块 苹果 。 | Xiaoyue gives Dabai a piece of apple.
+# 我 的 学校 | My school
+@ 1
+这 是 我 的 学校 。 | This is my school.
+学校 很 大 ， 有 很 多 学生 。 | The school is big, with lots of students.
+学校 前面 有 一 个 商店 。 | There's a shop in front of the school.
+学校 后面 有 很 多 树 。 | There are lots of trees behind the school.
+我 很 喜欢 我 的 学校 。 | I really like my school.
+# 星期五 晚上 | Friday evening
+@ 1
+今天 是 星期五 。 | Today is Friday.
+明天 不 去 学校 。 | Tomorrow there's no school.
+晚上 ， 小星 和 爸爸 妈妈 看 电视 。 | In the evening, Xiaoxing watches TV with his parents.
+他们 看 了 一 个 电影 。 | They watch a film.
+电影 很 好看 ， 小黑 也 在 看 。 | The film is good, and Xiaohei is watching too.
+十一 点 ， 他们 都 睡觉 了 。 | At eleven they all go to sleep.
+# 米米 很 冷 | Mimi is cold
+@ 1
+今天 很 冷 。 | It's cold today.
+米米 在 床 上 ， 不 想 起来 。 | Mimi is on the bed and doesn't want to get up.
+小月 给 她 一 件 小 衣服 。 | Xiaoyue gives her a little sweater.
+米米 不 喜欢 衣服 。 | Mimi doesn't like clothes.
+她 去 大白 那里 ， 和 大白 一起 睡觉 。 | She goes to Dabai and sleeps with him.
+现在 米米 不 冷 了 。 | Now Mimi isn't cold.
+# 你 几 岁 ？ | How old are you?
+@ 1
+安娜 问 一 个 小 朋友 ： “ 你 几 岁 了 ？ ” | Anna asks a little kid: "How old are you?"
+小 朋友 说 ： “ 我 五 岁 。 你 呢 ？ ” | The kid says: "I'm five. And you?"
+安娜 说 ： “ 我 二十 岁 。 ” | Anna says: "I'm twenty."
+小 朋友 说 ： “ 你 很 大 了 ！ ” | The kid says: "You're very old!"
+安娜 笑 了 。 | Anna laughs.
+# 爸爸 的 车 坏 了 | Dad's car is broken
+@ 1
+早上 ， 爸爸 的 车 坏 了 。 | In the morning, Dad's car breaks down.
+爸爸 不 能 开 车 去 工作 。 | Dad can't drive to work.
+他 坐 出租车 去 。 | He takes a taxi.
+晚上 ， 他 坐 出租车 回 家 。 | In the evening he takes a taxi home.
+他 说 ： “ 出租车 很 贵 ！ 明天 我 去 买 一 个 新 车 。 ” | He says: "Taxis are expensive! Tomorrow I'll buy a new car."
+妈妈 说 ： “ 新 车 更 贵 ！ ” | Mom says: "A new car is even more expensive!"
+# 小月 和 奶奶 去 买 菜 | Xiaoyue and Grandma go shopping
+@ 3
+星期天 早上 ， 小月 陪 奶奶 去 菜 市场 买 菜 。 | On Sunday morning, Xiaoyue went with Grandma to the market.
+市场 里 人 很 多 ， 非常 热闹 。 | The market was crowded and lively.
+奶奶 跟 每 个 卖 菜 的 人 都 很 熟 ， 一边 买 菜 一边 聊天 。 | Grandma knew every seller well and chatted while shopping.
+一 位 阿姨 还 送 了 小月 一 个 苹果 。 | One auntie even gave Xiaoyue an apple.
+回 家 的 路 上 ， 小月 问 ： “ 奶奶 ， 您 为什么 不 去 超市 ？ ” | On the way home, Xiaoyue asked: "Grandma, why don't you go to the supermarket?"
+奶奶 说 ： “ 超市 里 没有 人 跟 我 聊天 啊 。 ” | Grandma said: "Nobody chats with me at the supermarket."
+# 小星 的 篮球 | Xiaoxing's basketball
+@ 3
+小星 很 喜欢 打 篮球 ， 可是 他 个子 不 高 。 | Xiaoxing loves basketball, but he isn't tall.
+学校 篮球 队 选 人 的 时候 ， 他 没有 被 选 上 。 | When the school team chose players, he wasn't picked.
+他 很 难过 ， 可是 没有 放弃 。 | He was sad but didn't give up.
+每天 早上 ， 他 都 一个人 去 球场 练习 一 个 小时 。 | Every morning he practised alone on the court for an hour.
+一 年 以后 ， 他 的 球 打 得 非常 好 ， 被 选 进 了 篮球 队 。 | A year later he played brilliantly and was picked for the team.
+教练 说 ： “ 个子 不 是 最 重要 的 ， 努力 才 是 。 ” | The coach said: "Height isn't what matters most; effort is."
+# 安娜 的 汉语 名字 | Anna's Chinese name
+@ 3
+安娜 想 给 自己 起 一 个 中文 名字 。 | Anna wanted to give herself a Chinese name.
+她 问 了 很 多 朋友 ， 大家 给 了 她 很 多 意见 。 | She asked many friends, who gave her lots of suggestions.
+有 的 说 叫 “ 安 美 ” ， 有 的 说 叫 “ 安 静 ” 。 | Some suggested "An Mei", others "An Jing".
+小月 笑 着 说 ： “ 安静 不 行 ， 你 太 爱 说话 了 ！ ” | Xiaoyue laughed: "Not An Jing, you talk too much!"
+最后 ， 王 老师 给 她 起 了 一 个 名字 ： 安 欣 。 | In the end, Teacher Wang named her An Xin.
+“ 欣 ” 的 意思 是 快乐 ， 安娜 非常 喜欢 。 | "欣" means happy, and Anna loves it.
+# 大白 的 新 床 | Dabai's new bed
+@ 3
+大白 的 床 太 旧 了 ， 妈妈 给 它 买 了 一 张 新 的 。 | Dabai's bed was too old, so Mom bought him a new one.
+新 床 又 大 又 软 ， 是 蓝 色 的 。 | The new bed is big, soft and blue.
+可是 大白 不 喜欢 ， 晚上 还是 睡 在 旧 床 上 。 | But Dabai didn't like it and still slept in the old one at night.
+妈妈 把 旧 床 拿 走 了 ， 大白 就 睡 在 地上 。 | Mom took the old bed away, so Dabai slept on the floor.
+小月 想 了 一 个 办法 ， 把 自己 的 一 件 旧 衣服 放 在 新 床 上 。 | Xiaoyue had an idea and put one of her old shirts on the new bed.
+那 天 晚上 ， 大白 终于 在 新 床 上 睡 着 了 。 | That night, Dabai finally fell asleep in the new bed.
+# 第一 次 做 蛋糕 | Baking a cake for the first time
+@ 3
+小月 在 网上 看到 一 个 做 蛋糕 的 视频 ， 觉得 很 简单 。 | Xiaoyue saw a cake-making video online and thought it looked easy.
+她 买 了 鸡蛋 、 牛奶 和 面 ， 开始 做 。 | She bought eggs, milk and flour and got started.
+可是 蛋糕 从 里面 拿 出来 的 时候 ， 又 黑 又 硬 。 | But when the cake came out, it was black and hard.
+她 很 失望 ， 差点儿 哭 了 。 | She was so disappointed she nearly cried.
+妈妈 说 ： “ 没 关系 ， 我们 再 做 一 次 ， 我 帮 你 。 ” | Mom said: "Never mind, let's try again; I'll help."
+第二 次 ， 蛋糕 又 软 又 甜 ， 全家 人 都 说 好吃 。 | The second time, the cake was soft and sweet, and everyone loved it.
+# 公园 里 的 音乐 | Music in the park
+@ 3
+每天 晚上 ， 公园 里 都 有 一 位 老人 拉 二胡 。 | Every evening, an old man plays the erhu in the park.
+他 拉 的 音乐 很 好听 ， 很 多 人 都 停 下来 听 。 | His music is lovely, and many people stop to listen.
+安娜 第一 次 听到 二胡 ， 觉得 声音 很 特别 。 | Anna heard the erhu for the first time and found the sound special.
+她 问 老人 ： “ 这 个 难 学 吗 ？ ” | She asked the man: "Is it hard to learn?"
+老人 笑 着 说 ： “ 不 难 ， 只 要 每天 练习 。 ” | The man smiled: "Not hard, as long as you practise daily."
+从 那 以后 ， 安娜 每 个 周末 都 跟 他 学 一 个 小时 。 | Since then, Anna learns from him for an hour every weekend.
+# 一 张 地图 | A map
+@ 3
+小星 和 爸爸 去 一 个 新 城市 旅游 。 | Xiaoxing and Dad travelled to a new city.
+爸爸 的 手机 没 电 了 ， 他们 找 不 到 酒店 。 | Dad's phone died, and they couldn't find the hotel.
+小星 在 一 个 商店 买 了 一 张 纸 地图 。 | Xiaoxing bought a paper map at a shop.
+他 认真 地 看 地图 ， 告诉 爸爸 应该 往 哪儿 走 。 | He studied the map carefully and told Dad which way to go.
+半 个 小时 以后 ， 他们 终于 到 了 酒店 。 | Half an hour later, they finally reached the hotel.
+爸爸 说 ： “ 没有 手机 的 时候 ， 你 比 手机 还 有 用 ！ ” | Dad said: "Without a phone, you're more useful than one!"
+# 小月 帮 同学 | Xiaoyue helps a classmate
+@ 3
+班 里 有 一 个 新 同学 ， 他 的 汉语 不 太 好 。 | There's a new classmate whose Chinese isn't very good.
+上 课 的 时候 ， 他 常常 听 不 懂 老师 说 的 话 。 | In class he often can't understand the teacher.
+小月 主动 坐 到 他 旁边 ， 帮 他 翻译 。 | Xiaoyue offered to sit next to him and translate.
+下 课 以后 ， 她 还 教 他 写 汉字 。 | After class she also taught him to write characters.
+半 年 以后 ， 他 的 汉语 进步 了 很 多 ， 能 自己 听 课 了 。 | Half a year later his Chinese had improved a lot, and he could follow lessons himself.
+他 送 给 小月 一 张 卡片 ， 上面 用 汉字 写 着 ： “ 谢谢 你 ， 我 的 朋友 。 ” | He gave Xiaoyue a card that said in Chinese: "Thank you, my friend."
+# 爸爸 学 做 菜 | Dad learns to cook
+@ 3
+妈妈 去 外地 出差 一 个 星期 ， 爸爸 要 自己 做 饭 。 | Mom went away on business for a week, so Dad had to cook.
+第一 天 ， 他 做 的 菜 太 咸 了 ， 小月 喝 了 很 多 水 。 | On day one his food was too salty, and Xiaoyue drank lots of water.
+第二 天 ， 菜 又 太 淡 了 ， 一点儿 味道 也 没有 。 | On day two it was too bland, with no taste at all.
+爸爸 给 妈妈 打 电话 ， 问 她 怎么 做 。 | Dad called Mom to ask how to do it.
+到 了 第五 天 ， 他 做 的 菜 已经 很 好吃 了 。 | By day five, his cooking was quite good.
+妈妈 回来 以后 ， 爸爸 说 ： “ 以后 每 个 星期天 我 来 做 饭 ！ ” | When Mom returned, Dad said: "From now on I'll cook every Sunday!"
+# 米米 和 雪 | Mimi and the snow
+@ 3
+早上 起来 ， 外面 下 了 很 大 的 雪 。 | Waking up, there had been heavy snow outside.
+小月 把 米米 抱 到 窗户 前面 ， 让 她 看 雪 。 | Xiaoyue held Mimi up to the window to see the snow.
+米米 看 着 外面 白 白 的 世界 ， 很 好奇 。 | Mimi looked at the white world outside, very curious.
+小月 打开 门 ， 米米 走 出去 一 步 ， 马上 又 跑 回来 了 。 | Xiaoyue opened the door; Mimi took one step out and ran straight back.
+她 的 脚 太 冷 了 ！ | Her paws were too cold!
+那 天 ， 米米 一直 在 暖气 旁边 睡觉 ， 再 也 不 想 看 雪 了 。 | That day Mimi slept by the radiator and never wanted to see snow again.
