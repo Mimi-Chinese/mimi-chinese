@@ -659,3 +659,6 @@
 河边 riverside
 点点头 to nod
 说好 to agree on
+熊猫 panda
+猴子 monkey
+衣柜 wardrobe
