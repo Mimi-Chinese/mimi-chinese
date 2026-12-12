@@ -101,11 +101,12 @@ function reader(id) {
   app.innerHTML = `<div class="bar"><button class="icon" data-go="home" aria-label="Back">${ico.back}</button><h2>${esc(s.en)}</h2>
    <button class="qa" data-guide="g-read" aria-label="How to use">?</button><button class="btn red" id="all" style="height:44px">${ico.play}Listen</button></div>
    <div class="pills" role="group" aria-label="Pinyin">${[['all', 'Pinyin on'], ['new', 'Only new words'], ['off', 'Pinyin off']].map(([k, l]) => `<button class="pill ${st.py === k ? 'on' : ''}" data-py="${k}">${l}</button>`).join('')}
+   <button class="pill ${st.en ? 'on' : ''}" id="entog">English</button>
    <button class="pill ${st.tint ? 'on' : ''}" id="tint">Tone colours</button>
    <button class="pill" id="rate">${st.rate < .8 ? 'Slow' : st.rate < 1 ? 'Relaxed' : 'Normal'} speed</button></div>
-   <article class="story ${st.tint ? 'tint' : ''}"><h1>${esc(s.title)}</h1><p class="sub">Story ${s.id} · tap any word · tap the play dot for one sentence, long-press a line for English</p>
-   ${s.s.map((x, i) => `<div class="sent" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
-     <div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div><span class="en">${esc(x.en)}</span></div>`).join('')}
+   <article class="story ${st.tint ? 'tint' : ''}"><h1>${esc(s.title)}</h1><p class="sub">Story ${s.id} · tap any word · tap EN under a line for its translation</p>
+   ${s.s.map((x, i) => `<div class="sent ${st.en ? 'open' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
+     <div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div><button class="tr" data-tr="${i}">EN</button><span class="en">${esc(x.en)}</span></div>`).join('')}
    <div class="done"><button class="stamp ${st.done[s.id] ? '' : 'pending'}" id="fin" style="${st.done[s.id] ? '' : 'opacity:.35'}">读<small>${st.done[s.id] ? 'Read' : 'Mark as read'}</small></button></div></article>`;
   studying = true;
 }
@@ -261,6 +262,8 @@ document.addEventListener('click', e => {
   if (t.dataset.go) return go(t.dataset.go);
   if (t.dataset.story) return go('story-' + t.dataset.story);
   if (t.dataset.py) { st.py = t.dataset.py; save(); return reader(cur.id); }
+  if (t.id === 'entog') { st.en = !st.en; save(); return reader(cur.id); }
+  if (t.dataset.tr) return t.closest('.sent').classList.toggle('open');
   if (t.id === 'tint') { st.tint = !st.tint; save(); return reader(cur.id); }
   if (t.id === 'rate') { st.rate = st.rate < .8 ? .8 : st.rate < 1 ? 1 : .6; save(); return reader(cur.id); }
   if (t.id === 'all') return playing ? stopPlay() : playFrom(0);

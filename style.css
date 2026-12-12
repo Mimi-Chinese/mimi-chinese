@@ -103,7 +103,9 @@ button.w:hover{background:var(--wash)}
 .tint .hz span.c1{color:var(--t1)}.tint .hz span.c2{color:var(--t2)}.tint .hz span.c3{color:var(--t3)}.tint .hz span.c4{color:var(--t4)}
 .hz span{color:inherit}
 .en{display:block;color:var(--soft);font-size:15px;margin-top:6px;max-height:0;overflow:hidden;transition:max-height .3s}
-.sent.open .en{max-height:80px}
+.sent.open .en{max-height:120px}
+.tr{font:600 12px var(--ui);color:var(--soft);border:1.5px solid currentColor;border-radius:6px;padding:2px 7px;margin-top:8px}
+.sent.open .tr{color:var(--brand)}
 .done{display:flex;justify-content:center;padding:30px 0}
 .stamp{width:150px;height:150px;border:5px solid var(--red);color:var(--red);border-radius:16px;display:grid;place-items:center;
  font:64px/1 var(--brush);transform:rotate(-8deg);background:transparent}
