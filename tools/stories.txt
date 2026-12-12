@@ -12772,3 +12772,159 @@
 可是 她们 没有 抱怨 ， 而 是 在 小 城 里 到处 走 ， 发现 了 很 多 有意思 的 小店 。 | But rather than complain, they wandered the small town and found many interesting little shops.
 她们 还 跟 一 家 面馆 的 老板 成 了 朋友 ， 老板 教 她们 做 当地 的 面条 。 | They even befriended a noodle-shop owner who taught them to make local noodles.
 回来 以后 ， 小月 说 ： “ 这 是 最 糟糕 的 一 次 旅行 ， 也 是 最 难忘 的 一 次 。 ” | Back home, Xiaoyue said: "It was the worst trip ever, and the most unforgettable."
+# 小月 的 椅子 | Xiaoyue's chair
+@ 1
+小月 有 一 个 小 椅子 。 | Xiaoyue has a little chair.
+她 每天 坐 在 椅子 上 看 书 。 | She sits on it every day to read.
+今天 ， 米米 在 椅子 上 睡觉 。 | Today Mimi is sleeping on the chair.
+小月 没有 椅子 了 。 | Xiaoyue has no chair.
+她 坐 在 地上 看 书 。 | She sits on the floor to read.
+米米 睡 得 很 好 。 | Mimi sleeps very well.
+# 喝 什么 ？ | What to drink?
+@ 1
+安娜 和 小月 去 饭店 。 | Anna and Xiaoyue go to a restaurant.
+服务员 问 ： “ 你们 喝 什么 ？ ” | The waiter asks: "What would you like to drink?"
+安娜 说 ： “ 我 喝 茶 。 ” | Anna says: "I'll have tea."
+小月 说 ： “ 我 喝 水 。 ” | Xiaoyue says: "I'll have water."
+服务员 说 ： “ 好 ， 一 杯 茶 ， 一 杯 水 。 ” | The waiter says: "OK, one tea, one water."
+# 大白 的 球 | Dabai's ball
+@ 1
+大白 有 一 个 球 。 | Dabai has a ball.
+它 很 喜欢 这 个 球 。 | He really likes this ball.
+它 每天 和 球 一起 玩儿 。 | He plays with the ball every day.
+今天 ， 球 在 椅子 下面 。 | Today the ball is under a chair.
+大白 不 能 去 椅子 下面 ， 它 太 大 了 ！ | Dabai can't get under the chair; he's too big!
+米米 去 了 ， 她 把 球 给 了 大白 。 | Mimi goes and gets the ball for Dabai.
+# 小星 的 爸爸 | Xiaoxing's dad
+@ 1
+小星 的 爸爸 是 医生 。 | Xiaoxing's dad is a doctor.
+他 在 医院 工作 。 | He works at a hospital.
+他 每天 很 忙 。 | He is busy every day.
+晚上 ， 他 回 家 很 晚 。 | He comes home late in the evening.
+可是 星期天 ， 他 和 小星 一起 去 公园 。 | But on Sundays, he goes to the park with Xiaoxing.
+小星 很 爱 他 的 爸爸 。 | Xiaoxing loves his dad very much.
+# 几 个 苹果 ？ | How many apples?
+@ 1
+桌子 上 有 五 个 苹果 。 | There are five apples on the table.
+小月 吃 了 一 个 。 | Xiaoyue eats one.
+爸爸 吃 了 一 个 。 | Dad eats one.
+妈妈 吃 了 一 个 。 | Mom eats one.
+现在 有 几 个 苹果 ？ | How many apples are there now?
+小月 说 ： “ 两 个 ！ 一 个 给 大白 ， 一 个 给 米米 ！ ” | Xiaoyue says: "Two! One for Dabai, one for Mimi!"
+# 去 学校 | Going to school
+@ 1
+早上 七 点 ， 小星 去 学校 。 | At seven in the morning, Xiaoxing goes to school.
+他 坐 出租车 去 。 | He takes a taxi.
+不 ， 不 是 出租车 ！ | No, not a taxi!
+是 爸爸 的 车 。 | It's Dad's car.
+爸爸 开 车 ， 小星 在 后面 看 书 。 | Dad drives, and Xiaoxing reads in the back.
+八 点 ， 他们 到 了 学校 。 | At eight, they arrive at school.
+# 米米 的 名字 | Mimi's name
+@ 1
+小月 的 猫 叫 米米 。 | Xiaoyue's cat is called Mimi.
+为什么 叫 米米 ？ | Why Mimi?
+因为 她 小 的 时候 ， 很 喜欢 吃 米饭 。 | Because when she was little, she loved eating rice.
+现在 ， 她 不 喜欢 吃 米饭 了 。 | Now she doesn't like rice anymore.
+她 喜欢 吃 鱼 。 | She likes eating fish.
+可是 她 还 叫 米米 。 | But she's still called Mimi.
+# 安娜 的 家 人 | Anna's family
+@ 1
+安娜 家 有 五 个 人 。 | Anna's family has five people.
+爸爸 、 妈妈 、 两 个 哥哥 和 她 。 | Dad, Mom, two older brothers and her.
+她 的 哥哥 们 都 很 高 。 | Her brothers are both tall.
+他们 都 不 会 说 汉语 。 | Neither can speak Chinese.
+安娜 说 ： “ 我 回 家 的 时候 ， 我 教 他们 ！ ” | Anna says: "When I go home, I'll teach them!"
+# 下 雨 天 | A rainy day
+@ 1
+今天 下 雨 。 | It's raining today.
+小月 不 能 去 外面 。 | Xiaoyue can't go outside.
+她 在 家 里 看 电视 。 | She watches TV at home.
+大白 也 在 家 里 ， 它 不 高兴 。 | Dabai is home too, and he's unhappy.
+米米 很 高兴 ， 她 不 喜欢 去 外面 。 | Mimi is happy; she doesn't like going out.
+# 王 老师 的 茶 | Teacher Wang's tea
+@ 1
+王 老师 每天 喝 茶 。 | Teacher Wang drinks tea every day.
+他 有 一 个 大 杯子 。 | He has a big cup.
+上 课 的 时候 ， 他 也 喝 茶 。 | He drinks tea even during class.
+学生 们 问 ： “ 老师 ， 茶 好 喝 吗 ？ ” | The students ask: "Teacher, is the tea good?"
+王 老师 说 ： “ 很 好 喝 ！ 你们 也 喝 吧 。 ” | Teacher Wang says: "Very good! You have some too."
+# 小星 的 自行车 | Xiaoxing's bicycle
+@ 2
+爸爸 给 小星 买 了 一 个 新 自行车 。 | Dad bought Xiaoxing a new bicycle.
+自行车 是 蓝 的 ， 很 好看 。 | It's blue and very nice.
+小星 每天 骑 自行车 去 学校 。 | Xiaoxing rides it to school every day.
+有 一 天 ， 自行车 不 见 了 ！ | One day the bike is gone!
+小星 很 着急 ， 找 了 很 长 时间 。 | Xiaoxing is worried and searches for ages.
+原来 ， 爸爸 骑 着 它 去 买 东西 了 。 | It turns out Dad rode it to go shopping.
+# 吃 饺子 | Eating dumplings
+@ 2
+今天 是 春节 ， 大家 一起 吃 饺子 。 | Today is Spring Festival, and everyone eats dumplings together.
+奶奶 做 了 很 多 饺子 。 | Grandma made lots of dumplings.
+小月 吃 了 十 个 ， 爸爸 吃 了 二十 个 。 | Xiaoyue eats ten, Dad eats twenty.
+大白 也 想 吃 ， 一直 在 桌子 下面 等 着 。 | Dabai wants some too and waits under the table.
+奶奶 给 了 它 一 个 饺子 。 | Grandma gives him a dumpling.
+大白 一 口 就 吃 完 了 。 | Dabai finishes it in one bite.
+# 安娜 的 狗 | Anna's dog
+@ 2
+安娜 在 美国 的 家 里 有 一 只 狗 。 | Anna has a dog at home in America.
+它 叫 “ 小 白 ” ， 是 安娜 给 它 起 的 中文 名字 。 | It's called "Xiaobai", a Chinese name Anna gave it.
+安娜 很 想 它 。 | Anna misses it a lot.
+每 个 星期 ， 妈妈 都 给 她 发 小 白 的 照片 。 | Every week her mom sends her photos of Xiaobai.
+安娜 给 小月 看 照片 ， 说 ： “ 它 和 大白 很 像 ！ ” | Anna shows Xiaoyue and says: "It looks just like Dabai!"
+小月 说 ： “ 对 ， 可是 它 小 一点儿 。 ” | Xiaoyue says: "Yes, but it's a bit smaller."
+# 早上 的 公园 | The park in the morning
+@ 2
+早上 六 点 ， 公园 里 已经 有 很 多 人 了 。 | At six in the morning, the park is already full of people.
+有 的 人 在 跑步 ， 有 的 人 在 跳舞 。 | Some are running, some are dancing.
+爷爷 和 他 的 朋友 们 在 唱歌 。 | Grandpa and his friends are singing.
+小月 和 大白 也 来 了 。 | Xiaoyue and Dabai come too.
+爷爷 说 ： “ 小月 ， 你 也 来 唱 吧 ！ ” | Grandpa says: "Xiaoyue, come sing too!"
+小月 唱 了 一 个 歌 ， 大家 都 说 很 好听 。 | Xiaoyue sings a song, and everyone says it's lovely.
+# 小黑 和 猫 | Xiaohei and the cat
+@ 2
+小黑 第一 次 看见 米米 。 | Xiaohei sees Mimi for the first time.
+它 想 跟 米米 玩儿 ， 一直 在 米米 旁边 跑 。 | He wants to play with Mimi and keeps running around her.
+米米 不 想 玩儿 ， 跳 到 了 桌子 上 。 | Mimi doesn't want to play and jumps onto the table.
+小黑 在 下面 叫 ， 米米 在 上面 看 。 | Xiaohei barks below; Mimi watches from above.
+过 了 一会儿 ， 小黑 累 了 ， 睡 了 。 | After a while Xiaohei gets tired and falls asleep.
+米米 下来 ， 在 小黑 旁边 也 睡 了 。 | Mimi comes down and sleeps next to Xiaohei.
+# 王 老师 生日 | Teacher Wang's birthday
+@ 2
+明天 是 王 老师 的 生日 。 | Tomorrow is Teacher Wang's birthday.
+学生 们 想 给 他 一 个 礼物 。 | The students want to give him a present.
+小月 说 ： “ 我们 给 他 买 一 个 杯子 吧 。 ” | Xiaoyue says: "Let's buy him a cup."
+小星 说 ： “ 他 已经 有 很 多 杯子 了 。 ” | Xiaoxing says: "He already has lots of cups."
+最后 ， 他们 给 王 老师 写 了 一 张 大 卡片 。 | In the end they write Teacher Wang a big card.
+王 老师 看 了 ， 很 高兴 ， 说 ： “ 这 是 最 好 的 礼物 ！ ” | Teacher Wang reads it, very happy: "This is the best present!"
+# 奶奶 的 花 | Grandma's flowers
+@ 2
+奶奶 家 有 很 多 花 。 | Grandma has lots of flowers.
+有 红 的 ， 有 黄 的 ， 也 有 白 的 。 | Red, yellow and white ones.
+她 每天 早上 都 给 花 喝 水 。 | Every morning she gives the flowers water.
+小月 问 ： “ 奶奶 ， 您 最 喜欢 哪 个 花 ？ ” | Xiaoyue asks: "Grandma, which flower do you like best?"
+奶奶 说 ： “ 我 都 喜欢 ， 就 像 我 喜欢 你们 一样 。 ” | Grandma says: "I like them all, just like I love all of you."
+小月 笑 了 。 | Xiaoyue smiles.
+# 小星 的 考试 | Xiaoxing's test
+@ 2
+今天 小星 有 汉语 考试 。 | Xiaoxing has a Chinese test today.
+他 昨天 晚上 没有 看 书 ， 在 玩儿 手机 。 | Last night he didn't study; he played on his phone.
+考试 的 时候 ， 很 多 问题 他 都 不 会 。 | In the test, there were many questions he couldn't do.
+他 考 得 不 好 ， 很 不 高兴 。 | He did badly and was very unhappy.
+回 家 以后 ， 他 把 手机 给 了 妈妈 。 | At home he gave his phone to Mom.
+他 说 ： “ 考试 以前 ， 我 不 玩儿 手机 了 。 ” | He said: "Before tests, I won't play on my phone anymore."
+# 买 新 衣服 | Buying new clothes
+@ 2
+春节 快 到 了 ， 妈妈 带 小月 去 买 新 衣服 。 | Spring Festival is coming, and Mom takes Xiaoyue to buy new clothes.
+商店 里 人 很 多 ， 衣服 也 很 多 。 | The shop is crowded and full of clothes.
+小月 看 了 很 久 ， 买 了 一 件 红 衣服 。 | Xiaoyue looks for ages and buys a red outfit.
+妈妈 说 ： “ 红 的 很 好 ， 春节 穿 红 衣服 。 ” | Mom says: "Red is good; we wear red at Spring Festival."
+回 家 以后 ， 小月 马上 穿 上 了 新 衣服 。 | At home, Xiaoyue puts the new outfit on right away.
+米米 看见 了 ， 好像 也 想 要 一 件 。 | Mimi sees it and seems to want one too.
+# 一起 看 月亮 | Watching the moon together
+@ 2
+今天 晚上 的 月亮 又 大 又 圆 。 | Tonight the moon is big and round.
+小月 一 家 人 坐 在 外面 看 月亮 。 | Xiaoyue's family sits outside watching the moon.
+他们 一边 吃 水果 ， 一边 说话 。 | They eat fruit and chat.
+爸爸 说 ： “ 每 年 这 个 时候 ， 月亮 最 好看 。 ” | Dad says: "Every year at this time, the moon is prettiest."
+大白 也 坐 在 那里 ， 看 着 月亮 。 | Dabai sits there too, looking at the moon.
+小月 说 ： “ 大白 ， 你 也 喜欢 月亮 吗 ？ ” | Xiaoyue says: "Dabai, do you like the moon too?"
