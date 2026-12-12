@@ -293,3 +293,8 @@ a.btn{text-decoration:none}
 .month{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 4px}
 .month div{background:var(--wash);border-radius:14px;padding:10px 8px;text-align:center}
 .month b{display:block;font-size:22px}.month small{display:block;font-size:12px}.month em{display:block;font-style:normal;font-size:11px;opacity:.7;margin-top:2px}
+.gram{margin:26px 0 6px}.gram h2{font-size:17px;margin:0 0 8px}
+.gram details{background:var(--wash);border-radius:14px;padding:0 14px;margin:6px 0}
+.gram summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:16px}
+.gram p{margin:0 0 10px;font-size:15px;line-height:1.5}.gram .gx{font-size:19px}.gram .gx small{font-size:14px;opacity:.75}
+.gram mark{background:none;color:var(--brand);font-weight:700}

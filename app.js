@@ -40,9 +40,12 @@ if (document.querySelector('script[src="app.js"]')) fetch('audio/index.json').th
 const hexn = w => [...w].map(c => c.codePointAt(0).toString(16)).join('_');
 function playFile(src, text) {
   return new Promise(res => {
-    stopAll(); const a = new Audio(src); cur_a = a; a.playbackRate = .5 + st.rate * .5;
+    stopAll(); const a = new Audio(navigator.onLine ? src : undefined); cur_a = a; a.playbackRate = .5 + st.rate * .5;
     speaking = true; const end = () => { speaking = false; if (cur_a === a) cur_a = null; res(); }; a._done = res;
-    a.onended = a.onpause = end; const fb = () => { if (cur_a !== a) return res(); cur_a = null; speaking = false; text ? say(text).then(res) : res(); }; a.onerror = fb; a.play().catch(e => e.name === 'NotAllowedError' ? end() : fb());
+    a.onended = a.onpause = end; const fb = () => { if (cur_a !== a) return res(); cur_a = null; speaking = false; text ? say(text).then(res) : res(); }; a.onerror = fb;
+    const go = () => { if (cur_a !== a) return res(); a.defaultPlaybackRate = a.playbackRate = .5 + st.rate * .5; return a.play().catch(e => e.name === 'NotAllowedError' ? end() : fb()); };
+    // offline: play the saved copy as a blob (Safari can't stream media from the service worker cache)
+    if (!navigator.onLine && 'caches' in window) caches.match(src, {ignoreSearch: true}).then(r => r ? r.blob() : null).then(b => { if (b) a.src = URL.createObjectURL(b); go(); }, go); else go();
   });
 }
 // recorded audio when the app has it, device voice otherwise
@@ -129,9 +132,49 @@ function reader(id) {
    <article class="story ${st.tint ? 'tint' : ''}"><h1>${esc(s.title)}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
    ${s.s.map((x, i) => `${x.task && !s.s[i - 1]?.task ? '<h2 class="yt">Your turn</h2><p class="sub">Say each line, then check your tones in Speak.</p>' : ''}<div class="sent ${st.en ? 'open' : ''} ${x.task ? 'task' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
      <div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div>${x.en ? `<button class="tr" data-tr="${i}">EN</button>` : ''}${x.task ? `<button class="tr prac" data-prac="${i}">Practice in Speak</button>` : ''}<span class="en">${esc(x.en)}</span></div>`).join('')}
+   ${gramBox(s)}
    ${s.own ? '' : `<div class="done"><button class="stamp ${st.done[s.id] ? '' : 'pending'}" id="fin" style="${st.done[s.id] ? '' : 'opacity:.35'}">读<small>${st.done[s.id] ? 'Read' : 'Mark as read'}</small></button><div id="after">${st.done[s.id] ? afterRead() : ''}</div></div>`}</article>`;
   studying = true;
 }
+/* ---------- grammar patterns: found automatically in each story, so new stories get notes too ---------- */
+// re runs on "|word|word|…|"; lv = highest story level that still shows it (basics stop showing once you are past them)
+const GRAM = [
+  ['了', /\|了\|/, 2, ['了'], 'After a verb: the action is done (我吃了 = I ate). At the end of a sentence: something has changed (下雨了 = it\'s raining now).'],
+  ['过', /\|[一-鿿]+\|过\|/, 3, ['过'], 'Verb + 过 = you have done it at some time (我去过北京 = I have been to Beijing).'],
+  ['着', /\|着\|/, 4, ['着'], 'Verb + 着 = a lasting state or something going on in the background (门开着 = the door is open).'],
+  ['得', /\|得\|/, 4, ['得'], 'Verb + 得 + description = how well or how much (说得很好 = speaks very well).'],
+  ['正在 / 在 + verb', /\|正在\|/, 3, ['正在'], '正在 before a verb = doing it right now (他正在吃饭).'],
+  ['已经…了', /\|已经\|.*\|了\|/, 4, ['已经', '了'], 'Already (我已经吃了 = I already ate).'],
+  ['要…了 / 快…了', /(\|要\||\|快要\||(?<!很)\|快\|)(?!就)[^。！？，]*\|了\|[。！？]/, 3, ['快', '要', '快要', '了'], 'About to happen (要下雨了 = it\'s about to rain).'],
+  ['比', /\|比\|[^。！？，”|]/, 5, ['比'], 'A 比 B + adjective = A is more … than B (猫比狗小 = cats are smaller than dogs).'],
+  ['跟…一样', /\|(跟|和)\|.*\|一样\|/, 5, ['跟', '一样'], 'A 跟 B 一样 = A is the same as B.'],
+  ['把', /\|把\|/, 5, ['把'], '把 + thing + verb = do something to that thing (把门打开 = open the door). The thing comes before the verb.'],
+  ['被', /\|被\|/, 5, ['被'], '被 = passive: the subject has something done to it (鱼被猫吃了 = the fish was eaten by the cat).'],
+  ['因为…所以', /\|因为\|.*\|所以\|/, 5, ['因为', '所以'], 'Because … so … Chinese often uses both halves.'],
+  ['虽然…但是', /\|虽然\|.*\|(但是|可是|但)\|/, 5, ['虽然', '但是', '可是', '但'], 'Although … (but) … Chinese keeps the "but".'],
+  ['如果…就', /\|如果\|/, 5, ['如果', '就'], 'If … then … (如果下雨，我就不去).'],
+  ['一…就', /\|一\|(?!(只|个|本|张|件|位|次|天|年|条|杯|碗|块|点|下|些|种|家|起|样|直|定|共|会儿|半|边|片)\|)[一-鿿]+\|[^，。！？]*\|就\|/, 5, ['一', '就'], 'As soon as … (他一回家就睡觉 = he sleeps as soon as he gets home).'],
+  ['先…再 / 然后', /\|先\|.*\|(再|然后)\|/, 5, ['先', '再', '然后'], 'First … then …'],
+  ['一边…一边', /\|一边\|.*\|一边\|/, 5, ['一边'], 'Doing two things at once (一边吃一边说).'],
+  ['又…又', /\|又\|.*\|又\|/, 5, ['又'], 'Both … and … for two qualities (又便宜又好吃).'],
+  ['越来越', /越\|?来\|?越/, 5, ['越来越', '越', '来'], 'More and more (天气越来越冷).'],
+  ['越…越', /\|越\|[^来].*\|越\|/, 5, ['越'], 'The more … the more … (越学越喜欢).'],
+  ['不但…而且', /\|不但\|.*\|而且\|/, 5, ['不但', '而且'], 'Not only … but also …'],
+  ['只要…就', /\|只要\|.*\|(就|都|也|会)\|/, 5, ['只要', '就'], 'As long as … then …'],
+  ['连…都 / 也', /\|连\|.*\|(都|也)\|/, 5, ['连', '都', '也'], 'Even … (连猫都知道 = even the cat knows).'],
+  ['除了…以外', /\|除了\|/, 5, ['除了', '以外', '还', '都'], 'Except … / besides … (除了米米，大家都来了).'],
+  ['是…的', /\|是\|[^。！？]*\|(坐|从|在|跟|和|昨天|去年)\|[^。！？]*\|的\|[。！？]/, 5, ['是', '的'], 'Stresses when, where or how something happened (我是坐火车来的 = I came by train).'],
+];
+function grammarNotes(s) {
+  const lv = s.kind ? 3 : s.lv || 1, out = [];
+  for (const [name, re, max, keys, note] of GRAM) {
+    if (lv > max) continue;
+    const x = s.s.find(x => re.test('|' + x.t.map(t => t[0]).join('|') + '|'));
+    if (x) out.push({name, keys, note, x});
+  }
+  return out.slice(0, 4);
+}
+const gramBox = s => { const g = grammarNotes(s); return g.length ? `<section class="gram"><h2>Patterns in this story</h2>${g.map(({name, keys, note, x}) => `<details><summary><b>${esc(name)}</b></summary><p>${esc(note)}</p><p class="gx">${x.t.map(t => keys.includes(t[0]) ? `<mark>${esc(t[0])}</mark>` : esc(t[0])).join('')}<br><small>${esc(x.en)}</small></p></details>`).join('')}</section>` : ''; };
 function afterRead() {
   const nx = smartNext().s, d = dueList().length;
   return `${nx ? `<button class="btn red" data-story="${nx.id}">Next story →</button>` : ''}${d ? `<button class="btn ghost2" data-go="review">Review ${d} word${d > 1 ? 's' : ''}</button>` : ''}`;
@@ -158,11 +201,12 @@ function strokeSvg(g) {
 }
 function charBlocks(w) {
   const C = window.CHARS || {};
-  return [...new Set(w)].filter(c => C[c]).map(c => { const x = C[c];
+  return [...new Set(w)].filter(c => C[c]).map(c => { const x = C[c], auto = /hints at the meaning|gives the sound/.test(x.h || '');
     return `<div class="cb"><button class="cstk" data-ch="${esc(c)}" aria-label="Replay stroke order of ${esc(c)}"><span class="hzph">${esc(c)}</span></button>
      <div class="cinfo"><div class="cdef"><b>${esc(c)}</b> ${esc(x.d)}</div>
-     <div class="parts">${x.p.map(p => `<span class="part ${p[3]}"><b>${esc(p[0])}</b>${p[1] ? ' ' + esc(p[1]) : ''}${p[3] === 'sound' ? ' · ' + esc(p[2]) : ''}</span>`).join('<i>+</i>')}</div>
-     ${x.h ? `<p class="hint">${esc(x.h)}</p>` : ''}</div></div>`; }).join('');
+     <div class="parts">${x.p.map(p => { const hg = auto && (x.h.match(new RegExp(`${p[0]} \\(([^)]+)\\) hints at the meaning`)) || [])[1];
+       return `<span class="part ${p[3]}"><b>${esc(p[0])}</b>${p[3] === 'sound' ? ' ' + esc(p[2]) : (hg || p[1]) ? ' ' + esc(hg || p[1]) : ''}${p[3] ? `<small> · ${p[3]}</small>` : ''}</span>`; }).join('<i>+</i>')}</div>
+     ${x.h && !auto ? `<p class="hint">${esc(x.h)}</p>` : ''}</div></div>`; }).join('');
 }
 async function fillStrokes(root) {
   const G = await strokes();
@@ -312,7 +356,18 @@ function listen() {
    <div class="rctl"><button class="icon" id="rprev" aria-label="Previous story">${ico.back}</button>
    <button class="listen" id="rplay" aria-label="${ls.on ? 'Pause' : 'Play'}">${ls.on ? ico.stop : ico.play.replace('width="20" height="20"', 'width="40" height="40"')}</button>
    <button class="icon" id="rnext" aria-label="Next story" style="transform:scaleX(-1)">${ico.back}</button></div>
-   <p class="note">Keep this screen open. Each line plays twice.</p></div>`;
+   <p class="note">Keep this screen open. Each line plays twice.</p>
+   ${'caches' in window && AUD ? `<button class="btn ghost2" id="offl" data-lv="${s.kind ? 'u' : s.lv || 1}" style="margin-top:12px">${(st.off || {})[s.kind ? 'u' : s.lv || 1] ? '✓ Saved for offline · update' : `Save ${s.kind ? 'all units' : `Level ${s.lv || 1}`} for offline`}</button>` : ''}</div>`;
+}
+// store the app and one level's recorded lines so Listen mode works with no signal (subway, flights)
+async function saveOffline(lv, btn) {
+  const L = S.filter(x => lv === 'u' ? x.kind : !x.kind && String(x.lv || 1) === String(lv));
+  const urls = ['./', 'index.html', 'app.js', 'style.css', 'stories.js', 'fsrs.js', 'chars.js', 'audio/index.json', 'manifest.webmanifest', 'icon.svg', 'firebase-config.js',
+    ...L.flatMap(x => x.s.map((_, i) => `audio/s/${x.id}-${i}.mp3`)).filter(u => AUD.s.has(u.slice(8, -4)))];
+  const c = await caches.open('mimi-audio'); let n = 0, fail = 0;
+  for (let i = 0; i < urls.length; i += 6) await Promise.all(urls.slice(i, i + 6).map(u => c.add(u).then(() => n++, () => fail++)).concat([Promise.resolve(btn.textContent = `Saving… ${Math.round((i / urls.length) * 100)}%`)]));
+  if (!fail) { st.off = {...(st.off || {}), [lv]: Date.now()}; save(); }
+  btn.textContent = fail ? `${fail} files failed. Tap to try again.` : '✓ Saved for offline · update';
 }
 async function radio() {
   while (ls.on && location.hash === '#listen') {
@@ -756,6 +811,7 @@ document.addEventListener('click', e => {
   if (t.dataset.rate) return grade(+t.dataset.rate);
   if (t.id === 'rplay') { ls.on = !ls.on; if (ls.on) radio(); else { hush(); listen(); } return; }
   if (t.id === 'rpick') return;
+  if (t.id === 'offl') { if (!t.disabled) { t.disabled = true; saveOffline(t.dataset.lv, t).finally(() => t.disabled = false); } return; }
   if (t.id === 'rnext' || t.id === 'rprev') { const on = ls.on; ls.on = false; hush(); ls.i = 0; ls.id = t.id === 'rnext' ? ls.id % S.length + 1 : (ls.id + S.length - 2) % S.length + 1; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } return; }
   if (t.classList.contains('w') && t.closest('.radio')) return sayWord(t.dataset.w);
   if (t.id === 'slisten') return sayLine(sp.id, sp.i);
