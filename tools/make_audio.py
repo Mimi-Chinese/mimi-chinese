@@ -1,12 +1,14 @@
 """Generate MP3s for every story line, every word and the tone drills with Kokoro-82M-v1.1-zh
 (Apache-2.0). Runs in GitHub Actions (.github/workflows/audio.yml). Existing files are kept,
 so a rerun only adds what is new. Writes audio/index.json for the app."""
-import json, os, re, subprocess, sys
+import json, os, re, subprocess, sys, time
 import numpy as np, soundfile as sf
 from huggingface_hub import list_repo_files
 from kokoro import KPipeline
 
 REPO = 'hexgrad/Kokoro-82M-v1.1-zh'
+# stop making new files after this many minutes so the job can commit; the workflow then starts another run
+DEADLINE = time.time() + 60 * float(os.environ.get('AUDIO_MINUTES', '1e9'))
 root = sys.argv[1] if len(sys.argv) > 1 else '.'
 out = os.path.join(root, 'audio')
 for d in 's', 'w', 't': os.makedirs(os.path.join(out, d), exist_ok=True)
@@ -20,7 +22,7 @@ print('voices', V, flush=True)
 pipe = KPipeline(lang_code='z', repo_id=REPO)
 hexname = lambda w: '_'.join(f'{ord(c):x}' for c in w)
 def make(text, voice, path, speed):
-    if os.path.exists(path): return
+    if os.path.exists(path) or time.time() > DEADLINE: return
     audio = [r.audio.numpy() for r in pipe(text, voice=voice, speed=speed) if r.audio is not None]
     if not audio: print('no audio for', text); return
     a = np.concatenate([np.zeros(2400, dtype=np.float32)] + audio + [np.zeros(3600, dtype=np.float32)])
@@ -55,5 +57,10 @@ print('words', len(words), flush=True)
 for hz in dict.fromkeys(drills):
     for k, v in enumerate(V): make(hz + '。', v, f'{out}/t/{hexname(hz)}-{k}.mp3', .85)
     idx['t'].append(hz)
+have = lambda d, k: os.path.exists(f'{out}/{d}/{k}.mp3')
+idx['s'] = [k for k in idx['s'] if have('s', k)]
+idx['w'] = [w for w in idx['w'] if have('w', hexname(w))]
+idx['t'] = [h for h in idx['t'] if have('t', hexname(h) + '-0')]
+if time.time() > DEADLINE: open('/tmp/audio_incomplete', 'w').write('1'); print('time budget used up, another run will continue')
 json.dump(idx, open(f'{out}/index.json', 'w'), ensure_ascii=False)
 print('done', len(idx['s']), 'lines', len(idx['w']), 'words', len(idx['t']), 'drills')
