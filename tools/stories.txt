@@ -17399,3 +17399,163 @@
 “ 我们 去 买 书 吧 ， 我 想 买 一 本 新 的 小说 。 ” | "Let's go buy books; I want a new novel."
 “ 好 啊 ， 几 点 见 ？ ” | "Sure, what time shall we meet?"
 “ 上午 十 点 ， 在 书店 门 口 见 ！ ” | "Ten in the morning, at the bookshop entrance!"
+# 太 小 了 | Too small
+@ 1
+这 件 衣服 太 小 了 。 | This piece of clothing is too small.
+我 不 能 穿 。 | I can't wear it.
+妈妈 说 ： “ 你 大 了 ！ ” | Mom says: "You've grown!"
+我们 去 商店 买 新 的 。 | We go to the shop to buy a new one.
+新 衣服 很 大 。 | The new one is big.
+妈妈 说 ： “ 明年 你 就 能 穿 了 。 ” | Mom says: "You'll fit it next year."
+# 小 白 的 球 | Xiaobai's ball
+@ 1
+小 白 有 一 个 球 。 | Xiaobai has a ball.
+球 是 红 的 。 | The ball is red.
+小 白 很 喜欢 这 个 球 。 | Xiaobai loves this ball.
+它 每天 都 和 球 玩儿 。 | He plays with it every day.
+晚上 ， 它 和 球 一起 睡觉 。 | At night he sleeps with the ball.
+米米 不 喜欢 球 ， 米米 喜欢 睡觉 。 | Mimi doesn't like balls; Mimi likes sleeping.
+# 我 有 两 个 朋友 | I have two friends
+@ 1
+我 有 两 个 好 朋友 。 | I have two good friends.
+一 个 叫 小月 ， 一 个 叫 小星 。 | One is called Xiaoyue, one Xiaoxing.
+小月 喜欢 猫 。 | Xiaoyue likes cats.
+小星 喜欢 打 球 。 | Xiaoxing likes playing ball.
+我 喜欢 看 书 。 | I like reading.
+我们 都 喜欢 吃 中国 菜 ！ | We all like Chinese food!
+# 去 看 电影 吗 | Want to see a film
+@ 1
+“ 明天 你 去 看 电影 吗 ？ ” | "Are you going to see a film tomorrow?"
+“ 什么 电影 ？ ” | "What film?"
+“ 一 个 中国 电影 。 ” | "A Chinese film."
+“ 几 点 的 ？ ” | "What time?"
+“ 下午 三 点 的 。 ” | "Three in the afternoon."
+“ 好 ， 我 和 你 一起 去 。 ” | "OK, I'll go with you."
+# 吃 饭 了 | Time to eat
+@ 1
+“ 吃 饭 了 ！ ” 妈妈 说 。 | "Dinner's ready!" Mom says.
+爸爸 来 了 。 | Dad comes.
+我 也 来 了 。 | I come too.
+米米 和 小 白 也 来 了 ！ | Mimi and Xiaobai come too!
+妈妈 笑 了 ： “ 你们 也 想 吃 吗 ？ ” | Mom laughs: "You want to eat too?"
+我们 都 笑 了 。 | We all laugh.
+# 我 不 会 | I can't
+@ 1
+我 不 会 做 饭 。 | I can't cook.
+我 也 不 会 开车 。 | I can't drive either.
+可是 我 会 说 汉语 。 | But I can speak Chinese.
+我 也 会 写 汉字 。 | I can also write characters.
+我 还 会 打 球 。 | I can also play ball.
+我 想 学 做 饭 ！ | I want to learn to cook!
+# 去 爷爷 家 | Going to Grandpa's
+@ 1
+今天 我 去 爷爷 家 。 | Today I'm going to Grandpa's.
+爷爷 家 有 一 只 狗 。 | Grandpa has a dog.
+狗 很 大 ， 是 黑 的 。 | The dog is big and black.
+我 有点儿 怕 。 | I'm a bit scared.
+爷爷 说 ： “ 别 怕 ， 它 很 好 。 ” | Grandpa says: "Don't be scared, he's nice."
+我 和 狗 玩儿 了 一 个 下午 。 | I played with the dog all afternoon.
+# 没有 水 了 | No water left
+@ 1
+我 想 喝 水 。 | I want water.
+杯子 里 没有 水 了 。 | There's no water in the cup.
+家 里 也 没有 水 了 。 | There's no water at home either.
+我 去 商店 买 水 。 | I go to the shop to buy water.
+我 买 了 三 个 大 水 。 | I bought three big bottles of water.
+回家 ， 我 喝 了 很 多 。 | At home I drank lots.
+# 星期六 上午 | Saturday morning
+@ 1
+星期六 上午 ， 我 不 去 学校 。 | On Saturday morning I don't go to school.
+我 在 家 看 电视 。 | I watch TV at home.
+妈妈 在 做 饭 。 | Mom is cooking.
+爸爸 在 看 书 。 | Dad is reading.
+米米 在 睡觉 。 | Mimi is sleeping.
+我 很 喜欢 星期六 。 | I really like Saturday.
+# 你 喜欢 什么 | What do you like
+@ 1
+“ 你 喜欢 什么 ？ ” | "What do you like?"
+“ 我 喜欢 猫 。 你 呢 ？ ” | "I like cats. And you?"
+“ 我 喜欢 狗 。 ” | "I like dogs."
+“ 你 家 有 狗 吗 ？ ” | "Do you have a dog at home?"
+“ 有 ， 我 家 有 一 只 小 狗 。 ” | "Yes, we have a puppy."
+“ 我 想 看 你 的 小 狗 ！ ” | "I want to see your puppy!"
+# 不 完美 的 一 天 | An imperfect day
+@ 5
+小月 早上 起 晚 了 ， 出门 的 时候 发现 下 着 大 雨 ， 又 忘 了 带 伞 。 | Xiaoyue overslept, found it pouring when she left, and had forgotten her umbrella.
+到 了 医院 ， 一 位 主人 因为 等 得 太 久 ， 对 她 发 了 一 通 脾气 。 | At the clinic an owner who'd waited too long vented his anger at her.
+中午 ， 她 的 饭 还 没 吃 两 口 ， 就 来 了 一 个 紧急 手术 。 | At noon, two bites into lunch, an emergency surgery came in.
+下午 ， 她 不 小心 把 咖啡 洒 在 了 刚 写 好 的 报告 上 。 | In the afternoon she spilled coffee on a report she'd just written.
+晚上 回到 家 ， 她 累 得 坐 在 门 口 不 想 动 ， 米米 和 小 白 一起 走 过来 ， 靠 在 她 身边 。 | Home that night, too tired to move, she sat by the door, and Mimi and Xiaobai came and leaned against her.
+那 一 刻 ， 她 觉得 ， 不管 这 一 天 有 多 糟糕 ， 回家 有 它们 等 着 ， 就 够 了 。 | In that moment she felt however awful the day, having them waiting at home was enough.
+# 退休 老师 的 课 | A retired teacher's class
+@ 5
+王 老师 退休 以后 ， 没有 闲 着 ， 而是 在 社区 开 了 一 个 免费 的 读书 班 。 | After retiring, Teacher Wang didn't sit idle but started a free reading class in the community.
+来 上课 的 什么 人 都 有 ： 退休 的 工人 、 外地 来 打工 的 年轻人 ， 还 有 几 个 外国 人 。 | All sorts came: retired workers, young migrant workers, even a few foreigners.
+她 不 讲 考试 ， 也 不 布置 作业 ， 只是 每 个 星期 选 一 篇 文章 ， 让 大家 一起 读 、 一起 讨论 。 | She didn't teach for exams or set homework, just picked an article weekly to read and discuss together.
+一 个 在 工地 工作 的 年轻人 说 ， 他 从 小 不 爱 读书 ， 是 在 这里 第一 次 觉得 读书 有意思 。 | A young construction worker said he'd never liked reading but here found it interesting for the first time.
+半 年 以后 ， 他 写 了 一 篇 关于 自己 家乡 的 文章 ， 还 在 报纸 上 发表 了 。 | Six months later he wrote an article about his hometown and had it published in a newspaper.
+王 老师 说 ， 这 是 她 当 了 一辈子 老师 ， 最 骄傲 的 一 件 事 。 | Teacher Wang said it was the proudest moment of her lifelong teaching career.
+# 数字 与 人 | Numbers and people
+@ 5
+小星 在 一 家 公司 做 数据 分析 ， 每天 面对 的 都 是 数字 和 图表 。 | Xiaoxing does data analysis at a company, facing numbers and charts all day.
+有 一 次 ， 公司 要 根据 他 的 分析 决定 关 掉 一 家 店 ， 那 家 店 的 业绩 一直 很 差 。 | Once the company was to close a store based on his analysis; its performance had long been poor.
+小星 决定 先 亲自 去 那 家 店 看看 。 | Xiaoxing decided to visit the store himself first.
+他 发现 ， 那 家 店 在 一 个 老 小区 旁边 ， 很 多 顾客 是 行动 不 方便 的 老人 ， 他们 只 能 在 这里 买 东西 。 | He found it was beside an old estate where many customers were elderly people with limited mobility who could only shop there.
+他 在 报告 里 加 上 了 这些 情况 ， 建议 公司 调整 店 里 的 商品 ， 而 不 是 直接 关 店 。 | He added this to his report, recommending adjusting the store's products rather than closing it.
+半 年 以后 ， 那 家 店 不但 没有 亏 钱 ， 还 成 了 社区 里 最 受 欢迎 的 地方 。 | Six months later the store wasn't losing money and had become the community's favourite spot.
+# 米米 和 时间 | Mimi and time
+@ 5
+米米 好像 有 一 个 很 准 的 钟 ， 每天 早上 六 点 整 ， 一定 会 叫 小月 起床 。 | Mimi seems to have a precise clock, always waking Xiaoyue at exactly six each morning.
+就算 是 周末 ， 就算 小月 前 一 天 晚上 加班 到 很 晚 ， 也 没有 例外 。 | Even at weekends, even when Xiaoyue worked late the night before, no exceptions.
+后来 小月 换 了 上班 时间 ， 可以 晚 一 个 小时 起床 ， 米米 却 一点儿 也 不 管 。 | Later Xiaoyue's work hours changed so she could sleep an hour later, but Mimi didn't care at all.
+它 每天 还是 在 六 点 叫 她 ， 让 她 很 无奈 。 | Every day she still woke her at six, leaving Xiaoyue helpless.
+小月 在 网上 查 了 一下 ， 原来 动物 的 生物 钟 是 跟 着 太阳 走 的 ， 不 跟 着 人 的 时间 走 。 | Xiaoyue looked it up: animals' body clocks follow the sun, not human time.
+她 笑 着 想 ， 也许 米米 才 是 对 的 ， 是 人 把 时间 弄 得 太 复杂 了 。 | She smiled, thinking maybe Mimi was right and humans had made time too complicated.
+# 一 位 老 医生 | An old doctor
+@ 5
+小星 小时候 住 的 小区 里 有 一 位 老 医生 ， 退休 以后 还 在 家 里 免费 给 邻居 们 看 病 。 | In Xiaoxing's childhood estate lived an old doctor who, after retiring, still saw neighbours for free at home.
+他 从来 不 收 钱 ， 有人 送 他 东西 ， 他 也 总是 想 办法 还 回去 。 | He never charged and always found ways to return any gifts.
+小星 有 一 次 发 高烧 ， 半夜 父母 抱 着 他 去 敲 老 医生 的 门 ， 老 医生 马上 就 起来 了 。 | Once when Xiaoxing had a high fever, his parents carried him to the old doctor's door at midnight, and he got up at once.
+后来 小区 拆 了 ， 大家 都 搬 走 了 ， 小星 也 再 没有 见 过 他 。 | Later the estate was demolished, everyone moved away, and Xiaoxing never saw him again.
+二十 年 以后 ， 小星 在 新闻 里 看到 ， 老 医生 去世 了 ， 送 他 的 人 排 了 很 长 的 队 。 | Twenty years later Xiaoxing saw on the news that the old doctor had died, and a long line of people came to bid farewell.
+小星 也 去 了 ， 他 发现 ， 队伍 里 很 多 人 跟 他 一样 ， 都 曾经 在 半夜 敲 过 那 扇 门 。 | Xiaoxing went too and found many in the line, like him, had once knocked on that door at midnight.
+# 学 会 求助 | Learning to ask for help
+@ 5
+小月 一直 是 一 个 很 独立 的 人 ， 不管 遇到 什么 困难 ， 都 习惯 自己 解决 。 | Xiaoyue has always been very independent, used to solving any problem herself.
+有 一 段 时间 ， 医院 人手 不 够 ， 她 一个人 做 两 个 人 的 工作 ， 连续 一 个 月 没有 休息 。 | For a while the clinic was short-staffed, and she did two people's work for a month straight without rest.
+她 越来越 累 ， 脾气 也 变 得 很 差 ， 可是 从来 没有 跟 任何 人 说 。 | She grew ever more tired and irritable but never told anyone.
+直到 有 一 天 ， 她 在 手术 中 差点儿 犯 了 一 个 严重 的 错误 。 | Until one day she nearly made a serious mistake during surgery.
+那 天 晚上 ， 她 第一 次 给 院长 打 电话 ， 说 ： “ 我 需要 帮助 。 ” | That night she called the director for the first time and said: "I need help."
+院长 很 快 就 安排 了 新 的 医生 ， 还 对 她 说 ： “ 你 应该 早点儿 告诉 我 。 能 求助 ， 也 是 一 种 能力 。 ” | The director quickly arranged a new vet and told her: "You should have told me sooner. Asking for help is a skill too."
+# 网络 时代 的 书信 | Letters in the internet age
+@ 5
+小星 和 一 个 住 在 西藏 的 小学 老师 成 了 笔友 ， 他们 坚持 用 手 写 信 。 | Xiaoxing became pen pals with a primary teacher in Tibet; they insist on handwritten letters.
+一 封 信 从 寄 出 到 收到 ， 要 走 将近 两 个 星期 。 | A letter takes nearly two weeks to arrive.
+朋友 们 都 觉得 奇怪 ： 为什么 不 用 手机 ？ 一 秒钟 就 能 收到 。 | Friends found it odd: why not use phones? It'd arrive in a second.
+小星 说 ， 正是 因为 慢 ， 写 信 的 时候 他 会 想 得 更 认真 ， 读 信 的 时候 也 更 珍惜 。 | Xiaoxing said it's because it's slow that he thinks more carefully writing and treasures it more reading.
+那 位 老师 在 信 里 讲 学生 们 的 故事 ， 还 寄 来 过 孩子 们 画 的 画 。 | The teacher writes about her students and has even sent the children's drawings.
+三 年 了 ， 他们 一共 写 了 七十 多 封 信 ， 小星 把 每 一 封 都 放 在 一 个 木头 盒子 里 。 | In three years they've written over seventy letters, and Xiaoxing keeps every one in a wooden box.
+# 被 拯救 的 狗 | The rescued dog
+@ 5
+小月 的 医院 接收 了 一 只 从 非法 养殖 场 救 出来 的 狗 ， 它 很 瘦 ， 全身 都 是 伤 。 | Xiaoyue's clinic took in a dog rescued from an illegal breeding farm, thin and covered in wounds.
+它 非常 怕 人 ， 只要 有人 靠近 ， 就 会 躲 到 角落 里 发抖 。 | It was terrified of people, cowering in a corner whenever anyone came near.
+小月 没有 急 着 给 它 检查 ， 而是 每天 坐 在 离 它 不 远 的 地方 ， 安静 地 看 书 。 | Xiaoyue didn't rush to examine it but sat near it daily, quietly reading.
+一 个 星期 以后 ， 狗 开始 慢慢 地 靠近 她 ， 闻 她 的 手 。 | A week later the dog began slowly approaching and sniffing her hand.
+又 过 了 一 个 月 ， 它 第一 次 在 小月 面前 摇 了 尾巴 。 | Another month on, it wagged its tail in front of Xiaoyue for the first time.
+后来 ， 它 被 一 对 很 有 耐心 的 夫妻 领养 了 ， 他们 给 它 起 了 一 个 名字 ， 叫 “ 希望 ” 。 | Later a very patient couple adopted it and named it "Hope".
+# 方言 与 普通话 | Dialect and Mandarin
+@ 5
+小星 的 侄子 今年 五 岁 ， 只 会 说 普通话 ， 听 不 懂 爷爷 奶奶 的 方言 。 | Xiaoxing's five-year-old nephew speaks only Mandarin and can't understand his grandparents' dialect.
+爷爷 奶奶 跟 他 说话 ， 只 能 用 不 太 标准 的 普通话 ， 很 多 想 说 的 话 说 不 出来 。 | His grandparents speak to him in shaky Mandarin and can't express much of what they want to say.
+小星 觉得 很 可惜 ， 方言 里 有 很 多 普通话 没有 的 词 ， 也 有 很 多 只 能 用 方言 讲 的 故事 。 | Xiaoxing finds it a pity; the dialect has many words Mandarin lacks and stories only it can tell.
+他 开始 每 个 周末 教 侄子 说 几 句 方言 ， 还 把 爷爷 奶奶 讲 的 故事 录 下来 ， 放 给 他 听 。 | He began teaching his nephew a few dialect phrases each weekend and recording the grandparents' stories for him.
+有 一 天 ， 侄子 用 方言 叫 了 一 声 “ 奶奶 ” ， 奶奶 愣 了 一下 ， 然后 笑 得 眼泪 都 出来 了 。 | One day the nephew called "Grandma" in dialect; she froze, then laughed till she cried.
+小星 想 ， 一 种 语言 能 不 能 活 下去 ， 也许 就 看 有 没有 人 愿意 去 传 下去 。 | Xiaoxing thought whether a language survives may depend on whether anyone is willing to pass it on.
+# 小 白 的 老 朋友 | Xiaobai's old friend
+@ 5
+小 白 每天 在 公园 里 都 会 遇到 那 只 灰色 的 小 狗 ， 两 只 狗 已经 做 了 三 年 的 朋友 。 | Every day in the park Xiaobai meets the little grey dog; they've been friends three years.
+有 一 天 ， 灰色 小 狗 没有 来 ， 第二 天 、 第三 天 也 没有 来 。 | One day the grey dog didn't come, nor the next day, nor the third.
+小 白 每天 都 在 它们 常 见面 的 地方 等 ， 等 很 久 才 肯 回家 。 | Xiaobai waited every day at their usual spot, a long time, before agreeing to go home.
+小月 很 担心 ， 打听 了 很 久 ， 才 知道 小 狗 的 主人 老 爷爷 住院 了 。 | Worried, Xiaoyue asked around and learned the dog's owner, the old man, was in hospital.
+她 主动 去 帮 老 爷爷 照顾 小 狗 ， 每天 带 它 和 小 白 一起 散步 。 | She offered to look after the dog, walking it with Xiaobai every day.
+一 个 月 以后 ， 老 爷爷 出院 了 ， 他 坐 着 轮椅 来到 公园 ， 两 只 狗 一起 扑 到 了 他 的 腿 上 。 | A month later the old man was discharged and came to the park in his wheelchair, and both dogs leapt onto his lap.
