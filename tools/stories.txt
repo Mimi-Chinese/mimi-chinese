@@ -20922,3 +20922,167 @@
 彩虹 很 大 ， 颜色 也 特别 清楚 。 | It was huge and its colours very clear.
 大家 都 拿 出 手机 拍照 ， 连 老师 也 跑 出来 看 。 | Everyone took photos; even the teachers came out to look.
 那 天 ， 每 个 人 回家 的 时候 都 带 着 笑 。 | That day everyone went home smiling.
+# 我 的 狗 叫 小 白 | My dog is called Xiaobai
+@ 1
+我 有 一 只 狗 。 | I have a dog.
+它 叫 小 白 。 | It's called Xiaobai.
+小 白 很 大 ， 可是 很 好 。 | Xiaobai is big but very good.
+它 喜欢 吃 肉 ， 也 喜欢 喝 水 。 | It likes eating meat and drinking water.
+我 每天 和 它 一起 出去 。 | I go out with it every day.
+它 是 我 的 好 朋友 。 | It's my good friend.
+# 你 喜欢 什么 | What do you like
+@ 1
+“ 你 喜欢 什么 ？ ” | "What do you like?"
+“ 我 喜欢 看 电影 。 你 呢 ？ ” | "I like movies. You?"
+“ 我 喜欢 看 书 。 ” | "I like reading."
+“ 你 喜欢 什么 书 ？ ” | "What books do you like?"
+“ 我 喜欢 中文 书 。 ” | "I like Chinese books."
+“ 我 也 是 ！ ” | "Me too!"
+# 三 个 杯子 | Three cups
+@ 1
+桌子 上 有 三 个 杯子 。 | There are three cups on the table.
+一 个 是 爸爸 的 ， 一 个 是 妈妈 的 。 | One is Dad's, one is Mom's.
+那 一 个 是 谁 的 ？ | Whose is that one?
+是 我 的 ！ | It's mine!
+我 的 杯子 最 小 。 | My cup is the smallest.
+# 去 医院 看 奶奶 | Visiting Grandma in hospital
+@ 1
+奶奶 病 了 ， 她 在 医院 。 | Grandma is sick; she's in hospital.
+今天 下午 ， 我 和 妈妈 去 看 她 。 | This afternoon Mom and I go to see her.
+我们 给 她 买 了 水果 。 | We bought her fruit.
+奶奶 看 见 我们 ， 很 高兴 。 | Grandma is happy to see us.
+医生 说 ： “ 她 明天 能 回家 。 ” | The doctor says: "She can go home tomorrow."
+# 爸爸 在 做 什么 | What is Dad doing
+@ 1
+“ 妈妈 ， 爸爸 在 做 什么 ？ ” | "Mom, what's Dad doing?"
+“ 他 在 做 饭 。 ” | "He's cooking."
+“ 爸爸 会 做 饭 吗 ？ ” | "Can Dad cook?"
+“ 会 一点儿 。 ” | "A little."
+十 分钟 以后 ， 爸爸 说 ： “ 我们 去 饭馆 吃 吧 ！ ” | Ten minutes later Dad says: "Let's eat at a restaurant!"
+# 小星 的 新 朋友 | Xiaoxing's new friend
+@ 1
+小星 有 一 个 新 朋友 。 | Xiaoxing has a new friend.
+他 叫 大明 。 | He's called Daming.
+大明 是 北京 人 。 | Daming is from Beijing.
+他们 都 喜欢 打 球 。 | They both like playing ball.
+他们 每天 下午 一起 打 球 。 | They play ball together every afternoon.
+# 喝 什么 | What to drink
+@ 1
+“ 你 想 喝 什么 ？ ” | "What would you like to drink?"
+“ 有 茶 吗 ？ ” | "Is there tea?"
+“ 没有 茶 ， 有 水 和 咖啡 。 ” | "No tea; there's water and coffee."
+“ 我 喝 水 吧 。 ” | "I'll have water then."
+“ 好 ， 给 你 。 ” | "OK, here you go."
+“ 谢谢 ！ ” | "Thanks!"
+# 早上 好 | Good morning
+@ 1
+早上 七 点 ， 我 起 床 了 。 | At seven in the morning I get up.
+我 说 ： “ 妈妈 ， 早上 好 ！ ” | I say: "Good morning, Mom!"
+妈妈 说 ： “ 早上 好 ！ 吃 饭 吧 。 ” | Mom says: "Good morning! Have breakfast."
+我 吃 了 米饭 ， 喝 了 茶 。 | I eat rice and drink tea.
+八 点 ， 我 去 学校 了 。 | At eight I go to school.
+# 米米 不 在 | Mimi isn't here
+@ 1
+我 回家 了 ， 可是 米米 不 在 。 | I got home, but Mimi wasn't there.
+我 叫 ： “ 米米 ！ 米米 ！ ” | I call: "Mimi! Mimi!"
+它 没有 来 。 | She doesn't come.
+我 很 不 高兴 。 | I'm upset.
+十 分钟 以后 ， 它 从 床 下面 出来 了 。 | Ten minutes later she comes out from under the bed.
+它 在 睡觉 ！ | She was sleeping!
+# 很 多 人 | Lots of people
+@ 1
+今天 是 星期六 。 | Today is Saturday.
+商店 里 有 很 多 人 。 | The shop is full of people.
+饭馆 里 也 有 很 多 人 。 | The restaurant is full too.
+我 不 想 在 外面 了 。 | I don't want to be out any more.
+我 回家 了 ， 家 里 只 有 我 和 米米 。 | I go home; there's just me and Mimi.
+# 迟到 的 道歉 | A late apology
+@ 5
+王 老师 退休 那年 ， 收到 了 一 个 包裹 ， 里面 是 一 本 旧 字典 。 | The year Teacher Wang retired he got a parcel containing an old dictionary.
+字典 里 夹 着 一 张 纸条 ， 字 写 得 很 认真 。 | Tucked inside was a carefully written note.
+“ 王 老师 ， 三十 年 前 ， 我 偷 了 你 这 本 字典 。 ” | "Teacher Wang, thirty years ago I stole this dictionary from you."
+“ 那时候 我 家里 很 穷 ， 买 不 起 。 这 本 字典 陪 我 考 上 了 大学 。 ” | "My family was poor and couldn't afford one. It helped me get into university."
+“ 我 一直 想 还 给 你 ， 却 一直 没有 勇气 。 对不起 。 ” | "I always meant to return it but never had the courage. Sorry."
+王 老师 看 完 ， 沉默 了 很 久 。 | Teacher Wang read it and was silent for a long time.
+他 回 了 一 封 信 ： “ 这 本 字典 ， 你 用 得 比 我 好 。 请 你 留 着 吧 。 ” | He wrote back: "You used this dictionary better than I did. Please keep it."
+# 米米 的 新 习惯 | Mimi's new habit
+@ 5
+最近 ， 米米 养成 了 一 个 新 习惯 。 | Lately Mimi has picked up a new habit.
+每天 晚上 小月 工作 的 时候 ， 它 都 要 趴 在 电脑 键盘 上 。 | Every evening when Xiaoyue works, she lies on the keyboard.
+小月 把 它 抱 下来 ， 它 过 一会儿 又 跳 上去 。 | Xiaoyue lifts her off, and soon she jumps back up.
+后来 小月 发现 ， 电脑 键盘 是 暖 的 。 | Later Xiaoyue realised the keyboard was warm.
+老 猫 怕 冷 ， 喜欢 一切 暖和 的 地方 。 | Old cats feel the cold and love anywhere warm.
+小月 给 它 买 了 一 个 小 热 垫子 ， 放 在 电脑 旁边 。 | Xiaoyue bought her a small heating pad and put it by the computer.
+从 那 以后 ， 米米 就 睡 在 垫子 上 ， 安静 地 陪 着 她 工作 。 | Since then Mimi sleeps on the pad, quietly keeping her company while she works.
+# 一 次 意外 的 发现 | An unexpected discovery
+@ 5
+小星 在 公司 做 数据 分析 ， 每天 面对 的 都 是 数字 。 | Xiaoxing does data analysis, facing numbers all day.
+有 一 天 ， 他 注意 到 一 组 数据 很 奇怪 ， 跟 平时 完全 不 一样 。 | One day he noticed a set of figures that looked odd, totally unlike usual.
+同事 说 可能 是 系统 出 错 了 ， 让 他 别 管 。 | A colleague said it was probably a system error and to ignore it.
+小星 却 不 放心 ， 花 了 两 天 时间 仔细 检查 。 | But Xiaoxing wasn't satisfied and spent two days checking carefully.
+结果 他 发现 ， 公司 的 一 个 重要 客户 正在 悄悄 流失 。 | He found that an important client was quietly slipping away.
+公司 及时 采取 了 措施 ， 避免 了 很 大 的 损失 。 | The company acted in time and avoided a big loss.
+经理 说 ： “ 好奇心 ， 有时候 比 能力 更 重要 。 ” | The manager said: "Curiosity sometimes matters more than ability."
+# 小 白 和 秋天 的 叶子 | Xiaobai and autumn leaves
+@ 5
+秋天 到 了 ， 公园 里 到处 都 是 黄色 的 叶子 。 | Autumn came and the park was carpeted with golden leaves.
+小 白 年轻 的 时候 ， 最 喜欢 在 叶子 里 跑 来 跑 去 。 | When young, Xiaobai loved running through the leaves.
+现在 它 跑 不 动 了 ， 就 慢慢 地 走 ， 用 鼻子 去 闻 每 一 片 叶子 。 | Now it can't run, so it walks slowly, sniffing each leaf.
+有时候 ， 一 阵 风 吹 过 ， 叶子 落 在 它 的 背 上 。 | Sometimes a gust blows leaves onto its back.
+它 也 不 抖 ， 就 那样 站 着 ， 好像 很 享受 。 | It doesn't shake them off, just stands there as if enjoying it.
+小月 蹲 下来 ， 帮 它 把 叶子 一 片 一 片 拿 下来 。 | Xiaoyue crouches and removes the leaves one by one.
+她 想 ， 慢 一点 也 好 ， 这样 能 看 到 更 多 的 风景 。 | She thinks slower is fine; you see more of the scenery.
+# 不 一样 的 婚礼 | A different kind of wedding
+@ 5
+安娜 和 她 的 中国 男朋友 决定 结婚 了 。 | Anna and her Chinese boyfriend decided to marry.
+两 家 人 的 习惯 很 不 一样 ， 婚礼 怎么 办 成 了 一 个 难题 。 | The families' customs differed greatly, and planning the wedding was a challenge.
+男朋友 的 父母 希望 办 得 热闹 ， 请 很 多 客人 。 | His parents wanted a lively one with many guests.
+安娜 的 父母 却 希望 简单 ， 只 请 最 亲近 的 人 。 | Her parents wanted it simple, just their closest people.
+最后 ， 他们 办 了 两 场 婚礼 ： 一 场 在 中国 ， 一 场 在 安娜 的 家乡 。 | In the end they held two: one in China, one in Anna's hometown.
+在 中国 ， 安娜 穿 上 了 红色 的 旗袍 ， 在 家乡 ， 她 穿 的 是 白色 的 婚纱 。 | In China Anna wore a red qipao; at home, a white wedding dress.
+她 笑 着 说 ： “ 两 种 文化 ， 我 都 爱 。 ” | She laughed: "I love both cultures."
+# 一 份 没 交 的 辞职 信 | An unsent resignation letter
+@ 5
+大明 对 工作 越来越 不 满意 ， 写 好 了 一 封 辞职 信 。 | Daming grew more unhappy with his job and wrote a resignation letter.
+他 打算 第二 天 就 交 给 经理 。 | He planned to hand it in the next day.
+那 天 晚上 ， 他 跟 父亲 打 电话 ， 说 了 自己 的 想法 。 | That night he called his father and shared his thoughts.
+父亲 没有 反对 ， 只是 问 了 一 句 ： “ 你 是 想 离开 ， 还是 想 去 一 个 地方 ？ ” | His father didn't object, just asked: "Do you want to leave, or to go somewhere?"
+大明 愣 住 了 ， 他 发现 自己 只 想 逃 ， 却 不 知道 要 去 哪里 。 | Daming froze; he realised he only wanted to escape, with no idea where to.
+他 把 信 放 进 了 抽屉 ， 开始 认真 地 规划 自己 的 未来 。 | He put the letter in a drawer and started seriously planning his future.
+半 年 后 ， 他 带 着 清楚 的 目标 ， 换 了 一 份 自己 真正 喜欢 的 工作 。 | Six months later, with a clear goal, he switched to a job he truly loved.
+# 公交车 上 的 钢琴 家 | The pianist on the bus
+@ 5
+每天 早上 七 点 半 ， 同 一 辆 公交车 上 都 会 出现 一 位 白发 老人 。 | Every morning at seven-thirty the same white-haired old man boards the same bus.
+他 总是 坐 在 最后 一 排 ， 手指 在 膝盖 上 不停 地 动 。 | He always sits in the back row, fingers moving constantly on his knees.
+小月 好奇 了 很 久 ， 终于 忍不住 问 他 在 做 什么 。 | Xiaoyue wondered for ages and finally asked what he was doing.
+老人 笑 了 ： “ 我 在 弹 钢琴 。 我 以前 是 钢琴 老师 。 ” | He smiled: "Playing piano. I used to teach it."
+他 说 ， 家里 的 钢琴 卖 了 ， 可是 音乐 一直 在 他 心里 。 | He said he'd sold his piano, but the music was always in his heart.
+小月 回去 以后 ， 跟 社区 商量 ， 在 活动 中心 放 了 一 台 旧 钢琴 。 | Back home Xiaoyue talked to the neighbourhood and placed an old piano in the community centre.
+现在 每 个 周末 ， 那里 都 能 听 到 老人 弹 的 音乐 。 | Now every weekend you can hear him playing there.
+# 风筝 | The kite
+@ 5
+小星 小时候 ， 爸爸 给 他 做 过 一 个 风筝 。 | When Xiaoxing was small his dad made him a kite.
+那 是 用 旧 报纸 和 竹子 做 的 ， 很 简单 ， 却 飞 得 很 高 。 | Made from old newspaper and bamboo, it was simple but flew high.
+后来 ， 风筝 挂 在 了 树 上 ， 再 也 拿 不 下来 了 。 | Later it got stuck in a tree and could never be retrieved.
+小星 哭 了 一 整 天 。 | Xiaoxing cried a whole day.
+很 多 年 以后 ， 小星 也 有 了 儿子 。 | Many years later Xiaoxing had a son.
+他 打电话 问 爸爸 怎么 做 风筝 ， 爸爸 在 电话 里 一 步 一 步 地 教 他 。 | He called his dad to ask how to make a kite, and Dad taught him step by step.
+那 天 下午 ， 三 代 人 在 公园 里 一起 放 风筝 ， 笑 声 传 得 很 远 。 | That afternoon three generations flew kites in the park, laughter carrying far.
+# 一 个 人 吃饭 | Eating alone
+@ 5
+以前 ， 安娜 觉得 一个人 去 饭馆 吃饭 很 奇怪 ， 也 很 尴尬 。 | Anna used to find eating out alone strange and awkward.
+她 总是 叫 外卖 ， 或者 等 朋友 有 时间 再 一起 去 。 | She'd order delivery or wait till friends were free.
+有 一 天 ， 她 特别 想 吃 一 家 新 开 的 火锅 ， 朋友 们 却 都 很 忙 。 | One day she craved a new hotpot place, but her friends were all busy.
+她 犹豫 了 很 久 ， 最后 鼓起 勇气 一个人 去 了 。 | She hesitated a long time, then mustered the courage to go alone.
+没想到 ， 店 里 有 不少 跟 她 一样 一个人 来 的 客人 。 | To her surprise there were many solo diners like her.
+她 慢慢 地 吃 ， 看着 窗外 的 人 来 人 往 ， 觉得 很 自在 。 | She ate slowly, watching people come and go outside, feeling at ease.
+从 那 以后 ， 她 发现 ， 一个人 也 可以 好好 生活 。 | After that she found she could live well on her own too.
+# 最后 一 课 | The last lesson
+@ 5
+那 是 李 老师 退休 前 的 最后 一 节 课 。 | It was Teacher Li's last class before retiring.
+学生 们 都 以为 她 会 讲 很 多 感人 的 话 。 | The students expected a moving speech.
+可是 她 跟 平时 一样 ， 认真 地 讲 完 了 课本 上 的 内容 。 | But she taught the textbook content as usual.
+下课 铃 响 了 ， 她 合上 书 ， 只 说 了 一 句 话 。 | When the bell rang she closed the book and said just one thing.
+“ 不管 以后 做 什么 ， 都 要 像 今天 这样 ， 认真 地 做 完 。 ” | "Whatever you do in future, finish it carefully, like today."
+教室 里 安静 了 几 秒 ， 然后 响起 了 热烈 的 掌声 。 | The room was silent a few seconds, then burst into applause.
+很 多 年 以后 ， 学生 们 还 记得 那 句 话 。 | Years later the students still remember those words.
