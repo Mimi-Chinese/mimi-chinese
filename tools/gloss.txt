@@ -1044,3 +1044,4 @@
 蜗牛 snail
 金鱼 goldfish
 勺子 spoon
+工匠 craftsman
