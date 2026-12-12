@@ -4034,3 +4034,182 @@
 大白 和 小黑 在 草地 上 玩儿 球 。 | Dabai and Xiaohei play ball on the grass.
 天上 的 月亮 又 圆 又 亮 ， 风 也 很 凉快 。 | The moon above is round and bright, and the breeze is cool.
 米米 说 ： “ 夏天 的 晚上 ， 是 一 年 中 最 好 的 时间 。 ” | Mimi says: "Summer evenings are the best time of year."
+# 小月 的 猫 | Xiaoyue's cat
+@ 1
+我 叫 小月 ， 我 有 一 只 猫 。 | My name is Xiaoyue, and I have a cat.
+她 叫 米米 ， 是 白色 的 。 | She's called Mimi, and she's white.
+米米 很 小 ， 可是 很 聪明 。 | Mimi is small, but very clever.
+她 会 说话 ， 也 会 看 书 。 | She can talk, and she can read.
+她 每天 吃 鱼 ， 喝 牛奶 。 | She eats fish and drinks milk every day.
+她 很 喜欢 睡觉 。 | She really likes sleeping.
+我 很 爱 米米 ， 米米 也 爱 我 。 | I love Mimi very much, and Mimi loves me too.
+# 下午 的 茶 | Afternoon tea
+@ 1
+今天 下午 ， 奶奶 来 小月 家 。 | This afternoon, Grandma comes to Xiaoyue's home.
+妈妈 给 奶奶 做 了 茶 。 | Mom made tea for Grandma.
+奶奶 说 ： “ 这 个 茶 很 好喝 。 ” | Grandma says: "This tea tastes very good."
+小月 也 想 喝 。 | Xiaoyue wants some too.
+妈妈 说 ： “ 你 还 小 ， 喝 牛奶 吧 。 ” | Mom says: "You're still little, drink milk."
+小月 说 ： “ 米米 也 小 ， 可是 她 喝 茶 ！ ” | Xiaoyue says: "Mimi is little too, but she drinks tea!"
+大家 都 笑 了 。 | Everyone laughed.
+# 去 学校 的 路 | The way to school
+@ 1
+小星 每天 走路 去 学校 。 | Xiaoxing walks to school every day.
+他 先 往 前 走 ， 到 路口 往 左 。 | He walks straight ahead first, then turns left at the crossing.
+路 的 左边 有 一 个 书店 。 | On the left of the road there's a bookshop.
+路 的 右边 有 一 个 医院 。 | On the right of the road there's a hospital.
+再 走 五 分钟 ， 就 到 学校 了 。 | Walk another five minutes, and you're at school.
+今天 ， 他 在 路 上 看见 了 大白 。 | Today, he saw Dabai on the way.
+大白 说 ： “ 我 和 你 一起 去 学校 ！ ” | Dabai says: "I'll go to school with you!"
+# 小月 的 生日 会 | Xiaoyue's birthday party
+@ 1
+今天 是 小月 的 生日 ， 她 九 岁 了 。 | Today is Xiaoyue's birthday; she's nine.
+很 多 同学 来 她 家 。 | Lots of classmates come to her home.
+妈妈 做 了 很 多 好吃 的 菜 。 | Mom made lots of delicious food.
+同学们 给 她 唱歌 。 | The classmates sing to her.
+小星 给 她 一 本 书 。 | Xiaoxing gives her a book.
+米米 给 她 一 条 鱼 。 | Mimi gives her a fish.
+小月 说 ： “ 谢谢 大家 ！ 我 今天 太 高兴 了 ！ ” | Xiaoyue says: "Thank you, everyone! I'm so happy today!"
+# 下 雨 了 ， 大白 ！ | It's raining, Dabai!
+@ 1
+大白 在 外边 跑步 。 | Dabai is running outside.
+下雨 了 ， 雨 很 大 。 | It started raining, and the rain is heavy.
+大白 没有 回家 ， 他 还 在 跑 。 | Dabai didn't go home; he's still running.
+米米 在 窗户 后边 叫 ： “ 大白 ， 快 回来 ！ ” | Mimi calls from behind the window: "Dabai, come back quickly!"
+大白 说 ： “ 我 喜欢 雨 ！ ” | Dabai says: "I like rain!"
+大白 回家 的 时候 ， 身上 都 是 水 。 | When Dabai came home, he was soaking wet.
+米米 说 ： “ 别 来 我 这儿 ！ ” | Mimi says: "Don't come near me!"
+# 谁 的 书 ？ | Whose book?
+@ 1
+桌子 上 有 一 本 书 。 | There's a book on the table.
+“ 这 是 谁 的 书 ？ ” 王老师 问 。 | "Whose book is this?" Teacher Wang asks.
+小月 说 ： “ 不 是 我 的 。 ” | Xiaoyue says: "It's not mine."
+小星 说 ： “ 也 不 是 我 的 。 ” | Xiaoxing says: "It's not mine either."
+王老师 打开 书 ， 看见 了 一 个 名字 ： “ 米米 ” 。 | Teacher Wang opens the book and sees a name: "Mimi".
+大家 都 笑 了 ： “ 米米 来 学校 了 吗 ？ ” | Everyone laughed: "Did Mimi come to school?"
+# 好 大 的 鱼 ！ | What a big fish!
+@ 1
+爸爸 去 商店 买 了 一 条 大 鱼 。 | Dad went to the shop and bought a big fish.
+鱼 很 大 ， 有 三 斤 。 | The fish is very big, three jin.
+米米 看见 了 ， 非常 高兴 。 | Mimi saw it and was very happy.
+她 说 ： “ 爸爸 ， 这 是 给 我 的 吗 ？ ” | She says: "Dad, is this for me?"
+爸爸 说 ： “ 这 是 我们 晚上 吃 的 。 ” | Dad says: "This is for our dinner."
+米米 说 ： “ 那 我 也 和 你们 一起 吃 。 ” | Mimi says: "Then I'll eat with you."
+晚上 ， 米米 吃 了 很 多 鱼 。 | In the evening, Mimi ate lots of fish.
+# 新 衣服 | New clothes
+@ 1
+小星 有 新 衣服 了 ， 是 红色 的 。 | Xiaoxing has new clothes; they're red.
+他 穿 新 衣服 去 学校 。 | He wears his new clothes to school.
+同学们 说 ： “ 小星 ， 你 的 衣服 真 好看 ！ ” | His classmates say: "Xiaoxing, your clothes look great!"
+小星 很 高兴 。 | Xiaoxing is very happy.
+中午 吃饭 的 时候 ， 他 的 衣服 上 有 了 菜 。 | At lunch, he got food on his clothes.
+小星 说 ： “ 没关系 ， 菜 也 是 红色 的 ！ ” | Xiaoxing says: "No problem, the food is red too!"
+# 一起 走路 | Walking together
+@ 1
+晚饭 以后 ， 小月 和 爸爸 妈妈 出去 走路 。 | After dinner, Xiaoyue goes for a walk with Mom and Dad.
+外边 不 冷 也 不 热 。 | Outside it's neither cold nor hot.
+他们 走 到 公园 ， 看见 很 多 人 。 | They walk to the park and see lots of people.
+有 的 人 在 跑步 ， 有 的 人 在 唱歌 。 | Some people are running, some are singing.
+小月 说 ： “ 我们 也 唱歌 吧 ！ ” | Xiaoyue says: "Let's sing too!"
+他们 一边 走 ， 一边 唱歌 。 | They sing as they walk.
+回家 以后 ， 小月 说 ： “ 今天 真 好 ！ ” | After getting home, Xiaoyue says: "Today was great!"
+# 小黑 的 名字 | Xiaohei's name
+@ 1
+老 奶奶 问 ： “ 小 狗 ， 你 叫 什么 名字 ？ ” | The old lady asks: "Little dog, what's your name?"
+小 狗 说 ： “ 我 没有 名字 。 ” | The little dog says: "I don't have a name."
+老 奶奶 看 了 看 他 ， 他 很 小 ， 也 很 黑 。 | The old lady looked at him; he was very small and very black.
+“ 那 你 叫 小黑 ， 好 吗 ？ ” | "Then you'll be called Xiaohei, OK?"
+小 狗 很 高兴 ： “ 好 ！ 我 有 名字 了 ！ ” | The little dog was delighted: "Yes! I have a name!"
+从 那 天 起 ， 他 就 叫 小黑 。 | From that day on, he was called Xiaohei.
+# 迟到 的 理由 | Excuses for being late
+@ 4
+小星 这 个 星期 已经 迟到 三 次 了 。 | Xiaoxing has been late three times this week.
+第一 次 ， 他 说 闹钟 坏 了 。 | The first time, he said his alarm clock was broken.
+第二 次 ， 他 说 路 上 堵车 。 | The second time, he said there was a traffic jam.
+第三 次 ， 他 说 帮 一 位 老 奶奶 过 马路 。 | The third time, he said he helped an old lady cross the road.
+王老师 听 了 ， 没有 生气 ， 只是 说 ： “ 你 的 理由 一 次 比 一 次 精彩 。 ” | Teacher Wang listened, didn't get angry, and just said: "Your excuses get better every time."
+小星 脸 红 了 ， 说 了 实话 ： 他 每天 晚上 玩儿 游戏 玩儿 到 很 晚 。 | Xiaoxing blushed and told the truth: he played games late every night.
+王老师 说 ： “ 谢谢 你 说 实话 。 我们 一起 想 个 办法 吧 。 ” | Teacher Wang said: "Thank you for being honest. Let's think of a solution together."
+从 那 以后 ， 小星 十 点 以前 就 把 手机 交给 妈妈 ， 再 也 没有 迟到 过 。 | After that, Xiaoxing handed his phone to Mom before ten, and was never late again.
+# 打扫 卫生 | Spring cleaning
+@ 4
+春节 前 ， 按照 习惯 ， 全家 要 进行 一 次 大 扫除 。 | Before Spring Festival, by custom, the whole family does a big clean.
+妈妈 负责 厨房 ， 爸爸 负责 窗户 ， 小月 负责 自己 的 房间 。 | Mom does the kitchen, Dad the windows, Xiaoyue her own room.
+打扫 的 时候 ， 小月 在 床 下 发现 了 很 多 “ 宝贝 ” 。 | While cleaning, Xiaoyue found lots of "treasures" under the bed.
+有 她 找 了 很 久 的 耳机 ， 有 一 本 小时候 的 日记 ， 还 有 米米 藏 的 三 个 玩具 。 | Earphones she'd been looking for ages, a childhood diary, and three toys Mimi had hidden.
+她 坐 在 地上 看 日记 ， 看 了 一 个 小时 ， 一点儿 也 没 打扫 。 | She sat on the floor reading the diary for an hour and didn't clean at all.
+妈妈 进来 一 看 ， 又 好 气 又 好 笑 。 | Mom came in and didn't know whether to be cross or laugh.
+最后 ， 大家 一起 帮 她 打扫 完 了 ， 家里 干干净净 地 迎接 新年 。 | In the end, everyone helped her finish, and the home welcomed the New Year spotless.
+# 一 次 误会 的 电话 | A misunderstood call
+@ 4
+奶奶 打 电话 给 妈妈 ， 说 ： “ 你 爸爸 进 医院 了 ！ ” | Grandma phoned Mom and said: "Your dad's gone into hospital!"
+妈妈 吓 坏 了 ， 马上 请 了 假 ， 开车 去 医院 。 | Mom was terrified, took leave at once and drove to the hospital.
+一路上 ， 她 想 了 很 多 可怕 的 事情 ， 手 一直 在 抖 。 | All the way, she imagined terrible things, her hands shaking.
+到 了 医院 ， 她 看见 爷爷 正 坐 在 走廊 上 ， 精神 很 好 。 | At the hospital, she saw Grandpa sitting in the corridor, looking perfectly well.
+原来 ， 爷爷 是 去 医院 做 每 年 一 次 的 身体 检查 。 | It turned out Grandpa had gone for his annual check-up.
+奶奶 只是 想 告诉 妈妈 ， 爷爷 今天 不 能 去 接 小月 放学 了 。 | Grandma only wanted to tell Mom that Grandpa couldn't pick Xiaoyue up from school today.
+妈妈 松 了 一 口 气 ， 又 哭 又 笑 ： “ 妈 ， 下次 说话 请 说 清楚 ！ ” | Mom breathed a sigh of relief, laughing and crying: "Mum, next time please say it clearly!"
+# 公园 里 的 跑步 团 | The park running club
+@ 4
+爸爸 加入 了 公园 里 的 一 个 跑步 团 ， 每 个 星期六 早上 一起 跑 。 | Dad joined a running club in the park that runs together every Saturday morning.
+团 里 有 二十 多 个 人 ， 年龄 从 十八 岁 到 七十 岁 都 有 。 | It has over twenty members, aged from eighteen to seventy.
+跑 得 最 快 的 是 一 位 六十五 岁 的 老 爷爷 ， 他 跑 了 三十 年 了 。 | The fastest is a sixty-five-year-old man who's been running for thirty years.
+一开始 ， 爸爸 每次 都 跑 在 最后 ， 累 得 说 不 出 话 。 | At first, Dad was always last, so tired he couldn't speak.
+大家 都 鼓励 他 ， 还 有 人 专门 陪 他 慢慢 跑 。 | Everyone encouraged him, and someone even ran slowly with him.
+半 年 以后 ， 爸爸 第一 次 跑 完 了 十 公里 。 | Six months later, Dad ran ten kilometres for the first time.
+他 说 ： “ 一个人 跑 ， 很 难 坚持 ， 一 群 人 跑 ， 就 容易 多 了 。 ” | He said: "Running alone, it's hard to keep going; running with a group, it's much easier."
+# 外婆 的 菜谱 | Grandma's recipe book
+@ 4
+妈妈 有 一 本 很 旧 的 本子 ， 是 她 妈妈 留下 的 菜谱 。 | Mom has a very old notebook, a recipe book left by her mother.
+本子 上 的 字 已经 有点儿 看 不 清楚 了 ， 有些 页 还 有 油 。 | The writing is a bit faded, and some pages have oil stains.
+每 年 春节 ， 妈妈 都 会 按照 菜谱 做 一 道 她 妈妈 最 拿手 的 菜 。 | Every Spring Festival, Mom makes one of her mother's signature dishes from it.
+今年 ， 小月 说 她 想 学 。 | This year, Xiaoyue said she wanted to learn.
+妈妈 一边 教 ， 一边 讲 自己 妈妈 的 故事 。 | Mom taught her while telling stories about her grandmother.
+小月 做 的 菜 虽然 不 完美 ， 可是 妈妈 吃 了 一 口 ， 眼睛 就 红 了 ： “ 是 这 个 味道 。 ” | Xiaoyue's dish wasn't perfect, but Mom took a bite and her eyes went red: "That's the taste."
+小月 决定 ， 把 菜谱 拍 下来 ， 好好 保存 ， 以后 也 教 给 自己 的 孩子 。 | Xiaoyue decided to photograph the recipe book, keep it safe, and teach it to her own children one day.
+# 电梯 里 | In the lift
+@ 4
+小区 的 电梯 突然 坏 了 ， 停 在 了 五 楼 和 六 楼 中间 。 | The estate's lift suddenly broke down, stopping between the fifth and sixth floors.
+电梯 里 有 小月 、 一 位 年轻 妈妈 和 她 的 孩子 ， 还 有 一 位 老 先生 。 | Inside were Xiaoyue, a young mother with her child, and an old gentleman.
+孩子 很 害怕 ， 一直 在 哭 。 | The child was very scared and kept crying.
+小月 按 了 报警 按钮 ， 然后 拿 出 手机 ， 给 孩子 看 米米 的 视频 。 | Xiaoyue pressed the alarm button, then took out her phone and showed the child videos of Mimi.
+孩子 慢慢 不 哭 了 ， 还 笑 了 起来 。 | The child gradually stopped crying and even started laughing.
+老 先生 给 大家 讲 他 年轻 时候 的 故事 ， 时间 好像 过 得 快 了 很 多 。 | The old gentleman told stories from his youth, and time seemed to pass much faster.
+二十 分钟 以后 ， 工作 人员 打开 了 电梯 门 ， 大家 都 安全 地 出来 了 。 | Twenty minutes later, the technicians opened the lift doors, and everyone got out safely.
+从 那 以后 ， 这 四 个 人 每次 在 楼下 碰到 ， 都 会 笑 着 打 招呼 。 | From then on, whenever the four met downstairs, they greeted each other with a smile.
+# 大白 的 体检 | Dabai's check-up
+@ 4
+大白 每 年 都 要 去 医院 做 一 次 体检 。 | Dabai has to go for a check-up once a year.
+他 最 怕 的 是 打针 ， 每次 一 看见 医生 拿 针 ， 就 想 跑 。 | What he fears most is injections; whenever he sees the vet with a needle he wants to run.
+今年 ， 米米 决定 陪 他 去 。 | This year, Mimi decided to go with him.
+医生 准备 打针 的 时候 ， 米米 跟 大白 聊 他 最 喜欢 的 骨头 。 | When the vet got ready for the injection, Mimi chatted to Dabai about his favourite bones.
+大白 听 得 很 认真 ， 根本 没 注意 到 ， 针 已经 打 完 了 。 | Dabai listened so intently he didn't even notice the injection was done.
+医生 笑 着 说 ： “ 你 的 朋友 比 我 的 药 还 有用 。 ” | The vet laughed: "Your friend works better than my medicine."
+回家 的 路上 ， 大白 说 ： “ 明年 你 还 陪 我 来 ， 好 吗 ？ ” | On the way home, Dabai said: "Will you come with me again next year?"
+# 一 个 雨天 的 书店 | A bookshop on a rainy day
+@ 4
+下午 突然 下 起 了 大雨 ， 小月 跑 进 了 路边 的 一 家 小 书店 。 | It suddenly poured in the afternoon, and Xiaoyue ran into a little bookshop by the road.
+书店 里 很 安静 ， 有 咖啡 的 香味 ， 还 有 一 只 橘色 的 猫 在 睡觉 。 | The shop was quiet, smelled of coffee, and an orange cat was asleep.
+她 本来 只 想 躲 雨 ， 可是 很 快 就 被 一 本 书 吸引 住 了 。 | She'd only meant to shelter from the rain, but was soon absorbed in a book.
+那 是 一 本 关于 一 个 女孩儿 和 她 的 猫 的 小说 。 | It was a novel about a girl and her cat.
+她 一直 看 到 雨 停 了 ， 天 也 黑 了 。 | She kept reading until the rain stopped and it got dark.
+老板 走 过来 说 ： “ 这 本 书 送 给 你 吧 ， 看 你 这么 喜欢 。 ” | The owner came over and said: "Have this book, since you like it so much."
+小月 很 感动 ， 从 那 以后 ， 每 个 周末 都 去 那 家 书店 。 | Xiaoyue was moved, and from then on went to that bookshop every weekend.
+# 学 做 包子 | Learning to make buns
+@ 4
+小星 的 爷爷 以前 开 过 包子 店 ， 做 的 包子 远近 有名 。 | Xiaoxing's grandpa once ran a bun shop, and his buns were famous far and wide.
+小星 决定 跟 爷爷 学 做 包子 。 | Xiaoxing decided to learn to make buns from Grandpa.
+和 面 、 做 馅儿 、 包 包子 ， 每 一 步 都 很 讲究 。 | Kneading dough, making filling, wrapping buns: every step needs care.
+第一 次 ， 小星 的 包子 一 蒸 就 破 了 ， 馅儿 都 流 了 出来 。 | The first time, Xiaoxing's buns burst as soon as they were steamed, and the filling ran out.
+爷爷 没有 批评 他 ， 只是 拉 着 他 的 手 ， 一 个 一 个 地 教 。 | Grandpa didn't criticise him, just held his hands and taught him one by one.
+一 个 月 以后 ， 小星 包 的 包子 已经 很 好看 了 。 | A month later, Xiaoxing's buns looked quite respectable.
+爷爷 吃 了 一 个 ， 点 点 头 说 ： “ 有 我 年轻 时候 的 味道 。 ” | Grandpa ate one, nodded and said: "It tastes like mine when I was young."
+# 第一 次 投票 | First time voting
+@ 4
+班 上 要 选 新 的 班长 ， 小月 和 小明 都 参加 了 竞选 。 | The class is electing a new monitor, and Xiaoyue and Xiaoming are both standing.
+小月 准备 了 一 个 很 长 的 演讲 ， 说 了 很 多 计划 。 | Xiaoyue prepared a long speech with lots of plans.
+小明 的 演讲 很 短 ， 只 说 了 一 句 话 ： “ 我 会 认真 听 每 个 人 的 意见 。 ” | Xiaoming's speech was short, just one sentence: "I'll listen carefully to everyone's opinions."
+投票 结果 出来 了 ， 小明 多 了 三 票 。 | The results came out, and Xiaoming had three more votes.
+小月 有点儿 失望 ， 但是 她 第一 个 走 过去 ， 祝贺 小明 。 | Xiaoyue was a bit disappointed, but she was the first to go and congratulate Xiaoming.
+后来 ， 小明 请 小月 当 副 班长 ， 两 个 人 一起 把 班 里 的 事情 做 得 很 好 。 | Later, Xiaoming asked Xiaoyue to be deputy monitor, and together they ran class affairs very well.
+王老师 说 ： “ 输 了 也 能 微笑 ， 这 也 是 一 种 能力 。 ” | Teacher Wang said: "Being able to smile when you lose is also a skill."
