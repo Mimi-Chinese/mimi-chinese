@@ -798,3 +798,4 @@
 电工 electrician
 缝纫机 sewing machine
 饲养员 keeper
+星期二 Tuesday
