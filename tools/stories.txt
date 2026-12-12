@@ -22973,3 +22973,164 @@
 奶奶 笑 了 ： “ 是 我 啊 ， 那 年 我 十八 岁 ， 刚 学 会 骑 车 。 ” | Grandma laughed: "It's me; I was eighteen and had just learned to ride."
 小月 很 惊讶 ， 她 从来 没 想 过 奶奶 也 年轻 过 。 | Xiaoyue was surprised; she'd never imagined Grandma young.
 那 天 下午 ， 奶奶 给 她 讲 了 很 多 年轻 时候 的 故事 。 | That afternoon Grandma told her many stories of her youth.
+# 我 的 小 狗 | My puppy
+@ 1
+我 有 一 只 小 狗 。 | I have a puppy.
+它 很 小 ， 很 漂亮 。 | It's small and pretty.
+它 喜欢 吃 ， 也 喜欢 睡觉 。 | It likes eating and sleeping.
+我 叫 它 ， 它 就 来 。 | When I call it, it comes.
+我 很 爱 我 的 小 狗 。 | I love my puppy.
+# 下 个 星期 | Next week
+@ 1
+“ 下 个 星期 你 做 什么 ？ ” | "What are you doing next week?"
+“ 我 去 上海 。 ” | "I'm going to Shanghai."
+“ 去 做 什么 ？ ” | "What for?"
+“ 去 看 我 的 爸爸 妈妈 。 ” | "To see my mom and dad."
+“ 太 好 了 ！ ” | "That's great!"
+# 茶 和 咖啡 | Tea and coffee
+@ 1
+爸爸 喜欢 喝 茶 。 | Dad likes tea.
+妈妈 喜欢 喝 咖啡 。 | Mom likes coffee.
+我 喜欢 喝 水 。 | I like water.
+米米 呢 ？ | And Mimi?
+米米 也 喜欢 喝 水 ， 可是 它 喜欢 喝 我 的 水 ！ | Mimi likes water too, but she likes drinking mine!
+# 在 学校 | At school
+@ 1
+我 在 学校 学习 汉语 。 | I study Chinese at school.
+我们 的 老师 是 中国 人 。 | Our teacher is Chinese.
+她 说 汉语 ， 我们 也 说 汉语 。 | She speaks Chinese and so do we.
+我们 学习 写 汉字 。 | We learn to write characters.
+汉字 很 有意思 。 | Characters are interesting.
+# 几 个 人 | How many people
+@ 1
+“ 你 家 有 几 个 人 ？ ” | "How many people in your family?"
+“ 我 家 有 三 个 人 。 ” | "Three."
+“ 你 有 猫 吗 ？ ” | "Do you have a cat?"
+“ 有 ， 它 叫 米米 。 ” | "Yes, her name is Mimi."
+“ 那 是 四 个 ！ ” | "Then that's four!"
+# 很 好 吃 | Delicious
+@ 1
+今天 我 去 朋友 家 吃 饭 。 | Today I ate at a friend's.
+朋友 的 妈妈 做 了 很 多 菜 。 | My friend's mom made lots of dishes.
+菜 都 很 好 吃 。 | They were all delicious.
+我 吃 了 很 多 。 | I ate a lot.
+我 说 ： “ 阿姨 ， 谢谢 你 ！ ” | I said: "Thank you, auntie!"
+# 小 白 不 想 走 | Xiaobai won't walk
+@ 1
+今天 很 冷 。 | It's cold today.
+小 白 不 想 出去 。 | Xiaobai doesn't want to go out.
+我 说 ： “ 我们 去 走 一下 吧 。 ” | I say: "Let's go for a little walk."
+它 看 了 看 我 ， 没有 动 。 | It looked at me and didn't move.
+好 ， 我们 在 家 吧 。 | OK, we'll stay home.
+# 今天 是 我 的 生日 | Today is my birthday
+@ 1
+今天 是 我 的 生日 。 | Today is my birthday.
+我 九 岁 了 。 | I'm nine.
+爸爸 妈妈 给 我 买 了 一 本 书 。 | Mom and Dad bought me a book.
+朋友 们 来 我 家 吃 饭 。 | My friends came over to eat.
+我 很 高兴 ！ | I'm very happy!
+# 你 叫 什么 | What's your name
+@ 1
+“ 你好 ， 你 叫 什么 名字 ？ ” | "Hello, what's your name?"
+“ 我 叫 小 东 。 你 呢 ？ ” | "I'm Xiaodong. And you?"
+“ 我 叫 大明 。 ” | "I'm Daming."
+“ 你 几 岁 ？ ” | "How old are you?"
+“ 我 八 岁 。 ” | "I'm eight."
+“ 我 也 八 岁 ！ ” | "I'm eight too!"
+# 晚上 的 月亮 | The moon at night
+@ 1
+晚上 ， 我 看 外面 。 | At night I look outside.
+月亮 很 大 ， 很 漂亮 。 | The moon is big and beautiful.
+米米 也 在 看 月亮 。 | Mimi is looking at the moon too.
+我 说 ： “ 米米 ， 你 喜欢 月亮 吗 ？ ” | I say: "Mimi, do you like the moon?"
+米米 没有 说 话 。 | Mimi doesn't say anything.
+# 外婆 的 手机 | Grandma's phone
+@ 5
+外婆 八十 岁 了 ， 一直 用 一 个 只 能 打 电话 的 老 手机 。 | Grandma was eighty and always used an old phone that could only make calls.
+小星 给 她 买 了 一 部 智能 手机 ， 想 让 她 能 视频 聊天 。 | Xiaoxing bought her a smartphone so she could video chat.
+外婆 一开始 很 抗拒 ， 说 自己 太 老 了 ， 学 不 会 。 | At first she resisted, saying she was too old to learn.
+小星 没有 放弃 ， 每 个 周末 都 回去 教 她 一点 。 | Xiaoxing didn't give up and went back every weekend to teach her a bit.
+两 个 月 后 ， 外婆 不但 学 会 了 视频 ， 还 学 会 了 发 语音 。 | Two months later she could video call and send voice messages too.
+现在 ， 她 每天 早上 都 会 给 全家 发 一 句 “ 早上 好 ” 。 | Now every morning she sends the whole family "Good morning."
+小星 说 ， 这 是 他 每天 最 期待 的 消息 。 | Xiaoxing says it's the message he looks forward to most each day.
+# 米米 的 一 天 | A day in Mimi's life
+@ 5
+米米 老 了 以后 ， 一 天 的 生活 变 得 非常 规律 。 | Since growing old, Mimi's days have become very regular.
+早上 六 点 准时 叫醒 小月 ， 吃 完 早饭 后 在 窗台 上 晒 太阳 。 | At six sharp she wakes Xiaoyue; after breakfast she suns herself on the windowsill.
+中午 ， 它 会 换 到 沙发 上 ， 睡 一 个 长长 的 午觉 。 | At noon she moves to the sofa for a long nap.
+下午 三 点 ， 它 会 在 家里 慢慢 地 走 一 圈 ， 好像 在 检查 什么 。 | At three she slowly patrols the flat as if inspecting something.
+傍晚 ， 它 坐 在 门口 ， 等 小月 下班 。 | At dusk she sits by the door waiting for Xiaoyue.
+晚上 ， 它 一定 要 睡 在 小月 的 枕头 旁边 。 | At night she must sleep beside Xiaoyue's pillow.
+小月 说 ， 米米 的 生活 比 她 的 健康 多 了 。 | Xiaoyue says Mimi lives far healthier than she does.
+# 一 次 失败 的 创业 | A failed start-up
+@ 5
+大明 辞 掉 了 稳定 的 工作 ， 和 朋友 一起 开 了 一 家 公司 。 | Daming quit his stable job and started a company with a friend.
+他们 把 所有 的 积蓄 都 投 了 进去 ， 每天 工作 十几 个 小时 。 | They put in all their savings and worked over ten hours a day.
+可是 一 年 后 ， 公司 还是 因为 资金 不 够 倒闭 了 。 | But a year later the company folded for lack of funds.
+大明 一度 很 消沉 ， 觉得 自己 浪费 了 时间 和 钱 。 | For a time Daming was depressed, feeling he'd wasted time and money.
+他 的 父亲 却 说 ： “ 这 一 年 你 学 到 的 东西 ， 比 上班 十 年 还 多 。 ” | His father said: "You learned more this year than in ten years of work."
+后来 ， 大明 带 着 这些 经验 进 了 一 家 新 公司 ， 很 快 就 被 提升 为 经理 。 | Later Daming took that experience to a new company and was soon promoted to manager.
+他 说 ， 那 次 失败 是 他 最 宝贵 的 学费 。 | He says that failure was his most valuable tuition.
+# 一 位 特别 的 学生 | A special student
+@ 5
+王 老师 退休 以后 ， 在 社区 教 外国 人 中文 。 | After retiring Teacher Wang taught Chinese to foreigners in the community.
+他 的 班 里 有 一 位 七十 岁 的 美国 老太太 。 | His class included a seventy-year-old American lady.
+她 说 ， 她 年轻 的 时候 就 想 学 中文 ， 可是 一直 没有 机会 。 | She said she'd wanted to learn Chinese since youth but never had the chance.
+她 的 记忆力 不 太 好 ， 常常 今天 学 了 ， 明天 就 忘 。 | Her memory wasn't great; what she learned today she forgot tomorrow.
+可是 她 从来 不 缺 课 ， 每次 都 坐 在 第一 排 。 | But she never missed class and always sat in the front row.
+一 年 后 ， 她 用 中文 给 王 老师 写 了 一 张 卡片 ： “ 谢谢 你 ， 我 的 梦 实现 了 。 ” | A year later she wrote him a card in Chinese: "Thank you, my dream came true."
+王 老师 说 ， 这 是 他 收到 过 最 珍贵 的 礼物 。 | Teacher Wang said it was the most precious gift he'd ever received.
+# 回 不 去 的 老家 | The hometown you can't go back to
+@ 5
+小李 离开 老家 十五 年 了 ， 今年 终于 有 时间 回去 看看 。 | Xiao Li had been away fifteen years and finally had time to visit home.
+可是 一 下 车 ， 他 几乎 认 不 出 来 了 。 | But stepping off the bus he barely recognised it.
+小时候 的 土路 变成 了 宽 马路 ， 老 房子 变成 了 高 楼 。 | The dirt roads of his childhood were wide streets; old houses were tower blocks.
+他 找 了 很 久 ， 才 找到 了 他 上 过 的 小学 ， 现在 是 一 个 超市 。 | After a long search he found his old primary school: now a supermarket.
+他 有点儿 失落 ， 在 街 上 走 了 很 久 。 | Feeling a bit lost, he wandered the streets a long time.
+直到 他 闻 到 了 一 股 熟悉 的 味道 ： 是 一 家 卖 饼 的 小 店 ， 老板 还是 当年 那 个 人 。 | Until he caught a familiar smell: a little flatbread shop, still run by the same man.
+他 买 了 一 个 饼 ， 咬 了 一 口 ， 突然 觉得 ， 老家 还 在 。 | He bought one, took a bite, and suddenly felt his hometown was still there.
+# 一 次 救援 | A rescue
+@ 5
+夏天 ， 小月 和 朋友 们 去 河 边 野餐 。 | In summer Xiaoyue and friends went for a picnic by the river.
+突然 ， 他们 听到 有人 在 喊 救命 ， 一 个 孩子 掉 进 了 水 里 。 | Suddenly they heard cries for help: a child had fallen in.
+小月 的 朋友 会 游泳 ， 马上 跳 了 下去 。 | Xiaoyue's friend could swim and jumped right in.
+小月 打 了 急救 电话 ， 又 跑 去 找 了 一 根 长 树枝 。 | Xiaoyue called emergency services and ran to find a long branch.
+大家 一起 把 孩子 拉 上 了 岸 。 | Together they pulled the child to the bank.
+孩子 的 父母 赶 到 时 ， 抱 着 孩子 哭 个 不 停 。 | When the parents arrived they held the child, crying nonstop.
+那 天 以后 ， 小月 报 名 参加 了 急救 培训 ， 她 说 ： “ 我 希望 下次 能 做 得 更 多 。 ” | Afterwards Xiaoyue signed up for first-aid training: "I want to do more next time."
+# 两 个 语言 的 家 | A two-language home
+@ 5
+安娜 和 丈夫 有 了 一 个 女儿 ， 他们 决定 让 她 从小 学 两 种 语言 。 | Anna and her husband had a daughter and decided she'd learn two languages from birth.
+安娜 跟 她 说 英语 ， 丈夫 跟 她 说 中文 。 | Anna spoke English to her, her husband Chinese.
+女儿 两 岁 的 时候 ， 常常 把 两 种 语言 混 在 一起 说 。 | At two the daughter often mixed the languages.
+亲戚 们 担心 这样 会 让 孩子 糊涂 。 | Relatives worried it would confuse her.
+可是 到 了 四 岁 ， 她 已经 能 自然 地 用 两 种 语言 说话 了 。 | But by four she switched naturally between them.
+有 一 天 ， 她 认真 地 给 外公 外婆 当 起 了 翻译 。 | One day she seriously played interpreter for her grandparents.
+全家 人 都 笑 了 ， 安娜 心里 却 有 一 种 说 不 出 的 感动 。 | Everyone laughed, but Anna felt an indescribable tenderness.
+# 小 白 和 老 狗 | Xiaobai and the old dog
+@ 5
+小月 收留 的 那 只 老 狗 ， 刚 来 的 时候 一直 很 紧张 。 | The old dog Xiaoyue took in was very tense at first.
+它 不 敢 进 房间 ， 只 愿意 睡 在 门口 。 | It didn't dare enter rooms and would only sleep by the door.
+是 小 白 先 走 了 过去 ， 安静 地 躺 在 它 旁边 。 | It was Xiaobai who went over first and lay quietly beside it.
+一连 好 几 个 晚上 ， 小 白 都 陪 它 睡 在 门口 。 | For several nights in a row Xiaobai slept by the door with it.
+慢慢 地 ， 老 狗 跟 着 小 白 走 进 了 客厅 ， 又 走 进 了 卧室 。 | Gradually the old dog followed Xiaobai into the living room, then the bedroom.
+现在 ， 两 只 狗 每天 一起 散步 ， 一起 晒 太阳 。 | Now the two dogs walk and sunbathe together every day.
+小月 给 老 狗 起 了 一 个 名字 ： “ 安安 ” ， 希望 它 以后 都 平平安安 。 | Xiaoyue named the old dog "Anan," hoping it would always be safe and sound.
+# 不 被 看见 的 工作 | Unseen work
+@ 5
+每天 早上 五 点 ， 张 阿姨 就 开始 打扫 小区 的 路 。 | Every morning at five Auntie Zhang starts sweeping the complex paths.
+大部分 人 起床 的 时候 ， 路 已经 干干净净 了 ， 没有 人 注意 到 她 。 | By the time most people get up the paths are spotless, and nobody notices her.
+有 一 天 ， 她 生病 了 ， 三 天 没 来 。 | One day she fell ill and didn't come for three days.
+小区 里 到处 都 是 垃圾 和 叶子 ， 大家 这 才 发现 她 有 多 重要 。 | Rubbish and leaves piled up, and people finally realised how important she was.
+她 回来 那天 ， 门口 放 着 一 张 大 卡片 ， 上面 写 满 了 居民 们 的 感谢 。 | The day she returned there was a big card at the gate full of residents' thanks.
+张 阿姨 看 着 卡片 ， 一直 用 手 擦 眼睛 。 | Auntie Zhang kept wiping her eyes as she read it.
+从 那 以后 ， 早上 遇到 她 的 人 ， 都 会 说 一 声 “ 辛苦 了 ” 。 | Since then everyone who meets her in the morning says "Thanks for your hard work."
+# 一 个 承诺 | A promise
+@ 5
+小星 小时候 ， 爸爸 答应 过 他 ， 等 他 考 上 大学 ， 就 带 他 去 看 长城 。 | When Xiaoxing was small, Dad promised to take him to the Great Wall once he got into university.
+后来 小星 考 上 了 ， 可是 爸爸 生病 了 ， 这 个 承诺 一直 没有 实现 。 | Xiaoxing got in, but Dad fell ill, and the promise went unfulfilled.
+十 年 后 ， 爸爸 的 身体 终于 好 了 起来 。 | Ten years later Dad finally recovered.
+小星 订 了 两 张 去 北京 的 票 ， 对 爸爸 说 ： “ 这 次 换 我 带 你 去 。 ” | Xiaoxing booked two tickets to Beijing and told Dad: "This time I'm taking you."
+他们 一起 爬 上 了 长城 ， 爸爸 走 得 很 慢 ， 小星 一直 扶 着 他 。 | They climbed the Great Wall together, Dad slowly, Xiaoxing supporting him.
+站 在 最 高 的 地方 ， 爸爸 说 ： “ 对不起 ， 让 你 等 了 这么 久 。 ” | At the highest point Dad said: "Sorry for making you wait so long."
+小星 笑 着 说 ： “ 只要 是 跟 你 一起 ， 多 久 都 值得 。 ” | Xiaoxing smiled: "As long as it's with you, any wait is worth it."
