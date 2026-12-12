@@ -17559,3 +17559,163 @@
 小月 很 担心 ， 打听 了 很 久 ， 才 知道 小 狗 的 主人 老 爷爷 住院 了 。 | Worried, Xiaoyue asked around and learned the dog's owner, the old man, was in hospital.
 她 主动 去 帮 老 爷爷 照顾 小 狗 ， 每天 带 它 和 小 白 一起 散步 。 | She offered to look after the dog, walking it with Xiaobai every day.
 一 个 月 以后 ， 老 爷爷 出院 了 ， 他 坐 着 轮椅 来到 公园 ， 两 只 狗 一起 扑 到 了 他 的 腿 上 。 | A month later the old man was discharged and came to the park in his wheelchair, and both dogs leapt onto his lap.
+# 我 的 杯子 不 见 了 | My cup is gone
+@ 1
+我 的 杯子 不 见 了 。 | My cup is gone.
+它 不 在 桌子 上 。 | It's not on the table.
+它 也 不 在 椅子 上 。 | It's not on the chair either.
+妈妈 说 ： “ 你 看 看 米米 的 床 。 ” | Mom says: "Look in Mimi's bed."
+杯子 在 米米 的 床 上 ！ | The cup is in Mimi's bed!
+米米 在 杯子 前面 睡觉 。 | Mimi is asleep in front of the cup.
+# 买 一 本 书 | Buying a book
+@ 1
+“ 你 好 ， 我 想 买 一 本 书 。 ” | "Hello, I'd like to buy a book."
+“ 你 想 买 什么 书 ？ ” | "What book would you like?"
+“ 我 想 买 一 本 汉语 书 。 ” | "I'd like a Chinese book."
+“ 这 本 很 好 ， 三十 块 钱 。 ” | "This one's good, thirty kuai."
+“ 好 ， 我 买 这 本 。 ” | "OK, I'll buy this one."
+“ 谢谢 ， 再见 ！ ” | "Thanks, goodbye!"
+# 小星 很 高 | Xiaoxing is tall
+@ 1
+小星 很 高 。 | Xiaoxing is tall.
+他 的 爸爸 也 很 高 。 | His dad is tall too.
+他 的 妈妈 不 高 。 | His mom isn't tall.
+他 的 妹妹 很 小 。 | His little sister is very small.
+妹妹 说 ： “ 我 也 想 很 高 ！ ” | His sister says: "I want to be tall too!"
+小星 说 ： “ 你 多 吃 饭 ， 多 睡觉 。 ” | Xiaoxing says: "Eat more and sleep more."
+# 在 家 里 | At home
+@ 1
+今天 下雨 ， 我们 都 在 家 里 。 | It's raining today; we're all at home.
+爸爸 在 看 电视 。 | Dad is watching TV.
+妈妈 在 打 电话 。 | Mom is on the phone.
+哥哥 在 看 书 。 | My brother is reading.
+我 和 米米 在 睡觉 。 | Mimi and I are sleeping.
+家 里 很 好 。 | Home is nice.
+# 小 白 吃 苹果 | Xiaobai eats an apple
+@ 1
+我 在 吃 苹果 。 | I'm eating an apple.
+小 白 看 着 我 。 | Xiaobai watches me.
+它 也 想 吃 。 | He wants some too.
+我 给 它 一点儿 。 | I give him a little.
+小 白 很 喜欢 。 | Xiaobai loves it.
+它 还 想 吃 ！ | He wants more!
+# 我 去 北京 了 | I went to Beijing
+@ 1
+上 个 星期 我 去 北京 了 。 | Last week I went to Beijing.
+我 是 坐 飞机 去 的 。 | I went by plane.
+北京 很 大 ， 人 很 多 。 | Beijing is big, with lots of people.
+我 吃 了 很 多 好吃 的 。 | I ate lots of tasty food.
+我 也 买 了 很 多 东西 。 | I also bought lots of things.
+我 还 想 去 北京 ！ | I want to go to Beijing again!
+# 几 个 人 | How many people
+@ 1
+“ 你 家 有 几 个 人 ？ ” | "How many people are in your family?"
+“ 我 家 有 五 个 人 。 ” | "There are five."
+“ 都 是 谁 ？ ” | "Who are they?"
+“ 爸爸 、 妈妈 、 爷爷 、 奶奶 和 我 。 ” | "Dad, Mom, Grandpa, Grandma and me."
+“ 你 有 猫 吗 ？ ” | "Do you have a cat?"
+“ 有 ， 我 有 一 只 猫 。 ” | "Yes, I have a cat."
+# 早上 七 点 | Seven in the morning
+@ 1
+早上 七 点 ， 我 起床 了 。 | At seven in the morning I get up.
+我 吃 了 一 个 鸡蛋 。 | I eat an egg.
+我 喝 了 一 杯 牛奶 。 | I drink a glass of milk.
+七 点 半 ， 我 去 学校 。 | At half past seven I go to school.
+我 坐 车 去 学校 。 | I go to school by bus.
+八 点 ， 我 到 学校 了 。 | At eight I arrive at school.
+# 很 好吃 | Very tasty
+@ 1
+奶奶 做 了 饭 。 | Grandma made dinner.
+有 米饭 ， 有 鱼 ， 还 有 菜 。 | There's rice, fish, and vegetables.
+我 吃 了 很 多 。 | I ate a lot.
+爷爷 也 吃 了 很 多 。 | Grandpa ate a lot too.
+奶奶 问 ： “ 好吃 吗 ？ ” | Grandma asks: "Is it good?"
+我们 说 ： “ 很 好吃 ！ ” | We say: "Very good!"
+# 我 想 回家 | I want to go home
+@ 1
+我 在 学校 。 | I'm at school.
+我 有点儿 累 。 | I'm a bit tired.
+我 想 回家 。 | I want to go home.
+我 想 看 我 的 猫 。 | I want to see my cat.
+下午 四 点 ， 我 回家 了 。 | At four in the afternoon I go home.
+米米 在 门 前面 等 我 ！ | Mimi is waiting for me at the door!
+# 一 次 送 错 的 礼物 | The wrong present
+@ 3
+小星 想 给 女朋友 买 一 个 生日 礼物 ， 在 网上 选 了 很 久 。 | Xiaoxing wanted to buy his girlfriend a birthday present and spent ages choosing online.
+最后 他 买 了 一 条 很 漂亮 的 红色 裙子 。 | In the end he bought a beautiful red dress.
+可是 生日 那 天 打开 盒子 ， 里面 却 是 一 双 男 人 的 鞋 ！ | But on her birthday, opening the box, there was a pair of men's shoes inside!
+小星 非常 不好意思 ， 女朋友 却 笑 得 停 不 下来 。 | Xiaoxing was mortified, but his girlfriend couldn't stop laughing.
+原来 商店 把 两 个 人 的 东西 寄 错 了 。 | The shop had mixed up two orders.
+后来 裙子 到 了 ， 可是 女朋友 说 ， 那 双 鞋 才 是 她 最 难忘 的 生日 礼物 。 | The dress arrived later, but his girlfriend said the shoes were her most memorable birthday present.
+# 米米 当 医生 | Mimi the doctor
+@ 3
+小月 感冒 了 ， 躺 在 床 上 不 想 动 。 | Xiaoyue had a cold and lay in bed not wanting to move.
+米米 跳 上 床 ， 在 她 的 身边 躺 了 下来 。 | Mimi jumped on the bed and lay down beside her.
+它 一会儿 看看 小月 ， 一会儿 用 头 碰 碰 她 的 手 。 | She kept looking at Xiaoyue and nudging her hand with her head.
+小 白 也 跑 过来 ， 把 自己 最 喜欢 的 球 放 在 了 床 边 。 | Xiaobai ran over too and put his favourite ball by the bed.
+小月 笑 了 ： “ 你们 是 想 给 我 看 病 吗 ？ ” | Xiaoyue laughed: "Are you trying to treat me?"
+第二 天 ， 小月 的 感冒 好 多 了 ， 她 说 ， 这 是 米米 医生 和 小 白 护士 的 功劳 。 | The next day Xiaoyue felt much better and said it was thanks to Dr Mimi and Nurse Xiaobai.
+# 学 做 包子 | Learning to make buns
+@ 3
+小月 的 奶奶 做 的 包子 是 全 村 最 好吃 的 。 | Xiaoyue's grandma makes the best buns in the village.
+放假 的 时候 ， 小月 请 奶奶 教 她 。 | In the holidays Xiaoyue asked Grandma to teach her.
+奶奶 先 教 她 和 面 ， 小月 弄 得 满 手 都 是 面 。 | Grandma first taught her to make dough, and Xiaoyue got flour all over her hands.
+然后 是 包 包子 ， 奶奶 包 一 个 只 要 几 秒钟 ， 小月 包 一 个 要 一 分钟 。 | Then came wrapping: Grandma took seconds per bun, Xiaoyue a minute.
+小月 包 的 包子 有 大 有 小 ， 样子 也 很 奇怪 。 | Xiaoyue's buns were big and small and strange-looking.
+可是 蒸 好 以后 ， 奶奶 先 吃 了 小月 包 的 ， 说 ： “ 这 是 我 吃 过 最 好吃 的 包子 。 ” | But once steamed, Grandma ate Xiaoyue's first and said: "These are the best buns I've ever eaten."
+# 雨 天 的 公共 汽车 | The bus on a rainy day
+@ 3
+下 大 雨 的 早上 ， 公共 汽车 上 特别 挤 。 | On a rainy morning the bus was extremely crowded.
+一 位 抱 着 孩子 的 妈妈 上 了 车 ， 没有 座位 。 | A mother carrying a child got on with no seat.
+车 上 的 人 都 在 看 手机 ， 好像 没有 人 看到 她 。 | Everyone was looking at their phones; no one seemed to notice her.
+小星 站 起来 ， 把 座位 让 给 了 她 。 | Xiaoxing stood and gave her his seat.
+这时 ， 旁边 的 几 个 年轻人 也 站 了 起来 ， 给 后面 上 车 的 老人 让 座 。 | Then several young people nearby also stood, giving seats to elderly passengers who got on later.
+小星 想 ， 有时候 ， 只 要 一 个 人 先 做 ， 别人 就 会 跟 着 做 。 | Xiaoxing thought: sometimes it only takes one person to go first, and others follow.
+# 第一 次 养 花 | Growing flowers for the first time
+@ 3
+小星 在 窗户 旁边 放 了 一 盆 花 ， 是 妈妈 送 给 他 的 。 | Xiaoxing put a pot of flowers by his window, a gift from Mom.
+他 工作 很 忙 ， 常常 忘 了 浇 水 。 | He was busy at work and often forgot to water it.
+一 个 月 以后 ， 花 的 叶子 都 黄 了 ， 看 起来 快 死 了 。 | A month later the leaves had yellowed and it looked nearly dead.
+他 给 妈妈 打 电话 ， 妈妈 告诉 他 ， 每 个 星期 浇 两 次 水 ， 还 要 多 晒 太阳 。 | He called Mom, who told him to water it twice a week and give it more sun.
+小星 在 手机 上 设 了 一 个 提醒 ， 每 个 星期 三 和 星期 六 都 浇 水 。 | Xiaoxing set a phone reminder to water it every Wednesday and Saturday.
+慢慢 地 ， 花 又 绿 了 ， 还 开 出 了 几 朵 小 白 花 。 | Gradually the plant turned green again and even bloomed with a few little white flowers.
+# 安娜 迷路 了 | Anna gets lost
+@ 3
+安娜 刚 来 中国 的 第一 个 星期 ， 一个人 出去 买 东西 ， 结果 迷路 了 。 | In her first week in China, Anna went shopping alone and got lost.
+她 的 手机 没 电 了 ， 中文 也 说 得 不 太 好 ， 非常 着急 。 | Her phone was dead and her Chinese wasn't good; she panicked.
+她 走 进 了 一 家 小 饭馆 ， 用 很 简单 的 中文 说 ： “ 我 ， 不 知道 ， 家 ， 在 哪儿 。 ” | She went into a little restaurant and said in very simple Chinese: "I, don't know, home, where."
+饭馆 的 老板 很 热情 ， 给 她 倒 了 一 杯 茶 ， 还 借 给 她 手机 。 | The owner was warm, poured her tea, and lent her a phone.
+她 给 小月 打 了 电话 ， 小月 很 快 就 来 接 她 了 。 | She called Xiaoyue, who came to fetch her quickly.
+从那以后 ， 那 家 饭馆 成 了 安娜 最 喜欢 的 地方 ， 她 每 个 星期 都 去 吃 一 次 。 | Since then that restaurant has been Anna's favourite; she eats there every week.
+# 爸爸 学 用 电脑 | Dad learns the computer
+@ 3
+小星 的 爸爸 五十 岁 了 ， 公司 要求 所有 的 人 都 要 用 电脑 工作 。 | Xiaoxing's dad is fifty, and his company required everyone to work on computers.
+爸爸 以前 从来 没有 用 过 电脑 ， 非常 紧张 。 | Dad had never used a computer and was very nervous.
+晚上 回家 ， 他 让 小星 教 他 怎么 打 字 、 怎么 发 邮件 。 | At home in the evenings he had Xiaoxing teach him typing and emailing.
+刚 开始 ， 爸爸 打 一 个 字 要 找 很 久 ， 有时候 还 会 生气 。 | At first Dad took ages to find each key and sometimes got angry.
+小星 很 耐心 ， 每天 只 教 一点儿 ， 还 把 方法 写 在 本子 上 。 | Xiaoxing was patient, teaching a little each day and writing the steps in a notebook.
+一 个 月 以后 ， 爸爸 给 小星 发 了 第一 封 邮件 ， 只 有 一 句 话 ： “ 谢谢 你 ， 老师 。 ” | A month later Dad sent Xiaoxing his first email, just one line: "Thank you, teacher."
+# 小 白 的 新 衣服 | Xiaobai's new coat
+@ 3
+天气 越来越 冷 了 ， 小月 给 小 白 买 了 一 件 红色 的 小 衣服 。 | As it grew colder, Xiaoyue bought Xiaobai a little red coat.
+小 白 第一 次 穿 衣服 ， 很 不 习惯 ， 一直 想 把 它 拿 下来 。 | Wearing clothes for the first time, Xiaobai hated it and kept trying to get it off.
+小月 带 它 出去 散步 ， 公园 里 的 人 都 说 ： “ 这 只 小 狗 真 可爱 ！ ” | Xiaoyue took him for a walk, and people in the park said: "What a cute dog!"
+还 有 几 个 小 孩子 跑 过来 ， 要 跟 小 白 拍 照片 。 | A few little kids even ran over to take photos with him.
+小 白 好像 明白 了 什么 ， 开始 骄傲 地 走 来 走 去 。 | Xiaobai seemed to understand something and began strutting about proudly.
+从那以后 ， 每 次 出门 ， 它 都 会 自己 走 到 放 衣服 的 地方 等 着 。 | Since then, before every outing, he goes and waits by where the coat is kept.
+# 好 邻居 | Good neighbours
+@ 3
+小星 出差 一 个 星期 ， 家 里 的 花 没有 人 浇 水 ， 他 很 担心 。 | Xiaoxing was away on business for a week, with no one to water his plants; he was worried.
+对面 的 邻居 老 奶奶 知道 了 ， 说 ： “ 你 把 钥匙 给 我 ， 我 帮 你 浇 。 ” | The old lady opposite heard and said: "Give me the key; I'll water them."
+一 个 星期 以后 ， 小星 回到 家 ， 发现 花 都 长 得 很 好 。 | A week later Xiaoxing came home to find the plants thriving.
+桌子 上 还 有 一 张 纸 ， 上面 写 着 每天 浇 水 的 时间 。 | On the table was a note listing every day's watering time.
+小星 非常 感动 ， 从 出差 的 城市 给 老 奶奶 带 了 一些 特产 。 | Xiaoxing was very touched and brought her some local specialties from his trip.
+从那以后 ， 两 家 人 成 了 好 朋友 ， 经常 一起 吃 饭 。 | After that the two households became good friends and often ate together.
+# 我 的 第一 个 学生 | My first student
+@ 3
+小月 上 大学 的 时候 ， 给 一 个 小学生 当 家教 ， 教 他 数学 。 | At university Xiaoyue tutored a primary pupil in maths.
+那 个 孩子 很 聪明 ， 可是 不 喜欢 学习 ， 上课 的 时候 总是 看 窗户 外面 。 | The child was clever but disliked studying and always looked out the window in class.
+小月 发现 他 特别 喜欢 动物 ， 就 用 动物 来 出 数学 题 。 | Xiaoyue noticed he loved animals, so she wrote maths problems about animals.
+“ 一 只 猫 有 四 条 腿 ， 五 只 猫 有 几 条 腿 ？ ” 孩子 马上 就 有 了 兴趣 。 | "A cat has four legs; how many legs do five cats have?" The child was hooked at once.
+一 个 学期 以后 ， 他 的 数学 成绩 从 班 里 最后 几 名 变成 了 前 十 名 。 | A semester later his maths went from near the bottom of the class to the top ten.
+很 多 年 以后 ， 小月 收到 了 他 的 消息 ： 他 考 上 了 大学 ， 学 的 是 动物 医学 。 | Years later Xiaoyue got a message from him: he'd got into university to study veterinary medicine.
