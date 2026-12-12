@@ -29,17 +29,19 @@ function say(text, {rate = st.rate, voice = 0, pitch = 1} = {}) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'zh-CN'; u.rate = rate; u.pitch = pitch;
     if (voices.length) u.voice = voices[voice % voices.length];
-    speaking = true; u.onend = u.onerror = () => { speaking = false; res(); };
+    stopAll(); speaking = true; u.onend = u.onerror = () => { speaking = false; res(); };
     speechSynthesis.speak(u);
   });
 }
 let AUD = null, cur_a = null;
+// a new sound always cuts the previous one, so the tail of the last word never overlaps the next
+function stopAll() { if (cur_a) { const o = cur_a; cur_a = null; o.onpause = o.onended = o.onerror = null; o.pause(); o.removeAttribute('src'); o.load(); o._done?.(); } if ('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); }
 if (document.querySelector('script[src="app.js"]')) fetch('audio/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) AUD = {s: new Set(j.s), w: new Set(j.w), t: new Set(j.t), n: j.voices.length}; }).catch(() => {});
 const hexn = w => [...w].map(c => c.codePointAt(0).toString(16)).join('_');
 function playFile(src, text) {
   return new Promise(res => {
-    const a = new Audio(src); cur_a = a; a.playbackRate = .5 + st.rate * .5;
-    speaking = true; const end = () => { speaking = false; if (cur_a === a) cur_a = null; res(); };
+    stopAll(); const a = new Audio(src); cur_a = a; a.playbackRate = .5 + st.rate * .5;
+    speaking = true; const end = () => { speaking = false; if (cur_a === a) cur_a = null; res(); }; a._done = res;
     a.onended = a.onpause = end; const fb = () => { if (cur_a !== a) return res(); cur_a = null; speaking = false; text ? say(text).then(res) : res(); }; a.onerror = fb; a.play().catch(e => e.name === 'NotAllowedError' ? end() : fb());
   });
 }
@@ -187,7 +189,7 @@ function saveWord() {
   if (st.cards[pick.w]) { delete st.cards[pick.w]; save(); $('#chop').style.opacity = 0; $('#dsave').textContent = 'Save to review';
     document.querySelectorAll(`.w[data-w="${CSS.escape(pick.w)}"]`).forEach(e => e.classList.remove('saved')); return badge(); }
   const sent = cur.s[pick.si];
-  st.cards[pick.w] = {...pick, sent: sent.t, en: sent.en, card: FSRS.createEmptyCard(new Date())};
+  st.cards[pick.w] = {...pick, sent: sent.t, en: sent.en, card: FSRS.createEmptyCard(new Date()), at: Date.now()};
   save(); $('#chop').style.opacity = ''; $('#chop').classList.add('hit');
   $('#dsave').textContent = 'Saved ✓ (tap to remove)';
   document.querySelectorAll(`.w[data-w="${CSS.escape(pick.w)}"]`).forEach(e => e.classList.add('saved'));
@@ -303,7 +305,8 @@ function listen() {
   studying = true;
   if (!ls) { const nx = S.find(s => !st.done[s.id]) || S[0]; ls = {id: nx.id, i: 0, on: false}; }
   const s = S.find(x => x.id === ls.id), x = s.s[ls.i];
-  app.innerHTML = `<div class="radio"><div class="k">Story ${s.id} · ${esc(s.en)} · line ${ls.i + 1} of ${s.s.length}</div>
+  app.innerHTML = `<div class="radio"><label class="k" for="rpick">Playing</label><select id="rpick" class="rpick">${S.map(x => `<option value="${x.id}" ${x.id === s.id ? 'selected' : ''}>${x.kind ? 'Unit' : `L${x.lv || 1}`} · ${esc(x.title.replace(/ /g, ''))} · ${esc(x.en)}${st.done[x.id] ? ' ✓' : ''}</option>`).join('')}</select>
+   <div class="k">Line ${ls.i + 1} of ${s.s.length}</div>
    <div class="rline">${x.t.map(t => word(t)).join('')}</div><p class="ren">${esc(x.en)}</p>
    <div class="rbar"><span style="width:${(ls.i + 1) / s.s.length * 100}%"></span></div>
    <div class="rctl"><button class="icon" id="rprev" aria-label="Previous story">${ico.back}</button>
@@ -317,7 +320,7 @@ async function radio() {
     await sayLine(s.id, ls.i); if (!ls.on) break;
     await new Promise(r => setTimeout(r, 500)); await sayLine(s.id, ls.i); if (!ls.on) break;
     await new Promise(r => setTimeout(r, 900));
-    if (++ls.i >= s.s.length) { st.done[s.id] = true; save(); ls.i = 0; ls.id = ls.id % S.length + 1; }
+    if (++ls.i >= s.s.length) { st.done[s.id] ||= Date.now(); save(); ls.i = 0; ls.id = ls.id % S.length + 1; }
   }
   if (location.hash === '#listen') listen();
 }
@@ -387,7 +390,7 @@ function speak() {
   const res = sp.res, ok = res ? res.filter(r => r.ok).length : 0;
   app.innerHTML = `<div class="tones"><h1>Say it back. <button class="qa" data-guide="g-speak" aria-label="How to use" style="vertical-align:middle">?</button></h1>
    <p class="sub">Listen, then record yourself saying the same line.</p>
-   <div class="lnav"><button class="icon" id="sprev" aria-label="Previous line">${ico.back}</button><span>Story ${s.id} · line ${sp.i + 1} of ${s.s.length}</span><button class="icon" id="snext" aria-label="Next line" style="transform:scaleX(-1)">${ico.back}</button></div>
+   <div class="lnav"><button class="icon" id="sprev" aria-label="Previous line">${ico.back}</button><span>${s.kind ? `Unit: ${esc(s.en)}` : `Story: ${esc(s.en)}`} · line ${sp.i + 1} of ${s.s.length}</span><button class="icon" id="snext" aria-label="Next line" style="transform:scaleX(-1)">${ico.back}</button></div>
    <div class="rline" style="min-height:0;margin:18px 0 6px">${x.t.map(t => word(t)).join('')}</div><p class="ren" style="text-align:center">${esc(x.en)}</p>
    <div class="rctl"><button class="btn ghost2" id="slisten">${ico.play}Listen</button>
     <button class="listen ${rec ? 'ping' : ''}" id="srec" aria-label="${rec ? 'Stop' : 'Record'}" style="width:84px;height:84px;background:${rec ? 'var(--t1)' : 'var(--brand)'};color:#fff">${rec ? ico.stop : ico.mic}</button>
@@ -444,7 +447,7 @@ function merge(r) {
   // keep the most progress from both devices
   Object.entries(r.cards || {}).forEach(([w, c]) => { const l = st.cards[w];
     if (!l || (c.card.reps || 0) > (l.card.reps || 0)) st.cards[w] = {...c, card: revive(c.card)}; });
-  Object.assign(st.done, r.done || {});
+  Object.entries(r.done || {}).forEach(([k, v]) => { if (!st.done[k] || (typeof v === 'number' && (st.done[k] === true || v < st.done[k]))) st.done[k] = v; });
   Object.entries(r.time || {}).forEach(([k, s]) => st.time[k] = Math.max(st.time[k] || 0, s));
   ['name', 'goal'].forEach(k => { if (r[k] && !st[k + 'Set']) st[k] = r[k]; });
   if (r.tests) { const at = new Set((st.tests || []).map(x => x.at)); st.tests = [...(st.tests || []), ...r.tests.filter(x => !at.has(x.at))].sort((p, q) => p.at - q.at); }
@@ -460,6 +463,18 @@ async function push() {
   catch (e) { syncMsg = 'Sync failed: ' + e.message; }
 }
 const pushSoon = () => { clearTimeout(pushT); pushT = setTimeout(push, 4000); };
+// this month vs last month, from day keys, finish dates and save dates (older data has no dates and is left out)
+function monthCard() {
+  const now = new Date(), m0 = new Date(now.getFullYear(), now.getMonth(), 1), m1 = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+  const mk = d => dk(d).slice(0, 7), cm = mk(m0), lm = mk(m1);
+  const hrs = k => Object.entries(st.time).filter(([d]) => d.startsWith(k)).reduce((a, [, v]) => a + v, 0) / 3600;
+  const inM = (t, a, b) => typeof t === 'number' && t >= +a && t < +b, next = new Date(now.getFullYear(), now.getMonth() + 1, 1);
+  const rows = [[hrs(cm), hrs(lm), 'hours', 1], [Object.values(st.done).filter(t => inM(t, m0, next)).length, Object.values(st.done).filter(t => inM(t, m1, m0)).length, 'stories finished', 0],
+    [Object.values(st.cards).filter(c => inM(c.at, m0, next)).length, Object.values(st.cards).filter(c => inM(c.at, m1, m0)).length, 'words saved', 0]];
+  const T = (st.tests || []), a = T[T.length - 1], b = T[T.length - 2];
+  const test = a ? `<p class="k">Level check: about ${a.words} words${b ? ` (${a.words >= b.words ? '+' : ''}${a.words - b.words} since the one before)` : ''}.</p>` : '';
+  return `<h3 class="ph">${now.toLocaleDateString(undefined, {month: 'long'})} so far</h3><div class="month">${rows.map(([c, l, n, dp]) => `<div><b>${c.toFixed(dp)}</b><small>${n}</small><em>${l ? `last month ${l.toFixed(dp)}` : '&nbsp;'}</em></div>`).join('')}</div>${test}`;
+}
 function me() {
   studying = false;
   const tot = Object.values(st.time).reduce((a, b) => a + b, 0) / 3600, w = week(), learned = Object.values(st.cards).filter(x => x.card.state === 2).length;
@@ -473,6 +488,7 @@ function me() {
   app.innerHTML = `<div class="tones"><div class="avatar" aria-hidden="true">${esc([...(name || '我')][0].toUpperCase())}</div>
    <label class="k" for="pname">Your name</label><input id="pname" class="pname" value="${esc(name)}" placeholder="Your name" maxlength="24" autocomplete="nickname">
    <div class="pstats">${[[tot.toFixed(1), 'hours in total'], [w.h.toFixed(1), 'hours this week'], [Object.keys(st.done).length, 'stories read'], [Object.keys(st.cards).length, 'words saved'], [learned, 'words learned']].map(([n, l]) => [n, +n === 1 ? l.replace('hours', 'hour').replace('stories', 'story').replace('words', 'word') : l]).map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
+   ${monthCard()}
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
    <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 42.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
@@ -731,7 +747,7 @@ document.addEventListener('click', e => {
   if (t.dataset.say) { stopPlay(); const i = +t.dataset.say; document.querySelector(`.sent[data-i="${i}"]`).classList.add('live'); return sayLine(cur.id, i).then(() => document.querySelector(`.sent[data-i="${i}"]`)?.classList.remove('live')); }
   if (t.classList.contains('w') && t.closest('.story')) return openWord(t);
   if (t.classList.contains('w') && t.closest('.slip')) return sayWord(t.dataset.w);
-  if (t.id === 'fin') { st.done[cur.id] = true; save(); t.style.opacity = 1; t.classList.add('hit'); t.querySelector('small').textContent = 'Read'; $('#after').innerHTML = afterRead(); return; }
+  if (t.id === 'fin') { st.done[cur.id] ||= Date.now(); save(); t.style.opacity = 1; t.classList.add('hit'); t.querySelector('small').textContent = 'Read'; $('#after').innerHTML = afterRead(); return; }
   if (t.id === 'dx') return closeWord();
   if (t.dataset.ch) { const s = t.querySelector('svg'); if (s) { const c = s.cloneNode(true); s.replaceWith(c); } return; }
   if (t.id === 'dplay') return sayWord(pick.w);
@@ -739,6 +755,7 @@ document.addEventListener('click', e => {
   if (t.id === 'show') { $('.note')?.classList.add('hide'); $('#ans').classList.remove('hide'); $('.slip').classList.remove('nopy'); $('#act').classList.add('hide'); $('#gr').classList.remove('hide'); return sayWord(rv.w); }
   if (t.dataset.rate) return grade(+t.dataset.rate);
   if (t.id === 'rplay') { ls.on = !ls.on; if (ls.on) radio(); else { hush(); listen(); } return; }
+  if (t.id === 'rpick') return;
   if (t.id === 'rnext' || t.id === 'rprev') { const on = ls.on; ls.on = false; hush(); ls.i = 0; ls.id = t.id === 'rnext' ? ls.id % S.length + 1 : (ls.id + S.length - 2) % S.length + 1; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } return; }
   if (t.classList.contains('w') && t.closest('.radio')) return sayWord(t.dataset.w);
   if (t.id === 'slisten') return sayLine(sp.id, sp.i);
@@ -770,7 +787,7 @@ padEvents();
 addEventListener('keydown', e => { if (e.key === 'Escape') { closeWord(); $('#guide').classList.remove('up'); } });
 document.addEventListener('pointerdown', e => { if ($('#drawer').classList.contains('up') && !e.target.closest('#drawer') && !e.target.closest('.w')) closeWord(); });
 app.addEventListener('submit', e => { if (e.target.id === 'pform') { e.preventDefault(); authDo('in'); } if (e.target.id === 'gform') { e.preventDefault(); checkType($('#gin').value); } });
-app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); if (e.target.id === 'ophoto' && e.target.files[0]) ocr(e.target.files[0]); });
+app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); if (e.target.id === 'ophoto' && e.target.files[0]) ocr(e.target.files[0]); if (e.target.id === 'rpick') { const on = ls.on; ls.on = false; hush(); ls = {id: +e.target.value, i: 0, on: false}; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } } });
 addEventListener('resize', () => { if (location.hash === '#speak') drawChart(); });
 addEventListener('hashchange', route); route();
 if (window.FB_CONFIG) fbInit().catch(() => {});

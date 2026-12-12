@@ -288,3 +288,8 @@ a.btn{text-decoration:none}
 .tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .tile{padding:8px 14px;border-radius:14px;background:var(--wash);font:26px var(--hz);color:var(--ink)}.tile:disabled{opacity:.25}
 .bub .line .en{font:500 17px var(--ui);color:var(--ink)}.talk .btn{white-space:nowrap}
+.pill{min-height:44px;height:auto}
+.rpick{width:100%;min-height:44px;margin:4px 0 10px;padding:0 10px;border-radius:12px;background:var(--wash);color:var(--ink);font:inherit;font-size:15px;border:0}
+.month{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 4px}
+.month div{background:var(--wash);border-radius:14px;padding:10px 8px;text-align:center}
+.month b{display:block;font-size:22px}.month small{display:block;font-size:12px}.month em{display:block;font-style:normal;font-size:11px;opacity:.7;margin-top:2px}
