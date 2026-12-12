@@ -22352,3 +22352,157 @@
 不过 ， 她 学 中文 的 经验 帮 了 她 很 大 的 忙 。 | Still, her experience learning Chinese helped enormously.
 她 知道 ， 每天 一点点 ， 比 一 次 学 很 多 更 有用 。 | She knew a little every day beats a lot at once.
 她 也 知道 ， 不 怕 犯 错 ， 才 能 进步 。 | And that only by not fearing mistakes can you improve.
+# 我 喜欢 下雨 | I like rain
+@ 1
+今天 下雨 了 。 | It's raining today.
+很 多 人 不 喜欢 下雨 。 | Lots of people don't like rain.
+我 喜欢 。 | I do.
+下雨 的 时候 ， 我 在 家 看 书 、 喝 茶 。 | When it rains I read and drink tea at home.
+米米 在 我 前面 睡觉 。 | Mimi sleeps in front of me.
+太 好 了 ！ | It's wonderful!
+# 你 的 狗 叫 什么 | What's your dog called
+@ 1
+“ 你 的 狗 很 漂亮 ！ 它 叫 什么 ？ ” | "Your dog is pretty! What's it called?"
+“ 它 叫 小 白 。 ” | "It's called Xiaobai."
+“ 它 几 岁 了 ？ ” | "How old is it?"
+“ 它 很 老 了 。 ” | "It's quite old."
+“ 我 能 看 一下 吗 ？ ” | "Can I have a look?"
+“ 能 ， 它 很 好 。 ” | "Sure, it's very nice."
+# 打 车 | Getting a taxi
+@ 1
+现在 是 晚上 十 点 。 | It's ten at night.
+没有 车 了 。 | There are no buses.
+我 打 了 一 个 出租车 。 | I got a taxi.
+司机 说 ： “ 你 去 哪儿 ？ ” | The driver says: "Where to?"
+我 说 ： “ 我 回家 ， 在 学校 后面 。 ” | I say: "Home, behind the school."
+# 妈妈 的 菜 | Mom's cooking
+@ 1
+妈妈 做 的 菜 很 好 吃 。 | Mom's cooking is delicious.
+我 最 喜欢 吃 她 做 的 鱼 。 | I like her fish best.
+爸爸 最 喜欢 吃 她 做 的 饺子 。 | Dad likes her dumplings best.
+米米 也 喜欢 妈妈 做 的 鱼 ！ | Mimi likes Mom's fish too!
+我们 都 爱 妈妈 。 | We all love Mom.
+# 买 茶 | Buying tea
+@ 1
+“ 你好 ， 我 想 买 茶 。 ” | "Hello, I'd like to buy tea."
+“ 你 喜欢 什么 茶 ？ ” | "What tea do you like?"
+“ 中国 茶 。 ” | "Chinese tea."
+“ 这 个 怎么样 ？ 很 好 喝 。 ” | "How about this? It's very good."
+“ 多少 钱 ？ ” “ 五十 块 。 ” | "How much?" "Fifty kuai."
+“ 好 ， 我 买 了 。 ” | "OK, I'll take it."
+# 小星 和 大明 | Xiaoxing and Daming
+@ 1
+小星 和 大明 是 同学 。 | Xiaoxing and Daming are classmates.
+他们 都 十 岁 。 | They're both ten.
+小星 喜欢 看 书 。 | Xiaoxing likes reading.
+大明 喜欢 打 球 。 | Daming likes playing ball.
+可是 他们 是 很 好 的 朋友 。 | But they're very good friends.
+# 晚上 好 | Good evening
+@ 1
+晚上 七 点 ， 我 回家 了 。 | At seven in the evening I come home.
+“ 爸爸 ， 妈妈 ， 晚上 好 ！ ” | "Dad, Mom, good evening!"
+“ 你 回来 了 ！ 吃 饭 吧 。 ” | "You're back! Let's eat."
+我们 一起 吃 饭 。 | We eat together.
+米米 在 椅子 下面 等 鱼 。 | Mimi waits under the chair for fish.
+# 我 的 电脑 | My computer
+@ 1
+我 有 一 个 电脑 。 | I have a computer.
+电脑 很 老 了 。 | It's very old.
+可是 我 很 喜欢 它 。 | But I like it.
+我 用 它 学习 汉语 。 | I use it to study Chinese.
+我 也 用 它 看 电影 。 | I also watch movies on it.
+# 她 是 医生 | She's a doctor
+@ 1
+小月 是 医生 。 | Xiaoyue is a doctor.
+她 是 小 狗 和 小 猫 的 医生 。 | She's a doctor for puppies and kittens.
+她 每天 都 很 忙 。 | She's busy every day.
+很 多 人 带 小 狗 小 猫 来 看 她 。 | Lots of people bring their pets to see her.
+她 很 喜欢 她 的 工作 。 | She loves her work.
+# 去 看 电影 吗 | Going to a movie?
+@ 1
+“ 明天 你 有 时间 吗 ？ ” | "Are you free tomorrow?"
+“ 有 。 什么 事 ？ ” | "Yes. What's up?"
+“ 我们 去 看 电影 吧 。 ” | "Let's see a movie."
+“ 什么 电影 ？ ” | "Which movie?"
+“ 一 个 中国 电影 ， 很 好 看 。 ” | "A Chinese one; it's very good."
+“ 好 ， 明天 见 ！ ” | "OK, see you tomorrow!"
+# 外卖 小哥 | The delivery guy
+@ 4
+小李 每天 加班 到 很 晚 ， 晚饭 总是 叫 外卖 。 | Xiao Li works late every day and always orders takeaway for dinner.
+送 外卖 的 常常 是 同 一 个 年轻 人 。 | The delivery man is often the same young guy.
+有 一 次 下 大雨 ， 年轻 人 送 来 的 时候 全身 都 湿 了 ， 饭 却 一点 也 没 湿 。 | Once in heavy rain he arrived drenched, but the food was perfectly dry.
+小李 很 感动 ， 给 了 他 一 瓶 热 饮料 。 | Xiao Li was touched and gave him a hot drink.
+后来 他们 慢慢 熟悉 了 ， 年轻 人 说 他 在 存 钱 ， 想 回 老家 开 一 家 小 店 。 | Later they got to know each other; the young man was saving to open a shop back home.
+一 年 后 ， 小李 收到 了 一 张 照片 ： 年轻 人 站 在 自己 的 店 门口 ， 笑 得 很 开心 。 | A year later Xiao Li got a photo: the young man standing at his own shop, beaming.
+# 奶奶 学 拼音 | Grandma learns pinyin
+@ 4
+奶奶 小时候 没 上 过 学 ， 不 会 拼音 。 | Grandma never went to school as a child and doesn't know pinyin.
+她 想 用 手机 给 孙子 发 消息 ， 可是 不 会 打 字 。 | She wanted to text her grandson but couldn't type.
+小星 决定 每天 晚上 教 她 半 个 小时 。 | Xiaoxing decided to teach her half an hour every evening.
+奶奶 学 得 很 认真 ， 还 把 拼音 写 在 本子 上 ， 每天 复习 。 | Grandma studied hard, writing pinyin in a notebook to review daily.
+两 个 月 以后 ， 小星 收到 了 奶奶 发 来 的 第一 条 消息 。 | Two months later Xiaoxing got Grandma's first message.
+只有 四 个 字 ： “ 我 想 你 了 。 ” | Just a few words: "I miss you."
+# 米米 和 雪 | Mimi and the snow
+@ 4
+今年 冬天 第一 次 下雪 ， 小月 把 窗户 打开 了 一点 。 | At the first snow this winter Xiaoyue opened the window a little.
+米米 好奇 地 走 过来 ， 伸 出 头 去 看 。 | Mimi came over curiously and poked her head out.
+一点 雪 落 在 了 它 的 鼻子 上 。 | A bit of snow landed on her nose.
+它 吓 了 一 跳 ， 马上 把 头 缩 了 回来 。 | Startled, she pulled her head back at once.
+过 了 一会儿 ， 它 又 忍不住 去 看 。 | After a moment she couldn't resist looking again.
+就 这样 ， 它 在 窗户 边 看 了 整整 一 个 下午 的 雪 。 | So she spent a whole afternoon by the window watching the snow.
+# 一 次 加班 | Working late
+@ 4
+公司 有 一 个 很 急 的 项目 ， 大明 的 部门 每天 都 要 加班 。 | The company had an urgent project, and Daming's department worked late daily.
+大家 都 很 累 ， 脾气 也 变 得 不 好 。 | Everyone was tired and short-tempered.
+有 一 天 晚上 ， 经理 突然 拿 来 了 很 多 吃 的 。 | One night the manager suddenly brought lots of food.
+“ 今天 我们 先 休息 半 个 小时 ， 一起 吃 点儿 东西 。 ” | "Let's take half an hour off and eat together."
+大家 一边 吃 一边 聊天 ， 气氛 一下子 轻松 了 。 | Eating and chatting, the mood relaxed at once.
+后来 项目 顺利 完成 ， 大家 都 说 ， 那 半 个 小时 很 重要 。 | The project finished smoothly, and everyone said that half hour mattered.
+# 学 做 中国 菜 的 安娜 | Anna learns Chinese cooking
+@ 4
+安娜 报 了 一 个 中国 菜 的 课 。 | Anna signed up for a Chinese cooking class.
+第一 节 课 学 的 是 西红柿 炒 鸡蛋 ， 老师 说 这 是 最 简单 的 菜 。 | The first lesson was tomato and egg, which the teacher said was the simplest dish.
+可是 安娜 的 鸡蛋 炒 得 太 老 ， 西红柿 也 没有 味道 。 | But Anna overcooked the eggs and the tomato had no flavour.
+老师 告诉 她 ， 火 不 能 太 大 ， 时间 也 不 能 太 长 。 | The teacher said the heat mustn't be too high nor the time too long.
+她 回家 练习 了 一 个 星期 ， 每天 都 做 一 次 。 | She practised at home for a week, cooking it daily.
+最后 一 次 ， 她 的 室友 吃 了 两 碗 饭 。 | The last time her roommate ate two bowls of rice with it.
+# 送 爷爷 去 医院 | Taking Grandpa to hospital
+@ 4
+半夜 ， 小月 接到 了 妈妈 的 电话 ： 爷爷 突然 不 舒服 。 | At midnight Xiaoyue got a call from Mom: Grandpa suddenly felt unwell.
+她 马上 开 车 过去 ， 把 爷爷 送 到 了 医院 。 | She drove straight over and took him to hospital.
+医生 检查 以后 说 ， 还好 送 得 及时 ， 没有 大 问题 。 | The doctor said luckily he'd come in time; nothing serious.
+小月 在 医院 陪 了 爷爷 一 整 夜 。 | Xiaoyue stayed with Grandpa all night.
+天 亮 的 时候 ， 爷爷 醒 了 ， 第一 句 话 是 ： “ 你 吃 早饭 了 吗 ？ ” | At dawn Grandpa woke, and his first words were: "Have you had breakfast?"
+小月 笑 了 ， 眼睛 却 有点儿 湿 。 | Xiaoyue laughed, though her eyes were a bit wet.
+# 小 白 的 好 习惯 | Xiaobai's good habit
+@ 4
+小 白 有 一 个 好 习惯 ： 吃 完 饭 以后 ， 会 把 自己 的 碗 推 到 厨房 门口 。 | Xiaobai has a good habit: after eating it pushes its bowl to the kitchen door.
+这 是 小月 很 久 以前 教 它 的 。 | Xiaoyue taught it long ago.
+现在 它 老 了 ， 走路 慢 了 ， 可是 一直 没有 忘 。 | Now it's old and slow but has never forgotten.
+有 一 天 ， 小月 的 朋友 来 家里 ， 看到 了 这 一 幕 。 | One day a friend of Xiaoyue's visited and saw this.
+她 惊讶 地 说 ： “ 你 的 狗 比 我 儿子 还 懂事 ！ ” | She said in surprise: "Your dog is better behaved than my son!"
+小月 笑 着 摸 了 摸 小 白 的 头 。 | Xiaoyue laughed and patted Xiaobai's head.
+# 一 封 没有 寄 出 的 信 | An unsent letter
+@ 4
+小星 在 整理 书桌 的 时候 ， 找 到 了 一 封 没有 寄 出 的 信 。 | Tidying his desk, Xiaoxing found an unsent letter.
+那 是 他 高中 的 时候 写 给 一 个 女孩儿 的 。 | He'd written it in high school to a girl.
+他 一直 没有 勇气 给 她 。 | He'd never had the courage to give it to her.
+他 看 着 自己 当年 写 的 话 ， 又 笑 又 有点儿 难过 。 | Reading his words from back then, he laughed and felt a bit sad.
+那 个 女孩儿 现在 已经 结婚 了 ， 生活 得 很 幸福 。 | The girl is now married and happy.
+他 把 信 放 回 了 抽屉 ， 想 ： 有 的 故事 ， 留 在 心里 也 很 好 。 | He put it back in the drawer, thinking: some stories are fine kept in the heart.
+# 邻居 的 小 女孩 | The little girl next door
+@ 4
+隔壁 搬 来 了 一 家 人 ， 有 一 个 五 岁 的 小 女孩儿 。 | A family moved in next door with a five-year-old girl.
+她 每天 都 站 在 门口 ， 等 着 看 小 白 出来 散步 。 | Every day she stood at the door waiting to see Xiaobai go for its walk.
+可是 她 很 怕 狗 ， 只 敢 远远 地 看 。 | But she was afraid of dogs and only dared watch from afar.
+小月 就 让 小 白 坐 下 ， 慢慢 地 教 她 怎么 跟 狗 打 招呼 。 | So Xiaoyue had Xiaobai sit and slowly taught her how to greet a dog.
+一 个 星期 以后 ， 小 女孩儿 终于 敢 摸 小 白 了 。 | A week later the girl finally dared to pet Xiaobai.
+现在 ， 她 每天 都 跟 着 小月 和 小 白 一起 散步 。 | Now she walks with Xiaoyue and Xiaobai every day.
+# 第一 次 演讲 | The first speech
+@ 4
+学校 让 每 个 学生 都 在 全 班 同学 面前 讲 五 分钟 。 | The school had every student speak for five minutes in front of the class.
+小 雨 是 一 个 很 害羞 的 女孩儿 ， 她 紧张 得 好 几 天 都 睡 不 好 。 | Xiaoyu, a shy girl, was so nervous she slept badly for days.
+妈妈 让 她 每天 晚上 对 着 镜子 练习 。 | Mom had her practise in front of the mirror every night.
+上 台 的 那 天 ， 她 的 声音 一直 在 抖 。 | On the day her voice kept shaking.
+可是 她 坚持 讲 完 了 ， 同学 们 给 了 她 热烈 的 掌声 。 | But she finished, and her classmates gave her warm applause.
+回家 以后 ， 她 对 妈妈 说 ： “ 下次 我 不 怕 了 。 ” | At home she told Mom: "Next time I won't be scared."
