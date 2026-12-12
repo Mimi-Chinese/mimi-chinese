@@ -981,3 +981,4 @@
 警报 alarm
 说笑 to chat and joke
 飞快 very fast
+语文 Chinese (school subject)
