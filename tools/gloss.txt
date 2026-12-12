@@ -1036,3 +1036,5 @@
 星 star
 礼节 etiquette
 艺术家 artist
+发霉 to go mouldy
+水坑 puddle
