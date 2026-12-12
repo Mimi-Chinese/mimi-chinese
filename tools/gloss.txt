@@ -1046,3 +1046,4 @@
 勺子 spoon
 工匠 craftsman
 侄子 nephew
+喜鹊 magpie
