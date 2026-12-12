@@ -16439,3 +16439,163 @@
 处理 好 伤口 以后 ， 狗 在 医院 的 门 口 躺 了 一会儿 ， 然后 走 了 。 | After the wound was treated, the dog lay by the door a while, then left.
 第二 天 ， 它 又 来 了 ， 嘴 里 还 叼 着 一 朵 小 花 。 | The next day it came back carrying a little flower in its mouth.
 小月 把 花 放 在 了 桌子 上 ， 后来 还 帮 这 只 聪明 的 狗 找 到 了 一 个 家 。 | Xiaoyue put the flower on her desk and later found the clever dog a home.
+# 米米 的 早饭 | Mimi's breakfast
+@ 2
+每天 早上 六 点 ， 米米 都 会 叫 小月 起床 。 | Every morning at six, Mimi wakes Xiaoyue.
+它 在 小月 的 脸 旁边 叫 ： “ 喵 ， 喵 ！ ” | She meows next to Xiaoyue's face: "Meow, meow!"
+小月 不 想 起来 ， 可是 米米 一直 叫 。 | Xiaoyue doesn't want to get up, but Mimi keeps meowing.
+小月 只 好 起床 ， 给 米米 准备 早饭 。 | Xiaoyue has to get up and make Mimi's breakfast.
+米米 吃 完 以后 ， 又 回到 床 上 睡觉 了 。 | After eating, Mimi goes back to bed to sleep.
+小月 说 ： “ 你 吃 饱 了 就 睡 ， 我 怎么 办 ？ ” | Xiaoyue says: "You eat and sleep; what about me?"
+# 公园 里 的 老人 | The old people in the park
+@ 2
+每天 早上 ， 公园 里 有 很 多 老人 。 | Every morning there are lots of old people in the park.
+有 的 在 跑步 ， 有 的 在 跳舞 。 | Some are running, some dancing.
+有 的 在 唱歌 ， 还 有 的 在 下 棋 。 | Some are singing, and some playing chess.
+小星 每天 去 学校 都 从 公园 走 过 。 | Xiaoxing walks through the park to school every day.
+一 位 奶奶 每天 都 跟 他 说 ： “ 好好 学习 ！ ” | One grandma tells him every day: "Study hard!"
+小星 也 笑 着 说 ： “ 奶奶 再见 ！ ” | Xiaoxing smiles back: "Bye, Grandma!"
+# 新 年 快乐 | Happy New Year
+@ 2
+新年 到 了 ， 外面 很 热闹 。 | New Year has come, and it's lively outside.
+小月 一 家 人 都 在 家 里 。 | Xiaoyue's whole family is at home.
+他们 一起 吃 饭 ， 一起 看 电视 。 | They eat and watch TV together.
+晚上 十二 点 ， 大家 一起 说 ： “ 新年 快乐 ！ ” | At midnight everyone says together: "Happy New Year!"
+外面 的 天 上 有 很 多 漂亮 的 花 。 | There are lots of beautiful fireworks in the sky outside.
+米米 有点儿 怕 ， 跑 到 了 床 下面 。 | Mimi is a bit scared and runs under the bed.
+# 小星 的 作业 | Xiaoxing's homework
+@ 2
+今天 的 作业 很 多 ， 小星 不 想 写 。 | There's lots of homework today, and Xiaoxing doesn't want to do it.
+他 先 看 了 一会儿 电视 ， 又 玩儿 了 一会儿 手机 。 | He watched TV a while, then played on his phone a while.
+晚上 九 点 ， 他 才 开始 写 作业 。 | Only at nine did he start his homework.
+他 写 到 十二 点 ， 非常 累 。 | He wrote until midnight and was exhausted.
+第二 天 ， 他 上课 的 时候 一直 想 睡觉 。 | The next day he kept wanting to sleep in class.
+他 想 ： “ 以后 我 要 先 写 作业 。 ” | He thought: "From now on I'll do homework first."
+# 去 超市 | Going to the supermarket
+@ 2
+星期天 ， 小月 和 妈妈 去 超市 买 东西 。 | On Sunday Xiaoyue and Mom went to the supermarket.
+超市 很 大 ， 东西 也 很 多 。 | The supermarket was big, with lots of things.
+她们 买 了 牛奶 、 鸡蛋 、 面包 和 水果 。 | They bought milk, eggs, bread and fruit.
+小月 还 想 买 一些 糖 。 | Xiaoyue also wanted some sweets.
+妈妈 说 ： “ 只 能 买 一点儿 ， 吃 太 多 对 牙 不 好 。 ” | Mom said: "Just a few; too many are bad for your teeth."
+回家 以后 ， 小月 给 了 爸爸 一 块 糖 。 | At home Xiaoyue gave Dad a sweet.
+# 我 的 爷爷 | My grandpa
+@ 2
+我 的 爷爷 今年 七十 岁 了 。 | My grandpa is seventy this year.
+他 的 头发 都 白 了 ， 可是 身体 很 好 。 | His hair is all white, but he's healthy.
+他 每天 早上 都 去 公园 跑步 。 | He runs in the park every morning.
+他 喜欢 看 书 ， 也 喜欢 写 字 。 | He likes reading and writing characters.
+他 常常 给 我 讲 以前 的 故事 。 | He often tells me stories from the past.
+我 很 爱 我 的 爷爷 。 | I love my grandpa very much.
+# 一起 做 蛋糕 | Making a cake together
+@ 2
+小星 和 小月 想 一起 做 一 个 蛋糕 。 | Xiaoxing and Xiaoyue want to make a cake together.
+他们 准备 了 鸡蛋 、 牛奶 和 面 。 | They got eggs, milk and flour ready.
+小月 说 ： “ 你 来 打 鸡蛋 ， 我 来 放 牛奶 。 ” | Xiaoyue said: "You beat the eggs, I'll add the milk."
+可是 小星 把 鸡蛋 打 到 了 地上 ！ | But Xiaoxing dropped the eggs on the floor!
+小 白 跑 过来 ， 很 快 就 把 鸡蛋 吃 完 了 。 | Xiaobai ran over and quickly ate them all.
+两 个 人 都 笑 了 ， 只 好 又 去 买 鸡蛋 。 | They both laughed and had to go buy more eggs.
+# 回 老家 | Going back to the hometown
+@ 2
+放假 了 ， 小星 跟 爸爸 妈妈 回 老家 。 | The holidays came, and Xiaoxing went back to the hometown with his parents.
+他们 坐 了 五 个 小时 的 火车 。 | They took a five-hour train.
+老家 有 很 多 山 ， 也 有 一 条 小 河 。 | The hometown has lots of hills and a little river.
+奶奶 做 了 很 多 好吃 的 菜 。 | Grandma made lots of delicious food.
+小星 每天 都 跟 村 里 的 孩子 一起 玩儿 。 | Xiaoxing played with the village children every day.
+回去 的 时候 ， 他 说 ： “ 我 不 想 走 ！ ” | When it was time to go, he said: "I don't want to leave!"
+# 天气 不 好 | Bad weather
+@ 2
+今天 天气 不 好 ， 又 冷 又 下雨 。 | The weather's bad today, cold and rainy.
+小月 不 想 去 学校 ， 可是 她 要 去 。 | Xiaoyue doesn't want to go to school, but she has to.
+她 穿 了 很 多 衣服 ， 还 拿 了 伞 。 | She wore lots of clothes and took an umbrella.
+路 上 ， 她 看到 一 只 小 猫 在 雨 里 。 | On the way she saw a kitten in the rain.
+她 把 伞 放 在 小 猫 上面 。 | She put her umbrella over the kitten.
+到 学校 的 时候 ， 小月 的 衣服 都 湿 了 ， 可是 她 很 高兴 。 | When she got to school her clothes were wet, but she was happy.
+# 你 会 游泳 吗 | Can you swim
+@ 2
+“ 小星 ， 你 会 游泳 吗 ？ ” 小月 问 。 | "Xiaoxing, can you swim?" Xiaoyue asked.
+“ 会 ， 我 游 得 很 好 。 你 呢 ？ ” | "Yes, I swim well. You?"
+“ 我 不 会 ， 我 有点儿 怕 水 。 ” | "I can't; I'm a bit scared of water."
+“ 没关系 ， 我 教 你 吧 ！ ” | "No problem, I'll teach you!"
+那 个 夏天 ， 小星 每天 都 教 小月 游泳 。 | That summer Xiaoxing taught Xiaoyue to swim every day.
+到 了 八 月 ， 小月 也 会 游泳 了 。 | By August Xiaoyue could swim too.
+# 透明 的 人 | The invisible people
+@ 5
+小星 发现 ， 每天 在 公司 楼 里 打扫 卫生 的 阿姨 ， 好像 是 “ 透明 ” 的 。 | Xiaoxing noticed the cleaner in his office building seemed "invisible".
+大家 从 她 身边 走 过 ， 从来 不 看 她 一 眼 ， 也 不 知道 她 的 名字 。 | People walked past her without a glance and didn't know her name.
+有 一 天 ， 小星 主动 跟 她 打 了 招呼 ， 才 知道 她 姓 王 ， 来自 农村 。 | One day Xiaoxing greeted her and learned her surname was Wang and she was from the countryside.
+王 阿姨 的 女儿 正在 读 大学 ， 是 全 家 第一 个 大学生 ， 她 说 到 女儿 时 ， 眼睛 都 亮 了 。 | Auntie Wang's daughter was at university, the family's first; her eyes lit up when she spoke of her.
+从那以后 ， 小星 每天 都 跟 王 阿姨 聊 几 句 ， 同事 们 也 慢慢 开始 跟 她 打 招呼 。 | Since then Xiaoxing chats with her daily, and colleagues gradually started greeting her too.
+年底 ， 大家 一起 给 王 阿姨 准备 了 一 份 礼物 ， 她 感动 得 说 不 出 话 来 。 | At year's end everyone prepared a gift for Auntie Wang, and she was too moved to speak.
+# 动物 的 语言 | The language of animals
+@ 5
+小月 当 了 十 年 兽医 ， 渐渐 学 会 了 读 懂 动物 的 “ 语言 ” 。 | After ten years as a vet, Xiaoyue has gradually learned to read animals' "language".
+猫 慢慢 地 闭 一下 眼睛 ， 是 在 表示 信任 ， 狗 把 肚子 露 出来 ， 说明 它 很 放松 。 | A cat slowly closing its eyes shows trust; a dog showing its belly means it's relaxed.
+可是 有些 信号 很 容易 被 误解 ， 比如 狗 摇 尾巴 ， 并 不 一定 是 开心 。 | But some signals are easily misread; a wagging tail doesn't always mean happiness.
+她 经常 在 网上 写 文章 ， 帮助 主人 们 了解 自己 的 宠物 。 | She often writes articles online to help owners understand their pets.
+一 位 读者 留言 说 ， 看 了 她 的 文章 以后 ， 才 知道 自己 的 猫 其实 一直 很 焦虑 。 | One reader commented that only after reading her articles did he realise his cat had been anxious all along.
+小月 说 ： “ 动物 不 会 说话 ， 所以 我们 更 要 学 会 倾听 。 ” | Xiaoyue says: "Animals can't speak, so we must learn to listen all the more."
+# 城市 与 乡村 | City and country
+@ 5
+小星 的 表弟 在 农村 长大 ， 考 上 了 城市 里 的 大学 ， 第一 个 学期 过 得 很 艰难 。 | Xiaoxing's cousin grew up in the countryside and got into a city university, but his first semester was hard.
+同学 们 谈论 的 东西 ， 他 很 多 都 没有 听说 过 ， 常常 觉得 自己 跟 别人 格格不入 。 | Much of what classmates discussed he'd never heard of, and he often felt out of place.
+有 一 次 上课 讨论 农业 问题 ， 他 讲 了 自己 家乡 种 地 的 经验 ， 老师 和 同学 们 都 听 得 很 认真 。 | Once in a class on agriculture he spoke of farming back home, and everyone listened intently.
+他 第一 次 意识 到 ， 自己 的 经历 不 是 缺点 ， 而是 一 种 别人 没有 的 财富 。 | He realised for the first time his background wasn't a weakness but wealth others lacked.
+从那以后 ， 他 变 得 自信 了 ， 还 加入 了 学校 的 农村 发展 研究 小组 。 | After that he grew confident and joined the university's rural development research group.
+毕业 以后 ， 他 回到 了 家乡 ， 用 学 到 的 知识 帮助 乡亲 们 提高 收入 。 | After graduating he returned home, using what he'd learned to help villagers raise incomes.
+# 米米 的 心事 | Mimi's worry
+@ 5
+最近 ， 小月 发现 米米 常常 一个人 坐 在 窗户 前 ， 一 坐 就 是 好 几 个 小时 。 | Lately Xiaoyue noticed Mimi often sitting alone at the window for hours.
+她 以为 米米 生病 了 ， 可是 检查 以后 ， 一切 都 很 正常 。 | She thought Mimi was ill, but tests showed everything normal.
+后来 她 才 注意 到 ， 窗户 对面 的 那 只 黑 猫 ， 已经 很 久 没有 出现 了 。 | Then she noticed the black cat opposite hadn't appeared in a long time.
+她 去 问 了 楼 下 的 邻居 ， 原来 黑 猫 的 主人 搬 家 了 ， 把 它 也 带 走 了 。 | She asked downstairs: the black cat's owner had moved and taken it along.
+小月 没想到 ， 米米 竟然 会 想念 一 个 隔 着 玻璃 的 “ 朋友 ” 。 | Xiaoyue never imagined Mimi would miss a "friend" behind glass.
+那 几 天 ， 她 下班 以后 都 早早 回家 ， 陪 米米 一起 看 窗户 外面 的 风景 。 | Those days she came home early after work to watch the view with Mimi.
+# 坚持 的 代价 | The price of persistence
+@ 5
+小星 的 一 个 大学 同学 从 毕业 开始 就 在 准备 公务员 考试 ， 已经 考 了 五 年 了 。 | A university friend of Xiaoxing's has been preparing for the civil service exam since graduating and has taken it for five years.
+每 年 都 差 几 分 ， 每 年 都 告诉 自己 ： 再 坚持 一 年 。 | Each year he misses by a few points and tells himself: one more year.
+他 没有 工作 经验 ， 也 没有 存款 ， 父母 的 压力 越来越 大 。 | He has no work experience or savings, and parental pressure keeps growing.
+小星 不 知道 该 鼓励 他 继续 ， 还是 劝 他 放弃 。 | Xiaoxing doesn't know whether to encourage him to continue or advise him to quit.
+有 一 次 喝 酒 ， 同学 说 ： “ 我 现在 坚持 ， 不 是 因为 相信 ， 而是 因为 害怕 承认 失败 。 ” | Over drinks once, his friend said: "I keep going now not because I believe, but because I'm afraid to admit failure."
+小星 想 了 很 久 ， 他 觉得 ， 有时候 放弃 也 需要 很 大 的 勇气 。 | Xiaoxing thought a long time and felt that sometimes giving up also takes great courage.
+# 一 场 雨 的 记忆 | Memory of a rain
+@ 5
+小月 记得 ， 七 岁 那 年 的 一 个 下午 ， 突然 下 起 了 大 雨 ， 所有 的 同学 都 被 父母 接 走 了 。 | Xiaoyue remembers one afternoon when she was seven: sudden heavy rain, and every classmate was picked up.
+只 有 她 一个人 站 在 学校 门 口 ， 因为 爸爸 妈妈 都 在 加班 。 | She alone stood at the school gate, because both parents were working late.
+天 越来越 黑 ， 她 越来越 害怕 ， 最后 忍 不 住 哭 了 。 | It grew darker, she grew more frightened, and finally couldn't hold back tears.
+这时 ， 学校 看 门 的 爷爷 撑 着 伞 走 过来 ， 把 她 带 进 了 自己 的 小 房间 。 | Then the school's old gatekeeper came over with an umbrella and took her into his little room.
+他 给 她 倒 了 一 杯 热 水 ， 还 给 她 讲 故事 ， 一直 陪 到 妈妈 来 。 | He poured her hot water and told her stories until Mom arrived.
+二十 多 年 过去 了 ， 小月 已经 忘 了 那 个 故事 讲 的 是 什么 ， 却 一直 记得 那 杯 水 的 温度 。 | Over twenty years on, Xiaoyue has forgotten the story but always remembers the warmth of that water.
+# 选择 的 自由 | Freedom of choice
+@ 5
+小星 去 超市 买 牙膏 ， 发现 货架 上 有 五十 多 种 ， 站 在 那里 选 了 十 分钟 也 没有 决定 。 | Buying toothpaste, Xiaoxing found over fifty kinds on the shelf and couldn't decide after ten minutes.
+他 突然 想到 ， 小时候 商店 里 只 有 两 三 种 牙膏 ， 买 东西 从来 不 用 想 这么 久 。 | He suddenly remembered that as a child shops had only two or three kinds, and buying never took this long.
+他 读 过 一 篇 文章 ， 说 选择 太 多 ， 反而 会 让 人 更 焦虑 ， 也 更 不 满意 。 | He'd read that too many choices actually make people more anxious and less satisfied.
+因为 不管 选 了 哪 一 个 ， 都 会 担心 别的 也许 更 好 。 | Because whichever you choose, you worry another might be better.
+从那以后 ， 他 给 自己 定 了 一 个 规则 ： 日常 用品 ， 找到 一 个 满意 的 就 不 再 换 。 | Since then he set a rule: for daily items, once he finds one he's happy with, he doesn't switch.
+他 发现 ， 省 下来 的 不 只是 时间 ， 还 有 很 多 没有 必要 的 烦恼 。 | He found he saved not only time but much needless worry.
+# 小 白 的 恐惧 | Xiaobai's fear
+@ 5
+小 白 小时候 被 一 辆 自行车 撞 过 ， 从那以后 ， 一 看到 自行车 就 害怕 得 发抖 。 | As a puppy Xiaobai was hit by a bicycle, and ever since trembles at the sight of one.
+散步 的 时候 ， 只要 有 自行车 经过 ， 它 就 会 躲 到 小月 的 腿 后面 ， 怎么 叫 都 不 出来 。 | On walks, whenever a bike passes, he hides behind Xiaoyue's legs and won't come out.
+小月 知道 ， 这 种 恐惧 需要 慢慢 地 消除 ， 不 能 着急 。 | Xiaoyue knew this fear needed undoing slowly, not rushed.
+她 把 自己 的 自行车 推 到 院子 里 ， 每天 在 车 旁边 放 一些 小 白 爱 吃 的 东西 。 | She wheeled her bike into the yard and placed Xiaobai's favourite treats beside it daily.
+一 开始 ， 小 白 离 得 远远 的 ， 一 个 月 以后 ， 它 敢 在 车 旁边 吃 东西 了 。 | At first Xiaobai kept far away; a month later he dared eat beside it.
+现在 ， 小 白 虽然 还是 不 喜欢 自行车 ， 但是 已经 不 再 害怕 了 。 | Now, though he still dislikes bikes, Xiaobai is no longer afraid.
+# 成年 的 友谊 | Adult friendship
+@ 5
+小星 发现 ， 工作 以后 交 新 朋友 越来越 难 了 。 | Xiaoxing finds making new friends ever harder since starting work.
+上学 的 时候 ， 每天 在 一起 ， 自然 就 成 了 朋友 ， 现在 大家 都 很 忙 ， 见 一 面 要 提前 约 好 几 个 星期 。 | At school you saw each other daily and naturally became friends; now everyone's busy and meeting takes weeks of planning.
+有 研究 说 ， 大人 交 朋友 需要 三 个 条件 ： 经常 见面 、 不 用 计划 的 相处 、 以及 愿意 分享 自己 的 环境 。 | Research says adult friendship needs three things: frequent contact, unplanned time together, and an environment where people open up.
+小星 决定 主动 创造 这些 条件 ， 他 加入 了 一 个 每 周 三 晚上 打 羽毛球 的 小组 。 | Xiaoxing decided to create these conditions and joined a group playing badminton every Wednesday night.
+刚 开始 大家 只是 一起 打 球 ， 慢慢 地 ， 打 完 球 会 一起 吃 东西 、 聊天 。 | At first they just played; gradually they'd grab food and chat afterwards.
+一 年 以后 ， 小组 里 的 几 个 人 成 了 他 最 亲密 的 朋友 。 | A year later a few of them had become his closest friends.
+# 老 房子 | The old house
+@ 5
+小月 的 外婆 住 了 六十 年 的 老 房子 要 拆 了 ， 全 家 人 都 去 帮 她 搬 家 。 | The old house Xiaoyue's grandma had lived in for sixty years was to be demolished, and the whole family helped her move.
+房子 里 的 每 一 样 东西 ， 外婆 都 能 讲 出 一 个 故事 。 | Grandma had a story for every single object in the house.
+那 张 旧 桌子 是 她 结婚 时 外公 亲手 做 的 ， 那 面 镜子 是 她 用 第一 个 月 的 工资 买 的 。 | That old table her husband made by hand when they married; that mirror she bought with her first month's pay.
+新 房子 很 小 ， 放 不 下 所有 的 东西 ， 外婆 犹豫 了 很 久 ， 只 带 走 了 几 样 。 | The new flat was small and couldn't hold everything; after long hesitation Grandma took only a few things.
+离开 的 时候 ， 她 站 在 门 口 ， 看 了 很 久 ， 然后 轻轻 地 说 ： “ 谢谢 你 。 ” | When leaving, she stood at the door looking for a long time, then said softly: "Thank you."
+小月 后来 才 明白 ， 外婆 是 在 跟 自己 的 大 半 生 告别 。 | Xiaoyue later understood Grandma was saying goodbye to most of her life.
