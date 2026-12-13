@@ -118,14 +118,17 @@ function home() {
    ${planBox(nx)}
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : sm.p ? `Picked for you · you've met ${Math.round(sm.p * 100)}% of its words` : 'Up next'} · level ${nx.lv || 1}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
+   <button class="libbtn" data-go="library"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Find a story</span><small>${S.length.toLocaleString()} · search, topics, levels</small></button>
    ${[...new Set(S.filter(s => !s.kind).map(s => s.lv || 1))].sort().map(lv => { const L = S.filter(s => (s.lv || 1) === lv && !s.kind); return `<div class="shelfhead"><h3>Level ${lv}</h3><span>${L.filter(s => st.done[s.id]).length} of ${L.length} read</span></div>
-   <div class="shelf" aria-label="Level ${lv} stories">${L.map((s, k) => { const i = s.id - 1, c = SPINE[i % SPINE.length], h = 240 + (i * 53 % 6) * 14, t = s.title.replace(/[，？！]/g, '');
+   <div class="shelf" aria-label="Level ${lv} stories">${(() => { const f = Math.max(0, L.findIndex(s => !st.done[s.id])), a = Math.max(0, Math.min(f - 4, L.length - 30)); return L.slice(a, a + 30).map((s, k0) => { const k = a + k0, i = s.id - 1, c = SPINE[i % SPINE.length], h = 240 + (i * 53 % 6) * 14, t = s.title.replace(/[，？！]/g, '');
      return `<button class="spine ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}" aria-label="Level ${lv} story ${k + 1}: ${esc(s.en)}"
-     style="background:${c};color:${['#e9b949', '#c9c2b8', '#9cc0ee'].includes(c) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${h}px"><b style="font-size:${Math.min(30, Math.floor((h - 80) / [...t].length))}px">${esc(t)}</b><small>${k + 1}</small></button>`; }).join('')}</div>`; }).join('')}
+     style="background:${c};color:${['#e9b949', '#c9c2b8', '#9cc0ee'].includes(c) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${h}px"><b style="font-size:${Math.min(30, Math.floor((h - 80) / [...t].length))}px">${esc(t)}</b><small>${k + 1}</small></button>`; }).join('') + (L.length > 30 ? `<button class="spine more" data-libl="${lv}" aria-label="All ${L.length} level ${lv} stories"><b>全部</b><small>All ${L.length}</small></button>` : ''); })()}</div>`; }).join('')}
    <div class="shelfhead"><h3>Out in the world</h3><span>real-life units, each ends with your turn to speak</span></div>
    <div class="tickets">${S.filter(s => s.kind === 'unit').map(s => `<button class="ticket ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}"><b>${esc(s.title)}</b><span>${esc(s.en)}</span><small>Level ${s.lv}${st.done[s.id] ? ' · done' : ''}</small></button>`).join('')}</div>
    <section class="next"><div class="row2"><button class="btn ghost2" data-go="own">Read your own text</button><button class="btn ghost2" data-go="listen">${ico.ear.replace('width="40" height="40"', 'width="22" height="22"')}Listen mode</button></div><p class="k" style="margin-top:8px">Paste or photograph any Chinese, or play stories hands free on walks.</p></section>
-   <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.values(st.cards).filter(x => x.card.state === 2).length}<small>learned</small></div></div>`;
+   <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.values(st.cards).filter(x => x.card.state === 2).length}<small>learned</small></div></div>
+   <a class="due road" href="#me" id="road"><b>Road to HSK 5</b><span>see which HSK words you know →</span></a>`;
+  hskWords().then(H => { const r = $('#road'); if (!r) return; const {k} = knownAt(), n = [1, 2, 3, 4, 5].reduce((s, l) => s + H[l].filter(w => k.has(w)).length, 0); r.querySelector('span').textContent = `${n.toLocaleString()} of ${CUM[5].toLocaleString()} HSK 1-5 words known →`; }).catch(() => {});
   // long shelves: open each one at its first unread story
   document.querySelectorAll('.shelf').forEach(sh => { const u = sh.querySelector('.spine:not(.read)'); if (u && u.offsetLeft > sh.clientWidth) sh.scrollLeft = u.offsetLeft - 22; });
   if (!st.seenGuide) { st.seenGuide = true; save(); setTimeout(() => guide(), 400); }
@@ -557,10 +560,12 @@ function me() {
    <label class="k" for="pname">Your name</label><input id="pname" class="pname" value="${esc(name)}" placeholder="Your name" maxlength="24" autocomplete="nickname">
    <div class="pstats">${[[tot.toFixed(1), 'hours in total'], [w.h.toFixed(1), 'hours this week'], [Object.keys(st.done).length, 'stories read'], [Object.keys(st.cards).length, 'words saved'], [learned, 'words learned']].map(([n, l]) => [n, +n === 1 ? l.replace('hours', 'hour').replace('stories', 'story').replace('words', 'word') : l]).map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
    ${monthCard()}
+   <div id="hskc"></div>
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
    <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 42.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
    <h3 class="ph">Account</h3><p class="k">Sign in to keep your progress if you change phones or clear your browser.</p>${box}</div>`;
+  hskCard($('#hskc')).catch(() => {});
   if (window.FB_CONFIG) fbInit().catch(() => { syncMsg = 'Sign-in couldn\'t load. Check your connection.'; });
 }
 async function authDo(kind) {
@@ -843,15 +848,97 @@ function quiz(id) {
   if (P === null) setTimeout(() => sayLine(id, it.i), 250);
 }
 
+/* ---------- library: find stories among thousands (search, topics, level, unread, best fit) ---------- */
+const TOPICS = [
+  ['food', '吃', 'Food', /food|\beat|\bate\b|cook|restaurant|noodle|dumpling|rice|\btea\b|breakfast|lunch|dinner|fruit|soup|menu|hungry|kitchen|cake|delicious/i],
+  ['family', '家', 'Family', /mother|father|\bmom|\bdad|grandma|grandpa|grandmother|grandfather|family|brother|sister|parents|aunt|uncle|baby/i],
+  ['animals', '猫', 'Animals', /\bcats?\b|\bdog|pupp|bird|\bfish\b|animal|Mimi|Dabai|Xiaohei|Xiaobai|Anan/i],
+  ['school', '学', 'School', /school|teacher|class|lesson|exam|\btest\b|study|homework|student|university|library|learn/i],
+  ['feelings', '心', 'Friends & feelings', /happy|\bsad\b|angry|\blove|worr|afraid|lonely|nervous|\bcr(y|ied)|laugh|sorry|\bmiss\b|friend/i],
+  ['city', '城', 'City & home', /city|street|neighbo|\bpark\b|building|apartment|\brent|\bmov(e|ing)\b|village|countryside/i],
+  ['health', '医', 'Health & sport', /doctor|hospital|sick|\bill\b|medicine|health|fever|cough|exercise|\brun\b|running|sport|\bgym|tired|sleep/i],
+  ['weather', '天', 'Weather & seasons', /\brain|snow|weather|spring|summer|autumn|winter|sunny|\bwind|\bcold\b|\bhot\b/i],
+  ['money', '钱', 'Money & shopping', /money|bank|\bpa(y|id)\b|price|cheap|expensive|yuan|\bb(uy|ought)\b|\bshop|market|store|\bsale|clothes/i],
+  ['work', '工', 'Work', /\bwork|\bjob|office|boss|company|colleague|interview|salary|meeting|business|career/i],
+  ['tech', '机', 'Phones & tech', /phone|computer|internet|\bapp\b|online|message|video|camera|wechat|screen/i],
+  ['travel', '行', 'Travel', /travel|\btrip|train|\bbus\b|plane|airport|hotel|subway|taxi|\bmap\b|ticket|station|abroad|tourist|holiday|vacation/i],
+  ['culture', '节', 'Festivals & culture', /festival|new year|mooncake|dragon|tradition|wedding|temple|calligraphy|history|poem/i],
+];
+const WS = new Map(); // story -> its distinct words, computed once
+const wordsOf = s => { let w = WS.get(s); if (!w) WS.set(s, w = [...new Set(s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0])))]); return w; };
+let TOP = null;
+const topicsOf = s => { if (!TOP) { TOP = new Map(); S.forEach(x => { const body = x.s.map(y => y.en || '').join(' ');
+  TOP.set(x, TOPICS.filter(([, , , r]) => r.test(x.en) || (body.match(new RegExp(r.source, 'gi')) || []).length >= 2).map(t => t[0])); }); }
+  return TOP.get(s) || []; };
+let lib = {q: '', lv: 0, rd: 'unread', tp: '', sort: 'fit', n: 40};
+function library() {
+  studying = false;
+  const lvs = [...new Set(S.map(s => s.lv || 1))].sort();
+  app.innerHTML = `<div class="tones lib"><div class="lnav"><button class="icon" data-go="home" aria-label="Back">${ico.back}</button><span>Library · ${S.length.toLocaleString()} stories</span><span></span></div>
+   <input id="libq" class="pname libq" type="search" placeholder="Search: a word like 猫 or 医院, or English like “doctor”" value="${esc(lib.q)}" autocomplete="off" enterkeyhint="search">
+   <div class="pills" role="group" aria-label="Level"><button class="pill ${!lib.lv ? 'on' : ''}" data-llv="0">All levels</button>${lvs.map(l => `<button class="pill ${lib.lv === l ? 'on' : ''}" data-llv="${l}" aria-label="Level ${l}">L${l}</button>`).join('')}</div>
+   <div class="pills" role="group" aria-label="Show">${[['unread', 'Unread'], ['read', 'Read'], ['all', 'All']].map(([k, l]) => `<button class="pill ${lib.rd === k ? 'on' : ''}" data-lrd="${k}">${l}</button>`).join('')}
+    <span class="sep"></span>${[['fit', 'Best for me'], ['order', 'In order']].map(([k, l]) => `<button class="pill ${lib.sort === k ? 'on' : ''}" data-lso="${k}">${l}</button>`).join('')}</div>
+   <div class="topics" role="group" aria-label="Topic">${TOPICS.map(([k, hz, l]) => `<button class="topic ${lib.tp === k ? 'on' : ''}" data-ltp="${k}" aria-pressed="${lib.tp === k}"><b>${hz}</b>${l}</button>`).join('')}</div>
+   <div id="libres"></div></div>`;
+  libList();
+}
+function libList() {
+  const q = lib.q.trim(), zh = /[一-鿿]/.test(q), ql = q.toLowerCase(), kn = knownWords();
+  let L = S.filter(s => (!lib.lv || (s.lv || 1) === lib.lv) && (lib.rd === 'all' || !!st.done[s.id] === (lib.rd === 'read')) && (!lib.tp || topicsOf(s).includes(lib.tp)));
+  if (q) L = L.filter(s => zh ? s.title.includes(q) || s.s.some(x => x.t.some(t => t[0].includes(q))) || s.s.map(x => x.t.map(t => t[0]).join('')).join('').includes(q)
+    : s.en.toLowerCase().includes(ql) || s.s.some(x => (x.en || '').toLowerCase().includes(ql)) || s.s.some(x => x.t.some(t => t.length > 2 && (t[2] || '').toLowerCase().split(/[;,]\s*/).some(g => g.replace(/^to /, '') === ql.replace(/^to /, '')))));
+  const fit = s => { const w = wordsOf(s); return w.length ? w.filter(x => kn.has(x)).length / w.length : 0; };
+  let R = L.map(s => ({s, p: kn.size ? fit(s) : 0}));
+  if (lib.sort === 'fit' && kn.size) R.sort((a, b) => b.p - a.p || a.s.id - b.s.id);
+  const nums = new Map(); S.forEach(s => { const k = (s.kind || '') + (s.lv || 1); nums.set(k, (nums.get(k) || 0) + 1); s._n = nums.get(k); });
+  const box = $('#libres'); if (!box) return;
+  box.innerHTML = `<p class="k">${R.length.toLocaleString()} ${R.length === 1 ? 'story' : 'stories'}${lib.sort === 'fit' && kn.size ? ' · most familiar first, so they are easiest to read' : ''}</p>
+   ${R.slice(0, lib.n).map(({s, p}) => { const hit = q && zh ? s.s.find(x => sentText(x).includes(q)) : null;
+     return `<button class="lrow ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}"><span class="lv">${s.kind ? '票' : s.lv || 1}</span><span class="lt"><b>${esc(s.title)}</b><small>${esc(s.en)} · ${s.kind ? 'real-life unit' : `Level ${s.lv || 1} · #${s._n}`}${st.done[s.id] ? ' · read ✓' : ''}</small>${hit ? `<small class="hit">${esc(sentText(hit))}</small>` : ''}</span>${kn.size ? `<span class="fit" title="Words you have met">${Math.round(p * 100)}%</span>` : ''}</button>`; }).join('')}
+   ${R.length > lib.n ? `<button class="btn ghost2" id="lmore">Show more</button>` : ''}${!R.length ? '<div class="empty"><b>空</b>No stories match. Try fewer filters.</div>' : ''}`;
+}
+
+/* ---------- road to HSK: which HSK 3.0 words you know, level by level, and your pace ---------- */
+let HSKW = null;
+const hskWords = () => HSKW || (HSKW = fetch('hsk.json').then(r => r.json()).then(j => Object.fromEntries(Object.entries(j).map(([k, v]) => [k, v.split(' ')]))));
+const CUM = [0, 506, 1256, 2209, 3181, 4240, 5363];
+// a word counts as known once its review card is learned, or after you've read it in 3 different stories
+function knownAt(t = Infinity) {
+  const met = new Map(), k = new Set();
+  S.forEach(s => { const d = st.done[s.id]; if (!d || (t < Infinity && !(typeof d === 'number' && d < t))) return; wordsOf(s).forEach(w => met.set(w, (met.get(w) || 0) + 1)); });
+  met.forEach((n, w) => { if (n >= 3) k.add(w); });
+  Object.values(st.cards).forEach(c => { if (c.card.state === 2 && (t === Infinity || (c.at || 0) < t)) k.add(c.w); });
+  return {k, met};
+}
+async function hskCard(el) {
+  const H = await hskWords(), now = Date.now(), {k, met} = knownAt(), was = knownAt(now - 30 * 864e5).k;
+  const rows = [1, 2, 3, 4, 5, 6].map(lv => { const W = H[lv]; return {lv, n: W.length, k: W.filter(w => k.has(w)).length, m: W.filter(w => !k.has(w) && met.has(w)).length, was: W.filter(w => was.has(w)).length}; });
+  const tot = rows.reduce((a, r) => a + r.k, 0), tot30 = rows.reduce((a, r) => a + r.was, 0), perWk = (tot - tot30) / 30 * 7;
+  let lvl = 0; for (const r of rows) { const up = rows.filter(x => x.lv <= r.lv); if (up.reduce((a, x) => a + x.k, 0) >= .8 * up.reduce((a, x) => a + x.n, 0)) lvl = r.lv; else break; }
+  const t0 = Math.min(now, ...Object.values(st.done).filter(x => typeof x === 'number'), ...Object.keys(st.time).map(d => +new Date(d)).filter(x => x), ...Object.values(st.cards).map(c => c.at || now));
+  const goal = st.hskBy || t0 + 365 * 864e5, wksLeft = Math.max(1, (goal - now) / 6048e5), need5 = Math.max(0, CUM[5] - tot) / wksLeft;
+  const eta = n => { if (tot >= n) return 'reached'; if (perWk < 1) return 'keep reading to see an estimate'; return 'about ' + new Date(now + (n - tot) / perWk * 6048e5).toLocaleDateString(undefined, {month: 'short', year: 'numeric'}); };
+  el.innerHTML = `<h3 class="ph">Road to HSK 5</h3>
+   <p class="k">${tot.toLocaleString()} HSK words known${lvl ? ` · you have the vocabulary of HSK ${lvl}` : ''}. A word counts once it's learned in Review or you've read it in 3 stories.</p>
+   <div class="bars hsk">${rows.map(r => `<div class="lbar"><span>HSK ${r.lv}</span><div><i style="width:${r.k / r.n * 100}%"></i><i class="m" style="width:${r.m / r.n * 100}%"></i></div><b>${r.k} / ${r.n}</b></div>`).join('')}</div>
+   <p class="k"><i class="sw"></i>known <i class="sw m"></i>seen, not yet known</p>
+   <div class="pstats">${[[Math.round(perWk), 'HSK words a week (last 30 days)'], [Math.ceil(need5), `a week needed for HSK 5 by ${new Date(goal).toLocaleDateString(undefined, {month: 'short', year: 'numeric'})}`]].map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
+   <p class="k">At this pace: HSK 4 words ${eta(CUM[4])}; HSK 5 words ${eta(CUM[5])}.</p>
+   ${perWk + 1 < need5 ? `<p class="k">To catch up, read about ${Math.min(7, Math.ceil(need5 / Math.max(5, perWk || 5)))} times as much, or save new words from Level ${Math.min(5, lvl + 1)} stories into Review.</p>` : ''}`;
+}
+
 /* ---------- routing & events ---------- */
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
-  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk') || h.startsWith('quiz')))));
+  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk') || h.startsWith('quiz') || h === 'library'))));
   if (ls) ls.on = false; if (rec) rec.stop();
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'speak') speak(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h === 'speak') speak(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
+let libT = 0;
+document.addEventListener('input', e => { if (e.target.id === 'libq') { lib.q = e.target.value; lib.n = 40; clearTimeout(libT); libT = setTimeout(libList, 200); } });
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   if (t.dataset.guide) return guide(t.dataset.guide);
@@ -862,6 +949,12 @@ document.addEventListener('click', e => {
   if (t.id === 'gundo') { gm.picked.pop(); return game(); }
   if (t.id === 'gnext') return gNext();
   if (t.dataset.qz) { const it = qz.items[qz.k]; qz.pick = +t.dataset.qz; if (it.opts[qz.pick].i === it.i) qz.ok++; return quiz(qz.id); }
+  if (t.dataset.libl) { lib = {...lib, lv: +t.dataset.libl, rd: 'all', tp: '', q: '', sort: 'order', n: 40}; return go('library'); }
+  if (t.dataset.llv) { lib.lv = +t.dataset.llv; lib.n = 40; return library(); }
+  if (t.dataset.lrd) { lib.rd = t.dataset.lrd; lib.n = 40; return library(); }
+  if (t.dataset.lso) { lib.sort = t.dataset.lso; lib.n = 40; return library(); }
+  if (t.dataset.ltp) { lib.tp = lib.tp === t.dataset.ltp ? '' : t.dataset.ltp; lib.n = 40; return library(); }
+  if (t.id === 'lmore') { lib.n += 60; return libList(); }
   if (t.id === 'qnext') { qz.k++; qz.pick = null; return quiz(qz.id); }
   if (t.id === 'qplay') return sayLine(qz.id, qz.items[qz.k].i);
   if (t.id === 'qagain') { qz = null; return quiz(+location.hash.slice(6)); }
