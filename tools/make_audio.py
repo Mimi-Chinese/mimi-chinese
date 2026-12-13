@@ -11,7 +11,7 @@ REPO = 'hexgrad/Kokoro-82M-v1.1-zh'
 DEADLINE = time.time() + 60 * float(os.environ.get('AUDIO_MINUTES', '1e9'))
 root = sys.argv[1] if len(sys.argv) > 1 else '.'
 out = os.path.join(root, 'audio')
-for d in 's', 'w', 't': os.makedirs(os.path.join(out, d), exist_ok=True)
+for d in 's', 'w', 't', 'c': os.makedirs(os.path.join(out, d), exist_ok=True)
 S = json.loads(open(os.path.join(root, 'stories.js'), encoding='utf8').read().strip()[len('window.STORIES='):-1])
 app = open(os.path.join(root, 'app.js'), encoding='utf8').read()
 drills = re.findall(r"\['([一-鿿]+)', '[^']+'\]", app[app.index('const SINGLES'):app.index('const CHAO')])
@@ -28,7 +28,7 @@ def make(text, voice, path, speed):
     a = np.concatenate([np.zeros(2400, dtype=np.float32)] + audio + [np.zeros(3600, dtype=np.float32)])
     sf.write('/tmp/x.wav', a, 24000)
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/x.wav', '-ac', '1', '-b:a', '48k', path], check=True)
-idx = {'voices': V, 's': [], 'w': [], 't': []}
+idx = {'voices': V, 's': [], 'w': [], 't': [], 'c': []}
 words = {}
 for s in S:
     v = V[(s['id'] - 1) % 2]  # stories alternate a woman's and a man's voice
@@ -38,6 +38,21 @@ for s in S:
         for t in x['t']:
             if len(t) > 1: words[t[0]] = 1
     print('story', s['id'], flush=True)
+# spoken dialogues and daily prompts (convos.js from tools/build_convos.py): [key, text, voice index]
+cp = os.path.join(root, 'convos.js')
+C = json.loads(open(cp, encoding='utf8').read().strip()[len('window.CONVOS='):-1]) if os.path.exists(cp) else {'A': [], 'd': [], 'day': []}
+for key, text, v in C['A']:
+    make(text, V[v % len(V)], f'{out}/c/{key}.mp3', .9); idx['c'].append(key)
+for d in C['d']:
+    for n in d['n'].values():
+        for x in n['l'] + n['o']:
+            for t in x['t']:
+                if len(t) > 1: words[t[0]] = 1
+for p in C['day']:
+    for x in [p['q'], {'t': p['k']}] + p['m']:
+        for t in x['t']:
+            if len(t) > 1: words[t[0]] = 1
+print('convos', len(C['A']), flush=True)
 for w in words:
     make(w + '。', V[0], f'{out}/w/{hexname(w)}.mp3', .85); idx['w'].append(w)
 print('words', len(words), flush=True)
@@ -48,6 +63,7 @@ have = lambda d, k: os.path.exists(f'{out}/{d}/{k}.mp3')
 idx['s'] = [k for k in idx['s'] if have('s', k)]
 idx['w'] = [w for w in idx['w'] if have('w', hexname(w))]
 idx['t'] = [h for h in idx['t'] if have('t', hexname(h) + '-0')]
+idx['c'] = [k for k in idx['c'] if have('c', k)]
 if time.time() > DEADLINE: open('/tmp/audio_incomplete', 'w').write('1'); print('time budget used up, another run will continue')
 json.dump(idx, open(f'{out}/index.json', 'w'), ensure_ascii=False)
-print('done', len(idx['s']), 'lines', len(idx['w']), 'words', len(idx['t']), 'drills')
+print('done', len(idx['s']), 'lines', len(idx['w']), 'words', len(idx['t']), 'drills', len(idx['c']), 'convo lines')
