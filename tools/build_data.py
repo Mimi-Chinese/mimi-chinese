@@ -1,13 +1,15 @@
 """Build stories.js from tools/stories.txt.
 Pinyin and glosses come from tools/gloss.txt (context overrides), the HSK 3.0 list
 (tools/hsk.json, from drkameleon/complete-hsk-vocabulary, MIT) and pypinyin.
+Lines: "# 中文 | English" starts a story, "@ N" level (HSK 3.0, 1-6), "% unit" task unit,
+"& genre" native-style text, "!" Your-turn line, ">" own chat message.
 Checks each story: words above its level that weren't met in earlier stories
 must stay at or under 5% of the words (95% comprehension), and every word needs a gloss."""
 import json, sys, re
 from pypinyin import pinyin, Style
 root = sys.argv[1]
 HSK = json.load(open(f'{root}/hsk.json', encoding='utf8'))
-NAMES = {'大黄','大明','小李','汤姆', '小雨', '雪儿', '小飞', '豆豆', '喵', '乐乐', '小红', '小明', '安娜', '米米', '大白', '小月', '小星', '小黑', '王老师', '上海', '外滩', '汪', '李', '小王', '西安', '长安', '兵马俑'}
+NAMES = {'老张', '老王', '小刘', '小张', '大黄','大明','小李','汤姆', '小雨', '雪儿', '小飞', '豆豆', '喵', '乐乐', '小红', '小明', '安娜', '米米', '大白', '小月', '小星', '小黑', '王老师', '上海', '外滩', '汪', '李', '小王', '西安', '长安', '兵马俑'}
 OV = {'了':'le','只':'zhī','的':'de','吗':'ma','呢':'ne','吧':'ba','哪儿':'nǎr','大白':'dà bái','一':'yī','个':'gè','和':'hé','好':'hǎo','会':'huì','号':'hào','喂':'wéi','长安':'cháng ān','李':'lǐ','小王':'xiǎo wáng','西安':'xī ān','兵马俑':'bīng mǎ yǒng','啊':'a','几':'jǐ','两':'liǎng','米米':'mǐ mi','一起':'yì qǐ',
       '小月':'xiǎo yuè','小星':'xiǎo xīng','小黑':'xiǎo hēi','王老师':'wáng lǎo shī','得':'de','着':'zhe','地':'de','长':'cháng','还':'hái','都':'dōu','为什么':'wèi shén me','一点儿':'yì diǎnr','一下':'yí xià','一直':'yì zhí','一跳':'yí tiào','一整':'yì zhěng','差点儿':'chà diǎnr','画儿':'huàr','玩儿':'wánr','女孩儿':'nǚ háir','有点儿':'yǒu diǎnr','觉得':'jué de','东西':'dōng xi','早上':'zǎo shang','晚上':'wǎn shang','睡觉':'shuì jiào','漂亮':'piào liang','奶奶':'nǎi nai','爷爷':'yé ye','妹妹':'mèi mei','哥哥':'gē ge','爸爸':'bà ba','妈妈':'mā ma','事情':'shì qing','意思':'yì si','客气':'kè qi','认识':'rèn shi','休息':'xiū xi','告诉':'gào su','明白':'míng bai','商量':'shāng liang','阿姨':'ā yí','这么':'zhè me','什么':'shén me','怎么':'zěn me','他们':'tā men','我们':'wǒ men','你们':'nǐ men','她们':'tā men','同学们':'tóng xué men','朋友':'péng you','喜欢':'xǐ huan','聪明':'cōng ming','谢谢':'xiè xie','衣服':'yī fu','窗户':'chuāng hu','本子':'běn zi','桌子':'zhuō zi','饺子':'jiǎo zi','上面':'shàng mian','后面':'hòu mian','外面':'wài mian','下边':'xià bian','东边':'dōng bian','前边':'qián bian','外边':'wài bian','旁边':'páng biān','尾巴':'wěi ba','钥匙':'yào shi','那边':'nà bian','脑袋':'nǎo dai','下个':'xià ge','起来':'qǐ lai','出来':'chū lai','回来':'huí lai','过去':'guò qu','出去':'chū qu','进去':'jìn qu','学会':'xué huì','楼下':'lóu xià','大雨':'dà yǔ','大家':'dà jiā'}
 gl = {}
@@ -47,8 +49,12 @@ for l in lines:
         cur = {'id': len(stories) + 1, 'lv': 1, 'title': zh.replace(' ', ''), 'en': en, 's': []}; stories.append(cur); continue
     if l.startswith('@'): cur['lv'] = int(l[1:]); continue
     if l.startswith('%'): cur['kind'] = l[1:].strip(); continue
+    # "& news" etc: native-style text (news, opinion, chat, sign, menu, notice, post); stays on its level shelf
+    if l.startswith('&'): cur['g'] = l[1:].strip(); continue
     task = l.startswith('!')
     if task: l = l[1:].strip()
+    me = l.startswith('>')  # chat genre: a message sent by "you" (right-hand bubble)
+    if me: l = l[1:].strip()
     zh, en = [x.strip() for x in l.split('|')]
     toks = []
     ws = zh.split()
@@ -61,7 +67,7 @@ for l in lines:
         p = p.split()
         if len(p) != len([c for c in w]) and w not in ('一点儿','差点儿','有点儿','画儿','玩儿','女孩儿','哪儿'): bad.append(f'pinyin/char mismatch {w} {p}')
         toks.append([w, p, g])
-    cur['s'].append({'t': toks, 'en': en, **({'task': 1} if task else {})})
+    cur['s'].append({'t': toks, 'en': en, **({'task': 1} if task else {}), **({'me': 1} if me else {})})
 report = []
 for s in stories:
     words = [t[0] for x in s['s'] for t in x['t'] if len(t) > 1]
@@ -71,7 +77,8 @@ for s in stories:
     rate = len(oov) / len(words)
     s['new'] = sorted({w for w in words if w not in met and w not in NAMES})
     report.append(f"{s['id']:>2} L{s['lv']} {len(words):>3} words, {len(s['new']):>2} new, above level {rate:.0%} {' '.join(sorted(set(oov)))}")
-    if rate > (.15 if s.get('kind') == 'unit' else .05) and s['id'] > 10: bad.append(f"story {s['id']} above-level {rate:.0%}: {set(oov)}")
+    # task units and native-style texts (signs, news, chats) are stretch reads, so they may run denser
+    if rate > (.15 if s.get('kind') == 'unit' else .10 if s.get('g') else .05) and s['id'] > 10: bad.append(f"story {s['id']} above-level {rate:.0%}: {set(oov)}")
     met |= set(words)
 print('\n'.join(report), file=sys.stderr)
 if bad: print('\n'.join(bad), file=sys.stderr); sys.exit(1)
