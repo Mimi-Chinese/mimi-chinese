@@ -1072,3 +1072,4 @@
 茶馆 teahouse
 画廊 art gallery
 哈尔滨 Harbin
+队友 teammate
