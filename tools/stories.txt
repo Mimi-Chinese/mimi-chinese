@@ -31842,3 +31842,170 @@
 米米 就 躺 在 那些 旧 衣服 上 ， 睡 得 特别 香 。 | Mimi lay on those old clothes, sleeping especially soundly.
 小月 站 在 衣柜 前面 ， 很 久 都 没有 说话 。 | Xiaoyue stood in front of the wardrobe, silent for a long time.
 她 没有 把 箱子 拿 下来 ， 只是 在 衣柜 旁边 放 了 一 把 小 椅子 ， 让 米米 爬 上去 的 时候 不 那么 吃力 。 | She didn't take the box down, but put a little chair by the wardrobe so Mimi wouldn't have to struggle climbing up.
+# 我 的 狗 叫 小 白 | My dog is called Xiaobai
+@ 1
+小月 有 一 只 狗 ， 叫 小 白 。 | Xiaoyue has a dog called Xiaobai.
+小 白 很 老 了 ， 它 十三 岁 了 。 | Xiaobai is very old; it's thirteen.
+它 不 能 跑 ， 也 不 能 走 很 远 。 | It can't run or walk far.
+它 每天 都 在 家 睡觉 。 | It sleeps at home every day.
+小月 回家 的 时候 ， 它 很 高兴 。 | When Xiaoyue comes home, it's very happy.
+小月 说 ： “ 小 白 ， 我 爱 你 。 ” | Xiaoyue says: "Xiaobai, I love you."
+# 爸爸 回来 了 | Dad is back
+@ 1
+爸爸 去 北京 工作 了 一 个 星期 。 | Dad went to Beijing for work for a week.
+今天 他 回来 了 。 | Today he came back.
+我 和 妈妈 去 机场 等 他 。 | Mom and I went to the airport to wait for him.
+爸爸 看 到 我们 ， 很 高兴 。 | Dad was very happy to see us.
+他 给 我 买 了 一 个 小 熊猫 。 | He bought me a little panda.
+我 说 ： “ 谢谢 爸爸 ！ 我 想 你 了 ！ ” | I said: "Thanks, Dad! I missed you!"
+# 小 狗 喝 水 | The puppy drinks water
+@ 1
+天气 很 热 。 | The weather is very hot.
+小 狗 很 想 喝 水 。 | The puppy really wants a drink.
+可是 它 的 碗 里 没有 水 了 。 | But there's no water in its bowl.
+它 看 着 我 ， 叫 了 一 声 。 | It looks at me and barks once.
+我 给 它 的 碗 里 放 了 水 。 | I put water in its bowl.
+它 喝 了 很 多 ， 很 高兴 。 | It drank a lot and was very happy.
+# 学校 的 饭 | School lunch
+@ 1
+中午 ， 我 在 学校 吃 饭 。 | At noon, I eat at school.
+今天 有 米饭 、 鸡蛋 和 菜 。 | Today there's rice, eggs and vegetables.
+我 喜欢 吃 鸡蛋 ， 不 喜欢 吃 菜 。 | I like eggs but don't like vegetables.
+老师 说 ： “ 菜 也 要 吃 。 ” | The teacher says: "You must eat vegetables too."
+我 吃 了 一点儿 菜 。 | I ate a little of the vegetables.
+其实 ， 菜 也 很 好吃 ！ | Actually, the vegetables were tasty too!
+# 小星 和 雨 | Xiaoxing and the rain
+@ 1
+下午 ， 小星 去 公园 玩儿 。 | In the afternoon, Xiaoxing went to the park to play.
+他 没有 带 伞 。 | He didn't bring an umbrella.
+下雨 了 ！ 雨 很 大 。 | It started raining! The rain was heavy.
+小星 跑 回家 ， 衣服 都 是 水 。 | Xiaoxing ran home, his clothes soaked.
+妈妈 说 ： “ 快 去 洗澡 ！ ” | Mom said: "Go have a bath, quick!"
+洗澡 以后 ， 小星 喝 了 一 杯 热 茶 。 | After his bath, Xiaoxing drank a cup of hot tea.
+# 我 会 做 饺子 | I can make dumplings
+@ 1
+今天 我 和 奶奶 一起 做 饺子 。 | Today Grandma and I made dumplings together.
+奶奶 做 得 很 快 ， 我 做 得 很 慢 。 | Grandma made them fast; I made them slowly.
+我 做 的 饺子 不 太 好看 。 | My dumplings didn't look very good.
+奶奶 说 ： “ 没 关系 ， 好吃 就 好 。 ” | Grandma said: "Never mind, as long as they taste good."
+我们 做 了 一百 个 饺子 。 | We made a hundred dumplings.
+晚上 ， 大家 都 说 我 做 的 饺子 很 好吃 ！ | In the evening, everyone said my dumplings were tasty!
+# 我 的 好 朋友 | My good friend
+@ 1
+安娜 是 我 的 好 朋友 。 | Anna is my good friend.
+她 不 是 中国 人 ， 可是 她 会 说 汉语 。 | She isn't Chinese, but she can speak Chinese.
+我们 每天 一起 学习 。 | We study together every day.
+我 教 她 写 汉字 ， 她 教 我 说 英语 。 | I teach her to write characters, and she teaches me English.
+星期六 ， 我们 一起 去 吃 饭 。 | On Saturday, we go out to eat together.
+她 说 ： “ 中国 菜 太 好吃 了 ！ ” | She says: "Chinese food is so delicious!"
+# 米米 的 家 | Mimi's home
+@ 1
+米米 是 一 只 猫 。 | Mimi is a cat.
+她 的 家 很 大 ， 有 很 多 房间 。 | Her home is big, with lots of rooms.
+可是 她 只 喜欢 一 个 地方 。 | But she only likes one place.
+那 是 窗户 前面 的 椅子 。 | That's the chair in front of the window.
+她 每天 都 坐 在 那儿 ， 看 外面 。 | She sits there every day, looking outside.
+谁 坐 那 个 椅子 ， 她 都 不 高兴 。 | She's unhappy whenever anyone else sits on that chair.
+# 去 买 米 | Buying rice
+@ 1
+家里 没有 米 了 。 | There's no rice left at home.
+妈妈 说 ： “ 你 去 买 米 吧 。 ” | Mom says: "Go buy some rice."
+我 去 了 商店 。 | I went to the shop.
+米 很 重 ， 我 拿 不 了 。 | The rice was heavy; I couldn't carry it.
+商店 的 人 说 ： “ 我 给 你 送 回家 。 ” | The shop person said: "I'll deliver it home for you."
+我 说 ： “ 太 好 了 ， 谢谢 您 ！ ” | I said: "Great, thank you!"
+# 晚上 的 星星 | Stars at night
+@ 1
+晚上 ， 我 和 爷爷 在 外面 。 | At night, Grandpa and I are outside.
+天 上 有 很 多 星星 。 | There are lots of stars in the sky.
+爷爷 说 ： “ 你 看 ， 那 个 星星 很 亮 。 ” | Grandpa says: "Look, that star is very bright."
+我 问 ： “ 它 叫 什么 名字 ？ ” | I ask: "What's it called?"
+爷爷 说 ： “ 我 也 不 知道 ， 可是 它 很 漂亮 。 ” | Grandpa says: "I don't know either, but it's beautiful."
+我们 都 笑 了 。 | We both laughed.
+# 第一 次 见 女朋友 的 父母 | Meeting the girlfriend's parents
+@ 3
+这 个 周末 ， 小星 要 去 小 雨 家 ， 第一 次 见 她 的 父母 。 | This weekend Xiaoxing is going to Xiaoyu's home to meet her parents for the first time.
+他 紧张 得 一 个 星期 都 没 睡 好 。 | He was so nervous he didn't sleep well all week.
+他 问 了 很 多 朋友 ， 应该 带 什么 礼物 ， 应该 说 什么 话 。 | He asked lots of friends what present to bring and what to say.
+最后 ， 他 带 了 一 盒 茶 和 一些 水果 。 | In the end, he brought a box of tea and some fruit.
+一 进 门 ， 小 雨 的 爸爸 就 问 他 ： “ 你 会 下 棋 吗 ？ ” | As soon as he walked in, Xiaoyu's father asked: "Can you play chess?"
+小星 正好 会 ， 两 个 人 下 了 一 下午 的 棋 。 | Xiaoxing happened to, and the two played chess all afternoon.
+回家 的 时候 ， 小 雨 笑 着 说 ： “ 我 爸 说 ， 下次 你 一定 要 再 来 。 ” | When he left, Xiaoyu laughed: "My dad says you must come again next time."
+# 安安 的 新 玩具 | Anan's new toy
+@ 3
+小月 给 安安 买 了 一 个 新 玩具 ， 是 一 个 会 发 光 的 球 。 | Xiaoyue bought Anan a new toy, a ball that lights up.
+因为 安安 听 不 见 ， 一般 的 会 响 的 玩具 对 它 没有 用 。 | Because Anan can't hear, ordinary squeaky toys are no use to it.
+可是 这 个 球 一 动 ， 就 会 发出 红色 和 蓝色 的 光 。 | But this ball flashes red and blue light whenever it moves.
+安安 第一 次 看到 ， 吓 了 一 跳 ， 往 后 退 了 好 几 步 。 | The first time Anan saw it, it got a fright and backed away several steps.
+过 了 一会儿 ， 它 慢慢 走 过去 ， 用 鼻子 碰 了 一下 。 | After a while, it slowly walked over and touched it with its nose.
+球 滚 了 起来 ， 又 亮 了 ， 安安 高兴 地 追 了 上去 。 | The ball rolled and lit up again, and Anan happily chased after it.
+现在 ， 那 个 球 是 安安 最 喜欢 的 东西 ， 晚上 睡觉 也 要 放 在 旁边 。 | Now the ball is Anan's favourite thing, and it keeps it beside it at night.
+# 一 次 旅行 | A trip
+@ 3
+放 暑假 了 ， 小星 一 家 去 南方 旅行 。 | In the summer holidays, Xiaoxing's family travelled south.
+他们 坐 了 八 个 小时 的 火车 ， 终于 到 了 一 个 小 城市 。 | They rode the train for eight hours and finally reached a small city.
+那里 的 天气 很 热 ， 可是 风景 非常 漂亮 ， 有 山 也 有 水 。 | It was hot there, but the scenery was beautiful, with mountains and water.
+他们 每天 都 去 一 个 新 地方 ， 吃 当地 的 东西 。 | Every day they went somewhere new and ate local food.
+妹妹 最 喜欢 的 是 坐 小 船 ， 她 说 像 在 画 里 一样 。 | His sister's favourite was the little boat rides; she said it was like being in a painting.
+最后 一 天 ， 他们 买 了 很 多 小 礼物 ， 给 朋友 和 邻居 。 | On the last day they bought lots of little gifts for friends and neighbours.
+回家 的 火车 上 ， 大家 都 在 说 ： “ 明年 还 要 来 ！ ” | On the train home, everyone was saying: "We must come again next year!"
+# 米米 的 早饭 | Mimi's breakfast
+@ 3
+米米 每天 早上 六 点 准时 叫 小月 起床 。 | Mimi wakes Xiaoyue at six sharp every morning.
+她 先 坐 在 床 边 看 着 小月 ， 如果 小月 不 醒 ， 她 就 开始 叫 。 | First she sits by the bed watching Xiaoyue; if Xiaoyue doesn't wake, she starts miaowing.
+如果 还是 不 醒 ， 她 就 用 爪子 轻轻 地 碰 小月 的 脸 。 | If she still doesn't wake, Mimi gently pats Xiaoyue's face with her paw.
+小月 说 ， 米米 比 闹钟 还 准 。 | Xiaoyue says Mimi is more accurate than an alarm clock.
+星期天 ， 小月 想 多 睡 一会儿 ， 可是 米米 不 知道 什么 是 星期天 。 | On Sundays Xiaoyue wants to sleep in, but Mimi doesn't know what Sunday is.
+所以 ， 小月 每 个 星期天 都 六 点 起来 ， 给 米米 做 完 早饭 ， 再 回去 睡觉 。 | So every Sunday Xiaoyue gets up at six, makes Mimi's breakfast, then goes back to bed.
+# 一 封 邮件 | An email
+@ 3
+安娜 给 中国 朋友 写 了 一 封 很 长 的 中文 邮件 。 | Anna wrote a long Chinese email to a Chinese friend.
+她 写 了 两 个 小时 ， 用 了 很 多 新 学 的 词 。 | She wrote for two hours, using lots of newly learned words.
+朋友 回信 说 ： “ 你 的 中文 进步 太 大 了 ！ ” | Her friend replied: "Your Chinese has improved so much!"
+可是 最后 还 加 了 一 句 ： “ 不过 ， 你 写 的 ‘ 我 很 想 你 ’ ， 写 成 了 ‘ 我 很 想 吃 你 ’ 。 ” | But added at the end: "However, you wrote 'I really want to eat you' instead of 'I really miss you'."
+安娜 看 了 ， 笑 得 停 不 下来 。 | Anna read it and couldn't stop laughing.
+从 那 以后 ， 她 写 完 邮件 ， 都 会 再 读 一 遍 。 | Since then, she always reads her emails through again after writing.
+# 爷爷 的 鸟 | Grandpa's bird
+@ 3
+爷爷 养 了 一 只 小 鸟 ， 已经 养 了 五 年 了 。 | Grandpa keeps a little bird and has had it five years.
+每天 早上 ， 他 都 提 着 鸟 笼子 去 公园 。 | Every morning he carries the birdcage to the park.
+公园 里 有 很 多 跟 他 一样 的 老人 ， 大家 把 笼子 挂 在 树 上 ， 让 鸟 唱歌 。 | There are lots of old people like him in the park; they hang their cages in the trees and let the birds sing.
+老人 们 就 坐 在 树 下 ， 一边 听 鸟 唱歌 ， 一边 聊天 。 | The old folk sit under the trees, listening to the birds and chatting.
+爷爷 说 ， 他 的 鸟 是 公园 里 唱 得 最 好听 的 。 | Grandpa says his bird sings the best in the park.
+我 问 他 怎么 知道 ， 他 说 ： “ 因为 它 是 我 的 。 ” | I asked how he knew, and he said: "Because it's mine."
+# 学 写 毛笔 字 | Learning brush calligraphy
+@ 3
+汤姆 报 了 一 个 毛笔 字 班 ， 每 个 星期六 上课 。 | Tom signed up for a brush calligraphy class every Saturday.
+老师 是 一 位 很 有名 的 老 先生 ， 七十 多 岁 了 。 | The teacher is a well-known old gentleman in his seventies.
+第一 节 课 ， 老师 只 让 他们 练习 写 “ 一 ” 。 | In the first class, the teacher had them practise only "one".
+汤姆 写 了 一百 个 “ 一 ” ， 老师 都 说 不 够 好 。 | Tom wrote "one" a hundred times, and the teacher said none was good enough.
+他 有点儿 不 高兴 ， 问 老师 ： “ 这 个 字 这么 简单 ， 为什么 要 写 这么 多 ？ ” | He was a bit annoyed and asked: "This character is so simple, why write it so many times?"
+老师 说 ： “ 最 简单 的 ， 往往 是 最 难 写 好 的 。 ” | The teacher said: "The simplest things are often the hardest to do well."
+三 个 月 以后 ， 汤姆 终于 写 出 了 一 个 让 老师 满意 的 “ 一 ” 。 | Three months later, Tom finally wrote a "one" that satisfied the teacher.
+# 一起 打扫 公园 | Cleaning the park together
+@ 3
+星期天 早上 ， 小区 组织 大家 去 打扫 附近 的 公园 。 | On Sunday morning, the estate organised everyone to clean the nearby park.
+来 了 三十 多 个 人 ， 有 老人 ， 有 孩子 ， 还有 几 只 狗 。 | Over thirty came: old people, children, and a few dogs.
+大家 拿 着 袋子 ， 在 草地 上 和 河 边 捡 垃圾 。 | Everyone took bags and picked up litter on the grass and by the river.
+小月 带 着 安安 也 来 了 ， 安安 的 鼻子 特别 好 ， 找到 了 很 多 藏 在 草 里 的 垃圾 。 | Xiaoyue came with Anan, whose excellent nose found lots of litter hidden in the grass.
+两 个 小时 以后 ， 大家 捡 了 二十 大 袋 垃圾 。 | Two hours later, they'd collected twenty big bags of rubbish.
+公园 变 得 干干净净 ， 每 个 人 都 很 有 成就感 。 | The park was spotless, and everyone felt a real sense of achievement.
+大家 决定 ， 以后 每 个 月 都 来 一 次 。 | Everyone decided to come once a month from then on.
+# 小 女孩 的 问题 | The little girl's question
+@ 3
+楼下 的 小 女孩儿 问 小月 ： “ 小 白 会 死 吗 ？ ” | The little girl downstairs asked Xiaoyue: "Will Xiaobai die?"
+小月 愣 了 一下 ， 不 知道 怎么 回答 。 | Xiaoyue was taken aback and didn't know how to answer.
+她 想 了 想 ， 蹲 下来 说 ： “ 每 个 生命 都 有 结束 的 一 天 ， 小 白 也 是 。 ” | She thought, then crouched down and said: "Every life ends one day, and so will Xiaobai's."
+小 女孩儿 的 眼睛 一下子 就 红 了 。 | The little girl's eyes went red at once.
+小月 又 说 ： “ 所以 我们 要 好好 地 爱 它 ， 每 一 天 都 跟 它 玩 。 ” | Xiaoyue went on: "So we have to love it well and play with it every day."
+小 女孩儿 点 了 点 头 ， 跑 到 小 白 身边 ， 轻轻 地 抱 了 抱 它 。 | The little girl nodded, ran to Xiaobai and hugged it gently.
+从 那 以后 ， 她 每天 都 来 ， 给 小 白 讲 一 个 故事 。 | Since then she comes every day to tell Xiaobai a story.
+# 一 张 车票 | A train ticket
+@ 3
+春节 前 ， 火车票 很 难 买 。 | Before Spring Festival, train tickets are hard to get.
+小星 在 网上 等 了 好 几 天 ， 终于 买 到 了 一 张 回家 的 票 。 | Xiaoxing waited online for days and finally got a ticket home.
+在 车站 ， 他 看到 一 个 老 奶奶 在 哭 ， 原来 她 不 会 用 手机 买 票 ， 现在 已经 没有 票 了 。 | At the station he saw an old granny crying; she couldn't buy tickets on a phone, and now they were sold out.
+她 说 ， 她 的 儿子 在 外地 生病 了 ， 她 一定 要 去 看 他 。 | She said her son was ill in another city and she had to see him.
+小星 犹豫 了 很 久 ， 最后 把 自己 的 票 给 了 她 。 | Xiaoxing hesitated for a long time, then gave her his own ticket.
+他 那 年 春节 晚 回家 了 两 天 ， 坐 的 是 长途 汽车 。 | That year he got home two days late, by long-distance coach.
+妈妈 听 了 这 件 事 ， 说 ： “ 你 做 得 对 ， 晚 两 天 没 关系 。 ” | When his mother heard, she said: "You did the right thing. Two days late doesn't matter."
