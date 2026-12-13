@@ -1054,3 +1054,5 @@
 心跳 heartbeat
 量词 measure word
 鸟窝 bird's nest
+木工 woodworking; carpenter
+纸箱 cardboard box
