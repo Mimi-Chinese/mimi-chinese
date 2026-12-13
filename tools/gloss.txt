@@ -1065,3 +1065,8 @@
 西湖 West Lake
 模特 model
 桂林 Guilin
+奖状 certificate of merit
+消防车 fire engine
+理发店 barbershop
+航空公司 airline
+茶馆 teahouse
