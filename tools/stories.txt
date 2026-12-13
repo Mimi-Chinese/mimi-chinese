@@ -27155,3 +27155,153 @@
 有 时候 ， 他 会 把 它们 拿 出来 ， 一 张 一 张 地 看 。 | Sometimes he takes them out and looks through them one by one.
 他 发现 ， 这些 明信片 不 只是 旅行 的 记录 ， 也 是 他 成长 的 记录 。 | He finds the postcards aren't just a record of travel but of his growing up.
 他 说 ， 等 他 老 了 ， 要 把 它们 都 送 给 自己 的 孩子 。 | He says when he's old, he'll give them all to his children.
+# 我 的 小 狗 | My puppy
+@ 1
+我 有 一 只 小 狗 。 | I have a puppy.
+它 是 白色 的 。 | It's white.
+它 很 喜欢 吃 肉 。 | It loves eating meat.
+它 每天 和 我 一起 玩 。 | It plays with me every day.
+我 很 爱 它 。 | I love it very much.
+# 在 饭馆 | At the restaurant
+@ 1
+“ 你们 想 吃 什么 ？ ” | "What would you like to eat?"
+“ 我 想 吃 米饭 和 鱼 。 ” | "I'd like rice and fish."
+“ 你们 想 喝 什么 ？ ” | "What would you like to drink?"
+“ 两 杯 茶 。 ” | "Two cups of tea."
+“ 好 ， 请 等 一下 。 ” | "Okay, please wait a moment."
+# 早上 七 点 | Seven in the morning
+@ 1
+早上 七 点 ， 妈妈 叫 我 。 | At seven a.m. Mom calls me.
+我 不 想 起床 。 | I don't want to get up.
+米米 也 在 床 上 。 | Mimi is on the bed too.
+米米 也 不 想 起床 。 | Mimi doesn't want to get up either.
+妈妈 说 ： “ 你们 两 个 ！ ” | Mom says: "You two!"
+# 大明 的 车 | Daming's car
+@ 1
+大明 有 新 车 。 | Daming has a new car.
+车 是 白色 的 。 | The car is white.
+他 开 车 去 工作 。 | He drives to work.
+星期天 ， 他 开 车 去 看 爸爸 妈妈 。 | On Sunday he drives to see his parents.
+爸爸 妈妈 很 高兴 。 | His parents are very happy.
+# 下雨 了 | It's raining
+@ 1
+外面 下雨 了 。 | It's raining outside.
+小 白 不 想 出去 。 | Xiaobai doesn't want to go out.
+安安 想 出去 。 | Anan wants to go out.
+小月 和 安安 出去 了 。 | Xiaoyue and Anan went out.
+小 白 在 家 睡觉 。 | Xiaobai sleeps at home.
+# 我 爱 吃 面条 | I love noodles
+@ 1
+我 很 爱 吃 面条 。 | I love eating noodles.
+我 每天 都 吃 面条 。 | I eat noodles every day.
+妈妈 说 ： “ 你 不 能 每天 吃 面条 。 ” | Mom says: "You can't eat noodles every day."
+我 说 ： “ 我 能 ！ ” | I say: "I can!"
+今天 ， 我们 吃 米饭 。 | Today we're eating rice.
+# 星期三 | Wednesday
+@ 1
+今天 星期三 。 | Today is Wednesday.
+我 上午 去 学校 。 | I go to school in the morning.
+下午 我 去 朋友 家 。 | In the afternoon I go to a friend's home.
+晚上 我 在 家 看 书 。 | In the evening I read at home.
+今天 很 好 ！ | Today was good!
+# 小月 和 米米 | Xiaoyue and Mimi
+@ 1
+小月 有 一 只 猫 。 | Xiaoyue has a cat.
+它 叫 米米 。 | It's called Mimi.
+米米 很 老 了 。 | Mimi is very old.
+小月 每天 都 看 米米 。 | Xiaoyue checks on Mimi every day.
+米米 很 爱 小月 。 | Mimi loves Xiaoyue very much.
+# 你 在 做 什么 ？ | What are you doing?
+@ 1
+“ 你 在 做 什么 ？ ” | "What are you doing?"
+“ 我 在 写 汉字 。 ” | "I'm writing characters."
+“ 你 会 写 多少 汉字 ？ ” | "How many characters can you write?"
+“ 我 会 写 一百 个 ！ ” | "I can write a hundred!"
+“ 太 好 了 ！ ” | "That's great!"
+# 买 杯子 | Buying a cup
+@ 1
+我 的 杯子 没有 了 。 | My cup is gone.
+我 去 商店 买 杯子 。 | I go to the store to buy a cup.
+商店 里 有 很 多 杯子 。 | The store has lots of cups.
+我 买 了 一 个 小 杯子 。 | I bought a small cup.
+上面 有 一 只 猫 ！ | It has a cat on it!
+# 一 碗 面 | A bowl of noodles
+@ 5
+小星 刚 来 北京 工作 的 时候 ， 住 在 一 个 很 小 的 地下室 里 ， 每 个 月 的 工资 交 完 房租 就 剩 不 了 多少 。 | When Xiaoxing first came to Beijing to work, he lived in a tiny basement, and after rent his salary left very little.
+他 常常 去 楼下 的 一 家 小 面馆 吃饭 ， 一 碗 面 八 块 钱 。 | He often ate at a little noodle shop downstairs, eight yuan a bowl.
+老板 是 一 对 中年 夫妻 ， 每次 给 他 的 面 都 比 别人 的 多 。 | The owners were a middle-aged couple who always gave him more than others.
+有 一 次 ， 他 问 老板 为什么 ， 老板 娘 笑 着 说 ： “ 你 跟 我们 儿子 一样 大 ， 也 是 一个人 在 外地 。 ” | Once he asked why, and the owner's wife smiled: "You're the same age as our son, who's also alone far from home."
+五 年 以后 ， 小星 有 了 自己 的 公司 ， 他 搬 走 了 ， 可是 每 个 月 都 还 回去 吃 一 次 面 。 | Five years later Xiaoxing had his own company and moved away, but still went back once a month for noodles.
+他 说 ， 在 他 最 难 的 时候 ， 那 碗 面 让 他 觉得 ， 这 个 城市 还是 有 温度 的 。 | He says in his hardest times, that bowl of noodles made him feel the city still had warmth.
+# 安安 的 耳朵 | Anan's ears
+@ 5
+最近 ， 小月 发现 安安 对 声音 的 反应 越来越 慢 了 ， 叫 它 的 名字 ， 它 常常 没有 反应 。 | Recently Xiaoyue noticed Anan responding to sound more and more slowly, often not reacting to its name.
+检查 以后 ， 她 的 担心 被 证实 了 ： 安安 年纪 大 了 ， 听力 正在 慢慢 下降 。 | Tests confirmed her worry: Anan was old and its hearing was gradually declining.
+小月 开始 用 手势 跟 它 交流 ： 手 往 下 是 “ 坐 ” ， 手 张开 是 “ 过来 ” 。 | Xiaoyue began communicating by hand signals: hand down for "sit", open hand for "come".
+安安 学 得 很 快 ， 不 到 一 个 月 就 记住 了 十几 个 手势 。 | Anan learned quickly, memorizing over a dozen signals in less than a month.
+最 有意思 的 是 ， 小 白 好像 也 明白 了 ， 每次 有 人 敲 门 ， 它 都 会 先 去 碰 一 碰 安安 。 | Most interesting, Xiaobai seemed to understand too; whenever someone knocks, it nudges Anan first.
+小月 说 ， 两 只 老 狗 ， 一 个 心脏 不 好 ， 一 个 耳朵 不 好 ， 可是 加 在 一起 ， 就 是 一 个 完整 的 家 。 | Xiaoyue says the two old dogs, one with a bad heart and one with bad ears, together make a complete family.
+# 一 个 秘密 的 账户 | A secret account
+@ 5
+小 东 的 母亲 去世 以后 ， 他 在 整理 遗物 的 时候 ， 发现 了 一 张 银行卡 。 | After Xiaodong's mother died, he found a bank card while sorting her belongings.
+卡 里 有 十几 万 块 钱 ， 还有 一 个 本子 ， 记录 着 每 一 笔 存款 。 | The card held over a hundred thousand yuan, along with a notebook recording each deposit.
+第一 笔 是 他 出生 那 年 ， 只有 五十 块 钱 。 | The first was the year he was born, just fifty yuan.
+后来 ， 每 个 月 都 有 一 笔 ， 有 的 多 ， 有 的 少 ， 一 次 都 没有 断 过 。 | After that there was one every month, sometimes more, sometimes less, never once missed.
+本子 的 最后 一 页 写 着 ： “ 给 儿子 买 房子 用 。 ” | The last page read: "For my son to buy a home."
+小 东 拿 着 那 个 本子 ， 在 母亲 的 房间 里 坐 了 一 整 个 晚上 。 | Holding the notebook, Xiaodong sat in his mother's room all night.
+# 不 说话 的 同事 | The quiet coworker
+@ 5
+安娜 的 公司 里 有 一 个 同事 ， 从来 不 参加 聚会 ， 午饭 也 总是 一个人 吃 。 | Anna's company had a coworker who never joined gatherings and always ate lunch alone.
+大家 都 觉得 他 很 奇怪 ， 慢慢 地 也 不 跟 他 说话 了 。 | Everyone thought him strange and gradually stopped talking to him.
+有 一 天 ， 安娜 在 电梯 里 遇到 他 ， 发现 他 在 看 一 本 英文 小说 。 | One day Anna met him in the elevator and noticed he was reading an English novel.
+她 随便 问 了 一 句 ， 没想到 他 一下子 说 了 十 分钟 ， 原来 他 非常 喜欢 读书 ， 只是 太 害羞 了 。 | She asked casually, and he suddenly talked for ten minutes; he loved reading and was just very shy.
+从 那 以后 ， 他们 每 个 星期 交换 一 本 书 ， 成 了 很 好 的 朋友 。 | Since then they swap a book every week and have become good friends.
+安娜 说 ， 有 的 人 不 是 不 想 说话 ， 只是 在 等 一 个 合适 的 话题 。 | Anna says some people don't dislike talking; they're just waiting for the right topic.
+# 一 次 搬家 的 发现 | A discovery while moving
+@ 5
+大明 帮 父母 搬家 ， 在 一 个 旧 箱子 里 发现 了 几十 封 信 。 | Helping his parents move, Daming found dozens of letters in an old box.
+信 是 父亲 和 母亲 年轻 的 时候 写 的 ， 那时候 两 个 人 在 不同 的 城市 工作 ， 三 年 只 见 了 几 次 面 。 | His parents wrote them when young, working in different cities and meeting only a few times in three years.
+信 里 写 的 都 是 很 普通 的 事 ： 今天 吃 了 什么 ， 天气 怎么样 ， 工作 累 不 累 。 | The letters were all about ordinary things: what they ate, the weather, whether work was tiring.
+可是 每 一 封 的 最后 ， 都 有 一 句 一样 的 话 ： “ 再 等 等 ， 我们 很 快 就 能 在 一起 了 。 ” | But every letter ended with the same line: "Wait a little longer; we'll soon be together."
+大明 把 信 拿 给 父母 看 ， 两 个 老人 一边 看 一边 笑 ， 笑 着 笑 着 眼睛 就 红 了 。 | Daming showed them to his parents; the old couple read and laughed until their eyes turned red.
+最后 ， 这 箱 信 是 他们 新 家 里 放 的 第一 样 东西 。 | In the end, the box of letters was the first thing placed in their new home.
+# 米米 的 窗台 | Mimi's windowsill
+@ 5
+小月 发现 ， 米米 每天 下午 都 会 在 窗台 上 坐 很 久 ， 看 着 对面 的 一 棵 树 。 | Xiaoyue noticed Mimi sat on the windowsill every afternoon for a long time, watching a tree across the way.
+她 一开始 以为 米米 在 看 鸟 ， 后来 发现 ， 树 上 什么 都 没有 。 | At first she thought Mimi was watching birds, then realized the tree held nothing.
+她 问 了 楼下 的 老 邻居 ， 才 知道 ， 很 多 年 以前 ， 大白 最 喜欢 在 那 棵 树 下 睡觉 。 | Asking an old neighbor downstairs, she learned that years ago Dabai loved sleeping under that tree.
+那时候 米米 还 年轻 ， 总是 坐 在 窗台 上 ， 等 大白 散步 回来 。 | Back then Mimi was young and always sat on the sill waiting for Dabai to come back from walks.
+小月 不 知道 米米 是 不 是 还 记得 ， 可是 她 没有 再 把 米米 从 窗台 上 抱 下来 。 | Xiaoyue didn't know if Mimi still remembered, but she never again lifted Mimi off the sill.
+她 只是 在 窗台 上 放 了 一 个 软 垫子 ， 让 米米 等 得 舒服 一点儿 。 | She just put a soft cushion there so Mimi could wait more comfortably.
+# 学 做 菜 的 爸爸 | Dad learns to cook
+@ 5
+小 雨 的 母亲 生病 住院 ， 一向 不 进 厨房 的 父亲 ， 突然 要 负责 全家 人 的 饭 。 | When Xiaoyu's mother was hospitalized, her father, who never entered the kitchen, suddenly had to feed the family.
+第一 天 ， 他 把 米饭 煮 糊 了 ， 菜 也 炒 得 又 咸 又 硬 。 | The first day he burned the rice and made the vegetables salty and tough.
+小 雨 本来 想 说 什么 ， 可是 看见 父亲 手 上 被 油 烫 的 红 点 ， 就 什么 也 没 说 ， 把 饭 都 吃 完 了 。 | Xiaoyu was going to say something, but seeing the red oil burns on his hands, she said nothing and ate everything.
+后来 ， 父亲 每天 晚上 都 打 电话 问 母亲 ， 一 个 菜 一 个 菜 地 学 。 | Afterward, her father called her mother every night to learn dish by dish.
+母亲 出院 那天 ， 父亲 做 了 一 桌子 菜 ， 都 是 她 最 爱 吃 的 。 | The day her mother left the hospital, her father cooked a table full of her favorites.
+母亲 尝 了 一 口 ， 说 ： “ 比 我 做 的 还 好吃 。 ” 父亲 不好意思 地 笑 了 。 | Her mother tasted it and said: "Better than mine." Her father smiled sheepishly.
+# 一 个 陌生人 的 鼓励 | A stranger's encouragement
+@ 5
+小李 第一 次 跑 马拉松 ， 跑 到 三十 公里 的 时候 ， 实在 跑 不 动 了 ， 停 在 路边 想 放弃 。 | Running his first marathon, Xiao Li hit thirty kilometers, couldn't go on, and stopped by the road to quit.
+这 时候 ， 路边 一 个 不 认识 的 老 奶奶 走 过来 ， 递 给 他 一 瓶 水 。 | Just then an old woman he didn't know came over and handed him a bottle of water.
+她 说 ： “ 孩子 ， 我 在 这里 站 了 三 个 小时 ， 就是 为了 给 你们 加油 。 你 已经 跑 了 这么 远 ， 别 停 。 ” | She said: "Child, I've stood here three hours just to cheer you on. You've come so far; don't stop."
+小李 喝 了 水 ， 深 吸 一 口 气 ， 又 跑 了 起来 。 | Xiao Li drank, took a deep breath, and started running again.
+他 最后 用 了 五 个 多 小时 才 跑 完 ， 可是 他 说 ， 那 是 他 一生 中 最 骄傲 的 五 个 小时 。 | He finished in over five hours, but says they were the proudest five hours of his life.
+他 一直 没 找到 那 位 老 奶奶 ， 可是 每 年 比赛 的 时候 ， 他 都 会 站 在 三十 公里 的 地方 ， 给 别人 递 水 。 | He never found that old woman, but every year at the race he stands at the thirty-kilometer mark handing out water.
+# 小 白 的 好 朋友 们 | Xiaobai's good friends
+@ 5
+小 白 十二 岁 了 ， 走 不 了 太 远 ， 可是 它 在 小区 里 的 朋友 越来越 多 。 | Xiaobai is twelve and can't walk far, but it has more and more friends in the neighborhood.
+每天 下午 ， 小月 推 着 它 出来 晒 太阳 ， 总 有 人 停 下来 跟 它 打 招呼 。 | Every afternoon when Xiaoyue wheels it out to sun, someone always stops to greet it.
+保安 叔叔 会 给 它 留 一 块 饼干 ， 楼下 的 小 女孩儿 会 给 它 唱歌 ， 老 爷爷 们 下棋 的 时候 也 让 它 在 旁边 “ 看 ” 。 | The guard saves it a biscuit, the little girl downstairs sings to it, and the old men let it "watch" their chess.
+有 一 次 ， 小 白 生病 了 一 个 星期 没 出来 ， 好 几 个 邻居 都 来 敲 门 问 情况 。 | Once Xiaobai was sick and didn't come out for a week, and several neighbors knocked to ask about it.
+小月 很 感动 ， 她 没 想到 ， 一 只 老 狗 能 让 一 个 小区 的 人 变 得 这么 亲近 。 | Xiaoyue was moved; she never imagined an old dog could bring a whole neighborhood so close.
+她 说 ， 小 白 也许 走 得 慢 了 ， 可是 它 给 大家 带来 的 温暖 ， 一点儿 也 没有 少 。 | She says Xiaobai may walk slower, but the warmth it brings everyone hasn't diminished at all.
+# 一 个 老 工厂 | An old factory
+@ 5
+城市 东边 有 一 个 没有 人 用 的 老 工厂 ， 很 多 年 没有 人 用 了 ， 墙 上 都 是 灰 。 | On the city's east side was an abandoned old factory, unused for years, its walls covered in dust.
+政府 本来 打算 拆 掉 它 ， 可是 一 群 年轻 的 艺术家 提出 了 一 个 想法 ： 把 它 改造 成 一 个 艺术 中心 。 | The government planned to tear it down, but a group of young artists proposed turning it into an arts center.
+他们 保留 了 原来 的 机器 和 墙 ， 在 里面 开 了 画廊 、 咖啡馆 和 小 书店 。 | They kept the original machines and walls and opened galleries, cafés and small bookshops inside.
+很 多 以前 在 工厂 工作 过 的 老人 ， 也 常常 来 这里 走 走 ， 给 年轻人 讲 当年 的 故事 。 | Many elderly people who once worked in the factory often come stroll and tell young people stories from those days.
+现在 ， 这里 成 了 城市 里 最 受 欢迎 的 地方 之一 。 | Now it's one of the city's most popular places.
+一 位 老 工人 说 ： “ 我 以为 它 会 被 忘记 ， 没想到 它 换 了 一 种 方式 继续 活 着 。 ” | An old worker said: "I thought it would be forgotten; instead it lives on in another way."
