@@ -373,3 +373,4 @@ a.btn{text-decoration:none}
 .g-ad .sent{border-color:var(--t1)}
 .g-post .sent,.g-review .sent,.g-email .sent{border-left:3px solid var(--brand);border-radius:0 12px 12px 0;margin:6px 0}
 .g-chat .sent.live,.g-sign .sent.live,.g-notice .sent.live,.g-menu .sent.live{background:color-mix(in srgb,var(--t2) 20%,var(--bg))}
+.trin{min-height:96px}.trout{margin-top:14px}.tren{margin:10px 0 0;color:var(--ink);font-size:17px;line-height:1.5;opacity:.8}
