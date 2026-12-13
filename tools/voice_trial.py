@@ -7,10 +7,9 @@ root, cv, model, ids = sys.argv[1], sys.argv[2], sys.argv[3], [int(x) for x in s
 sys.path[:0] = [cv, os.path.join(cv, 'third_party/Matcha-TTS')]
 import torchaudio
 from cosyvoice.cli.cosyvoice import CosyVoice2
-from cosyvoice.utils.file_utils import load_wav
 S = {s['id']: s for s in json.loads(open(os.path.join(root, 'stories.js'), encoding='utf8').read().strip()[len('window.STORIES='):-1])}
 tts = CosyVoice2(model, load_jit=False, load_trt=False, fp16=False)
-prompt = load_wav(os.path.join(cv, 'asset/zero_shot_prompt.wav'), 16000)
+prompt = os.path.join(cv, 'asset/zero_shot_prompt.wav')  # current CosyVoice takes the prompt as a file path
 out = os.path.join(root, 'audio-trial', 's'); os.makedirs(out, exist_ok=True)
 done = []
 for sid in ids:
