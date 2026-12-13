@@ -28222,3 +28222,142 @@
 他 说 ， 年轻 的 时候 ， 他 就是 骑 着 这 辆 车 ， 每天 去 工厂 上班 。 | He says when young he rode this bike to the factory every day.
 后来 ， 也 是 骑 着 这 辆 车 ， 带 着 奶奶 去 看 电影 。 | Later he rode it to take Grandma to the movies.
 他 说 ： “ 车 旧 了 没关系 ， 记忆 是 新 的 。 ” | He says: "Never mind that the bike is old; the memories are new."
+# 我 的 家 人 | My family
+@ 1
+我 家 有 五 个 人 。 | There are five people in my family.
+有 爷爷 、 爸爸 、 妈妈 、 妹妹 和 我 。 | Grandpa, Dad, Mom, my sister and me.
+爷爷 喜欢 喝 茶 。 | Grandpa likes drinking tea.
+妹妹 喜欢 看 电视 。 | My sister likes watching TV.
+我 喜欢 和 米米 玩 。 | I like playing with Mimi.
+# 小 狗 叫 什么 ？ | What's the puppy called?
+@ 1
+“ 你 的 小 狗 叫 什么 ？ ” | "What's your puppy called?"
+“ 它 叫 大黄 。 ” | "It's called Dahuang."
+“ 它 几 岁 ？ ” | "How old is it?"
+“ 它 两 岁 。 ” | "It's two."
+“ 它 很 好 ！ ” | "It's very nice!"
+# 去 北京 | Going to Beijing
+@ 1
+爸爸 要 去 北京 工作 。 | Dad is going to Beijing for work.
+他 坐 飞机 去 。 | He's flying.
+他 去 三 天 。 | He's going for three days.
+我 和 妈妈 在 家 。 | Mom and I stay home.
+我们 很 想 爸爸 。 | We miss Dad a lot.
+# 我 会 做 饭 | I can cook
+@ 1
+今天 妈妈 不 在 家 。 | Mom isn't home today.
+我 做 饭 。 | I cook.
+我 做 了 米饭 。 | I made rice.
+我 也 做 了 菜 。 | I also made vegetables.
+爸爸 说 ： “ 很 好吃 ！ ” | Dad says: "Delicious!"
+# 星期日 | Sunday
+@ 1
+今天 是 星期日 。 | Today is Sunday.
+天气 很 好 。 | The weather is nice.
+我们 去 看 爷爷 。 | We go see Grandpa.
+爷爷 家 有 很 多 书 。 | Grandpa's home has lots of books.
+我 在 爷爷 家 看 书 。 | I read at Grandpa's.
+# 小 猫 和 鱼 | The kitten and the fish
+@ 1
+桌子 上 有 一 条 鱼 。 | There's a fish on the table.
+米米 看见 了 。 | Mimi saw it.
+米米 想 吃 。 | Mimi wants to eat it.
+妈妈 说 ： “ 米米 ， 不 能 吃 ！ ” | Mom says: "Mimi, no!"
+米米 不 高兴 了 。 | Mimi is unhappy.
+# 我 的 老师 | My teacher
+@ 1
+我 的 老师 姓 王 。 | My teacher's surname is Wang.
+王 老师 是 北京 人 。 | Teacher Wang is from Beijing.
+她 会 说 汉语 ， 也 会 说 英语 。 | She speaks Chinese and English.
+我们 都 很 喜欢 她 。 | We all like her a lot.
+# 现在 几 点 ？ | What time is it now?
+@ 1
+“ 现在 几 点 ？ ” | "What time is it?"
+“ 八 点 。 ” | "Eight."
+“ 我 要 去 学校 了 ！ ” | "I have to go to school!"
+“ 你 吃 饭 了 吗 ？ ” | "Have you eaten?"
+“ 吃 了 。 再见 ！ ” | "Yes. Bye!"
+# 冷 了 | It's cold
+@ 1
+天气 冷 了 。 | The weather turned cold.
+我 穿 了 很 多 衣服 。 | I wore lots of clothes.
+小 白 也 很 冷 。 | Xiaobai is cold too.
+小月 给 小 白 穿 衣服 。 | Xiaoyue puts clothes on Xiaobai.
+小 白 很 高兴 。 | Xiaobai is very happy.
+# 去 商店 | Going to the store
+@ 1
+我 和 朋友 去 商店 。 | My friend and I go to the store.
+我 想 买 书 。 | I want to buy a book.
+朋友 想 买 衣服 。 | My friend wants to buy clothes.
+我们 买 了 很 多 东西 。 | We bought lots of things.
+我们 很 高兴 。 | We're very happy.
+# 新 学期 | The new term
+@ 2
+新 学期 开始 了 ， 我 上 三 年级 了 。 | The new term started; I'm in third grade.
+我们 班 有 两 个 新 同学 。 | Our class has two new students.
+一 个 叫 小 花 ， 一 个 叫 小 东 。 | One is Xiaohua and one is Xiaodong.
+老师 让 小 花 坐 在 我 旁边 。 | The teacher had Xiaohua sit next to me.
+下课 的 时候 ， 我们 一起 玩 。 | At break we played together.
+# 一 个 大 西瓜 | A big watermelon
+@ 2
+夏天 ， 爸爸 买 了 一 个 很 大 的 西瓜 。 | In summer Dad bought a huge watermelon.
+西瓜 太 大 了 ， 我们 一家 人 吃 不 完 。 | It was too big for our family to finish.
+妈妈 说 ： “ 给 邻居 送 一些 吧 。 ” | Mom said: "Let's give some to the neighbors."
+我 和 妹妹 给 每 个 邻居 都 送 了 一 块 。 | My sister and I gave a piece to every neighbor.
+邻居 们 都 说 ： “ 谢谢 ！ 很 甜 ！ ” | The neighbors all said: "Thank you! So sweet!"
+# 米米 不 见 了 | Mimi is missing
+@ 2
+早上 ， 小月 找 不 到 米米 了 。 | In the morning Xiaoyue couldn't find Mimi.
+她 在 床 下面 找 ， 在 沙发 后面 找 ， 都 没有 。 | She looked under the bed and behind the sofa; it wasn't there.
+她 很 着急 。 | She was very worried.
+后来 ， 她 打开 衣柜 ， 米米 在 里面 睡觉 呢 ！ | Then she opened the wardrobe, and Mimi was sleeping inside!
+小月 笑 了 ： “ 你 怎么 在 这儿 ？ ” | Xiaoyue laughed: "How did you get in here?"
+# 第一 次 写 信 | Writing a letter for the first time
+@ 2
+我 给 外婆 写 了 一 封 信 。 | I wrote Grandma a letter.
+这 是 我 第一 次 写 信 。 | It was my first time writing a letter.
+我 写 了 我 的 学校 和 我 的 朋友 。 | I wrote about my school and my friends.
+我 还 画 了 一 张 米米 的 画 。 | I also drew a picture of Mimi.
+一 个 星期 以后 ， 外婆 给 我 回 了 信 。 | A week later Grandma wrote back.
+# 买 鱼 | Buying fish
+@ 2
+今天 我 和 妈妈 去 买 鱼 。 | Today Mom and I went to buy fish.
+鱼 店 里 有 很 多 鱼 ， 有 大 的 ， 也 有 小 的 。 | The fish shop had lots of fish, big and small.
+妈妈 买 了 一 条 大 鱼 。 | Mom bought a big fish.
+回家 以后 ， 米米 一直 跟着 妈妈 。 | After we got home, Mimi followed Mom everywhere.
+妈妈 给 了 米米 一 小 块 。 | Mom gave Mimi a small piece.
+# 小 白 和 雪 | Xiaobai and the snow
+@ 2
+下雪 了 ， 外面 都 是 白色 的 。 | It snowed; everything outside is white.
+小 白 也 是 白色 的 。 | Xiaobai is white too.
+小月 带 小 白 出去 ， 她 找 不 到 小 白 了 ！ | Xiaoyue took Xiaobai out, and she couldn't find it!
+她 叫 ： “ 小 白 ！ 小 白 ！ ” | She called: "Xiaobai! Xiaobai!"
+小 白 从 雪 里 跑 了 出来 。 | Xiaobai ran out of the snow.
+# 一起 打扫 | Cleaning together
+@ 2
+今天 是 星期六 ， 我们 一家 人 一起 打扫 房间 。 | It's Saturday, and our family is cleaning together.
+爸爸 洗 窗户 ， 妈妈 洗 衣服 。 | Dad washes windows, Mom does laundry.
+我 打扫 我 的 房间 ， 妹妹 帮 我 。 | I clean my room, and my sister helps.
+打扫 完 了 ， 家 里 很 干净 。 | When we finished, the house was clean.
+妈妈 说 ： “ 今天 晚上 我们 去 饭馆 吃饭 ！ ” | Mom said: "Tonight we're eating out!"
+# 我 的 梦想 | My dream
+@ 2
+老师 问 我们 ： “ 你们 以后 想 做 什么 ？ ” | The teacher asked us: "What do you want to be?"
+小 东 说 ， 他 想 当 医生 。 | Xiaodong said he wants to be a doctor.
+小 花 说 ， 她 想 当 老师 。 | Xiaohua said she wants to be a teacher.
+我 说 ， 我 想 当 小月 那样 的 医生 ， 给 小 动物 看病 。 | I said I want to be a doctor like Xiaoyue, treating little animals.
+老师 说 ： “ 你们 的 梦想 都 很 好 ！ ” | The teacher said: "Your dreams are all great!"
+# 一 只 红 气球 | A red balloon
+@ 2
+在 公园 里 ， 一 个 小 女孩儿 的 红 气球 飞 走 了 。 | In the park a little girl's red balloon flew away.
+气球 挂 在 了 树 上 。 | The balloon got caught in a tree.
+小 女孩儿 哭 了 。 | The little girl cried.
+一 个 高 高 的 叔叔 走 过来 ， 把 气球 拿 了 下来 。 | A tall man came over and got the balloon down.
+小 女孩儿 笑 了 ， 说 ： “ 谢谢 叔叔 ！ ” | The little girl smiled: "Thank you, sir!"
+# 晚上 的 故事 | A bedtime story
+@ 2
+每天 晚上 ， 妈妈 都 给 我 讲 一 个 故事 。 | Every night Mom tells me a story.
+今天 的 故事 是 关于 一 只 小 猫 的 。 | Tonight's story was about a kitten.
+小 猫 想 去 看 大海 ， 走 了 很 远 很 远 。 | The kitten wanted to see the sea and walked very, very far.
+最后 ， 它 看到 了 大海 ， 非常 高兴 。 | In the end it saw the sea and was very happy.
+故事 还 没 讲 完 ， 我 就 睡着 了 。 | I fell asleep before the story ended.
