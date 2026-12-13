@@ -1061,3 +1061,6 @@
 保镖 bodyguard
 巴西 Brazil
 推车 cart; stroller
+杭州 Hangzhou
+西湖 West Lake
+模特 model
