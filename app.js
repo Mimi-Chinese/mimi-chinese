@@ -595,7 +595,25 @@ async function push() {
   try { const {cards, done, time, name, goal, tests} = st; await fb.db.collection('users').doc(user.uid).set({state: JSON.stringify({cards, done, time, name, goal, tests}), updated: Date.now()}); syncMsg = 'Synced'; }
   catch (e) { syncMsg = 'Sync failed: ' + e.message; }
 }
-const pushSoon = () => { clearTimeout(pushT); pushT = setTimeout(push, 4000); };
+// at most one cloud write a minute (study time saves every 5 s), plus one when the app is hidden
+const pushSoon = () => { if (!pushT) pushT = setTimeout(() => { pushT = 0; push(); }, 60000); };
+const pushNow = () => { if (pushT) { clearTimeout(pushT); pushT = 0; push(); } };
+addEventListener('visibilitychange', () => { if (document.hidden) pushNow(); });
+addEventListener('pagehide', pushNow);
+let delArm = false;
+async function deleteAcct() {
+  if (!delArm) { delArm = true; me(); setTimeout(() => { if (delArm) { delArm = false; if (location.hash === '#me') me(); } }, 6000); return; }
+  delArm = false; if (!user) return;
+  syncMsg = 'Deleting…'; me();
+  try { clearTimeout(pushT); pushT = 0; const u = user;
+    await fb.db.collection('users').doc(u.uid).delete();
+    await u.delete();
+    syncMsg = ''; st.authed = false; save(); wl = {i: 0, mode: ''}; go('welcome');
+  } catch (e) {
+    syncMsg = /requires-recent-login/.test(e.code || '') ? 'For safety, sign out and sign in again, then delete your account.' : 'Couldn\'t delete: ' + e.message;
+    push(); me();
+  }
+}
 // this month vs last month, from day keys, finish dates and save dates (older data has no dates and is left out)
 function monthCard() {
   const now = new Date(), m0 = new Date(now.getFullYear(), now.getMonth(), 1), m1 = new Date(now.getFullYear(), now.getMonth() - 1, 1);
@@ -613,7 +631,7 @@ function me() {
   const tot = Object.values(st.time).reduce((a, b) => a + b, 0) / 3600, w = week(), learned = Object.values(st.cards).filter(x => x.card.state === 2).length;
   const name = st.name || (user && user.displayName) || '';
   const box = !window.FB_CONFIG ? `<p class="k">Sign-in isn't switched on yet. Until it is, your progress stays on this device.</p>`
-    : `<p class="k">${user ? `Signed in as ${esc(user.email || user.displayName || '')}. ` : ''}${esc(syncMsg)}</p><div class="row2">${user ? '<button class="btn ghost2" id="psync">Sync now</button>' : ''}<button class="btn ghost2" id="pout">Sign out</button></div>`;
+    : `<p class="k">${user ? `Signed in as ${esc(user.email || user.displayName || '')}. ` : ''}${esc(syncMsg)}</p><div class="row2">${user ? '<button class="btn ghost2" id="psync">Sync now</button>' : ''}<button class="btn ghost2" id="pout">Sign out</button></div>${user ? `<button class="wlink pdel" id="pdel">${delArm ? 'Tap again to delete your account and online progress' : 'Delete account'}</button>` : ''}`;
   app.innerHTML = `<div class="tones"><div class="avatar" aria-hidden="true">${esc([...(name || '我')][0].toUpperCase())}</div>
    <label class="k" for="pname">Your name</label><input id="pname" class="pname" value="${esc(name)}" placeholder="Your name" maxlength="24" autocomplete="nickname">
    <div class="pstats">${[[tot.toFixed(1), 'hours in total'], [w.h.toFixed(1), 'hours this week'], [Object.keys(st.done).length, 'stories read'], [Object.keys(st.cards).length, 'words saved'], [learned, 'words learned']].map(([n, l]) => [n, +n === 1 ? l.replace('hours', 'hour').replace('stories', 'story').replace('words', 'word') : l]).map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
@@ -622,7 +640,7 @@ function me() {
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
    <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 53.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
-   <h3 class="ph">Account</h3>${box}</div>`;
+   <h3 class="ph">Account</h3>${box}<a class="wlink" href="privacy.html">Privacy</a></div>`;
   hskCard($('#hskc')).catch(() => {});
   if (window.FB_CONFIG) fbInit().catch(() => { syncMsg = 'Sign-in couldn\'t load. Check your connection.'; });
 }
@@ -649,7 +667,7 @@ function authErr(err) {
 }
 function welcome() {
   document.body.classList.add('onb'); studying = false;
-  if (window.FB_CONFIG) fbInit().catch(() => { fbFail = true; wMsg('Sign-in couldn\'t load. Check your connection, or continue without an account.'); if (wl.mode) welcome(); });
+  if (window.FB_CONFIG && !fbFail) fbInit().catch(() => { fbFail = true; wMsg('Sign-in couldn\'t load. Check your connection, or continue without an account.'); if (wl.mode) welcome(); });
   const n = SLIDES.length, i = Math.min(wl.i, n), dots = `<div class="wdots">${[...Array(n + 1)].map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>`;
   const mimi = '<img class="wmimi" src="icon-512.png" alt="">';
   let body;
@@ -659,7 +677,7 @@ function welcome() {
   } else if (!wl.mode) {
     body = `<div class="wart">${mimi}</div><h1>Keep your progress</h1><p class="sub">With an account, your stories, words and hours stay safe and follow you to any phone.</p>${dots}
       <button class="btn red wgo" id="obnew">Create account</button><button class="btn ghost2 wgo" id="obin">I already have an account</button>
-      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}<p class="k" id="obmsg" aria-live="polite"></p>`;
+      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}<p class="k" id="obmsg" aria-live="polite"></p><a class="wlink wpriv" href="privacy.html">Privacy</a>`;
   } else { const nw = wl.mode === 'new';
     body = `<button class="obskip" id="obback">Back</button><h1>${nw ? 'Create account' : 'Sign in'}</h1>
       <button class="btn red gbtn" id="obgoogle"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#fff" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>Continue with Google</button>
@@ -670,7 +688,8 @@ function welcome() {
        <button class="btn red gbtn" type="submit" id="obsub">${nw ? 'Create account' : 'Sign in'}</button></form>
       <p class="k" id="obmsg" aria-live="polite">${esc(wl.msg || '')}</p>
       <button class="wlink" id="obswap">${nw ? 'Already have an account? Sign in' : 'New here? Create an account'}</button>${nw ? '' : '<button class="wlink" id="obforgot">Forgot your password?</button>'}
-      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}`;
+      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}
+      ${nw ? '<p class="k wpriv">Your account keeps your progress and nothing else. See <a href="privacy.html">Privacy</a>.</p>' : ''}`;
   }
   wl.msg = '';
   app.innerHTML = `<div class="tones welcome">${body}</div>`;
@@ -1204,7 +1223,7 @@ async function hskCard(el) {
    <p class="k"><i class="sw"></i>known <i class="sw m"></i>seen, not yet known · tap a level to see its words</p>
    <a class="due road" href="#grammar"><b>Grammar map</b><span>HSK 1-5 patterns you have met, with real examples →</span></a>
    <div class="pstats">${[[Math.round(perWk), 'HSK words a week (last 30 days)'], [Math.ceil(need5), `a week needed for HSK 5 by ${new Date(goal).toLocaleDateString(undefined, {month: 'short', year: 'numeric'})}`]].map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
-   <p class="k">At this pace: HSK 4 words ${eta(CUM[4])}; HSK 5 words ${eta(CUM[5])}.</p>
+   <p class="k">${perWk < 1 && tot < CUM[5] ? 'Keep reading and reviewing to see when you\'ll reach HSK 4 and 5.' : `At this pace: HSK 4 words ${eta(CUM[4])}; HSK 5 words ${eta(CUM[5])}.`}</p>
    ${days < 14 ? `<p class="k">Your pace shows up properly after two weeks of reading and review.</p>` : perWk + 1 < need5 ? `<p class="k">To catch up, read about ${Math.min(7, Math.ceil(need5 / Math.max(5, perWk || 5)))} times as much, or save new words from Level ${Math.min(5, lvl + 1)} stories into Review.</p>` : ''}`;
 }
 
@@ -1380,7 +1399,8 @@ document.addEventListener('click', e => {
   if (t.id === 'obgoogle') return authDo('google');
   if (t.id === 'obforgot') return authDo('reset');
   if (t.id === 'obskipall') { fbFail = true; return go('home'); }
-  if (t.id === 'pout') return signOut();
+  if (t.id === 'pout') { delArm = false; return signOut(); }
+  if (t.id === 'pdel') return deleteAcct();
   if (t.id === 'psync') { syncMsg = 'Syncing…'; me(); return pull().then(me); }
   if (t.id === 'smine') return sp.url && new Audio(sp.url).play().catch(() => {});
   if (t.id === 'snext' || t.id === 'sprev') { const s = byId(sp.id), d = t.id === 'snext' ? 1 : -1; sp.i += d;
