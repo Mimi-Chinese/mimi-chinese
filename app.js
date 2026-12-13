@@ -125,7 +125,7 @@ function home() {
      style="background:${c};color:${['#e9b949', '#c9c2b8', '#9cc0ee'].includes(c) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${h}px"><b style="font-size:${Math.min(30, Math.floor((h - 80) / [...t].length))}px">${esc(t)}</b><small>${k + 1}</small></button>`; }).join('') + (L.length > 30 ? `<button class="spine more" data-libl="${lv}" aria-label="All ${L.length} level ${lv} stories"><b>全部</b><small>All ${L.length}</small></button>` : ''); })()}</div>`; }).join('')}
    <div class="shelfhead"><h3>Out in the world</h3><span>real-life units, each ends with your turn to speak</span></div>
    <div class="tickets">${S.filter(s => s.kind === 'unit').map(s => `<button class="ticket ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}"><b>${esc(s.title)}</b><span>${esc(s.en)}</span><small>Level ${s.lv}${st.done[s.id] ? ' · done' : ''}</small></button>`).join('')}</div>
-   <section class="next"><div class="row2"><button class="btn ghost2" data-go="own">Read your own text</button><button class="btn ghost2" data-go="listen">${ico.ear.replace('width="40" height="40"', 'width="22" height="22"')}Listen mode</button></div><p class="k" style="margin-top:8px">Paste or photograph any Chinese, or play stories hands free on walks.</p></section>
+   <section class="next"><div class="row2"><button class="btn ghost2" data-go="own">Read your own text</button><button class="btn ghost2" data-go="translate">Translate</button><button class="btn ghost2" data-go="listen">${ico.ear.replace('width="40" height="40"', 'width="22" height="22"')}Listen mode</button></div><p class="k" style="margin-top:8px">Paste or photograph any Chinese, translate anything, or play stories hands free on walks.</p></section>
    <div class="stats"><div>${met.size}<small>words met</small></div><div>${Object.keys(st.cards).length}<small>saved</small></div><div>${Object.values(st.cards).filter(x => x.card.state === 2).length}<small>learned</small></div></div>
    <a class="due road" href="#me" id="road"><b>Road to HSK 5</b><span>see which HSK words you know →</span></a>`;
   hskWords().then(H => { const r = $('#road'); if (!r) return; const {k} = knownAt(), n = [1, 2, 3, 4, 5].reduce((s, l) => s + H[l].filter(w => k.has(w)).length, 0); r.querySelector('span').textContent = `${n.toLocaleString()} of ${CUM[5].toLocaleString()} HSK 1-5 words known →`; }).catch(() => {});
@@ -679,6 +679,40 @@ function own() {
 }
 async function openOwn(o) { const s = await ownStory(o); if (!s.s.length) { $('#omsg').textContent = 'I couldn\'t find any Chinese characters in that.'; return; } location.hash = 'ownread'; ownCur = s; }
 let ownCur = null;
+/* ---------- translator: English/Spanish/any language <-> Chinese, result is tappable like a story ---------- */
+// free online endpoints (no key); if both fail, Chinese input still gets word-by-word meanings from dict.json
+async function trOnline(q, tl) {
+  try { const r = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${tl}&dt=t&q=${encodeURIComponent(q)}`);
+    if (r.ok) { const j = await r.json(); const t = j[0].map(x => x[0]).join(''); if (t) return t; } } catch (e) {}
+  try { const zh = /[一-鿿]/.test(q), r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q.slice(0, 480))}&langpair=${zh ? 'zh-CN' : 'en'}|${tl}`);
+    const j = await r.json(); if (j.responseStatus == 200 && j.responseData?.translatedText) return j.responseData.translatedText; } catch (e) {}
+  return null;
+}
+let trCur = null, trBusy = false;
+function translator() {
+  studying = false;
+  const L = st.tr || [], c = trCur;
+  const sents = c ? c.s.map((x, i) => `<div class="sent" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button><div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div></div>`).join('') : '';
+  app.innerHTML = `<div class="tones"><h1>Translate</h1><p class="sub">Type or paste English, Spanish or Chinese. Chinese comes back with pinyin and sound; tap a word to save it for review.</p>
+   <textarea id="trin" class="otext trin" placeholder="Hello, how are you? · ¿Dónde está el baño? · 你好">${esc(c?.q || '')}</textarea>
+   <div class="row2"><button class="btn red" id="trgo">${trBusy ? 'Translating…' : 'Translate'}</button><button class="btn ghost2" id="trmic">${ico.mic.replace('width="34" height="34"', 'width="22" height="22"')}Say it</button></div>
+   <p class="k" id="trmsg">${c?.msg || ''}</p>
+   ${c ? `<article class="story trout"><div class="row2" style="margin-bottom:6px"><button class="btn ghost2" id="trall">${ico.play}Listen</button><button class="btn ghost2" id="trslow">Slow</button></div>${sents}${c.en ? `<p class="tren">${esc(c.en)}</p>` : ''}</article>` : ''}
+   ${L.length ? `<h3 class="ph">Recent</h3><div class="olist">${L.map((o, i) => `<div class="orow"><button class="olink" data-trh="${i}">${esc(o.q.slice(0, 40))}</button><button class="icon" data-trdel="${i}" aria-label="Delete">✕</button></div>`).join('')}</div>` : ''}</div>`;
+  if (c) cur = ownCur = c;
+}
+async function trRun(q, again) {
+  q = q.trim(); if (!q || trBusy) return; trBusy = true; translator();
+  const zh = /[一-鿿]/.test(q), D = await dict();
+  const hit = !again && (st.tr || []).find(o => o.q === q);
+  const out = hit ? hit.a : await trOnline(q, zh ? 'en' : 'zh-CN');
+  trBusy = false;
+  const cn = zh ? q : out, msg = out ? '' : zh ? 'No internet translation right now. Tap each word for its meaning.' : 'Couldn\'t reach the translator. Check your connection and try again.';
+  const parts = cn ? cn.replace(/\r/g, '').split(/(?<=[。！？!?\n])/).map(x => x.trim()).filter(x => /[一-鿿]/.test(x)) : [];
+  trCur = {id: 'own', own: true, q, s: parts.map(p => ({t: segment(p, D), en: zh ? (parts.length === 1 ? out || '' : '') : q})), en: zh ? out : '', msg};
+  if (out) { st.tr = [{q, a: out}, ...(st.tr || []).filter(o => o.q !== q)].slice(0, 20); save(); }
+  translator();
+}
 async function ocr(file) {
   const m = $('#omsg'); m.textContent = 'Loading the text reader…';
   try {
@@ -1041,9 +1075,9 @@ async function hskCard(el) {
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
-  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'speak' && (h.startsWith('chat') || h === 'day')) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk') || h.startsWith('quiz') || h === 'library'))));
+  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'speak' && (h.startsWith('chat') || h === 'day')) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h === 'translate' || h.startsWith('talk') || h.startsWith('quiz') || h === 'library'))));
   if (ls) ls.on = false; if (rec) rec.stop(); if (dy?.r) { const r = dy.r; dy.r = null; r.abort?.(); dy.text += dy.live; dy.live = ''; } if (tk) tk.playing = false;
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'translate') translator(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 let libT = 0;
@@ -1070,6 +1104,12 @@ document.addEventListener('click', e => {
   if (t.id === 'wout') { st.wOut = st.wOut === false; save(); return game(); }
   if (t.id === 'wskip') { const w = gm.wr; if (w.miss < 2) { w.miss = 2; w.bad++; } return game(); }
   if (t.id === 'gnew') { gm = null; return game(); }
+  if (t.id === 'trgo') return trRun($('#trin').value, trCur && trCur.q === $('#trin').value.trim());
+  if (t.id === 'trall' || t.id === 'trslow') { stopPlay(); return say(trCur.s.map(sentText).join(''), t.id === 'trslow' ? {rate: .6} : {}); }
+  if (t.closest('#trmic')) { const SR = SRec(); if (!SR) { $('#trmsg').textContent = 'Speech input isn\'t supported in this browser. Type instead.'; return; }
+    const r = new SR(); r.lang = navigator.language || 'en-US'; $('#trmsg').textContent = 'Listening…'; r.onresult = e => { const v = e.results[0][0].transcript; $('#trin').value = v; trRun(v); }; r.onerror = () => { $('#trmsg').textContent = 'Didn\'t catch that. Try again or type.'; }; return r.start(); }
+  if (t.dataset.trh) { const o = st.tr[+t.dataset.trh]; return trRun(o.q); }
+  if (t.dataset.trdel) { st.tr.splice(+t.dataset.trdel, 1); save(); return translator(); }
   if (t.id === 'oread') { const v = $('#otext').value.trim(); if (!v) return; const o = {title: v.replace(/\s+/g, '').slice(0, 14) + (v.length > 14 ? '…' : ''), text: v}; st.own = [o, ...(st.own || []).filter(x => x.text !== v)].slice(0, 20); save(); return openOwn(o); }
   if (t.dataset.own) return openOwn(st.own[+t.dataset.own]);
   if (t.dataset.odel) { st.own.splice(+t.dataset.odel, 1); save(); return own(); }
