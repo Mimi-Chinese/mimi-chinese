@@ -308,6 +308,37 @@ a.btn{text-decoration:none}
 .pl{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 14px;margin-top:6px;border-radius:14px;background:var(--wash);text-align:left;font-size:16px}
 .pl i{width:24px;height:24px;border-radius:50%;border:2px solid var(--brand);display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff;flex:none}
 .pl.ok i{background:var(--brand)}.pl.ok b{opacity:.55;text-decoration:line-through}.pl small{margin-left:auto;opacity:.6;font-size:13px}
+.opts.one{grid-template-columns:1fr}.opts.one .opt{text-align:left;min-height:52px;padding:10px 14px;font-size:15px;line-height:1.35}
+/* library + road to HSK */
+.libbtn{display:flex;align-items:center;gap:10px;max-width:676px;margin:22px auto 0;margin-inline:max(22px,calc((100% - 676px)/2));padding:14px 18px;border-radius:999px;background:var(--wash);width:calc(100% - 44px);text-align:left}
+.libbtn span{font-weight:600}.libbtn small{color:var(--soft);font-size:13px;margin-left:auto}
+.libq{margin:14px 0 10px}
+.lib .pills{padding:0 0 8px;margin:0}
+.lib .sep{width:10px}
+.topics{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.topic{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px 0 6px;border-radius:12px;border:1.5px solid var(--wash);font-size:14px}
+.topic b{font:20px/1 var(--hz);width:28px;height:28px;display:grid;place-items:center;border-radius:8px;background:var(--wash)}
+.topic.on{border-color:var(--brand);color:var(--brand)}.topic.on b{background:var(--brand);color:#fff}
+.lrow{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px 4px;border-bottom:1px solid var(--wash)}
+.lrow .lv{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--wash);font:600 15px var(--ui)}
+.lrow .lt{flex:1;display:flex;flex-direction:column}
+.lrow .lt b{font:500 19px/1.3 var(--hz)}
+.lrow .lt small{color:var(--soft);font-size:13px}
+.lrow .lt .hit{font-family:var(--hz);color:var(--ink);opacity:.8;margin-top:2px}
+.lrow .fit{flex:none;font:600 14px var(--ui);color:var(--brand)}
+.lrow.read .lv{background:var(--brand);color:#fff}
+.spine.more{background:var(--wash)!important;color:var(--ink)!important;width:62px!important;height:240px!important}
+.spine.more:before{display:none}
+.lbar i{float:left}
+.lbar i.m{background:var(--brand);opacity:.3;border-radius:0 6px 6px 0}
+.bars.hsk .lbar{grid-template-columns:56px minmax(0,1fr) 92px}.bars.hsk b{text-align:right;font-weight:500}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--brand);vertical-align:-1px;margin:0 4px 0 0}.sw.m{opacity:.3;margin-left:10px}
+.road{border-left-color:var(--t3)}
+.libq{font-size:17px!important;height:48px}
+.lib .pill{min-height:38px;padding:0 12px}
+.topics{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-22px;padding-inline:22px}
+.topics::-webkit-scrollbar{display:none}
+.topic{flex:none}
 /* Talk (branching spoken dialogues) and My day (daily speaking prompt) */
 .sptabs{padding:0 0 10px;justify-content:center}
 .convos .ticket{width:calc(50% - 6px);min-width:0}
