@@ -25940,3 +25940,145 @@
 可是 他 说 ， 现在 他 每天 能 按时 下班 ， 能 陪 父母 吃饭 ， 周末 还 能 去 爬山 。 | But he says now he leaves work on time, eats with his parents and hikes on weekends.
 他 的 身体 越来越 好 ， 心情 也 越来越 好 。 | His health and mood keep getting better.
 他 说 ： “ 钱 少 了 一点儿 ， 可是 生活 多 了 很 多 。 ” | He says: "A bit less money, but a lot more life."
+# 我 的 爸爸 | My dad
+@ 1
+这 是 我 的 爸爸 。 | This is my dad.
+他 很 高 。 | He is tall.
+他 是 医生 。 | He is a doctor.
+他 每天 都 很 忙 。 | He is busy every day.
+我 爱 我 的 爸爸 。 | I love my dad.
+# 吃 苹果 | Eating apples
+@ 1
+我 有 三 个 苹果 。 | I have three apples.
+我 给 妈妈 一 个 。 | I give Mom one.
+我 给 妹妹 一 个 。 | I give my sister one.
+我 吃 一 个 。 | I eat one.
+苹果 很 好吃 ！ | The apples are delicious!
+# 米米 在 哪儿 ？ | Where is Mimi?
+@ 1
+米米 在 哪儿 ？ | Where is Mimi?
+米米 不 在 床 上 。 | Mimi isn't on the bed.
+米米 不 在 桌子 下面 。 | Mimi isn't under the table.
+米米 在 我 的 衣服 里 ！ | Mimi is in my clothes!
+它 在 睡觉 。 | It's sleeping.
+# 我 会 写 字 | I can write
+@ 1
+我 会 写 汉字 。 | I can write Chinese characters.
+我 会 写 “ 大 ” 。 | I can write 大.
+我 会 写 “ 小 ” 。 | I can write 小.
+我 也 会 写 我 的 名字 。 | I can also write my name.
+老师 说 我 写 得 很 好 。 | The teacher says I write well.
+# 今天 很 热 | It's hot today
+@ 1
+今天 很 热 。 | It's hot today.
+我 想 喝 水 。 | I want to drink water.
+小 白 也 想 喝 水 。 | Xiaobai wants water too.
+我们 都 不 想 出去 。 | Neither of us wants to go out.
+我们 在 家 看 电视 。 | We watch TV at home.
+# 开 车 | Driving
+@ 1
+爸爸 会 开 车 。 | Dad can drive.
+妈妈 不 会 开 车 。 | Mom can't drive.
+星期六 ， 爸爸 开 车 。 | On Saturday Dad drives.
+我们 去 看 爷爷 奶奶 。 | We go see Grandpa and Grandma.
+爷爷 奶奶 很 高兴 。 | Grandpa and Grandma are very happy.
+# 你 叫 什么 ？ | What's your name?
+@ 1
+“ 你 好 ！ 你 叫 什么 名字 ？ ” | "Hello! What's your name?"
+“ 我 叫 小 东 。 你 呢 ？ ” | "I'm Xiaodong. And you?"
+“ 我 叫 小 雨 。 ” | "I'm Xiaoyu."
+“ 你 几 岁 了 ？ ” | "How old are you?"
+“ 我 七 岁 。 ” | "I'm seven."
+“ 我 也 七 岁 ！ ” | "I'm seven too!"
+# 买 东西 | Shopping
+@ 1
+我 和 爸爸 去 买 东西 。 | Dad and I go shopping.
+我们 买 了 米 和 茶 。 | We bought rice and tea.
+我们 也 买 了 鱼 。 | We also bought fish.
+米米 喜欢 吃 鱼 。 | Mimi likes to eat fish.
+它 看见 鱼 ， 很 高兴 。 | When it sees the fish, it's very happy.
+# 晚上 | Evening
+@ 1
+现在 是 晚上 九 点 。 | It's nine in the evening.
+妹妹 睡觉 了 。 | My sister went to sleep.
+爸爸 在 看 书 。 | Dad is reading.
+妈妈 在 打 电话 。 | Mom is on the phone.
+我 也 想 睡觉 了 。 | I want to sleep now too.
+# 我 的 学校 | My school
+@ 1
+我 的 学校 很 大 。 | My school is big.
+学校 里 有 很 多 树 。 | There are many trees at the school.
+我 有 很 多 朋友 。 | I have many friends.
+我们 的 老师 很 好 。 | Our teacher is very nice.
+我 每天 都 想 去 学校 。 | I want to go to school every day.
+# 我 的 新 手机 | My new phone
+@ 2
+爸爸 给 我 买 了 一 个 新 手机 。 | Dad bought me a new phone.
+手机 是 黑色 的 ， 很 好看 。 | It's black and looks nice.
+我 用 手机 给 朋友 打 电话 。 | I use it to call my friends.
+我 也 用 手机 学习 汉语 。 | I also use it to study Chinese.
+妈妈 说 ： “ 晚上 十 点 以后 不 能 玩 手机 。 ” | Mom says: "No phone after ten p.m."
+# 外面 的 小 猫 | The kitten outside
+@ 2
+我 家 门口 有 一 只 小 猫 。 | There's a kitten outside our door.
+它 每天 早上 都 来 。 | It comes every morning.
+我 给 它 一点儿 吃 的 。 | I give it a little food.
+米米 在 窗户 里面 看 着 它 。 | Mimi watches it from inside the window.
+米米 好像 不 太 高兴 。 | Mimi doesn't seem very happy.
+# 去 游泳 | Going swimming
+@ 2
+夏天 很 热 ， 我 和 朋友 去 游泳 。 | Summer is hot, so my friend and I went swimming.
+水 有点儿 冷 ， 可是 很 舒服 。 | The water was a bit cold but nice.
+我 游 得 不 快 ， 我 的 朋友 游 得 很 快 。 | I don't swim fast; my friend swims very fast.
+我们 游 了 一 个 小时 。 | We swam for an hour.
+游泳 以后 ， 我们 吃 了 冰淇淋 。 | After swimming we ate ice cream.
+# 小月 很 忙 | Xiaoyue is busy
+@ 2
+今天 小月 的 医院 来 了 很 多 小 动物 。 | Many small animals came to Xiaoyue's clinic today.
+有 小 狗 ， 有 小 猫 ， 还有 一 只 小 鸟 。 | There were puppies, kittens and even a little bird.
+小月 一直 工作 ， 没 时间 吃 午饭 。 | Xiaoyue worked nonstop without time for lunch.
+晚上 七 点 ， 她 才 回家 。 | She only got home at seven p.m.
+小 白 和 安安 在 门口 等 她 。 | Xiaobai and Anan were waiting at the door.
+她 一 看见 它们 ， 就 不 累 了 。 | As soon as she saw them, she wasn't tired.
+# 给 奶奶 打 电话 | Calling Grandma
+@ 2
+奶奶 住 在 别的 城市 ， 我们 很 少 见面 。 | Grandma lives in another city, and we rarely see each other.
+每 个 星期天 ， 我 都 给 奶奶 打 电话 。 | Every Sunday I call Grandma.
+我 告诉 她 我 在 学校 做 了 什么 。 | I tell her what I did at school.
+奶奶 告诉 我 她 的 花 开 了 。 | Grandma tells me her flowers bloomed.
+每次 打 完 电话 ， 我 都 很 想 她 。 | After every call I miss her a lot.
+# 我 的 生日 礼物 | My birthday present
+@ 2
+今天 是 我 的 生日 ， 我 十 岁 了 。 | Today is my birthday; I'm ten.
+爸爸 妈妈 送 我 一 只 小 狗 ！ | Mom and Dad gave me a puppy!
+小 狗 是 黄色 的 ， 非常 可爱 。 | The puppy is yellow and very cute.
+我 给 它 起 了 一 个 名字 ， 叫 “ 小 黄 ” 。 | I named it "Xiaohuang".
+这 是 我 最 好 的 生日 礼物 。 | It's my best birthday present ever.
+# 写 作业 | Writing homework
+@ 2
+老师 让 我们 写 “ 我 的 一 天 ” 。 | The teacher had us write "My day".
+我 写 了 早上 起床 ， 去 学校 ， 晚上 回家 。 | I wrote about getting up, going to school and coming home.
+妈妈 看 了 ， 说 ： “ 太 短 了 。 ” | Mom read it and said: "Too short."
+我 又 写 了 米米 和 我 一起 玩 。 | Then I added Mimi playing with me.
+第二 天 ， 老师 说 我 写 得 很 有意思 。 | The next day the teacher said mine was interesting.
+# 下雪 了 | It snowed
+@ 2
+早上 起来 ， 外面 都 是 白色 的 。 | When I got up, everything outside was white.
+下雪 了 ！ 我 马上 穿 衣服 出去 。 | It snowed! I quickly dressed and went out.
+我 和 弟弟 一起 玩 雪 。 | My brother and I played in the snow.
+我们 的 手 很 冷 ， 可是 我们 很 开心 。 | Our hands were cold, but we were happy.
+妈妈 叫 我们 回家 吃 早饭 。 | Mom called us home for breakfast.
+# 大明 的 新 工作 | Daming's new job
+@ 2
+大明 有 了 一 个 新 工作 。 | Daming got a new job.
+他 的 公司 很 大 ， 同事 都 很 好 。 | His company is big and his coworkers are nice.
+第一 天 ， 他 有点儿 紧张 。 | The first day he was a bit nervous.
+一 个 同事 帮 他 认识 了 大家 。 | A coworker helped him meet everyone.
+现在 ， 他 很 喜欢 这 个 工作 。 | Now he really likes this job.
+# 安安 的 朋友 | Anan's friend
+@ 2
+安安 在 公园 里 认识 了 一 只 小 狗 。 | Anan met a little dog in the park.
+小 狗 很 小 ， 安安 很 大 。 | The little dog is small; Anan is big.
+可是 它们 玩 得 很 好 。 | But they play together well.
+每天 下午 ， 它们 都 在 公园 里 见面 。 | Every afternoon they meet in the park.
+小月 说 ， 安安 现在 有 很 多 朋友 了 。 | Xiaoyue says Anan has lots of friends now.
