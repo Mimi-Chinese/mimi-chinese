@@ -20,7 +20,9 @@ const ival = d => { const m = (d - Date.now()) / 6e4; return m < 60 ? Math.max(1
 
 /* ---------- speech (browser voices for the prototype) ---------- */
 let voices = [];
-const loadV = () => { voices = speechSynthesis.getVoices().filter(v => /^zh(-|_)(CN|TW|Hans)/i.test(v.lang) || v.lang === 'zh'); };
+// best-sounding device voices first (Natural / Premium / Enhanced ones are far less robotic)
+const vScore = v => (/natural|neural|premium|enhanced|siri|online/i.test(v.name) ? 4 : 0) + (/google/i.test(v.name) ? 2 : 0) + (/CN|Hans/i.test(v.lang) ? 1 : 0);
+const loadV = () => { voices = speechSynthesis.getVoices().filter(v => /^zh(-|_)(CN|TW|Hans)/i.test(v.lang) || v.lang === 'zh').sort((a, b) => vScore(b) - vScore(a)); };
 if ('speechSynthesis' in window) { loadV(); speechSynthesis.onvoiceschanged = loadV; }
 let speaking = false, warned = false;
 const toast = m => { let t = $('#toast'); if (!t) { t = document.createElement('div'); t.id = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = m; t.classList.add('up'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('up'), 5000); };
@@ -50,8 +52,9 @@ function playFile(src, text) {
   });
 }
 // recorded audio when the app has it, device voice otherwise
-const sayLine = (id, i) => id === 'own' ? say(sentText(ownCur.s[i])) : AUD?.s.has(`${id}-${i}`) ? playFile(`audio/s/${id}-${i}.mp3`, sentText(byId(id).s[i])) : say(sentText(byId(id).s[i]));
-const sayWord = w => AUD?.w.has(w) ? playFile(`audio/w/${hexn(w)}.mp3`, w) : say(w);
+const dev = () => st.vc === 'device' && voices.length > 0;
+const sayLine = (id, i) => id === 'own' || dev() ? say(sentText(id === 'own' ? ownCur.s[i] : byId(id).s[i])) : AUD?.s.has(`${id}-${i}`) ? playFile(`audio/s/${id}-${i}.mp3`, sentText(byId(id).s[i])) : say(sentText(byId(id).s[i]));
+const sayWord = w => !dev() && AUD?.w.has(w) ? playFile(`audio/w/${hexn(w)}.mp3`, w) : say(w);
 const sayDrill = (hz, v, o) => AUD?.t.has(hz) ? playFile(`audio/t/${hexn(hz)}-${v % AUD.n}.mp3`, hz) : say(hz, o);
 const hush = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (cur_a) cur_a.pause(); speaking = false; };
 
@@ -78,10 +81,15 @@ const ico = {
   mic: '<svg width="34" height="34" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   ear: '<svg width="40" height="40" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 };
+/* traditional characters (trad.json from tools/build_trad.py, OpenCC data) */
+let TRAD = null, tradP = null;
+const tradLoad = () => tradP || (tradP = fetch('trad.json').then(r => r.json()).then(j => TRAD = j).catch(() => { tradP = null; }));
+const hzOf = (w, py) => { if (!st.trad || !TRAD) return w; if (w === '只' && py && py[0] === 'zhī') return '隻'; return TRAD.p[w] || [...w].map(c => TRAD.c[c] || c).join(''); };
+if (st.trad) tradLoad();
 const word = (t, extra = '') => {
   if (t.length === 1) return `<span class="w punc"><span class="py"></span><span class="hz">${esc(t[0])}</span></span>`;
   const [w, py] = t, hide = st.py === 'off' || (st.py === 'new' && known(w));
-  return `<button class="w ${extra}" data-w="${esc(w)}"><span class="py" ${hide ? 'style="visibility:hidden"' : ''}>${py.map(p => `<span class="c${tone(p)}">${esc(p)}</span>`).join('')}</span><span class="hz">${[...w].map((c, i) => `<span class="c${tone(py[i] || '')}">${esc(c)}</span>`).join('')}</span></button>`;
+  return `<button class="w ${extra}" data-w="${esc(w)}"><span class="py" ${hide ? 'style="visibility:hidden"' : ''}>${py.map(p => `<span class="c${tone(p)}">${esc(p)}</span>`).join('')}</span><span class="hz">${[...hzOf(w, py)].map((c, i) => `<span class="c${tone(py[i] || '')}">${esc(c)}</span>`).join('')}</span></button>`;
 };
 // keep punctuation on the same line as its word (a lone "。" must never wrap to a new line)
 const CLOSE = /^[，。！？：；、”’）》…,.!?:;)\]]+$/, OPEN = /^[“‘（《(\[]+$/;
@@ -125,6 +133,7 @@ function home() {
    <p>this week. The moon fills as you read and listen.</p>
    <div class="days">${w.days.map((d, i) => `<i class="${d.s >= 60 ? 'on' : ''} ${d.today ? 'today' : ''}" title="${'MTWTFSS'[i]}"><b>${'MTWTFSS'[i]}</b></i>`).join('')}</div></div></div></header>
    ${testDue() ? `<a class="due" href="#test"><b>${lastTest() ? 'Monthly level check is due' : 'Find your level'}</b><span>10 minutes · reading and listening · start →</span></a>` : ''}
+   ${startCard()}${nudgeCard()}
    ${planBox(nx)}
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : sm.p ? `Picked for you · you've met ${Math.round(sm.p * 100)}% of its words` : 'Up next'} · level ${nx.lv || 1}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
@@ -155,15 +164,26 @@ function reader(id) {
    <button class="qa" data-guide="g-read" aria-label="How to use">?</button><button class="btn red" id="all" style="height:44px">${ico.play}Listen</button></div>
    <div class="pills" role="group" aria-label="Pinyin">${[['all', 'Pinyin on'], ['new', 'Only new words'], ['off', 'Pinyin off']].map(([k, l]) => `<button class="pill ${st.py === k ? 'on' : ''}" data-py="${k}" aria-pressed="${st.py === k}">${l}</button>`).join('')}
    <button class="pill ${st.en ? 'on' : ''}" id="entog" aria-pressed="${!!st.en}">English</button>
-   <button class="pill ${st.tint ? 'on' : ''}" id="tint" aria-pressed="${!!st.tint}">Colour characters</button></div>
-   <div class="pills seg" role="group" aria-label="Speed">${[[.6, 'Slow'], [.8, 'Relaxed'], [1, 'Normal']].map(([r, l]) => `<button class="pill ${Math.abs(st.rate - r) < .05 ? 'on' : ''}" data-spd="${r}" aria-pressed="${Math.abs(st.rate - r) < .05}">${l}</button>`).join('')}</div>
-   <article class="story ${st.tint ? 'tint' : ''} ${s.g ? `g-${s.g}` : ''}"><h1>${esc(s.title)}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`}${s.g ? ` · ${GENRE[s.g] || s.g}` : ''} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
+   <button class="pill ${st.tint ? 'on' : ''}" id="tint" aria-pressed="${!!st.tint}">Colour characters</button>
+   <button class="pill ${rsOpen ? 'on' : ''}" id="aa" aria-expanded="${rsOpen}" aria-label="Reading settings">Aa</button></div>
+   ${rsOpen ? rsetBox() : ''}
+   <div class="pills seg" role="group" aria-label="Speed">${[[.4, 'Very slow'], [.6, 'Slow'], [.8, 'Relaxed'], [1, 'Normal']].map(([r, l]) => `<button class="pill ${Math.abs(st.rate - r) < .05 ? 'on' : ''}" data-spd="${r}" aria-pressed="${Math.abs(st.rate - r) < .05}">${l}</button>`).join('')}</div>
+   <article class="story ${st.tint ? 'tint' : ''} ${s.g ? `g-${s.g}` : ''}" style="--hzs:${st.fsz || 30}px"><h1>${esc(hzOf(s.title))}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`}${s.g ? ` · ${GENRE[s.g] || s.g}` : ''} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
    ${s.s.map((x, i) => `${x.task && !s.s[i - 1]?.task ? '<h2 class="yt">Your turn</h2><p class="sub">Say each line, then check your tones in Speak.</p>' : ''}<div class="sent ${st.en ? 'open' : ''} ${x.task ? 'task' : ''} ${x.me ? 'me' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
      <div class="line">${words(x.t, t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : ''))}</div>${x.en ? `<button class="tr" data-tr="${i}">EN</button>` : ''}${x.task ? `<button class="tr prac" data-prac="${i}">Practice in Speak</button>` : ''}<span class="en">${esc(x.en)}</span></div>`).join('')}
    ${gramBox(s)}
+   ${s.own ? '' : '<button class="wlink srep" id="srep">Spotted a mistake? Report it</button>'}
    ${s.own ? '' : `<div class="done"><button class="stamp ${st.done[s.id] ? '' : 'pending'}" id="fin" style="${st.done[s.id] ? '' : 'opacity:.35'}">读<small>${st.done[s.id] ? 'Read' : 'Mark as read'}</small></button><div id="after">${st.done[s.id] ? afterRead() : ''}</div></div>`}</article>`;
   studying = true;
+  if (st.trad && !TRAD) tradLoad().then(() => { if (cur === s && TRAD) reader(id); });
 }
+let rsOpen = false;
+const rsetBox = () => { const row = (lbl, items) => `<div class="rrow"><span>${lbl}</span><div class="pills seg">${items.map(([on, attr, l]) => `<button class="pill ${on ? 'on' : ''}" ${attr} aria-pressed="${on}">${l}</button>`).join('')}</div></div>`;
+  return `<div class="rset" role="group" aria-label="Reading settings">
+   ${row('Text size', [[24, 'S'], [30, 'M'], [38, 'L'], [46, 'XL']].map(([v, l]) => [(st.fsz || 30) === v, `data-fsz="${v}"`, l]))}
+   ${row('Characters', [[!st.trad, 'data-trad="0"', '简 Simplified'], [!!st.trad, 'data-trad="1"', '繁 Traditional']])}
+   ${row('Voice', [[!dev(), 'data-vc="mimi"', 'Mimi\'s recordings'], [dev(), 'data-vc="device"', 'This phone\'s voice']])}
+   ${!voices.length ? '<p class="k">No Chinese voice on this phone yet. On iPhone: Settings, Accessibility, Spoken Content, Voices, Chinese; pick one marked Enhanced or Premium.</p>' : `<p class="k">Phone voice: ${esc(voices[0].name)}. Enhanced or Premium voices from your phone's settings sound most natural.</p>`}</div>`; };
 /* ---------- grammar patterns: found automatically in each story, so new stories get notes too ---------- */
 // re runs on "|word|word|…|"; lv = highest story level that still shows it (basics stop showing once you are past them)
 const GRAM = [
@@ -290,7 +310,7 @@ let pick = null;
 function openWord(btn) {
   const sEl = btn.closest('.sent'), si = +sEl.dataset.i, tok = cur.s[si].t.find(t => t[0] === btn.dataset.w);
   pick = {w: tok[0], p: tok[1], g: tok[2], story: cur.own ? null : cur.id, si};
-  $('#dhz').innerHTML = [...tok[0]].map((c, i) => `<span class="c${tone(tok[1][i] || '')}">${esc(c)}</span>`).join('');
+  $('#dhz').innerHTML = [...hzOf(tok[0], tok[1])].map((c, i) => `<span class="c${tone(tok[1][i] || '')}">${esc(c)}</span>`).join('');
   $('#dpy').textContent = tok[1].join(''); $('#dgl').textContent = tok[2];
   $('#dchars').innerHTML = charBlocks(tok[0]); fillStrokes($('#dchars'));
   const has = !!st.cards[tok[0]];
@@ -631,6 +651,7 @@ function me() {
   const tot = Object.values(st.time).reduce((a, b) => a + b, 0) / 3600, w = week(), learned = Object.values(st.cards).filter(x => x.card.state === 2).length;
   const name = st.name || (user && user.displayName) || '';
   const box = !window.FB_CONFIG ? `<p class="k">Sign-in isn't switched on yet. Until it is, your progress stays on this device.</p>`
+    : !st.authed ? `<p class="k">No account yet, so your progress is saved on this phone only. A free account keeps it safe and lets you use it on other phones.</p><div class="row2"><button class="btn ghost2" data-acct="new">Create account</button><button class="btn ghost2" data-acct="in">Sign in</button></div>`
     : `<p class="k">${user ? `Signed in as ${esc(user.email || user.displayName || '')}. ` : ''}${esc(syncMsg)}</p><div class="row2">${user ? '<button class="btn ghost2" id="psync">Sync now</button>' : ''}<button class="btn ghost2" id="pout">Sign out</button></div>${user ? `<button class="wlink pdel" id="pdel">${delArm ? 'Tap again to delete your account and online progress' : 'Delete account'}</button>` : ''}`;
   app.innerHTML = `<div class="tones"><div class="avatar" aria-hidden="true">${esc([...(name || '我')][0].toUpperCase())}</div>
    <label class="k" for="pname">Your name</label><input id="pname" class="pname" value="${esc(name)}" placeholder="Your name" maxlength="24" autocomplete="nickname">
@@ -640,6 +661,7 @@ function me() {
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
    <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 53.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
+   <h3 class="ph">New to Chinese?</h3><a class="btn ghost2" href="#start">First steps: pinyin, tones, first 150 words</a>
    <h3 class="ph">Account</h3>${box}<a class="wlink" href="privacy.html">Privacy</a></div>`;
   hskCard($('#hskc')).catch(() => {});
   if (window.FB_CONFIG) fbInit().catch(() => { syncMsg = 'Sign-in couldn\'t load. Check your connection.'; });
@@ -651,7 +673,7 @@ const SLIDES = [
   ['声', 'Hear and say the tones', 'Train your ear, shadow real sentences with pitch feedback, and talk through everyday situations.'],
   ['月', 'Learn at your pace', 'Your weekly hours fill the moon. No streaks, so a missed day costs nothing.']];
 let wl = {i: 0, mode: ''}, wBusy = false, fbFail = false;
-const needAuth = () => window.FB_CONFIG && !st.authed && !fbFail;
+const needAuth = () => window.FB_CONFIG && !st.authed && !st.guest && !fbFail;
 const wMsg = m => { const e = $('#obmsg'); if (e) e.textContent = m; };
 function authErr(err) {
   const c = (err && err.code || '').replace('auth/', '');
@@ -675,9 +697,9 @@ function welcome() {
     body = `<button class="obskip" id="obskip">Skip</button><div class="wart">${hz ? `<b>${hz}</b>` : mimi}</div><h1>${h}</h1><p class="sub">${p}</p>${dots}
       <button class="btn red wgo" id="obnext">Next</button>`;
   } else if (!wl.mode) {
-    body = `<div class="wart">${mimi}</div><h1>Keep your progress</h1><p class="sub">With an account, your stories, words and hours stay safe and follow you to any phone.</p>${dots}
-      <button class="btn red wgo" id="obnew">Create account</button><button class="btn ghost2 wgo" id="obin">I already have an account</button>
-      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}<p class="k" id="obmsg" aria-live="polite"></p><a class="wlink wpriv" href="privacy.html">Privacy</a>`;
+    body = `<div class="wart">${mimi}</div><h1>Ready when you are</h1><p class="sub">Start right away, no sign-up needed. Create a free account any time to keep your progress safe and use it on other phones.</p>${dots}
+      <button class="btn red wgo" id="obguest">Start learning</button><button class="btn ghost2 wgo" id="obnew">Create account</button>
+      <button class="wlink" id="obin">I already have an account</button><p class="k" id="obmsg" aria-live="polite"></p><a class="wlink wpriv" href="privacy.html">Privacy</a>`;
   } else { const nw = wl.mode === 'new';
     body = `<button class="obskip" id="obback">Back</button><h1>${nw ? 'Create account' : 'Sign in'}</h1>
       <button class="btn red gbtn" id="obgoogle"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#fff" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>Continue with Google</button>
@@ -688,7 +710,7 @@ function welcome() {
        <button class="btn red gbtn" type="submit" id="obsub">${nw ? 'Create account' : 'Sign in'}</button></form>
       <p class="k" id="obmsg" aria-live="polite">${esc(wl.msg || '')}</p>
       <button class="wlink" id="obswap">${nw ? 'Already have an account? Sign in' : 'New here? Create an account'}</button>${nw ? '' : '<button class="wlink" id="obforgot">Forgot your password?</button>'}
-      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}
+      ${fbFail || st.guest ? '<button class="wlink" id="obskipall">Not now, keep learning</button>' : ''}
       ${nw ? '<p class="k wpriv">Your account keeps your progress and nothing else. See <a href="privacy.html">Privacy</a>.</p>' : ''}`;
   }
   wl.msg = '';
@@ -1286,16 +1308,114 @@ function gDetail(p) {
    ${nx ? `<button class="btn ghost2" data-story="${nx.id}">Read a story with it: ${esc(nx.en)}</button>` : ''}</div>`;
 }
 
+/* ---------- account nudge for people using Mimi without an account ---------- */
+const nudgeCard = () => !window.FB_CONFIG || st.authed || !st.guest || Object.keys(st.done).length < 2 || (st.nudgeAt || 0) > Date.now() ? ''
+  : `<section class="nudge"><b>Keep your progress safe</b><p>You've read ${Object.keys(st.done).length} stories. Right now they're saved on this phone only. A free account backs them up and lets you use any phone.</p><div class="row2"><button class="btn red" data-acct="new">Create account</button><button class="btn ghost2" id="nudgex">Later</button></div></section>`;
+
+/* ---------- first steps: a short starter path for complete beginners (pinyin, tones, first 150 words) ---------- */
+// kinds: i = read and hear, w = 15 words (n = batch), s = a story, g = go to another part of the app
+const START = [
+  {k: 'i', t: 'How Chinese works', d: 'Each character is one syllable. Pinyin spells its sound in Latin letters, and the mark on top is its tone. In Mimi, pinyin sits above every word and the colour shows the tone. Tap an example to hear it.',
+   ex: [['你', 'nǐ', 'you'], ['好', 'hǎo', 'good'], ['你好', 'nǐ hǎo', 'hello'], ['我', 'wǒ', 'I, me'], ['是', 'shì', 'to be'], ['猫', 'māo', 'cat']]},
+  {k: 'i', t: 'Sounds that surprise English speakers', d: 'Most pinyin reads the way you expect. These are the ones that don\'t. Tap each one and copy it out loud.',
+   ex: [['七', 'qī', 'q is like "ch" in cheese'], ['西', 'xī', 'x is like "sh" in sheep, said with a smile'], ['吃', 'chī', 'ch with the tongue curled back'], ['是', 'shì', 'sh with the tongue curled back'], ['中', 'zhōng', 'zh is like "j" in jungle, tongue curled back'], ['菜', 'cài', 'c is like "ts" in cats'], ['在', 'zài', 'z is like "ds" in kids'], ['日', 'rì', 'r is a soft buzz, close to the "s" in pleasure'], ['绿', 'lǜ', 'ü: say "ee" with rounded lips'], ['去', 'qù', 'after j, q, x and y, u is really ü'], ['四', 'sì', 'after z, c and s, i is a buzz, not "ee"'], ['二', 'èr', 'er is like American "are"']]},
+  {k: 'i', t: 'The four tones', tones: true, d: 'Tones change meaning, so learn every word with its tone. 1st: high and flat. 2nd: rising, like a question. 3rd: low, dipping. 4th: falling sharply, like a command. Some syllables are light and short, with no mark.',
+   ex: [['妈', 'mā', 'mother · 1st tone'], ['麻', 'má', 'hemp · 2nd tone'], ['马', 'mǎ', 'horse · 3rd tone'], ['骂', 'mà', 'to scold · 4th tone'], ['吗', 'ma', 'question word · light']], go: ['tones', 'Train your ear with the tone game']},
+  {k: 'w', n: 0}, {k: 'w', n: 1},
+  {k: 's', t: 'Your first story', d: 'Press Listen, follow along, and tap any word you don\'t know. Getting the gist is enough. When you finish, tap Mark as read.'},
+  {k: 'i', t: 'Tones that change', d: 'A few tones shift when words sit together. Pinyin usually shows the original tone, but people say the changed one. The Shadow page in Speak checks this for you.',
+   ex: [['你好', 'ní hǎo', 'two 3rd tones: the first becomes 2nd'], ['很好', 'hén hǎo', 'same rule'], ['不是', 'bú shì', '不 becomes 2nd before a 4th tone'], ['不好', 'bù hǎo', '不 stays 4th otherwise'], ['一个', 'yí gè', '一 becomes 2nd before a 4th tone'], ['一天', 'yì tiān', '一 becomes 4th before other tones']]},
+  {k: 'w', n: 2}, {k: 'w', n: 3},
+  {k: 's', t: 'Read a second story', d: 'Mimi picks the story with the most words you already know. Try it with pinyin set to "Only new words".'},
+  {k: 'g', t: 'Shadow a sentence', d: 'Listen to a line, then record yourself saying it. Mimi draws your pitch over the target, so you can see which tones need work.', go: ['speak', 'Open Shadow']},
+  {k: 'w', n: 4}, {k: 'w', n: 5},
+  {k: 's', t: 'Another story', d: 'Reading lots of easy stories is what makes words stick. Listen first, then read along.'},
+  {k: 'g', t: 'Do your reviews', d: 'Saved words come back just before you\'d forget them. Try the Listen and Pinyin games for a change from cards.', go: ['review', 'Open Review']},
+  {k: 'w', n: 6}, {k: 'w', n: 7},
+  {k: 's', t: 'One more story', d: 'Try Listen mode on a walk too: Home, Listen mode, and stories play hands free.'},
+  {k: 'w', n: 8}, {k: 'w', n: 9},
+  {k: 'g', t: 'Check your level', d: 'Ten minutes of reading and listening. It shows how many words you know and moves your shelves to the right level.', go: ['test', 'Take the level check']}];
+const stepTitle = x => x.k === 'w' ? `Words ${x.n * 15 + 1} to ${x.n * 15 + 15}` : x.t;
+let FW = null;
+// the 150 most useful HSK 1 words: the ones that appear in the most stories
+const firstWords = () => FW || (FW = hskWords().then(H => { const ix = wordIndex(); return H[1].filter(w => ix.get(w)).sort((a, b) => ix.get(b).n - ix.get(a).n).slice(0, 150); }));
+const markStep = i => { st.start = st.start || {}; if (!st.start[i]) { st.start[i] = Date.now(); save(); } };
+const stepsDone = () => START.filter((_, i) => (st.start || {})[i]).length;
+const startCard = () => { const n = stepsDone();
+  if (st.startOff || n >= START.length || (Object.keys(st.done).length >= 10 && !n)) return '';
+  const i = START.findIndex((_, k) => !(st.start || {})[k]);
+  return `<section class="startc"><div class="k">${n ? `First steps · ${n} of ${START.length} done` : 'New to Chinese?'}</div><h2>${n ? esc(stepTitle(START[i])) : 'First steps'}</h2>
+   <p>${n ? 'Your next step. One or two a day takes about two weeks.' : 'Pinyin, the four tones and your first 150 words, in short steps. About two weeks at one or two a day.'}</p>
+   <div class="row2"><button class="btn red" data-go="start-${i}">${n ? 'Continue' : 'Start here'}</button><button class="btn ghost2" ${n ? 'data-go="start"' : 'id="startx"'}>${n ? 'All steps' : 'I know some already'}</button></div></section>`; };
+function startList() {
+  studying = false; const n = stepsDone();
+  app.innerHTML = `<div class="bar"><button class="icon" data-go="home" aria-label="Back">${ico.back}</button><h2>First steps</h2></div>
+   <div class="tones stl"><p class="sub">${n} of ${START.length} done. Do them in order, one or two a day. Nothing is locked.</p>
+   <ol class="steps">${START.map((x, i) => `<li><button class="${(st.start || {})[i] ? 'ok' : ''}" data-go="start-${i}"><i aria-hidden="true">${(st.start || {})[i] ? '✓' : i + 1}</i><b>${esc(stepTitle(x))}</b><small>${{i: 'Read and listen', w: '15 words', s: 'Story', g: 'Practice'}[x.k]}</small></button></li>`).join('')}</ol>
+   ${n ? '' : '<button class="wlink" id="startx">I know some Chinese already, hide this</button>'}</div>`;
+}
+async function startStep(i) {
+  const x = START[i]; if (!x) return go('start'); studying = true;
+  const done = (st.start || {})[i], nextL = i + 1 < START.length ? 'Next step' : 'Finish';
+  const exRow = e => `<button class="exw" data-sdrill="${esc(e[0])}"><span class="hz">${esc(e[0])}</span><span class="py">${e[1].split(' ').map(p => `<span class="c${tone(p)}">${esc(p)}</span>`).join(' ')}</span><small>${esc(e[2])}</small></button>`;
+  let body = '';
+  if (x.k === 'w') {
+    const F = await firstWords().catch(() => []), ix = wordIndex(), L = F.slice(x.n * 15, x.n * 15 + 15);
+    if (location.hash !== '#start-' + i) return;
+    body = `<p class="sub">Tap each word to hear it and say it out loud. Then add them to Review, and they'll come back in example sentences from the stories.</p>
+     <div class="exl">${L.map(w => { const e = ix.get(w); return exRow([w, e.tok[1].join(' '), e.tok[2]]).replace('data-sdrill', 'data-sayw'); }).join('')}</div>
+     <button class="btn red" data-stwords="${i}">${done ? 'Added ✓ · add any missing' : 'Add these 15 to Review'}</button>
+     ${done ? `<div class="row2"><button class="btn ghost2" data-go="review">Practise them now</button><button class="btn ghost2" data-go="${i + 1 < START.length ? 'start-' + (i + 1) : 'start'}">${nextL}</button></div>` : ''}`;
+  } else if (x.k === 's') {
+    const nx = smartNext().s;
+    body = `<p class="sub">${esc(x.d)}</p><section class="next" style="padding:0"><div class="k">Level ${nx.lv || 1}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span></section>
+     <button class="btn red" data-stdone="${i}" data-then="story-${nx.id}">${ico.play}Read it</button>`;
+  } else {
+    body = `<p class="sub">${esc(x.d)}</p>${x.ex ? `<div class="exl">${x.ex.map(exRow).join('')}</div>` : ''}
+     ${x.go ? `<button class="btn ${x.k === 'g' ? 'red' : 'ghost2'}" data-stdone="${i}" data-then="${x.go[0]}">${esc(x.go[1])}</button>` : ''}
+     ${x.k === 'i' ? `<button class="btn red" data-stdone="${i}">${done ? nextL : 'Got it'}</button>` : ''}`;
+  }
+  app.innerHTML = `<div class="bar"><button class="icon" data-go="start" aria-label="All steps">${ico.back}</button><h2>Step ${i + 1} of ${START.length}</h2></div>
+   <div class="tones stp"><h1>${esc(stepTitle(x))}</h1>${body}</div>`;
+}
+
+/* ---------- report a mistake (goes to Firestore "reports"; queued on the phone if offline) ---------- */
+let rp0 = null;
+function repOpen(c) {
+  const s = c.sid ? byId(c.sid) : null; rp0 = {...c, kind: c.w ? 'Pinyin or tone' : ''};
+  const kinds = ['Pinyin or tone', 'English meaning', 'Chinese sounds unnatural', 'Audio sounds wrong', 'Something else'];
+  let el = $('#rep'); if (!el) { el = document.createElement('div'); el.id = 'rep'; el.className = 'rep'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Report a mistake'); document.body.append(el); }
+  el.innerHTML = `<div class="in"><h2>Report a mistake</h2><p class="k">Thanks! Every report gets checked and fixed for everyone.</p>
+   ${s ? `<label class="k" for="rsi">Which line?</label><select id="rsi">${s.s.map((x, i) => `<option value="${i}" ${i === c.si ? 'selected' : ''}>${i + 1}. ${esc(sentText(x).slice(0, 28))}${sentText(x).length > 28 ? '…' : ''}</option>`).join('')}</select>` : ''}
+   ${c.w ? `<p class="k">Word: <b>${esc(c.w)}</b></p>` : ''}
+   <div class="pills" role="group" aria-label="What's wrong" style="padding:6px 0">${kinds.map(k => `<button class="pill ${rp0.kind === k ? 'on' : ''}" data-rk="${k}" aria-pressed="${rp0.kind === k}">${k}</button>`).join('')}</div>
+   <textarea id="rnote" maxlength="500" rows="3" placeholder="What should it be? (optional)"></textarea>
+   <div class="row2"><button class="btn ghost2" id="repx">Cancel</button><button class="btn red" id="repgo">Send</button></div></div>`;
+  el.classList.add('up');
+}
+const repClose = () => $('#rep')?.classList.remove('up');
+async function repPost(r) { await fbInit(); if (!fb) throw new Error('off'); await fb.db.collection('reports').add(r); }
+async function repSend() {
+  if (!rp0.kind) return toast('Pick what\'s wrong first.');
+  const si = $('#rsi') ? +$('#rsi').value : (rp0.si ?? -1), s = rp0.sid ? byId(rp0.sid) : null;
+  const r = {sid: rp0.sid || 0, si, w: (rp0.w || '').slice(0, 40), kind: rp0.kind, note: $('#rnote').value.trim().slice(0, 500), text: s && s.s[si] ? sentText(s.s[si]).slice(0, 300) : '', at: Date.now()};
+  repClose();
+  try { await repPost(r); toast('Sent. Thank you!'); }
+  catch (e) { st.rq = [...(st.rq || []), r].slice(-50); save(); toast('Saved. It will be sent next time you\'re online.'); }
+}
+// send reports that were saved while offline
+setTimeout(async () => { if (!(st.rq || []).length || !navigator.onLine || !window.FB_CONFIG) return; const q = st.rq.slice(); for (const r of q) { try { await repPost(r); st.rq = st.rq.filter(x => x !== r); save(); } catch (e) { return; } } }, 8000);
+
 /* ---------- routing & events ---------- */
 function go(v) { location.hash = v; }
 function route() {
-  stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
+  stopPlay(); closeWord(); repClose(); studying = false; const h = location.hash.slice(1) || 'home';
   if (h !== 'welcome' && needAuth()) return go('welcome');
   document.body.classList.toggle('onb', h === 'welcome');
-  if (h === 'welcome') { if (!needAuth()) return go('home'); welcome(); return scrollTo(0, 0); }
-  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'speak' && (h.startsWith('chat') || h === 'day')) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h === 'translate' || h.startsWith('talk') || h.startsWith('quiz') || h === 'library'))));
+  if (h === 'welcome') { if (st.authed || (!needAuth() && !st.guest)) return go('home'); welcome(); return scrollTo(0, 0); }
+  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'speak' && (h.startsWith('chat') || h === 'day')) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h === 'translate' || h.startsWith('talk') || h.startsWith('quiz') || h === 'library' || h.startsWith('start')))));
   if (ls) ls.on = false; if (rec) rec.stop(); if (dy?.r) { const r = dy.r; dy.r = null; r.abort?.(); dy.text += dy.live; dy.live = ''; } if (tk) tk.playing = false;
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'translate') translator(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h.startsWith('words-')) wordBank(+h.slice(6)); else if (h === 'grammar') grammarMap(); else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  if (h === 'start') startList(); else if (h.startsWith('start-')) startStep(+h.slice(6)); else if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'translate') translator(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h.startsWith('words-')) wordBank(+h.slice(6)); else if (h === 'grammar') grammarMap(); else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 let libT = 0;
@@ -1398,7 +1518,22 @@ document.addEventListener('click', e => {
   if (t.id === 'obswap') { wl.email = $('#obemail').value.trim(); wl.mode = wl.mode === 'new' ? 'in' : 'new'; return welcome(); }
   if (t.id === 'obgoogle') return authDo('google');
   if (t.id === 'obforgot') return authDo('reset');
-  if (t.id === 'obskipall') { fbFail = true; return go('home'); }
+  if (t.id === 'obskipall' || t.id === 'obguest') { st.guest = true; save(); return go('home'); }
+  if (t.dataset.acct) { wl = {i: SLIDES.length, mode: t.dataset.acct}; return go('welcome'); }
+  if (t.id === 'nudgex') { st.nudgeAt = Date.now() + 7 * 864e5; save(); return home(); }
+  if (t.id === 'startx') { st.startOff = true; save(); return home(); }
+  if (t.dataset.stdone) { const i = +t.dataset.stdone; markStep(i); if (t.dataset.then) return go(t.dataset.then); return go(i + 1 < START.length ? 'start-' + (i + 1) : 'start'); }
+  if (t.dataset.stwords) { const i = +t.dataset.stwords; firstWords().then(F => { const n = F.slice(START[i].n * 15, START[i].n * 15 + 15).filter(addFromBank).length; markStep(i); save(); badge(); toast(n ? `Added ${n} words to Review` : 'These words are already in Review'); startStep(i); }); return; }
+  if (t.dataset.sdrill) return AUD?.t.has(t.dataset.sdrill) ? sayDrill(t.dataset.sdrill, 0, {}) : sayWord(t.dataset.sdrill);
+  if (t.id === 'aa') { rsOpen = !rsOpen; return reader(cur.id); }
+  if (t.dataset.fsz) { st.fsz = +t.dataset.fsz; save(); return reader(cur.id); }
+  if (t.dataset.trad) { st.trad = t.dataset.trad === '1'; save(); if (st.trad) return tradLoad().then(() => reader(cur.id)); return reader(cur.id); }
+  if (t.dataset.vc) { st.vc = t.dataset.vc; save(); if (st.vc === 'device' && !voices.length) toast('No Chinese voice on this phone yet, so recordings will keep playing.'); return reader(cur.id); }
+  if (t.id === 'srep') return repOpen({sid: cur.id, si: pick && pick.story === cur.id ? pick.si : 0});
+  if (t.id === 'drep') { closeWord(); return repOpen({sid: pick.story || 0, si: pick.si, w: pick.w}); }
+  if (t.dataset.rk) { rp0.kind = t.dataset.rk; document.querySelectorAll('[data-rk]').forEach(b => { b.classList.toggle('on', b === t); b.setAttribute('aria-pressed', b === t); }); return; }
+  if (t.id === 'repx') return repClose();
+  if (t.id === 'repgo') return repSend();
   if (t.id === 'pout') { delArm = false; return signOut(); }
   if (t.id === 'pdel') return deleteAcct();
   if (t.id === 'psync') { syncMsg = 'Syncing…'; me(); return pull().then(me); }

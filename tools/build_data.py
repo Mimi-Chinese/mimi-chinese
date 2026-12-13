@@ -31,10 +31,13 @@ def ctx(prev, w, nxt):
     if w == '弹': return 'tán'
     if w == '教': return 'jiāo'
     if w == '种' and nxt in ('菜', '花', '树', '地', '了', '的', '着', '过'): return 'zhòng'
-    if w == '还' and nxt in ('书', '钱', '给'): return 'huán'
+    if w == '还' and nxt in ('书', '钱', '给', '了'): return 'huán'
+    if w == '着' and prev == '睡': return 'zháo'  # 睡 着 了 = fell asleep
+    if w == '长' and (nxt in ('大', '高', '胖', '矮', '得', '出', '出来', '满', '苹果', '成') or prev in ('没有', '会', '能', '只', '树', '花', '草')): return 'zhǎng'  # to grow
+    if w == '得' and prev in ('我', '你', '他', '她', '我们', '你们', '他们', '她们') and nxt not in P and nxt not in ('了', '很', '太', '非常', '特别', '真', '好', '不'): return 'děi'  # 你 得 学 = you have to
     if w == '舍不得': return 'shě bu de'
     return None
-CG = {('只', 'zhǐ'): 'only', ('得', 'dé'): 'to get, win', ('觉', 'jiào'): 'a sleep, nap', ('还', 'huán'): 'to give back', ('种', 'zhòng'): 'to plant, grow'}
+CG = {('只', 'zhǐ'): 'only', ('得', 'dé'): 'to get, win', ('觉', 'jiào'): 'a sleep, nap', ('还', 'huán'): 'to give back', ('种', 'zhòng'): 'to plant, grow', ('长', 'zhǎng'): 'to grow', ('着', 'zháo'): '(fall) asleep', ('得', 'děi'): 'must, have to'}
 def gloss(w):
     if w in gl: return gl[w]
     if w in HSK:
