@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['stories.js', 'tools/make_audio.py', '.github/workflows/audio.yml']
+    paths: ['stories.js', 'convos.js', 'tools/make_audio.py', '.github/workflows/audio.yml']
 permissions:
   contents: write
   actions: write

@@ -36,7 +36,7 @@ function say(text, {rate = st.rate, voice = 0, pitch = 1} = {}) {
 let AUD = null, cur_a = null;
 // a new sound always cuts the previous one, so the tail of the last word never overlaps the next
 function stopAll() { if (cur_a) { const o = cur_a; cur_a = null; o.onpause = o.onended = o.onerror = null; o.pause(); o.removeAttribute('src'); o.load(); o._done?.(); } if ('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); }
-if (document.querySelector('script[src="app.js"]')) fetch('audio/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) AUD = {s: new Set(j.s), w: new Set(j.w), t: new Set(j.t), n: j.voices.length}; }).catch(() => {});
+if (document.querySelector('script[src="app.js"]')) fetch('audio/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) AUD = {s: new Set(j.s), w: new Set(j.w), t: new Set(j.t), c: new Set(j.c || []), n: j.voices.length}; }).catch(() => {});
 const hexn = w => [...w].map(c => c.codePointAt(0).toString(16)).join('_');
 function playFile(src, text) {
   return new Promise(res => {
@@ -137,6 +137,8 @@ function guide(id) { $('#guide').classList.add('up'); $('#guide').scrollTop = 0;
 
 /* ---------- reader ---------- */
 let cur = null, playing = false;
+// native-style texts: written the way Chinese people write them, shown in their usual form
+const GENRE = {news: 'News report', opinion: 'Opinion', chat: 'Group chat', sign: 'Signs and notices', menu: 'Menu', notice: 'Notice', post: 'Social post', ad: 'Advert', review: 'Review', email: 'Email'};
 function reader(id) {
   const s = id === 'own' ? ownCur : S.find(x => x.id === id); if (!s) return go(id === 'own' ? 'own' : 'home'); cur = s;
   app.innerHTML = `<div class="bar"><button class="icon" data-go="${s.own ? 'own' : 'home'}" aria-label="Back">${ico.back}</button><h2>${esc(s.en)}</h2>
@@ -145,8 +147,8 @@ function reader(id) {
    <button class="pill ${st.en ? 'on' : ''}" id="entog" aria-pressed="${!!st.en}">English</button>
    <button class="pill ${st.tint ? 'on' : ''}" id="tint" aria-pressed="${!!st.tint}">Colour characters</button></div>
    <div class="pills seg" role="group" aria-label="Speed">${[[.6, 'Slow'], [.8, 'Relaxed'], [1, 'Normal']].map(([r, l]) => `<button class="pill ${Math.abs(st.rate - r) < .05 ? 'on' : ''}" data-spd="${r}" aria-pressed="${Math.abs(st.rate - r) < .05}">${l}</button>`).join('')}</div>
-   <article class="story ${st.tint ? 'tint' : ''}"><h1>${esc(s.title)}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
-   ${s.s.map((x, i) => `${x.task && !s.s[i - 1]?.task ? '<h2 class="yt">Your turn</h2><p class="sub">Say each line, then check your tones in Speak.</p>' : ''}<div class="sent ${st.en ? 'open' : ''} ${x.task ? 'task' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
+   <article class="story ${st.tint ? 'tint' : ''} ${s.g ? `g-${s.g}` : ''}"><h1>${esc(s.title)}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`}${s.g ? ` · ${GENRE[s.g] || s.g}` : ''} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
+   ${s.s.map((x, i) => `${x.task && !s.s[i - 1]?.task ? '<h2 class="yt">Your turn</h2><p class="sub">Say each line, then check your tones in Speak.</p>' : ''}<div class="sent ${st.en ? 'open' : ''} ${x.task ? 'task' : ''} ${x.me ? 'me' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
      <div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div>${x.en ? `<button class="tr" data-tr="${i}">EN</button>` : ''}${x.task ? `<button class="tr prac" data-prac="${i}">Practice in Speak</button>` : ''}<span class="en">${esc(x.en)}</span></div>`).join('')}
    ${gramBox(s)}
    ${s.own ? '' : `<div class="done"><button class="stamp ${st.done[s.id] ? '' : 'pending'}" id="fin" style="${st.done[s.id] ? '' : 'opacity:.35'}">读<small>${st.done[s.id] ? 'Read' : 'Mark as read'}</small></button><div id="after">${st.done[s.id] ? afterRead() : ''}</div></div>`}</article>`;
@@ -378,7 +380,7 @@ function listen() {
 // store the app and one level's recorded lines so Listen mode works with no signal (subway, flights)
 async function saveOffline(lv, btn) {
   const L = S.filter(x => lv === 'u' ? x.kind : !x.kind && String(x.lv || 1) === String(lv));
-  const urls = ['./', 'index.html', 'app.js', 'style.css', 'stories.js', 'fsrs.js', 'chars.js', 'audio/index.json', 'manifest.webmanifest', 'icon.svg', 'firebase-config.js',
+  const urls = ['./', 'index.html', 'app.js', 'style.css', 'stories.js', 'fsrs.js', 'chars.js', 'audio/index.json', 'manifest.webmanifest', 'icon.svg', 'firebase-config.js', 'convos.js', 'stories.min.js',
     ...L.flatMap(x => x.s.map((_, i) => `audio/s/${x.id}-${i}.mp3`)).filter(u => AUD.s.has(u.slice(8, -4)))];
   const c = await caches.open('mimi-audio'); let n = 0, fail = 0;
   for (let i = 0; i < urls.length; i += 6) await Promise.all(urls.slice(i, i + 6).map(u => c.add(u).then(() => n++, () => fail++)).concat([Promise.resolve(btn.textContent = `Saving… ${Math.round((i / urls.length) * 100)}%`)]));
@@ -459,7 +461,7 @@ function speak() {
   const s = S.find(x => x.id === sp.id), x = s.s[sp.i], syl = surface(x.t);
   sp.syl = syl;
   const res = sp.res, ok = res ? res.filter(r => r.ok).length : 0;
-  app.innerHTML = `<div class="tones"><h1>Say it back. <button class="qa" data-guide="g-speak" aria-label="How to use" style="vertical-align:middle">?</button></h1>
+  app.innerHTML = `<div class="tones">${spTabs('speak')}<h1>Say it back. <button class="qa" data-guide="g-speak" aria-label="How to use" style="vertical-align:middle">?</button></h1>
    <p class="sub">Listen, then record yourself saying the same line.</p>
    <div class="lnav"><button class="icon" id="sprev" aria-label="Previous line">${ico.back}</button><span>${s.kind ? `Unit: ${esc(s.en)}` : `Story: ${esc(s.en)}`} · line ${sp.i + 1} of ${s.s.length}</span><button class="icon" id="snext" aria-label="Next line" style="transform:scaleX(-1)">${ico.back}</button></div>
    <div class="rline" style="min-height:0;margin:18px 0 6px">${x.t.map(t => word(t)).join('')}</div><p class="ren" style="text-align:center">${esc(x.en)}</p>
@@ -562,7 +564,7 @@ function me() {
    ${monthCard()}
    <div id="hskc"></div>
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
-   <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 42.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
+   <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 53.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
    <h3 class="ph">Account</h3><p class="k">Sign in to keep your progress if you change phones or clear your browser.</p>${box}</div>`;
   hskCard($('#hskc')).catch(() => {});
@@ -576,8 +578,8 @@ async function authDo(kind) {
   } catch (err) { syncMsg = (err.message || 'Sign-in failed').replace(/^Firebase: /, ''); me(); }
 }
 
-/* ---------- monthly level test (HSK 3.0 levels 1-5) ---------- */
-const HSKN = [0, 506, 750, 953, 972, 1059];
+/* ---------- monthly level test (HSK 3.0 levels 1-6) ---------- */
+const HSKN = [0, 506, 750, 953, 972, 1059, 1123], TOPL = 6;
 let TB = null, lt = null;
 const bank = () => TB || (TB = fetch('testbank.json').then(r => r.json()));
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -586,15 +588,15 @@ const lastTest = () => (st.tests || [])[(st.tests || []).length - 1];
 const testDue = () => !lastTest() || Date.now() - lastTest().at > 28 * 864e5;
 async function startTest() {
   const B = await bank(), items = [];
-  for (let lv = 1; lv <= 5; lv++) pickN(B[lv], 6).forEach(w => items.push({k: 'read', lv, w, opts: shuffle([w, ...pickN(B[lv], 3, w)])}));
-  for (let lv = 1; lv <= 5; lv++) pickN(B[lv], 2).forEach(w => items.push({k: 'listen', lv, w, opts: shuffle([w, ...pickN(B[lv].filter(x => x[0].length === w[0].length), 3, w)])}));
+  for (let lv = 1; lv <= TOPL; lv++) pickN(B[lv], 6).forEach(w => items.push({k: 'read', lv, w, opts: shuffle([w, ...pickN(B[lv], 3, w)])}));
+  for (let lv = 1; lv <= TOPL; lv++) pickN(B[lv], 2).forEach(w => items.push({k: 'listen', lv, w, opts: shuffle([w, ...pickN(B[lv].filter(x => x[0].length === w[0].length), 3, w)])}));
   lt = {items, i: 0, ans: [], skipFrom: 9}; testView();
 }
 function testView() {
   studying = true;
   if (!lt) {
     const L = lastTest();
-    app.innerHTML = `<div class="tones"><h1>Level check</h1><p class="sub">About 10 minutes. 30 words to read, then 10 to hear. Choose “I don't know” instead of guessing, so the result stays honest.</p>
+    app.innerHTML = `<div class="tones"><h1>Level check</h1><p class="sub">About 12 minutes. 36 words to read, then 12 to hear. Choose “I don't know” instead of guessing, so the result stays honest.</p>
      ${L ? `<p class="k">Last check: ${new Date(L.at).toLocaleDateString()} · HSK ${L.level || '0'} · about ${L.words} words.</p>` : ''}
      <button class="btn red" id="tstart">Start the check</button></div>`; return;
   }
@@ -619,15 +621,15 @@ function answerQ(j) {
 }
 function testResult() {
   const corr = (k, lv) => { const r = lt.items.map((x, i) => [x, lt.ans[i]]).filter(([x]) => x.k === k && (!lv || x.lv === lv)); const p = r.filter(([, a]) => a).length / (r.length || 1); return Math.max(0, (p - .25) / .75); };
-  const per = [1, 2, 3, 4, 5].map(lv => corr('read', lv));
-  let level = 0; for (let i = 0; i < 5 && per[i] >= .7; i++) level = i + 1;
+  const per = [1, 2, 3, 4, 5, 6].map(lv => corr('read', lv));
+  let level = 0; for (let i = 0; i < TOPL && per[i] >= .7; i++) level = i + 1;
   const words = Math.round(per.reduce((a, p, i) => a + p * HSKN[i + 1], 0) / 10) * 10, listen = Math.round(corr('listen') * 100);
   if (!lt.saved) { st.tests = [...(st.tests || []), {at: Date.now(), level, words, listen, per: per.map(p => Math.round(p * 100))}]; save(); lt.saved = true; }
   app.innerHTML = `<div class="tones"><h1>${level ? `You read at HSK ${level}` : 'You\'re just starting'}</h1>
    <p class="sub">About <b>${words}</b> words known · listening ${listen}%</p>
    <div class="bars">${per.map((p, i) => `<div class="lbar"><span>Level ${i + 1}</span><div><i style="width:${Math.round(p * 100)}%"></i></div><b>${Math.round(p * 100)}%</b></div>`).join('')}</div>
    <p class="note">Scores are corrected for lucky guesses. A level counts as passed at 70%. Take the check again in about a month.</p>
-   ${(() => { const nx = S.find(x => !x.kind && (x.lv || 1) === Math.min(5, level + 1) && !st.done[x.id]); return nx ? `<button class="btn red" data-story="${nx.id}">Start with Level ${nx.lv || 1}</button>` : ''; })()}
+   ${(() => { const nx = S.find(x => !x.kind && (x.lv || 1) === Math.min(TOPL, level + 1) && !st.done[x.id]); return nx ? `<button class="btn red" data-story="${nx.id}">Start with Level ${nx.lv || 1}</button>` : ''; })()}
    <button class="btn ghost2" data-go="home" style="margin-top:10px">Done</button></div>`;
   lt = null;
 }
@@ -637,12 +639,12 @@ function testResult() {
 function knownWords() { return new Set([...S.filter(s => st.done[s.id]).flatMap(s => s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0]))), ...Object.keys(st.cards)]); }
 function smartNext() {
   const kn = knownWords(), lt0 = lastTest(), maxDone = Math.max(0, ...S.filter(s => st.done[s.id]).map(s => s.lv || 1));
-  const cap = Math.max(1, maxDone, lt0 ? Math.min(5, lt0.level + 1) : 1);
+  const cap = Math.max(1, maxDone, lt0 ? Math.min(TOPL, lt0.level + 1) : 1);
   const cand = S.filter(s => !s.kind && !st.done[s.id] && (s.lv || 1) <= cap);
   if (!cand.length) return {s: S.find(s => !st.done[s.id] && !s.kind) || S[0], p: 0};
   const score = s => { const ws = [...new Set(s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0])))]; return ws.filter(w => kn.has(w)).length / ws.length; };
   // first-timers start at the beginning of their level; afterwards pick the most familiar story
-  if (!kn.size) { const lv = lt0 ? Math.max(1, Math.min(5, lt0.level + 1)) : 1; return {s: cand.find(s => (s.lv || 1) === lv) || cand[0], p: 0}; }
+  if (!kn.size) { const lv = lt0 ? Math.max(1, Math.min(TOPL, lt0.level + 1)) : 1; return {s: cand.find(s => (s.lv || 1) === lv) || cand[0], p: 0}; }
   const best = cand.map(s => ({s, p: score(s)})).sort((a, b) => b.p - a.p || a.s.id - b.s.id)[0];
   return best;
 }
@@ -728,6 +730,113 @@ function rpListen() {
     else $('#rpmsg').textContent = `I heard “${alts[0] || '…'}”. Try again, or tap Show it.`; };
   r.onerror = e => { $('#rpmsg').textContent = e.error === 'not-allowed' ? 'The microphone is blocked. Say it and tap Skip.' : 'I didn\'t catch that. Try again.'; };
   r.start();
+}
+
+/* ---------- voice conversations & daily speaking (data: convos.js from tools/build_convos.py) ---------- */
+const CV = window.CONVOS || {d: [], day: []};
+const sayC = x => AUD?.c?.has(x.a) ? playFile(`audio/c/${x.a}.mp3`, sentText(x)) : say(sentText(x));
+const hzOnly = s => s.replace(/[^一-鿿]/g, '');
+const spTabs = on => `<div class="pills gm sptabs" role="group" aria-label="Speaking practice">${[['speak', 'Shadow'], ['chat', 'Talk'], ['day', 'My day']].map(([k, l]) => `<button class="pill ${on === k ? 'on' : ''}" data-go="${k}" aria-pressed="${on === k}">${l}</button>`).join('')}</div>`;
+const SRec = () => window.SpeechRecognition || window.webkitSpeechRecognition;
+function chatList() {
+  const ch = st.chat || {};
+  app.innerHTML = `<div class="tones">${spTabs('chat')}<h1>Talk it through. <button class="qa" data-guide="g-talk" aria-label="How to use" style="vertical-align:middle">?</button></h1>
+   <p class="sub">Real conversations that go where your answers take them. Answer out loud and the other person replies to what you said.</p>
+   <div class="roles convos">${CV.d.map(d => { const ends = Object.values(d.n).filter(n => !n.o.length).length, got = (ch[d.id]?.ends || []).length;
+     return `<button class="ticket ${got ? 'read' : ''}" data-go="chat-${d.id}"><b>${esc(d.title)}</b><span>${esc(d.en)}</span><small>Level ${d.lv} · ${got ? `${got} of ${ends} endings found` : `${ends} ending${ends > 1 ? 's' : ''}`}</small></button>`; }).join('')}</div></div>`;
+}
+let tk = null;
+function cvEnter(key) {
+  const d = CV.d.find(x => x.id === tk.id), n = d.n[key], me = tk;
+  tk.node = key; n.l.forEach(x => tk.log.push({x})); tk.playing = true; tk.peek = false; tk.msg = ''; chatView(tk.id);
+  (async () => { for (const x of n.l) { if (tk !== me || location.hash !== '#chat-' + me.id) return; await sayC(x); }
+    if (tk !== me) return; tk.playing = false;
+    if (!n.o.length) { st.chat ||= {}; const c = st.chat[d.id] ||= {ends: []}; if (!c.ends.includes(key)) c.ends.push(key); c.at = Date.now(); save(); }
+    if (location.hash === '#chat-' + me.id) chatView(me.id); })();
+}
+function chatView(id) {
+  const d = CV.d.find(x => x.id === id); if (!d) return go('chat');
+  if (!tk || tk.id !== id) tk = {id, log: [], node: null, said: 0, turns: 0};
+  studying = true;
+  const back = `<button class="icon" data-go="chat" aria-label="Back">${ico.back}</button>`;
+  if (!tk.node) {
+    app.innerHTML = `<div class="tones talk"><div class="lnav">${back}<span>${esc(d.en)} · Level ${d.lv}</span><span></span></div>
+     <h1>${esc(d.title)}</h1><p class="sub">${esc(d.set)}</p>
+     <p class="k">${esc(d.who)} talks first. When it's your turn you'll see a few ideas in English: say one in Chinese. Stuck? Tap <strong>Show Chinese</strong> and pick a line. Different answers lead to different endings.</p>
+     <div class="result"><button class="btn red" id="cvgo">Start</button></div></div>`; return;
+  }
+  const n = d.n[tk.node], SR = SRec(), fin = !n.o.length && !tk.playing, your = !tk.playing && n.o.length;
+  app.innerHTML = `<div class="tones talk"><div class="lnav">${back}<span>${esc(d.title)} · ${esc(d.en)}</span><button class="pill ${st.cvEn ? 'on' : ''}" id="cven" aria-pressed="${!!st.cvEn}">EN</button></div>
+   <div class="chat">${tk.log.map(e => `<div class="bub ${e.me ? 'me' : ''}"><small>${e.me ? `You${e.ok ? ' · said it ✓' : ''}` : esc(d.who)}</small><div class="line">${e.x.t.map(t => word(t)).join('')}</div>${st.cvEn || e.me ? `<span class="en">${esc(e.x.en)}</span>` : ''}</div>`).join('')}</div>
+   ${fin ? `<div class="result"><div class="verdict">The end. You said ${tk.said} of ${tk.turns} answers out loud. Endings found: ${(st.chat?.[d.id]?.ends || []).length} of ${Object.values(d.n).filter(x => !x.o.length).length}.</div>
+      <div class="row2"><button class="btn red" id="cvagain">Try another path</button><button class="btn ghost2" data-go="chat">Other conversations</button></div></div>`
+    : your ? `<div class="result cvturn"><p class="k">Your turn. You could say:</p>
+      ${tk.peek ? `<div class="cvopts">${n.o.map((o, i) => `<button class="opt cvo" data-cvo="${i}"><span class="line">${o.t.map(t => word(t).replace(/<(\/?)button/g, '<$1span')).join('')}</span><span class="en">${esc(o.en)}</span></button>`).join('')}</div>`
+        : `<ul class="ideas">${n.o.map(o => `<li>${esc(o.en)}</li>`).join('')}</ul>`}
+      <div class="row2">${SR ? `<button class="btn red" id="cvmic">${ico.mic.replace(/34/g, '20')}Speak</button>` : ''}${tk.peek ? '' : `<button class="btn ghost2" id="cvpeek">Show Chinese</button>`}<button class="btn ghost2" id="cvrep">${ico.play}Again</button></div>
+      <p class="k" id="cvmsg" aria-live="polite">${esc(tk.msg || (SR ? '' : 'Speech checking isn\'t available in this browser: say your answer out loud, then tap it under Show Chinese.'))}</p></div>`
+    : `<div class="result"><button class="btn ghost2" id="cvskip">Skip</button></div>`}</div>`;
+  document.querySelector('.chat .bub:last-child')?.scrollIntoView({block: 'nearest'});
+  if (your || fin) $('.result')?.scrollIntoView({block: 'nearest'});
+}
+function cvPick(i, spoken) {
+  const d = CV.d.find(x => x.id === tk.id), o = d.n[tk.node].o[i], me = tk;
+  tk.log.push({x: o, me: 1, ok: spoken}); tk.turns++; if (spoken) tk.said++;
+  if (spoken) return cvEnter(o.to);
+  tk.playing = true; chatView(tk.id); sayC(o).then(() => { if (tk === me && location.hash === '#chat-' + me.id) cvEnter(o.to); });
+}
+function cvListen() {
+  const SR = SRec(), d = CV.d.find(x => x.id === tk.id), n = d.n[tk.node], r = new SR(), me = tk;
+  r.lang = 'zh-CN'; r.maxAlternatives = 5; r.interimResults = false; hush();
+  const m = $('#cvmsg'); if (m) m.textContent = 'Listening…';
+  r.onresult = e => { if (tk !== me) return;
+    const alts = [...e.results[0]].map(a => hzOnly(a.transcript)).filter(Boolean);
+    const sc = n.o.map((o, i) => [Math.max(0, ...alts.map(a => lcsRatio(a, hzOnly(sentText(o))))), i]).sort((a, b) => b[0] - a[0]);
+    if (sc[0][0] >= .5 && (sc.length < 2 || sc[0][0] - sc[1][0] >= .08 || sentText(n.o[sc[0][1]]) === sentText(n.o[sc[1][1]]))) return cvPick(sc[0][1], true);
+    tk.peek = true; tk.msg = alts[0] ? `I heard “${alts[0]}”. Which one did you mean? Tap it, or try again.` : 'I didn\'t catch that. Try again, or tap a line.'; chatView(tk.id); };
+  r.onerror = e => { if (tk !== me) return; tk.msg = e.error === 'not-allowed' ? 'The microphone is blocked. Say it out loud and tap your line.' : 'I didn\'t catch that. Try again.'; if (e.error === 'not-allowed') tk.peek = true; chatView(tk.id); };
+  r.start();
+}
+let dy = null;
+const dayIdx = () => CV.day.length ? Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5) % CV.day.length : 0;
+function dayView() {
+  if (!CV.day.length) return go('speak');
+  studying = true;
+  if (!dy) dy = {i: dayIdx(), text: '', live: ''};
+  const p = CV.day[dy.i], SR = SRec(), keys = p.k.filter(t => t.length > 1), said = hzOnly(dy.text + dy.live), used = keys.filter(t => said.includes(t[0]));
+  const typing = dy.typing || !SR, chars = hzOnly(dy.text).length;
+  app.innerHTML = `<div class="tones day">${spTabs('day')}
+   <div class="lnav"><button class="icon" id="dyprev" aria-label="Previous prompt">${ico.back}</button><span>${dy.i === dayIdx() ? 'Today\'s prompt' : `Prompt ${dy.i + 1} of ${CV.day.length}`} · Level ${p.lv}</span><button class="icon" id="dynext" aria-label="Next prompt" style="transform:scaleX(-1)">${ico.back}</button></div>
+   <div class="rline dyq">${p.q.t.map(t => word(t)).join('')}</div>
+   <p class="ren" style="text-align:center">${esc(p.q.en)} <button class="icon" id="dyq" aria-label="Hear the question" style="vertical-align:middle">${ico.play}</button></p>
+   <p class="k">Answer out loud for 30 seconds or more, about your real day. Try to use:</p>
+   <div class="chips">${keys.map(t => word(t, used.includes(t) ? 'hit' : '')).join('')}</div>
+   <p class="k">Ways to start:</p><div class="starts">${p.h.map(h => `<div class="line">${h.map(t => word(t)).join('')}</div>`).join('')}</div>
+   ${typing ? '' : `<div class="rctl"><button class="listen ${dy.r ? 'ping' : ''}" id="dyrec" aria-label="${dy.r ? 'Stop' : 'Talk'}" style="width:84px;height:84px;background:${dy.r ? 'var(--t1)' : 'var(--brand)'};color:#fff">${dy.r ? ico.stop : ico.mic}</button></div>`}
+   ${typing ? `<textarea id="dytext" class="said" rows="4" placeholder="Say it out loud, then type what you said (a Chinese keyboard works best).">${esc(dy.text)}</textarea><div class="result" style="min-height:0"><button class="btn red" id="dydone">Check</button></div>`
+     : `<div class="said" id="dysaid">${esc(dy.text + dy.live) || (dy.r ? 'Listening… keep talking.' : 'Press the mic and talk. What you say appears here.')}</div>`}
+   ${dy.err ? `<p class="k" style="text-align:center">${esc(dy.err)}</p>` : ''}
+   ${dy.done ? `<div class="result" style="min-height:0"><div class="pyb">${chars} characters · ${used.length} of ${keys.length} key words</div><div class="verdict">${chars >= 40 ? 'Great, that\'s a real answer.' : chars >= 15 ? 'Good start. Next time add one more sentence.' : 'Short one. Read the model below, then try again.'}</div>${SR ? `<button class="btn ghost2" id="dyclear" style="margin-top:10px">Start over</button>` : ''}</div>` : ''}
+   ${dy.done || dy.model ? `<h3 class="mh">A model answer <button class="icon" id="dyall" aria-label="Play the model answer" style="vertical-align:middle">${ico.play}</button></h3>
+     <div class="chat">${p.m.map((x, i) => `<div class="bub"><button class="icon say" data-dym="${i}" aria-label="Play this line">${ico.play}</button><div class="line">${x.t.map(t => word(t)).join('')}</div><span class="en">${esc(x.en)}</span></div>`).join('')}</div>
+     <p class="note">Read it aloud, then answer again in your own words.</p>` : `<div class="result" style="min-height:0"><button class="btn ghost2" id="dymodel">Show a model answer</button></div>`}
+  </div>`;
+}
+function dyRec() {
+  if (dy.r) { dy.r.stop(); return; }
+  const SR = SRec(), r = new SR(); r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; hush();
+  dy.r = r; dy.live = ''; dy.err = '';
+  r.onresult = e => { let fin = '', live = ''; for (let i = e.resultIndex; i < e.results.length; i++) { const t = e.results[i][0].transcript; if (e.results[i].isFinal) fin += t; else live += t; }
+    dy.text += fin; dy.live = live; lastAct = Date.now(); const el = $('#dysaid'); if (el) el.textContent = dy.text + dy.live; };
+  r.onerror = e => { if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { dy.err = 'The microphone is blocked here, so type what you said instead.'; dy.typing = true; } };
+  r.onend = () => { if (dy.r !== r) return; dy.r = null; dy.text += dy.live; dy.live = ''; if (hzOnly(dy.text)) dyFinish(); else if (location.hash === '#day') dayView(); };
+  try { r.start(); } catch (e) { dy.r = null; dy.typing = true; }
+  dayView();
+}
+function dyFinish() {
+  dy.done = true; const n = hzOnly(dy.text).length;
+  if (n) { st.days ||= {}; const k = dk(new Date()), o = st.days[k]; st.days[k] = {i: dy.i, n: Math.max(n, o && o.i === dy.i ? o.n : 0)}; save(); }
+  if (location.hash === '#day') dayView();
 }
 
 /* ---------- review games ---------- */
@@ -932,9 +1041,9 @@ async function hskCard(el) {
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
-  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk') || h.startsWith('quiz') || h === 'library'))));
-  if (ls) ls.on = false; if (rec) rec.stop();
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h === 'speak') speak(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'speak' && (h.startsWith('chat') || h === 'day')) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk') || h.startsWith('quiz') || h === 'library'))));
+  if (ls) ls.on = false; if (rec) rec.stop(); if (dy?.r) { const r = dy.r; dy.r = null; r.abort?.(); dy.text += dy.live; dy.live = ''; } if (tk) tk.playing = false;
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 let libT = 0;
@@ -970,6 +1079,21 @@ document.addEventListener('click', e => {
   if (t.id === 'rppeek') { rp.peek = true; return talk(rp.id); }
   if (t.id === 'rphear') { const L = S.find(x => x.id === rp.id); return sayLine(rp.id, L.s.indexOf(L.s.filter(x => !x.task)[rp.i])); }
   if (t.id === 'rpnext') { if (rp.playing) { hush(); rp.playing = false; } rp.i++; rp.peek = false; return talk(rp.id); }
+  if (t.id === 'cvgo' || t.id === 'cvagain') { tk = {id: tk.id, log: [], node: null, said: 0, turns: 0}; return cvEnter('start'); }
+  if (t.id === 'cven') { st.cvEn = !st.cvEn; save(); return chatView(tk.id); }
+  if (t.id === 'cvmic') return cvListen();
+  if (t.id === 'cvpeek') { tk.peek = true; return chatView(tk.id); }
+  if (t.dataset.cvo) return cvPick(+t.dataset.cvo, false);
+  if (t.id === 'cvrep') { const n = CV.d.find(x => x.id === tk.id).n[tk.node]; return (async () => { for (const x of n.l) await sayC(x); })(); }
+  if (t.id === 'cvskip') { hush(); return; }
+  if (t.id === 'dyrec') return dyRec();
+  if (t.id === 'dyprev' || t.id === 'dynext') { dy = {i: (dy.i + (t.id === 'dynext' ? 1 : CV.day.length - 1)) % CV.day.length, text: '', live: '', typing: dy.typing}; return dayView(); }
+  if (t.id === 'dyq') return sayC(CV.day[dy.i].q);
+  if (t.id === 'dymodel') { dy.model = true; return dayView(); }
+  if (t.id === 'dydone') { dy.text = $('#dytext').value; return dyFinish(); }
+  if (t.id === 'dyclear') { dy.text = ''; dy.done = false; return dayView(); }
+  if (t.dataset.dym) return sayC(CV.day[dy.i].m[+t.dataset.dym]);
+  if (t.id === 'dyall') return (async () => { for (const x of CV.day[dy.i].m) { if (location.hash !== '#day') return; await sayC(x); } })();
   if (t.id === 'gx' || t.id === 'gok') return $('#guide').classList.remove('up');
   if (t.dataset.go) return go(t.dataset.go);
   if (t.dataset.story) return go('story-' + t.dataset.story);
