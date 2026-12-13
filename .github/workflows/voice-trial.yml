@@ -21,7 +21,7 @@ jobs:
         run: |
           grep -viE 'tensorrt|deepspeed|onnxruntime-gpu|^torch|^torchaudio|gradio|fastapi|uvicorn|grpcio|openai-whisper|lightning' /tmp/cv/requirements.txt > /tmp/req.txt
           pip install --extra-index-url https://download.pytorch.org/whl/cpu torch==2.3.1 torchaudio==2.3.1
-          pip install -r /tmp/req.txt onnxruntime openai-whisper lightning huggingface_hub
+          pip install -r /tmp/req.txt onnxruntime openai-whisper lightning huggingface_hub soundfile
       - run: python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/CosyVoice2-0.5B', local_dir='/tmp/model')"
       - run: python tools/voice_trial.py . /tmp/cv /tmp/model 1,2,3
       - name: Commit samples
