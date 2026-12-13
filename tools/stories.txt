@@ -25021,3 +25021,147 @@
 小月 说 ， 只要 好好 照顾 ， 春天 的 时候 应该 就 能 飞 了 。 | Xiaoyue said with good care it should be able to fly by spring.
 那 个 冬天 ， 小李 每天 下班 第一 件 事 ， 就是 去 看 小 鸟 。 | That winter, the first thing Xiao Li did after work each day was check on the bird.
 春天 来 了 ， 他 打开 窗户 ， 小 鸟 在 他 头 上 飞 了 一 圈 ， 然后 飞 向 了 远方 。 | When spring came he opened the window; the bird circled over his head once, then flew off into the distance.
+# 我 爱 我 家 | I love my family
+@ 1
+我 家 有 四 口 人 。 | There are four people in my family.
+爸爸 、 妈妈 、 妹妹 和 我 。 | Dad, Mom, my little sister and me.
+我 家 还 有 米米 。 | My family also has Mimi.
+米米 是 一 只 猫 。 | Mimi is a cat.
+我 爱 我 家 。 | I love my family.
+# 看 电视 | Watching TV
+@ 1
+晚上 ， 我们 看 电视 。 | In the evening we watch TV.
+爸爸 想 看 电影 。 | Dad wants to watch a movie.
+妹妹 想 看 小 猫 。 | My sister wants to watch kittens.
+米米 也 在 看 电视 。 | Mimi is watching TV too.
+米米 喜欢 看 鱼 。 | Mimi likes watching fish.
+# 我 的 生日 | My birthday
+@ 1
+今天 是 我 的 生日 。 | Today is my birthday.
+我 八 岁 了 。 | I'm eight years old.
+妈妈 给 我 做 了 很 多 菜 。 | Mom made me lots of dishes.
+朋友们 都 来 了 。 | My friends all came.
+我 很 高兴 。 | I'm very happy.
+# 学 汉语 | Learning Chinese
+@ 1
+我 在 学 汉语 。 | I'm learning Chinese.
+汉语 很 有意思 。 | Chinese is interesting.
+我 会 说 “ 你 好 ” 。 | I can say "hello".
+我 会 说 “ 谢谢 ” 。 | I can say "thank you".
+我 也 会 写 “ 人 ” 。 | I can also write 人.
+# 小月 的 医院 | Xiaoyue's clinic
+@ 1
+小月 是 医生 。 | Xiaoyue is a doctor.
+她 是 小 狗 小 猫 的 医生 。 | She is a doctor for puppies and kittens.
+她 的 医院 不 大 。 | Her clinic isn't big.
+每天 有 很 多 小 狗 来 。 | Lots of puppies come every day.
+小月 很 忙 。 | Xiaoyue is very busy.
+# 星期天 | Sunday
+@ 1
+今天 是 星期天 。 | Today is Sunday.
+爸爸 不 工作 。 | Dad isn't working.
+我 不 去 学校 。 | I'm not going to school.
+我们 去 看 奶奶 。 | We go to see Grandma.
+奶奶 做 了 饭 。 | Grandma made a meal.
+饭 很 好吃 ！ | The food is delicious!
+# 你 想 喝 什么 ？ | What do you want to drink?
+@ 1
+“ 你 想 喝 什么 ？ ” | "What do you want to drink?"
+“ 我 想 喝 茶 。 你 呢 ？ ” | "I want tea. And you?"
+“ 我 想 喝 水 。 ” | "I want water."
+“ 好 ， 一 杯 茶 ， 一 杯 水 。 ” | "Okay: one tea, one water."
+“ 谢谢 ！ ” | "Thanks!"
+# 安安 | Anan
+@ 1
+安安 是 一 只 狗 。 | Anan is a dog.
+它 很 大 ， 也 很 老 。 | It's big and also old.
+以前 它 没有 家 。 | It used to have no home.
+现在 它 在 小月 家 。 | Now it's at Xiaoyue's home.
+安安 很 高兴 。 | Anan is very happy.
+# 雨 | Rain
+@ 1
+下雨 了 。 | It's raining.
+我 没有 伞 。 | I don't have an umbrella.
+大明 有 伞 。 | Daming has an umbrella.
+我们 一起 回家 。 | We go home together.
+谢谢 你 ， 大明 ！ | Thank you, Daming!
+# 妈妈 的 菜 | Mom's food
+@ 1
+我 妈妈 做 菜 做 得 很 好 。 | My mom cooks very well.
+她 会 做 鱼 。 | She can make fish.
+她 也 会 做 面条 。 | She can also make noodles.
+我 最 喜欢 妈妈 的 面条 。 | I like Mom's noodles best.
+我 每天 都 想 吃 。 | I want to eat them every day.
+# 跑 丢 的 小 狗 | The runaway puppy
+@ 3
+星期六 下午 ， 邻居 家 的 小 狗 跑 丢 了 。 | On Saturday afternoon the neighbor's puppy ran away.
+邻居 的 孩子 哭 得 很 伤心 ， 大家 都 出去 帮 他们 找 。 | The neighbor's child cried hard, and everyone went out to help search.
+我们 在 公园 里 找 了 一 个 小时 ， 都 没有 找到 。 | We searched the park for an hour without finding it.
+天 快 黑 的 时候 ， 小 白 突然 往 一 个 地方 跑 去 。 | As it was getting dark, Xiaobai suddenly ran toward one spot.
+原来 小 狗 在 一 棵 树 下面 ， 正在 睡觉 呢 ！ | The puppy was under a tree, fast asleep!
+孩子 抱 着 小 狗 ， 终于 笑 了 。 | The child hugged the puppy and finally smiled.
+# 一 双 旧 鞋 | An old pair of shoes
+@ 3
+爷爷 有 一 双 很 旧 的 鞋 ， 已经 穿 了 十 年 了 。 | Grandpa has a very old pair of shoes he's worn for ten years.
+我 给 他 买 了 一 双 新 的 ， 可是 他 一直 不 穿 。 | I bought him a new pair, but he never wore them.
+我 问 他 为什么 ， 他 说 ： “ 旧 鞋 舒服 。 ” | I asked why, and he said: "Old shoes are comfortable."
+后来 ， 奶奶 告诉 我 ， 那 双 旧 鞋 是 我 爸爸 第一 次 赚钱 给 他 买 的 。 | Later Grandma told me the old shoes were the first thing my dad bought him with money he earned.
+我 明白 了 ， 有 的 东西 ， 新 的 不 一定 好 。 | I understood: with some things, new isn't always better.
+# 安娜 去 看 病 | Anna sees a doctor
+@ 3
+安娜 感冒 了 ， 决定 自己 去 医院 。 | Anna caught a cold and decided to go to the hospital herself.
+这 是 她 第一 次 在 中国 看 病 ， 有点儿 紧张 。 | It was her first time seeing a doctor in China, and she was a bit nervous.
+医院 里 人 很 多 ， 她 不 知道 先 去 哪儿 。 | The hospital was crowded and she didn't know where to go first.
+一 个 护士 看见 了 ， 带 她 去 挂号 ， 还 告诉 她 在 哪里 等 。 | A nurse saw and took her to register, and told her where to wait.
+医生 说话 很 慢 ， 安娜 都 听 懂 了 。 | The doctor spoke slowly and Anna understood everything.
+回家 以后 ， 她 觉得 自己 的 汉语 又 进步 了 。 | Back home, she felt her Chinese had improved again.
+# 一起 做 作业 | Doing homework together
+@ 3
+小 东 的 数学 不 好 ， 小 花 的 英语 不 好 。 | Xiaodong is bad at math, and Xiaohua is bad at English.
+老师 让 他们 每天 放学 以后 一起 学习 。 | The teacher had them study together after school every day.
+小 花 教 小 东 数学 ， 小 东 教 小 花 英语 。 | Xiaohua taught Xiaodong math, and Xiaodong taught Xiaohua English.
+刚 开始 ， 两 个 人 常常 吵 ， 觉得 对方 太 笨 。 | At first they often argued, each thinking the other was slow.
+可是 慢慢 地 ， 他们 学会 了 耐心 。 | But gradually they learned to be patient.
+期末 考试 ， 两 个 人 的 成绩 都 提高 了 很 多 。 | At the final exams, both their grades improved a lot.
+# 米米 和 雨 | Mimi and the rain
+@ 3
+外面 下 着 大 雨 ， 米米 坐 在 窗户 旁边 ， 一直 看 着 外面 。 | It was pouring outside; Mimi sat by the window watching.
+雨 打 在 窗户 上 ， 发出 很 大 的 声音 。 | The rain hit the window loudly.
+米米 用 爪子 碰 了 碰 窗户 ， 好像 想 抓住 雨 。 | Mimi touched the glass with a paw as if trying to catch the rain.
+小月 在 旁边 笑 ， 拿 手机 照 了 一 张 照片 。 | Xiaoyue laughed nearby and took a photo with her phone.
+米米 老 了 ， 可是 有 时候 还是 像 一 只 小 猫 。 | Mimi is old, but sometimes still acts like a kitten.
+# 新 工作 | A new job
+@ 3
+大明 换 了 一 个 新 工作 ， 公司 离 家 很 远 。 | Daming changed jobs, and the company is far from home.
+每天 早上 ， 他 要 坐 一 个 小时 的 地铁 。 | Every morning he takes an hour-long subway ride.
+刚 开始 ， 他 觉得 很 累 。 | At first he found it tiring.
+后来 ， 他 在 地铁 上 听 音乐 、 学 外语 。 | Later he listened to music and studied a foreign language on the subway.
+现在 ， 他 觉得 这 一 个 小时 一点儿 也 不 长 。 | Now he doesn't find the hour long at all.
+# 下雪 天 的 公园 | The park on a snowy day
+@ 3
+下 了 一 晚上 的 雪 ， 公园 变成 了 白色 的 世界 。 | After a night of snow, the park became a white world.
+很 多 孩子 在 那里 堆 雪人 、 打 雪仗 。 | Many kids were building snowmen and having snowball fights.
+小 白 年纪 大 了 ， 走 得 很 慢 ， 可是 看起来 很 开心 。 | Xiaobai, being old, walked slowly but looked happy.
+安安 第一 次 看见 这么 多 雪 ， 在 雪 里 跳 来 跳 去 。 | Anan saw so much snow for the first time and jumped all around.
+小月 想 ， 能 和 它们 一起 看 雪 ， 真 好 。 | Xiaoyue thought: how nice to watch the snow with them.
+# 奶奶 的 生日 | Grandma's birthday
+@ 3
+今天 是 奶奶 八十 岁 生日 ， 家里 来 了 很 多 人 。 | Today is Grandma's eightieth birthday, and many people came.
+有 的 人 是 从 很 远 的 城市 坐 飞机 来 的 。 | Some flew in from faraway cities.
+大家 坐 在 一起 ， 吃饭 、 聊天 ， 非常 热闹 。 | Everyone sat together eating and chatting; it was very lively.
+吃 蛋糕 的 时候 ， 奶奶 说 ： “ 我 最 大 的 礼物 ， 就是 你们 都 来 了 。 ” | When eating cake Grandma said: "My greatest gift is that you all came."
+我 看见 奶奶 的 眼睛 有点儿 红 。 | I saw Grandma's eyes were a little red.
+# 找 工作 | Looking for a job
+@ 3
+小星 大学 快 毕业 了 ， 开始 找 工作 。 | Xiaoxing was about to graduate and began job hunting.
+他 去 了 很 多 公司 面试 ， 可是 都 没有 成功 。 | He interviewed at many companies without success.
+他 有点儿 难过 ， 觉得 自己 不 够 好 。 | He was a bit sad and felt he wasn't good enough.
+爸爸 说 ： “ 每 一 次 面试 ， 都 是 一 次 练习 。 ” | Dad said: "Every interview is practice."
+第十 次 面试 ， 他 终于 得到 了 工作 。 | At his tenth interview he finally got a job.
+# 一 个 小 礼物 | A small gift
+@ 3
+小 雨 的 同桌 今天 不 高兴 ， 一直 不 说话 。 | Xiaoyu's deskmate was unhappy today and kept silent.
+小 雨 不 知道 发生 了 什么 ， 也 不好意思 问 。 | Xiaoyu didn't know what had happened and felt awkward asking.
+她 在 一 张 小 纸 上 画 了 一 个 笑脸 ， 放 在 同桌 的 书 上 。 | She drew a smiley face on a slip of paper and put it on her deskmate's book.
+同桌 看 了 ， 终于 笑 了 。 | Her deskmate looked and finally smiled.
+放学 的 时候 ， 同桌 说 ： “ 谢谢 你 ， 我 今天 好 多 了 。 ” | After school the deskmate said: "Thank you, I feel much better today."
