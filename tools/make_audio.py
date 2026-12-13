@@ -30,10 +30,23 @@ def make(text, voice, path, speed):
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/x.wav', '-ac', '1', '-b:a', '48k', path], check=True)
 idx = {'voices': V, 's': [], 'w': [], 't': [], 'c': []}
 words = {}
+# units are dialogues: each speaker gets their own voice and the "Name：" label isn't read out
+FEMALE = {'米米', '小月', '女人', '服务员', '银行', '妈妈', '奶奶', '阿姨', '护士', '女孩儿'}
+def speaker(x): return x['t'][0][0] if len(x['t']) > 1 and x['t'][1][0] == '：' else None
+def spoken(x): return ''.join(t[0] for t in (x['t'][2:] if speaker(x) else x['t']) if t[0] not in '“”‘’')
 for s in S:
     v = V[(s['id'] - 1) % 2]  # stories alternate a woman's and a man's voice
+    cast, nf, nm = {}, 0, 0
+    if s.get('kind') == 'unit':
+        for x in s['s']:
+            w = speaker(x)
+            if w and w not in cast:
+                if w in FEMALE: cast[w] = [V[0], V[2]][nf % 2]; nf += 1
+                else: cast[w] = [V[1], V[3]][nm % 2]; nm += 1
     for i, x in enumerate(s['s']):
-        make(''.join(t[0] for t in x['t']), v, f'{out}/s/{s["id"]}-{i}.mp3', .9)
+        w = speaker(x)
+        if w in cast: make(spoken(x), cast[w], f'{out}/s/{s["id"]}-{i}.mp3', .9)
+        else: make(''.join(t[0] for t in x['t']), v, f'{out}/s/{s["id"]}-{i}.mp3', .9)
         idx['s'].append(f'{s["id"]}-{i}')
         for t in x['t']:
             if len(t) > 1: words[t[0]] = 1
