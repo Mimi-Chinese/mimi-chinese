@@ -1,0 +1,517 @@
+# Branching spoken dialogues and daily speaking prompts. Built by tools/build_convos.py into convos.js.
+# Dialogue:  = id | lv | partner | 标题 | English title | setting (shown before you start)
+#   [node] starts a node; plain lines are the partner's (words split by spaces | English);
+#   "> line | English -> node" is something you can say. A node with no ">" ends the talk.
+#   Ids are audio keys' owners: append only.
+# Daily prompt:  @ id | lv | prompt | English
+#   + key words   ~ sentence starters (| separated)   m model sentence | English
+
+= 1 | 1 | 服务员 | 咖啡店 | At the café | You walk into a café. The server greets you.
+[start]
+你好 ！ 你 想 喝 什么 ？ | Hi! What would you like to drink?
+> 我 想 喝 咖啡 。 | I'd like a coffee. -> coffee
+> 我 想 喝 茶 。 | I'd like some tea. -> tea
+> 有 没有 果汁 ？ | Do you have juice? -> juice
+[coffee]
+好 的 。 你 要 热 的 还是 冰 的 ？ | Sure. Hot or iced?
+> 热 的 ， 谢谢 。 | Hot, thanks. -> size
+> 冰 的 。 | Iced. -> size
+[tea]
+我们 有 绿茶 和 红茶 。 你 要 哪 一 种 ？ | We have green tea and black tea. Which one?
+> 绿茶 ， 谢谢 。 | Green tea, thanks. -> size
+> 红茶 。 | Black tea. -> size
+[juice]
+对不起 ， 今天 没有 果汁 。 你 喝 茶 吗 ？ | Sorry, no juice today. Would you like tea?
+> 好 ， 那 我 喝 茶 。 | OK, then I'll have tea. -> tea
+> 不 用 了 ， 我 要 一 杯 水 。 | No thanks, I'll have a glass of water. -> water
+[size]
+要 大 杯 还是 小 杯 ？ | Large or small?
+> 大 杯 。 | Large. -> pay
+> 小 杯 就 好 。 | A small one is fine. -> pay
+[water]
+好 的 ， 水 不 要 钱 。 还 要 别的 吗 ？ | Sure, water is free. Anything else?
+> 不 要 了 ， 谢谢 ！ | No, thank you! -> bye
+[pay]
+一共 三十 块 。 你 在 这儿 喝 还是 带走 ？ | That's 30 kuai. For here or to go?
+> 在 这儿 喝 。 | For here. -> here
+> 带走 。 | To go. -> bye
+[here]
+好 的 ， 请 坐 。 马上 就 来 。 | OK, have a seat. It'll be right out.
+[bye]
+好 的 ， 请 等 一下 。 谢谢 ， 再见 ！ | OK, one moment please. Thanks, goodbye!
+
+= 2 | 1 | 小月 | 认识新朋友 | Meeting someone new | At a language exchange, Xiaoyue comes over to say hi.
+[start]
+你好 ！ 我 叫 小月 。 你 叫 什么 名字 ？ | Hi! I'm Xiaoyue. What's your name?
+> 你好 ， 我 叫 安娜 。 | Hi, I'm Anna. -> from
+> 很 高兴 认识 你 ！ | Nice to meet you! -> from
+[from]
+你 是 哪 国 人 ？ | Where are you from?
+> 我 是 美国 人 。 | I'm American. -> learn
+> 我 是 英国 人 。 | I'm British. -> learn
+> 我 是 加拿大 人 。 | I'm Canadian. -> learn
+[learn]
+你 的 中文 很 好 ！ 你 学 了 多 长 时间 ？ | Your Chinese is good! How long have you studied?
+> 我 学 了 半 年 。 | Half a year. -> hard
+> 我 刚 开始 学 。 | I just started. -> hard
+> 哪里 哪里 ， 我 说 得 不 好 。 | Oh no, I don't speak well. -> modest
+[modest]
+你 太 客气 了 ！ | You're too modest!
+你 觉得 中文 难 吗 ？ | Do you find Chinese hard?
+> 很 难 ， 但是 很 有意思 。 | Hard, but very interesting. -> food
+> 声调 很 难 。 | The tones are hard. -> tones
+[hard]
+你 觉得 中文 难 吗 ？ | Do you find Chinese hard?
+> 很 难 ， 但是 很 有意思 。 | Hard, but very interesting. -> food
+> 汉字 很 难 。 | Characters are hard. -> hanzi
+> 声调 很 难 。 | The tones are hard. -> tones
+[hanzi]
+是 啊 ， 汉字 很 多 。 你 每 天 学 几 个 ？ | Yes, there are lots. How many do you learn a day?
+> 我 每 天 学 五 个 。 | Five a day. -> wechat
+> 我 每 天 看 中文 故事 。 | I read Chinese stories every day. -> wechat
+[tones]
+没 关系 ， 多 听 多 说 就 好 了 。 | Don't worry, listen and speak a lot and it'll come.
+> 你 可以 帮 我 练习 吗 ？ | Can you help me practise? -> wechat
+[food]
+对 ！ 你 喜欢 中国 菜 吗 ？ | Right! Do you like Chinese food?
+> 喜欢 ！ 我 最 喜欢 饺子 。 | Yes! I love dumplings most. -> wechat
+> 喜欢 ， 但是 我 不 太 能 吃 辣 。 | Yes, but I can't eat very spicy food. -> wechat
+[wechat]
+我们 加 个 微信 吧 ！ 以后 一起 练习 中文 。 | Let's add each other on WeChat! We can practise together.
+> 好 啊 ！ 这 是 我 的 微信 。 | Sure! Here's my WeChat. -> end
+> 好 ， 我 扫 你 吧 。 | OK, I'll scan yours. -> end
+[end]
+太 好 了 ！ 下次 见 ！ | Great! See you next time!
+
+= 3 | 2 | 路人 | 问路 | Asking the way | You're lost on a street. A friendly passer-by stops.
+[start]
+你好 ！ 你 需要 帮忙 吗 ？ | Hi! Do you need help?
+> 请问 ， 地铁站 在 哪儿 ？ | Excuse me, where's the subway station? -> metro
+> 请问 ， 附近 有 超市 吗 ？ | Excuse me, is there a supermarket nearby? -> shop
+> 我 找 不 到 我 的 酒店 。 | I can't find my hotel. -> hotel
+[metro]
+地铁站 不 远 。 一直 往 前 走 ， 到 路口 往 左 拐 。 | It's not far. Go straight, then turn left at the crossing.
+> 要 走 多 长 时间 ？ | How long is the walk? -> time
+> 往 左 拐 ， 对 吗 ？ | Turn left, right? -> confirm
+[shop]
+有 ， 在 银行 旁边 。 你 看 ， 就 在 那儿 。 | Yes, next to the bank. Look, it's right there.
+> 太 好 了 ， 谢谢 你 ！ | Great, thank you! -> bye
+> 超市 几 点 关门 ？ | What time does it close? -> close
+[hotel]
+你 的 酒店 叫 什么 名字 ？ | What's your hotel called?
+> 叫 长城 酒店 。 | The Great Wall Hotel. -> far
+> 我 忘 了 ， 但是 我 有 地址 。 | I forgot, but I have the address. -> addr
+[time]
+大概 五 分钟 ， 很 近 。 | About five minutes. It's close.
+> 谢谢 ！ | Thanks! -> bye
+[confirm]
+对 ， 往 左 。 然后 你 就 能 看见 了 。 | Yes, left. Then you'll see it.
+> 明白 了 ， 谢谢 ！ | Got it, thanks! -> bye
+[close]
+晚上 十 点 。 现在 还 开 着 。 | 10 p.m. It's still open now.
+> 好 的 ， 谢谢 ！ | OK, thanks! -> bye
+[far]
+长城 酒店 有点儿 远 。 你 可以 打车 去 。 | That's a bit far. You can take a taxi.
+> 打车 要 多少 钱 ？ | How much is a taxi? -> taxi
+> 我 可以 坐 公交车 吗 ？ | Can I take the bus? -> bus
+[addr]
+给 我 看看 。 哦 ， 就 在 这 条 路 上 ， 走 两 分钟 就 到 。 | Let me see. Oh, it's on this street, two minutes' walk.
+> 真 的 吗 ？ 太 好 了 ！ | Really? Great! -> bye
+[taxi]
+大概 二十 块 。 路口 就 有 出租车 。 | About 20 kuai. There are taxis at the crossing.
+> 好 ， 谢谢 你 的 帮助 ！ | OK, thanks for your help! -> bye
+[bus]
+可以 ， 坐 三 路 ， 坐 四 站 就 到 了 。 | Sure, take the number 3, it's four stops.
+> 谢谢 ， 你 真 好 ！ | Thanks, you're so kind! -> bye
+[bye]
+不 客气 ！ 祝 你 玩儿 得 开心 ！ | You're welcome! Have fun!
+
+= 4 | 2 | 服务员 | 饭馆点菜 | Ordering dinner | You walk into a small restaurant for dinner.
+[start]
+欢迎 光临 ！ 几 位 ？ | Welcome! How many?
+> 一 个 人 。 | Just one. -> menu
+> 两 个 人 。 | Two. -> menu
+[menu]
+这边 请 。 这 是 菜单 。 想 吃 什么 ？ | This way please. Here's the menu. What would you like?
+> 有 什么 好吃 的 ？ | What's good? -> rec
+> 我 要 一 个 宫保鸡丁 。 | I'll have kung pao chicken. -> spicy
+> 我 不 吃 肉 。 有 没有 素菜 ？ | I don't eat meat. Any vegetable dishes? -> veg
+[rec]
+我们 的 宫保鸡丁 和 饺子 都 很 好吃 。 | Our kung pao chicken and dumplings are both great.
+> 那 我 要 饺子 。 | Then I'll have dumplings. -> drink
+> 那 我 要 宫保鸡丁 。 | Then the kung pao chicken. -> spicy
+[spicy]
+宫保鸡丁 有点儿 辣 ， 可以 吗 ？ | It's a little spicy. Is that OK?
+> 没 问题 ， 我 喜欢 辣 的 。 | No problem, I like spicy food. -> drink
+> 可以 少 放 一点儿 辣 吗 ？ | Can you make it less spicy? -> drink
+[veg]
+有 ， 我们 有 西红柿 炒 鸡蛋 ， 还有 青菜 。 | Yes, we have tomato and egg, and greens.
+> 我 要 西红柿 炒 鸡蛋 。 | I'll have the tomato and egg. -> drink
+> 来 一 个 青菜 吧 。 | Greens, please. -> drink
+[drink]
+好 的 。 喝 点儿 什么 ？ | OK. Anything to drink?
+> 一 瓶 啤酒 。 | A bottle of beer. -> wait
+> 一 杯 热水 就 行 。 | Just a glass of hot water. -> wait
+[wait]
+好 ， 请 等 一下 。 | OK, one moment please.
+> 谢谢 ！ | Thanks! -> food
+[food]
+菜 来 了 ， 请 慢 用 ！ | Here's your food, enjoy!
+> 可以 再 来 一 碗 米饭 吗 ？ | Could I have a bowl of rice too? -> rice
+> 谢谢 ， 看 起来 很 好吃 ！ | Thanks, it looks delicious! -> full
+[rice]
+当然 可以 ， 马上 来 。 | Of course, right away.
+> 谢谢 ！ | Thanks! -> full
+[full]
+吃 得 怎么样 ？ | How was everything?
+> 很 好吃 ！ 买单 吧 。 | Delicious! The bill, please. -> pay
+> 太 饱 了 ！ 可以 买单 吗 ？ | I'm so full! Can I pay? -> pay
+[pay]
+一共 八十六 块 。 微信 还是 支付宝 ？ | That's 86 kuai. WeChat or Alipay?
+> 微信 。 | WeChat. -> scan
+> 我 可以 用 现金 吗 ？ | Can I pay cash? -> cash
+[scan]
+好 的 ， 扫 这里 。 谢谢 ， 欢迎 下次 再 来 ！ | OK, scan here. Thanks, come again!
+[cash]
+可以 。 找 你 十四 块 。 欢迎 下次 再 来 ！ | Sure. Here's 14 change. Come again!
+
+= 5 | 2 | 店员 | 买衣服 | Buying clothes | You're in a clothes shop. The assistant walks over.
+[start]
+你好 ， 想 买 点儿 什么 ？ | Hi, looking for anything?
+> 我 想 买 一 件 衣服 。 | I'd like to buy a top. -> color
+> 我 只是 看看 。 | I'm just looking. -> look
+[look]
+好 的 ， 慢慢 看 。 有 问题 叫 我 。 | Sure, take your time. Call me if you need anything.
+> 这 件 衣服 多少 钱 ？ | How much is this one? -> price
+> 好 的 ， 谢谢 。 | OK, thanks. -> endlook
+[color]
+你 喜欢 什么 颜色 ？ | What colour do you like?
+> 我 喜欢 蓝色 。 | I like blue. -> size
+> 黑色 的 。 | Black. -> size
+[size]
+你 穿 多 大 的 ？ | What size do you wear?
+> 中 号 。 | Medium. -> try
+> 我 不 知道 ， 可以 试试 吗 ？ | I don't know. Can I try it on? -> try
+[try]
+可以 ， 那边 可以 试 。 | Sure, you can try it over there.
+> 好 ， 我 试 一下 。 | OK, I'll try it. -> fit
+[fit]
+怎么样 ？ 合适 吗 ？ | How is it? Does it fit?
+> 很 合适 ， 多少 钱 ？ | It fits well. How much? -> price
+> 有点儿 小 ， 有 大 一点儿 的 吗 ？ | A bit small. Do you have a bigger one? -> bigger
+[bigger]
+有 ， 给 你 。 这 件 是 大 号 。 | Yes, here. This one's a large.
+> 这 件 正好 。 多少 钱 ？ | This one's just right. How much? -> price
+[price]
+三百 块 。 | 300 kuai.
+> 太 贵 了 ！ 便宜 一点儿 吧 。 | Too expensive! A bit cheaper? -> bargain
+> 好 ， 我 买 了 。 | OK, I'll take it. -> buy
+[bargain]
+那 二百五十 块 ， 怎么样 ？ | 250 then, how's that?
+> 二百 块 行 吗 ？ | How about 200? -> low
+> 好 吧 ， 我 买 了 。 | OK, I'll take it. -> buy
+[low]
+不 行 ， 二百五十 是 最 低 了 。 | No, 250 is the lowest.
+> 好 吧 ， 我 买 了 。 | Fine, I'll take it. -> buy
+> 那 我 不 要 了 ， 谢谢 。 | Then I'll leave it, thanks. -> leave
+[buy]
+好 的 ， 我 帮 你 包 起来 。 谢谢 ！ | Great, I'll wrap it for you. Thanks!
+[leave]
+没 关系 ， 欢迎 再 来 ！ | No problem, come again!
+[endlook]
+不 客气 ！ | You're welcome!
+
+= 6 | 2 | 小星 | 约朋友 | Making weekend plans | You call your friend Xiaoxing.
+[start]
+喂 ？ 你好 ！ | Hello?
+> 喂 ， 小星 ， 是 我 。 | Hi Xiaoxing, it's me. -> plan
+[plan]
+是 你 啊 ！ 有 什么 事 吗 ？ | Oh, it's you! What's up?
+> 周末 你 有 空 吗 ？ | Are you free this weekend? -> free
+> 你 想 不 想 去 看 电影 ？ | Do you want to see a film? -> movie
+[free]
+星期六 有 事 ， 星期天 有 空 。 怎么 了 ？ | Busy Saturday, free Sunday. Why?
+> 我们 去 爬山 吧 ！ | Let's go hiking! -> hike
+> 我们 一起 去 看 电影 吧 。 | Let's go see a film. -> movie
+[movie]
+好 啊 ！ 看 什么 电影 ？ | Sure! Which film?
+> 看 新 的 中国 电影 。 | The new Chinese film. -> when
+> 你 想 看 什么 ？ | What do you want to see? -> pick
+[pick]
+我 想 看 那个 新 的 动画片 。 | I want to see that new cartoon.
+> 好 ， 就 看 那个 。 | OK, let's see that. -> when
+[hike]
+爬山 ？ 天气 预报 说 星期天 下雨 。 | Hiking? The forecast says rain on Sunday.
+> 那 我们 去 看 电影 吧 。 | Then let's see a film. -> movie
+> 那 下 个 周末 吧 。 | Next weekend then. -> next
+[next]
+好 ， 下 个 周末 去 ！ 到 时候 再 联系 。 | OK, next weekend! Let's talk then.
+[when]
+几 点 见 ？ 在 哪儿 见 ？ | What time, and where?
+> 下午 两 点 ， 在 电影院 门口 。 | 2 p.m., at the cinema entrance. -> ok
+> 晚上 七 点 ， 在 地铁站 见 。 | 7 p.m., at the subway station. -> ok
+[ok]
+好 ， 不 见 不 散 ！ | OK, see you there, don't be late!
+
+= 7 | 2 | 司机 | 坐出租车 | Taking a taxi | You get into a taxi.
+[start]
+你好 ， 去 哪儿 ？ | Hi, where to?
+> 去 火车站 。 | The train station. -> rush
+> 去 机场 ， 谢谢 。 | The airport, please. -> airport
+[rush]
+好 。 你 赶 时间 吗 ？ | OK. Are you in a hurry?
+> 对 ， 我 的 火车 四 点 开 。 | Yes, my train leaves at four. -> fast
+> 不 着急 ， 慢慢 开 。 | No rush, drive slowly. -> chat
+[fast]
+现在 路上 车 很 多 ， 我 走 小 路 吧 。 | Traffic's heavy now. I'll take the back streets.
+> 好 ， 谢谢 你 ！ | Great, thank you! -> arrive
+[airport]
+去 机场 要 一 个 小时 。 你 去 哪儿 ？ | It's an hour to the airport. Where are you flying?
+> 我 回 国 。 | I'm going home. -> chat
+> 我 去 上海 出差 。 | I'm going to Shanghai for work. -> chat
+[chat]
+你 的 中文 说 得 不错 ！ 你 在 中国 住 了 多 久 了 ？ | Your Chinese is good! How long have you lived in China?
+> 两 年 了 。 | Two years. -> arrive
+> 我 是 来 旅游 的 。 | I'm here as a tourist. -> arrive
+[arrive]
+到 了 。 一共 四十五 块 。 | Here we are. 45 kuai.
+> 给 你 五十 ， 不 用 找 了 。 | Here's 50, keep the change. -> end
+> 可以 给 我 发票 吗 ？ | Can I have a receipt? -> receipt
+[end]
+谢谢 ！ 一路 顺风 ！ | Thanks! Have a good trip!
+[receipt]
+可以 ， 给 你 。 一路 顺风 ！ | Sure, here. Have a good trip!
+
+= 8 | 3 | 医生 | 看医生 | At the doctor's | You're not feeling well and see a doctor.
+[start]
+你好 ， 哪儿 不 舒服 ？ | Hello, what's wrong?
+> 我 头疼 ， 还 发烧 。 | I have a headache and a fever. -> fever
+> 我 肚子 疼 。 | My stomach hurts. -> belly
+> 我 咳嗽 得 很 厉害 。 | I'm coughing a lot. -> cough
+[fever]
+多少 度 ？ 什么 时候 开始 的 ？ | How high? When did it start?
+> 三十八 度 ， 昨天 晚上 开始 的 。 | 38 degrees, since last night. -> exam
+> 我 没 量 ， 今天 早上 开始 的 。 | I didn't measure. It started this morning. -> exam
+[belly]
+你 昨天 吃 了 什么 ？ | What did you eat yesterday?
+> 我 吃 了 很 多 冰 的 东西 。 | I had a lot of cold things. -> exam
+> 我 在 外面 吃 了 烧烤 。 | I had barbecue outside. -> exam
+[cough]
+咳嗽 几 天 了 ？ | How many days have you been coughing?
+> 三 天 了 。 | Three days. -> exam
+> 一 个 多 星期 了 。 | Over a week. -> long
+[long]
+时间 有点儿 长 了 。 你 抽烟 吗 ？ | That's a while. Do you smoke?
+> 不 抽 。 | No. -> exam
+> 抽 ， 一 天 半 包 。 | Yes, half a pack a day. -> smoke
+[smoke]
+最好 少 抽 一点儿 。 | You'd better smoke less.
+> 好 的 ， 我 试试 。 | OK, I'll try. -> exam
+[exam]
+我 给 你 检查 一下 。 问题 不 大 ， 别 担心 。 | Let me examine you. It's nothing serious, don't worry.
+> 要 吃 药 吗 ？ | Do I need medicine? -> med
+> 我 明天 能 上班 吗 ？ | Can I go to work tomorrow? -> work
+[med]
+要 。 这 个 药 一 天 三 次 ， 饭 后 吃 。 | Yes. Take this three times a day, after meals.
+> 好 的 ， 我 记住 了 。 | OK, got it. -> rest
+> 要 吃 几 天 ？ | For how many days? -> days
+[days]
+先 吃 三 天 。 不 好 的话 再 来 。 | Three days first. Come back if it's not better.
+> 好 ， 谢谢 医生 ！ | OK, thank you, doctor! -> rest
+[work]
+最好 在 家 休息 两 天 ， 多 喝 水 。 | Better rest at home for two days and drink lots of water.
+> 好 的 ， 那 我 请 两 天 假 。 | OK, I'll take two days off. -> rest
+[rest]
+多 休息 ， 早 点儿 睡觉 。 祝 你 早日 康复 ！ | Rest a lot and go to bed early. Get well soon!
+
+@ 1 | 1 | 你 今天 吃 了 什么 ？ | What did you eat today?
++ 早饭 午饭 晚饭 吃 喝
+~ 早上 我 吃 了 …… | 中午 …… | 晚上 ……
+m 早上 我 吃 了 面包 ， 喝 了 一 杯 咖啡 。 | This morning I had bread and a coffee.
+m 中午 我 和 同事 一起 吃 了 米饭 。 | At lunch I had rice with a colleague.
+m 晚上 我 自己 做 了 面条 。 | In the evening I made noodles myself.
+m 今天 吃 得 很 好 ！ | I ate well today!
+
+@ 2 | 1 | 你 今天 几 点 起床 ？ | What time did you get up today?
++ 起床 睡觉 早上 点
+~ 我 今天 …… 点 起床 。 | 我 昨天 晚上 ……
+m 我 今天 七 点 起床 。 | I got up at seven today.
+m 我 昨天 晚上 十一 点 睡觉 ， 所以 有点儿 累 。 | I went to bed at eleven last night, so I'm a bit tired.
+m 起床 以后 我 喝 了 一 杯 水 。 | After getting up I drank a glass of water.
+m 明天 我 想 早 点儿 睡 。 | Tomorrow I want to sleep earlier.
+
+@ 3 | 1 | 今天 天气 怎么样 ？ | What's the weather like today?
++ 天气 冷 热 下雨 太阳
+~ 今天 天气 …… | 我 ……
+m 今天 天气 很 好 ， 有 太阳 。 | The weather is nice today, it's sunny.
+m 不 冷 也 不 热 。 | Not cold and not hot.
+m 我 下午 出去 走 了 走 。 | I went out for a walk in the afternoon.
+m 我 很 喜欢 这样 的 天气 。 | I really like weather like this.
+
+@ 4 | 1 | 你 今天 喝 了 什么 ？ | What did you drink today?
++ 水 茶 咖啡 杯
+~ 今天 我 喝 了 …… | 下午 ……
+m 今天 我 喝 了 两 杯 咖啡 。 | Today I had two coffees.
+m 下午 我 喝 了 一 杯 茶 。 | In the afternoon I had a cup of tea.
+m 我 还 喝 了 很 多 水 。 | I also drank a lot of water.
+m 晚上 我 不 喝 咖啡 。 | I don't drink coffee in the evening.
+
+@ 5 | 1 | 你 的 家人 今天 怎么样 ？ | How is your family today?
++ 爸爸 妈妈 打电话 想
+~ 今天 我 给 …… 打 了 电话 。 | 他们 ……
+m 今天 我 给 妈妈 打 了 电话 。 | Today I called my mum.
+m 她 很 好 ， 爸爸 也 很 好 。 | She's well, and so is Dad.
+m 他们 今天 去 公园 了 。 | They went to the park today.
+m 我 很 想 他们 。 | I miss them a lot.
+
+@ 6 | 2 | 你 今天 做 了 什么 ？ | What did you do today?
++ 上午 下午 晚上 然后
+~ 上午 我 …… | 下午 …… | 然后 ……
+m 上午 我 在 家 工作 。 | In the morning I worked from home.
+m 下午 我 去 超市 买 了 东西 。 | In the afternoon I went shopping at the supermarket.
+m 然后 我 学 了 一 个 小时 中文 。 | Then I studied Chinese for an hour.
+m 晚上 我 看 了 一 个 电影 。 | In the evening I watched a film.
+
+@ 7 | 2 | 今天 你 见 了 谁 ？ | Who did you see today?
++ 朋友 同事 见面 聊天
+~ 今天 我 见 了 …… | 我们 ……
+m 今天 我 见 了 一 个 老 朋友 。 | Today I saw an old friend.
+m 我们 在 咖啡店 聊 了 两 个 小时 。 | We chatted for two hours in a café.
+m 她 最近 换 了 工作 ， 很 忙 。 | She changed jobs recently and is very busy.
+m 我们 说 好 下 个 月 再 见 。 | We agreed to meet again next month.
+
+@ 8 | 2 | 你 今天 累 不 累 ？ 为什么 ？ | Are you tired today? Why?
++ 累 因为 所以 休息
+~ 今天 我 …… | 因为 …… | 所以 ……
+m 今天 我 有点儿 累 。 | I'm a bit tired today.
+m 因为 我 昨天 睡 得 很 晚 。 | Because I went to bed late yesterday.
+m 而且 今天 工作 很 多 。 | And there was a lot of work today.
+m 所以 今天 晚上 我 要 早 点儿 休息 。 | So tonight I'll rest early.
+
+@ 9 | 2 | 你 今天 学 了 什么 新 的 中文 ？ | What new Chinese did you learn today?
++ 学 词 故事 记住
+~ 今天 我 读 了 …… | 我 学 了 ……
+m 今天 我 读 了 两 个 中文 故事 。 | Today I read two Chinese stories.
+m 我 学 了 五 个 新 词 。 | I learned five new words.
+m 我 记住 了 “ 着急 ” 和 “ 担心 ” 。 | I remembered "zháojí" and "dānxīn".
+m 明天 我 想 复习 一下 。 | Tomorrow I want to review them.
+
+@ 10 | 2 | 你 今天 是 怎么 出门 的 ？ | How did you get around today?
++ 坐 地铁 公交车 走路 开车
+~ 今天 我 坐 …… | 下班 以后 ……
+m 今天 我 坐 地铁 去 上班 。 | Today I took the subway to work.
+m 地铁 上 人 很 多 。 | The subway was crowded.
+m 下班 以后 我 走路 回家 ， 走 了 二十 分钟 。 | After work I walked home, twenty minutes.
+m 走路 很 舒服 。 | Walking felt good.
+
+@ 11 | 2 | 你 今天 买 了 什么 ？ | What did you buy today?
++ 买 钱 便宜 贵
+~ 今天 我 去 …… 买 了 …… | 一共 ……
+m 今天 我 去 超市 买 了 水果 和 牛奶 。 | Today I bought fruit and milk at the supermarket.
+m 苹果 很 便宜 。 | The apples were cheap.
+m 我 还 买 了 一 本 书 ， 有点儿 贵 。 | I also bought a book, a bit expensive.
+m 一共 花 了 一百 多 块 。 | I spent a little over 100 kuai in all.
+
+@ 12 | 2 | 今天 最 高兴 的 事 是 什么 ？ | What was the best part of today?
++ 高兴 因为 最
+~ 今天 最 高兴 的 事 是 …… | 因为 ……
+m 今天 最 高兴 的 事 是 朋友 给 我 打 电话 。 | The best part of today was a call from a friend.
+m 我们 很 久 没 见面 了 。 | We haven't seen each other for ages.
+m 她 下 个 月 来 看 我 。 | She's coming to visit next month.
+m 我 很 高兴 ！ | I'm so happy!
+
+@ 13 | 2 | 你 今天 运动 了 吗 ？ | Did you exercise today?
++ 运动 跑步 游泳 分钟
+~ 今天 我 …… | 明天 我 想 ……
+m 今天 我 运动 了 。 | I exercised today.
+m 早上 我 跑 了 三十 分钟 。 | I ran for thirty minutes this morning.
+m 跑 完 以后 我 觉得 很 舒服 。 | After the run I felt great.
+m 明天 我 想 去 游泳 。 | Tomorrow I want to go swimming.
+
+@ 14 | 2 | 你 今天 忙 吗 ？ | Were you busy today?
++ 忙 工作 开会 下班
+~ 今天 …… 很 忙 。 | 上午 …… | 下午 ……
+m 今天 工作 很 忙 。 | Work was busy today.
+m 上午 我 开 了 两 个 会 。 | I had two meetings in the morning.
+m 下午 我 写 了 很 多 邮件 。 | In the afternoon I wrote lots of emails.
+m 我 六 点 才 下班 。 | I only finished work at six.
+
+@ 15 | 3 | 今天 有 什么 不 顺利 的 事 吗 ？ | Did anything go wrong today?
++ 本来 可是 结果 还好
+~ 今天 我 本来 想 …… | 可是 …… | 结果 ……
+m 今天 早上 我 本来 想 早 点儿 出门 。 | This morning I meant to leave early.
+m 可是 我 找 不 到 钥匙 了 。 | But I couldn't find my keys.
+m 结果 我 迟到 了 十 分钟 。 | So I was ten minutes late.
+m 还好 老板 没 说 什么 。 | Luckily my boss didn't say anything.
+
+@ 16 | 3 | 说说 你 的 晚上 。 | Tell me about your evening.
++ 回家 做饭 洗澡 以后
+~ 下班 以后 我 先 …… | 然后 …… | …… 以后 我 就 睡觉 了 。
+m 下班 以后 我 先 回家 做饭 。 | After work I went home and cooked.
+m 吃 完 饭 我 洗 了 碗 。 | After dinner I washed the dishes.
+m 然后 我 看 了 一会儿 书 。 | Then I read for a while.
+m 洗澡 以后 我 就 睡觉 了 。 | After a shower I went to bed.
+
+@ 17 | 3 | 你 明天 打算 做 什么 ？ | What are your plans for tomorrow?
++ 打算 先 然后 最后
+~ 明天 我 打算 …… | 先 …… 然后 ……
+m 明天 我 打算 早 点儿 起床 。 | Tomorrow I plan to get up early.
+m 先 去 跑步 ， 然后 去 上班 。 | First a run, then work.
+m 中午 我 想 和 同事 去 一 家 新 饭馆 。 | At lunch I want to try a new restaurant with colleagues.
+m 晚上 我 要 学习 中文 。 | In the evening I'll study Chinese.
+
+@ 18 | 3 | 这 个 周末 你 做 了 什么 ？ | What did you do this weekend?
++ 周末 一起 虽然 但是
+~ 这 个 周末 我 …… | 虽然 …… 但是 ……
+m 这 个 周末 我 和 朋友 去 爬山 了 。 | This weekend I went hiking with friends.
+m 山 上 的 风景 特别 漂亮 。 | The view from the mountain was beautiful.
+m 我们 拍 了 很 多 照片 。 | We took lots of photos.
+m 虽然 很 累 ， 但是 很 开心 。 | It was tiring but fun.
+
+@ 19 | 3 | 今天 遇到 了 什么 有意思 的 事 ？ | Did anything funny happen today?
++ 遇到 有意思 突然
+~ 今天 在 …… 我 遇到 了 …… | 突然 ……
+m 今天 在 地铁 上 ， 我 看到 了 一 只 小 狗 。 | Today on the subway I saw a little dog.
+m 它 在 主人 的 包 里 ， 看 着 大家 。 | It was in its owner's bag, looking at everyone.
+m 突然 它 叫 了 一 声 ， 大家 都 笑 了 。 | Suddenly it barked and everyone laughed.
+m 真 有意思 ！ | So funny!
+
+@ 20 | 3 | 你 最近 心情 怎么样 ？ | How have you been feeling lately?
++ 心情 最近 压力 放松
+~ 最近 我 的 心情 …… | 我 常常 ……
+m 最近 我 的 心情 还 不错 。 | I've been in a pretty good mood lately.
+m 工作 有点儿 压力 ， 但是 我 会 放松 。 | Work is a bit stressful, but I know how to relax.
+m 每 天 晚上 我 都 听 音乐 。 | I listen to music every evening.
+m 周末 我 常常 去 公园 散步 。 | At weekends I often walk in the park.
+
+@ 21 | 4 | 如果 明天 不 用 上班 ， 你 会 做 什么 ？ | If you didn't have to work tomorrow, what would you do?
++ 如果 就 会 也许
+~ 如果 明天 不 用 上班 ， 我 就 …… | 也许 ……
+m 如果 明天 不 用 上班 ， 我 就 睡 到 十 点 。 | If I didn't have to work tomorrow, I'd sleep till ten.
+m 起床 以后 我 会 去 我 最 喜欢 的 咖啡店 。 | Then I'd go to my favourite café.
+m 下午 也许 去 看 一 个 展览 。 | Maybe see an exhibition in the afternoon.
+m 晚上 跟 朋友 一起 吃 火锅 。 | And have hotpot with friends in the evening.
+
+@ 22 | 4 | 今天 有 什么 让 你 不 满意 的 吗 ？ | Was there anything you weren't happy with today?
++ 满意 本来 应该 下次
+~ 今天 我 对 …… 不 太 满意 。 | 我 本来 应该 …… | 下次 ……
+m 今天 我 对 自己 不 太 满意 。 | I'm not very happy with myself today.
+m 我 本来 应该 学习 一 个 小时 中文 ， 可是 只 学 了 二十 分钟 。 | I should have studied Chinese for an hour, but only did twenty minutes.
+m 我 把 时间 都 花 在 手机 上 了 。 | I spent all my time on my phone.
+m 下次 我 要 先 学习 ， 再 玩 手机 。 | Next time I'll study first, then use my phone.
+
+@ 23 | 4 | 说说 你 今天 学到 的 一 件 事 。 | Tell me one thing you learned today.
++ 发现 原来 以为
+~ 今天 我 发现 …… | 原来 …… | 我 一直 以为 ……
+m 今天 我 发现 了 一 件 有意思 的 事 。 | Today I found out something interesting.
+m 原来 “ 东西 ” 就是 “ 东 ” 和 “ 西 ” 两 个 字 。 | It turns out "dōngxi" (thing) is just the characters for east and west.
+m 我 一直 以为 它 跟 方向 没有 关系 。 | I always thought it had nothing to do with directions.
+m 学 中文 每 天 都 有 新 发现 。 | Learning Chinese brings something new every day.
+
+@ 24 | 5 | 你 觉得 今天 过 得 有 意义 吗 ？ | Do you feel today was meaningful?
++ 意义 至少 完成 收获
+~ 我 觉得 今天 过 得 …… | 虽然 …… 但是 至少 …… | 最大 的 收获 是 ……
+m 我 觉得 今天 过 得 挺 有 意义 的 。 | I think today was quite meaningful.
+m 虽然 没 做 什么 大 事 ， 但是 至少 完成 了 计划 。 | I didn't do anything big, but at least I finished my plan.
+m 我 帮 邻居 搬 了 东西 ， 她 很 感谢 我 。 | I helped my neighbour move some things, and she was very grateful.
+m 最大 的 收获 是 心里 很 踏实 。 | Best of all, I feel at peace.
