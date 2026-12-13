@@ -1,0 +1,32 @@
+name: Voice trial
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-1z4mf0]
+    paths: ['tools/voice_trial.py', '.github/workflows/voice-trial.yml']
+permissions:
+  contents: write
+concurrency: voice-trial
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.10' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev
+      - run: git clone --depth 1 --recursive https://github.com/FunAudioLLM/CosyVoice.git /tmp/cv
+      - name: Install (CPU only)
+        run: |
+          grep -viE 'tensorrt|deepspeed|onnxruntime-gpu|^torch|^torchaudio|gradio|fastapi|uvicorn|grpcio|openai-whisper|lightning' /tmp/cv/requirements.txt > /tmp/req.txt
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu torch==2.3.1 torchaudio==2.3.1
+          pip install -r /tmp/req.txt onnxruntime openai-whisper lightning huggingface_hub soundfile
+      - run: python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/CosyVoice2-0.5B', local_dir='/tmp/model')"
+      - run: python tools/voice_trial.py . /tmp/cv /tmp/model 1,2,3
+      - name: Commit samples
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add audio-trial
+          git diff --cached --quiet || (git commit -m "Voice trial samples" && git pull --rebase && git push)
