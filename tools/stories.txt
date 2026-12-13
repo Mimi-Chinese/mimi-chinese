@@ -25480,3 +25480,153 @@
 很 多 同学 都 说 他 浪费 了 自己 的 才能 。 | Many classmates said he was wasting his talent.
 可是 他 说 ， 在 大 城市 ， 少 一 个 医生 没 人 会 发现 ， 在 这里 ， 少 一 个 医生 ， 很 多 人 就 看 不 了 病 。 | But he said that in a big city nobody would notice one fewer doctor; here, one fewer doctor means many can't get care.
 二十 年 过去 了 ， 镇 上 的 人 都 叫 他 “ 我们 的 张 医生 ” 。 | Twenty years later, the townspeople call him "our Dr. Zhang".
+# 我 的 猫 | My cat
+@ 1
+我 有 一 只 猫 。 | I have a cat.
+它 叫 米米 。 | It's called Mimi.
+米米 很 老 了 。 | Mimi is very old.
+它 喜欢 睡觉 。 | It likes sleeping.
+我 很 爱 米米 。 | I love Mimi very much.
+# 在 学校 | At school
+@ 1
+我 在 学校 。 | I'm at school.
+老师 在 说 汉语 。 | The teacher is speaking Chinese.
+我们 在 听 。 | We're listening.
+我 想 说 汉语 。 | I want to speak Chinese.
+老师 说 ： “ 很 好 ！ ” | The teacher says: "Very good!"
+# 一 杯 茶 | A cup of tea
+@ 1
+爸爸 回家 了 。 | Dad came home.
+他 很 累 。 | He's very tired.
+我 给 爸爸 一 杯 茶 。 | I give Dad a cup of tea.
+爸爸 说 ： “ 谢谢 你 ！ ” | Dad says: "Thank you!"
+他 很 高兴 。 | He's very happy.
+# 她 是 谁 ？ | Who is she?
+@ 1
+“ 她 是 谁 ？ ” | "Who is she?"
+“ 她 是 我 的 同学 。 ” | "She's my classmate."
+“ 她 叫 什么 名字 ？ ” | "What's her name?"
+“ 她 叫 小 花 。 ” | "Her name is Xiaohua."
+“ 她 是 中国 人 吗 ？ ” | "Is she Chinese?"
+“ 是 。 ” | "Yes."
+# 买 水果 | Buying fruit
+@ 1
+我 去 商店 买 水果 。 | I go to the store to buy fruit.
+苹果 三 块 钱 。 | Apples are three yuan.
+西瓜 十 块 钱 。 | Watermelon is ten yuan.
+我 买 了 一 个 西瓜 。 | I bought a watermelon.
+西瓜 很 大 ！ | The watermelon is big!
+# 小 白 和 安安 | Xiaobai and Anan
+@ 1
+小 白 和 安安 是 狗 。 | Xiaobai and Anan are dogs.
+它们 是 好 朋友 。 | They are good friends.
+它们 一起 吃 饭 。 | They eat together.
+它们 一起 睡觉 。 | They sleep together.
+小月 很 喜欢 它们 。 | Xiaoyue likes them a lot.
+# 下午 三 点 | Three in the afternoon
+@ 1
+现在 是 下午 三 点 。 | It's three in the afternoon now.
+我 想 睡觉 。 | I want to sleep.
+可是 我 在 学校 。 | But I'm at school.
+我 不 能 睡觉 。 | I can't sleep.
+米米 在 家 睡觉 。 | Mimi is sleeping at home.
+# 去 北京 | Going to Beijing
+@ 1
+明天 我 去 北京 。 | Tomorrow I'm going to Beijing.
+我 坐 飞机 去 。 | I'm going by plane.
+我 的 朋友 在 北京 。 | My friend is in Beijing.
+我们 去 吃 中国 菜 。 | We'll go eat Chinese food.
+我 很 高兴 。 | I'm very happy.
+# 下雨 天 | A rainy day
+@ 1
+今天 下雨 。 | It's raining today.
+我们 不 出去 。 | We're not going out.
+妈妈 在 做 饭 。 | Mom is cooking.
+爸爸 在 看 书 。 | Dad is reading.
+我 在 写 字 。 | I'm writing characters.
+# 好 朋友 | Good friends
+@ 1
+大明 是 我 的 好 朋友 。 | Daming is my good friend.
+我们 都 喜欢 看 电影 。 | We both like watching movies.
+我们 也 喜欢 吃 面条 。 | We also like eating noodles.
+星期六 ， 我们 一起 看 电影 。 | On Saturday we watch a movie together.
+看 了 电影 ， 我们 去 吃 面条 。 | After the movie we go eat noodles.
+# 一 次 旅行 计划 | A travel plan
+@ 4
+大学 毕业 前 ， 小星 和 三 个 同学 决定 一起 去 西部 旅行 。 | Before graduating, Xiaoxing and three classmates decided to travel west together.
+他们 做 了 一 个 很 详细 的 计划 ， 每 天 去 哪儿 、 住 哪儿 都 写 好 了 。 | They made a detailed plan, writing down where to go and stay each day.
+可是 出发 第二 天 ， 就 因为 下 大 雨 ， 路 被 堵 了 。 | But on the second day, heavy rain blocked the road.
+他们 只好 在 一 个 小 村子 里 住 了 三 天 。 | They had to stay three days in a small village.
+村 里 的 人 非常 热情 ， 请 他们 吃饭 ， 还 带 他们 去 山 上 看 风景 。 | The villagers were very warm, invited them to meals and took them up the mountain for the view.
+后来 ， 他们 都 说 ， 那 三 天 是 整 个 旅行 中 最 难忘 的 。 | Later they all said those three days were the most memorable of the trip.
+# 小 白 不 吃 药 | Xiaobai won't take medicine
+@ 4
+小 白 每天 都 要 吃 两 次 心脏 药 ， 可是 它 非常 不 喜欢 。 | Xiaobai must take heart medicine twice a day, but it really dislikes it.
+小月 把 药 放 在 肉 里 ， 它 把 肉 吃 了 ， 把 药 吐 了 出来 。 | Xiaoyue hid the pill in meat; it ate the meat and spat out the pill.
+她 把 药 放 在 饼干 里 ， 它 也 能 发现 。 | She hid it in a biscuit, and it noticed that too.
+最后 ， 小月 想 了 一 个 办法 ： 先 给 它 一 块 没有 药 的 肉 ， 再 给 一 块 有 药 的 ， 然后 马上 再 给 一 块 没有 药 的 。 | Finally Xiaoyue had an idea: first a piece of meat without the pill, then one with it, then immediately another without.
+小 白 吃 得 太 快 ， 没 发现 。 | Xiaobai ate too fast to notice.
+小月 笑 着 说 ： “ 当 兽医 这么 多 年 ， 还是 要 跟 自己 的 狗 比 聪明 。 ” | Xiaoyue laughed: "All these years as a vet, and I still have to outwit my own dog."
+# 一 个 好 老板 | A good boss
+@ 4
+小李 刚 到 新 公司 的 时候 ， 犯 了 一 个 很 大 的 错误 ， 让 公司 损失 了 不少 钱 。 | When Xiao Li first joined the new company, he made a big mistake that cost it a lot of money.
+他 以为 自己 一定 会 被 开除 ， 晚上 一 夜 没 睡 。 | He thought he'd surely be fired and didn't sleep all night.
+第二 天 ， 老板 叫 他 去 办公室 。 | The next day the boss called him to the office.
+老板 没有 批评 他 ， 而是 跟 他 一起 分析 了 问题 出 在 哪里 。 | The boss didn't scold him but analyzed with him where things went wrong.
+最后 老板 说 ： “ 每 个 人 都 会 犯 错误 ， 重要 的 是 别 犯 两 次 。 ” | Finally the boss said: "Everyone makes mistakes; the important thing is not to make the same one twice."
+从 那 以后 ， 小李 工作 比 谁 都 认真 。 | Since then Xiao Li has worked harder than anyone.
+# 奶奶 学 写字 | Grandma learns to write
+@ 4
+小 雨 的 奶奶 小 时候 家里 很 穷 ， 没有 机会 上学 ， 一直 不 认识 字 。 | Xiaoyu's grandma grew up poor, never had the chance to go to school and couldn't read.
+七十 岁 那年 ， 她 说 想 学 写 自己 的 名字 。 | At seventy she said she wanted to learn to write her own name.
+小 雨 每天 放学 以后 都 教 她 ， 一 笔 一 画 地 写 。 | Xiaoyu taught her every day after school, stroke by stroke.
+奶奶 的 手 有点儿 抖 ， 写 得 很 慢 ， 可是 非常 认真 。 | Grandma's hands trembled a little and she wrote slowly, but very carefully.
+一 个 月 以后 ， 她 终于 能 自己 写 出 名字 了 。 | A month later she could finally write her name herself.
+她 把 那 张 纸 贴 在 墙 上 ， 每 个 来 家里 的 人 都 要 给 他们 看 。 | She stuck the paper on the wall and showed it to everyone who visited.
+# 在 国外 生病 | Sick abroad
+@ 4
+汤姆 在 中国 留学 的 时候 ， 有 一 次 突然 发 高烧 。 | While studying in China, Tom once suddenly came down with a high fever.
+他 一个人 躺 在 宿舍 里 ， 又 难受 又 想 家 。 | He lay alone in the dorm, miserable and homesick.
+他 的 中国 室友 发现 以后 ， 马上 带 他 去 了 医院 ， 还 帮 他 跟 医生 解释 。 | When his Chinese roommate found out, he took him to the hospital right away and helped explain to the doctor.
+回来 以后 ， 室友 还 给 他 煮 了 一 碗 粥 。 | Back home, the roommate even cooked him a bowl of porridge.
+汤姆 说 ， 那 碗 粥 的 味道 ， 他 一辈子 都 不 会 忘 。 | Tom says he'll never forget the taste of that porridge.
+# 学 太极拳 | Learning tai chi
+@ 4
+安娜 每天 早上 在 公园 里 看见 一 群 老人 打 太极拳 ， 觉得 很 好看 。 | Every morning Anna saw a group of old people doing tai chi in the park and found it beautiful.
+有 一 天 ， 她 鼓 起 勇气 ， 问 能 不 能 跟 他们 一起 学 。 | One day she worked up the courage to ask if she could learn with them.
+老人 们 非常 高兴 ， 一 位 老 爷爷 每天 都 耐心 地 教 她 。 | The old people were delighted, and an old man patiently taught her every day.
+太极拳 看起来 很 慢 ， 可是 打 一 次 下来 ， 她 全身 都 是 汗 。 | Tai chi looks slow, but after one session she was covered in sweat.
+半 年 以后 ， 她 已经 能 跟着 大家 打 完 一 整 套 了 。 | Half a year later she could do a full routine with everyone.
+她 说 ， 她 在 公园 学到 的 汉语 ， 比 在 课本 上 学 的 还 多 。 | She says she learned more Chinese in the park than from textbooks.
+# 小区 的 狗 | The neighborhood dogs
+@ 4
+小月 住 的 小区 里 ， 养 狗 的 人 越来越 多 。 | More and more people in Xiaoyue's neighborhood keep dogs.
+有 的 主人 让 狗 到处 跑 ， 有 的 不 打扫 狗 留下 的 东西 ， 邻居 们 意见 很 大 。 | Some owners let dogs run everywhere, some don't clean up after them, and the neighbors complain a lot.
+小月 作为 兽医 ， 主动 在 小区 里 办 了 一 个 讲座 。 | As a vet, Xiaoyue took the initiative to hold a talk in the neighborhood.
+她 讲 了 怎么 训练 狗 ， 也 讲 了 养 狗 的 人 应该 注意 什么 。 | She covered how to train dogs and what owners should pay attention to.
+来 听 的 人 比 她 想 的 多 ， 连 不 养 狗 的 邻居 也 来 了 。 | More came than she expected, even neighbors without dogs.
+从 那 以后 ， 小区 里 的 情况 好 了 很 多 。 | After that, things in the neighborhood improved a lot.
+# 一 次 搬家 | A move
+@ 4
+大明 一家 要 搬 到 一 个 更 大 的 房子 里 。 | Daming's family was moving to a bigger house.
+儿子 一开始 很 兴奋 ， 可是 搬家 前 一 天 晚上 ， 突然 哭 了 。 | His son was excited at first, but the night before the move he suddenly cried.
+他 说 ， 舍不得 这 个 房间 ， 舍不得 楼下 的 朋友 。 | He said he didn't want to leave this room or his friends downstairs.
+大明 想 了 想 ， 拿出 手机 ， 让 儿子 把 每 个 房间 都 拍 了 下来 。 | Daming thought, took out his phone and had his son photograph every room.
+他 还 跟 楼下 的 父母 约好 ， 每 个 月 让 孩子 们 见 一 次 面 。 | He also arranged with the parents downstairs for the kids to meet monthly.
+儿子 这才 放心 地 睡着 了 。 | Only then did his son fall asleep, reassured.
+# 米米 和 鱼缸 | Mimi and the fish tank
+@ 4
+小月 的 朋友 送 了 她 一 个 小 鱼缸 ， 里面 有 三 条 红色 的 小 鱼 。 | A friend gave Xiaoyue a small fish tank with three little red fish.
+米米 第一 次 看见 ， 眼睛 都 亮 了 ， 一直 坐 在 鱼缸 前面 看 。 | The first time Mimi saw it, its eyes lit up and it sat in front of the tank watching.
+小月 很 担心 ， 怕 它 把 鱼 抓 出来 。 | Xiaoyue was worried it would catch the fish.
+可是 好 几 天 过去 了 ， 米米 只是 看 ， 从来 没有 动 过 爪子 。 | But days passed and Mimi only watched, never lifting a paw.
+小月 后来 明白 了 ， 对 老 米米 来说 ， 鱼缸 就是 它 的 电视 。 | Xiaoyue later understood: for old Mimi, the fish tank was its TV.
+现在 ， 米米 每天 都 要 “ 看 ” 好 几 个 小时 。 | Now Mimi "watches" for several hours a day.
+# 一 句 谢谢 | One thank-you
+@ 4
+小 东 是 一 名 快递员 ， 每天 要 送 一百 多 个 包裹 。 | Xiaodong is a courier who delivers over a hundred packages a day.
+很 多 人 开 门 拿 了 东西 ， 连 看 都 不 看 他 一 眼 。 | Many people open the door, take the package and don't even look at him.
+有 一 天 ， 一 个 小 女孩儿 开 门 ， 接 过 包裹 ， 认真 地 说 ： “ 叔叔 ， 辛苦 了 ， 谢谢 您 ！ ” | One day a little girl opened the door, took the package and said earnestly: "Thank you, sir, for your hard work!"
+小 东 愣 了 一下 ， 然后 笑 了 。 | Xiaodong froze for a moment, then smiled.
+那 一 整 天 ， 他 都 觉得 身上 有 用 不 完 的 力气 。 | All that day he felt he had endless energy.
+他 说 ， 一 句 简单 的 谢谢 ， 比 什么 都 有用 。 | He says a simple thank-you is worth more than anything.
