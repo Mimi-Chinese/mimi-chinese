@@ -134,6 +134,8 @@ function guide(id) { $('#guide').classList.add('up'); $('#guide').scrollTop = 0;
 
 /* ---------- reader ---------- */
 let cur = null, playing = false;
+// native-style texts: written the way Chinese people write them, shown in their usual form
+const GENRE = {news: 'News report', opinion: 'Opinion', chat: 'Group chat', sign: 'Signs and notices', menu: 'Menu', notice: 'Notice', post: 'Social post', ad: 'Advert', review: 'Review', email: 'Email'};
 function reader(id) {
   const s = id === 'own' ? ownCur : S.find(x => x.id === id); if (!s) return go(id === 'own' ? 'own' : 'home'); cur = s;
   app.innerHTML = `<div class="bar"><button class="icon" data-go="${s.own ? 'own' : 'home'}" aria-label="Back">${ico.back}</button><h2>${esc(s.en)}</h2>
@@ -142,8 +144,8 @@ function reader(id) {
    <button class="pill ${st.en ? 'on' : ''}" id="entog" aria-pressed="${!!st.en}">English</button>
    <button class="pill ${st.tint ? 'on' : ''}" id="tint" aria-pressed="${!!st.tint}">Colour characters</button></div>
    <div class="pills seg" role="group" aria-label="Speed">${[[.6, 'Slow'], [.8, 'Relaxed'], [1, 'Normal']].map(([r, l]) => `<button class="pill ${Math.abs(st.rate - r) < .05 ? 'on' : ''}" data-spd="${r}" aria-pressed="${Math.abs(st.rate - r) < .05}">${l}</button>`).join('')}</div>
-   <article class="story ${st.tint ? 'tint' : ''}"><h1>${esc(s.title)}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
-   ${s.s.map((x, i) => `${x.task && !s.s[i - 1]?.task ? '<h2 class="yt">Your turn</h2><p class="sub">Say each line, then check your tones in Speak.</p>' : ''}<div class="sent ${st.en ? 'open' : ''} ${x.task ? 'task' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
+   <article class="story ${st.tint ? 'tint' : ''} ${s.g ? `g-${s.g}` : ''}"><h1>${esc(s.title)}</h1><p class="sub">${s.own ? 'Your text · tap any word for its meaning' : `${s.kind ? 'Real-life unit' : `Level ${s.lv || 1}`}${s.g ? ` · ${GENRE[s.g] || s.g}` : ''} · tap any word · EN shows the translation`}</p>${s.kind === 'unit' ? `<button class="btn red" data-go="talk-${s.id}" style="margin:0 0 10px">Role-play this dialogue</button>` : ''}
+   ${s.s.map((x, i) => `${x.task && !s.s[i - 1]?.task ? '<h2 class="yt">Your turn</h2><p class="sub">Say each line, then check your tones in Speak.</p>' : ''}<div class="sent ${st.en ? 'open' : ''} ${x.task ? 'task' : ''} ${x.me ? 'me' : ''}" data-i="${i}"><button class="icon say" data-say="${i}" aria-label="Play sentence">${ico.play}</button>
      <div class="line">${x.t.map(t => word(t, t.length > 1 && st.cards[t[0]] ? 'saved' : '')).join('')}</div>${x.en ? `<button class="tr" data-tr="${i}">EN</button>` : ''}${x.task ? `<button class="tr prac" data-prac="${i}">Practice in Speak</button>` : ''}<span class="en">${esc(x.en)}</span></div>`).join('')}
    ${gramBox(s)}
    ${s.own ? '' : `<div class="done"><button class="stamp ${st.done[s.id] ? '' : 'pending'}" id="fin" style="${st.done[s.id] ? '' : 'opacity:.35'}">读<small>${st.done[s.id] ? 'Read' : 'Mark as read'}</small></button><div id="after">${st.done[s.id] ? afterRead() : ''}</div></div>`}</article>`;
@@ -558,7 +560,7 @@ function me() {
    <div class="pstats">${[[tot.toFixed(1), 'hours in total'], [w.h.toFixed(1), 'hours this week'], [Object.keys(st.done).length, 'stories read'], [Object.keys(st.cards).length, 'words saved'], [learned, 'words learned']].map(([n, l]) => [n, +n === 1 ? l.replace('hours', 'hour').replace('stories', 'story').replace('words', 'word') : l]).map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
    ${monthCard()}
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
-   <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 42.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
+   <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 53.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
    <h3 class="ph">Account</h3><p class="k">Sign in to keep your progress if you change phones or clear your browser.</p>${box}</div>`;
   if (window.FB_CONFIG) fbInit().catch(() => { syncMsg = 'Sign-in couldn\'t load. Check your connection.'; });
@@ -571,8 +573,8 @@ async function authDo(kind) {
   } catch (err) { syncMsg = (err.message || 'Sign-in failed').replace(/^Firebase: /, ''); me(); }
 }
 
-/* ---------- monthly level test (HSK 3.0 levels 1-5) ---------- */
-const HSKN = [0, 506, 750, 953, 972, 1059];
+/* ---------- monthly level test (HSK 3.0 levels 1-6) ---------- */
+const HSKN = [0, 506, 750, 953, 972, 1059, 1123], TOPL = 6;
 let TB = null, lt = null;
 const bank = () => TB || (TB = fetch('testbank.json').then(r => r.json()));
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -581,15 +583,15 @@ const lastTest = () => (st.tests || [])[(st.tests || []).length - 1];
 const testDue = () => !lastTest() || Date.now() - lastTest().at > 28 * 864e5;
 async function startTest() {
   const B = await bank(), items = [];
-  for (let lv = 1; lv <= 5; lv++) pickN(B[lv], 6).forEach(w => items.push({k: 'read', lv, w, opts: shuffle([w, ...pickN(B[lv], 3, w)])}));
-  for (let lv = 1; lv <= 5; lv++) pickN(B[lv], 2).forEach(w => items.push({k: 'listen', lv, w, opts: shuffle([w, ...pickN(B[lv].filter(x => x[0].length === w[0].length), 3, w)])}));
+  for (let lv = 1; lv <= TOPL; lv++) pickN(B[lv], 6).forEach(w => items.push({k: 'read', lv, w, opts: shuffle([w, ...pickN(B[lv], 3, w)])}));
+  for (let lv = 1; lv <= TOPL; lv++) pickN(B[lv], 2).forEach(w => items.push({k: 'listen', lv, w, opts: shuffle([w, ...pickN(B[lv].filter(x => x[0].length === w[0].length), 3, w)])}));
   lt = {items, i: 0, ans: [], skipFrom: 9}; testView();
 }
 function testView() {
   studying = true;
   if (!lt) {
     const L = lastTest();
-    app.innerHTML = `<div class="tones"><h1>Level check</h1><p class="sub">About 10 minutes. 30 words to read, then 10 to hear. Choose “I don't know” instead of guessing, so the result stays honest.</p>
+    app.innerHTML = `<div class="tones"><h1>Level check</h1><p class="sub">About 12 minutes. 36 words to read, then 12 to hear. Choose “I don't know” instead of guessing, so the result stays honest.</p>
      ${L ? `<p class="k">Last check: ${new Date(L.at).toLocaleDateString()} · HSK ${L.level || '0'} · about ${L.words} words.</p>` : ''}
      <button class="btn red" id="tstart">Start the check</button></div>`; return;
   }
@@ -614,15 +616,15 @@ function answerQ(j) {
 }
 function testResult() {
   const corr = (k, lv) => { const r = lt.items.map((x, i) => [x, lt.ans[i]]).filter(([x]) => x.k === k && (!lv || x.lv === lv)); const p = r.filter(([, a]) => a).length / (r.length || 1); return Math.max(0, (p - .25) / .75); };
-  const per = [1, 2, 3, 4, 5].map(lv => corr('read', lv));
-  let level = 0; for (let i = 0; i < 5 && per[i] >= .7; i++) level = i + 1;
+  const per = [1, 2, 3, 4, 5, 6].map(lv => corr('read', lv));
+  let level = 0; for (let i = 0; i < TOPL && per[i] >= .7; i++) level = i + 1;
   const words = Math.round(per.reduce((a, p, i) => a + p * HSKN[i + 1], 0) / 10) * 10, listen = Math.round(corr('listen') * 100);
   if (!lt.saved) { st.tests = [...(st.tests || []), {at: Date.now(), level, words, listen, per: per.map(p => Math.round(p * 100))}]; save(); lt.saved = true; }
   app.innerHTML = `<div class="tones"><h1>${level ? `You read at HSK ${level}` : 'You\'re just starting'}</h1>
    <p class="sub">About <b>${words}</b> words known · listening ${listen}%</p>
    <div class="bars">${per.map((p, i) => `<div class="lbar"><span>Level ${i + 1}</span><div><i style="width:${Math.round(p * 100)}%"></i></div><b>${Math.round(p * 100)}%</b></div>`).join('')}</div>
    <p class="note">Scores are corrected for lucky guesses. A level counts as passed at 70%. Take the check again in about a month.</p>
-   ${(() => { const nx = S.find(x => !x.kind && (x.lv || 1) === Math.min(5, level + 1) && !st.done[x.id]); return nx ? `<button class="btn red" data-story="${nx.id}">Start with Level ${nx.lv || 1}</button>` : ''; })()}
+   ${(() => { const nx = S.find(x => !x.kind && (x.lv || 1) === Math.min(TOPL, level + 1) && !st.done[x.id]); return nx ? `<button class="btn red" data-story="${nx.id}">Start with Level ${nx.lv || 1}</button>` : ''; })()}
    <button class="btn ghost2" data-go="home" style="margin-top:10px">Done</button></div>`;
   lt = null;
 }
@@ -632,12 +634,12 @@ function testResult() {
 function knownWords() { return new Set([...S.filter(s => st.done[s.id]).flatMap(s => s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0]))), ...Object.keys(st.cards)]); }
 function smartNext() {
   const kn = knownWords(), lt0 = lastTest(), maxDone = Math.max(0, ...S.filter(s => st.done[s.id]).map(s => s.lv || 1));
-  const cap = Math.max(1, maxDone, lt0 ? Math.min(5, lt0.level + 1) : 1);
+  const cap = Math.max(1, maxDone, lt0 ? Math.min(TOPL, lt0.level + 1) : 1);
   const cand = S.filter(s => !s.kind && !st.done[s.id] && (s.lv || 1) <= cap);
   if (!cand.length) return {s: S.find(s => !st.done[s.id] && !s.kind) || S[0], p: 0};
   const score = s => { const ws = [...new Set(s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0])))]; return ws.filter(w => kn.has(w)).length / ws.length; };
   // first-timers start at the beginning of their level; afterwards pick the most familiar story
-  if (!kn.size) { const lv = lt0 ? Math.max(1, Math.min(5, lt0.level + 1)) : 1; return {s: cand.find(s => (s.lv || 1) === lv) || cand[0], p: 0}; }
+  if (!kn.size) { const lv = lt0 ? Math.max(1, Math.min(TOPL, lt0.level + 1)) : 1; return {s: cand.find(s => (s.lv || 1) === lv) || cand[0], p: 0}; }
   const best = cand.map(s => ({s, p: score(s)})).sort((a, b) => b.p - a.p || a.s.id - b.s.id)[0];
   return best;
 }
