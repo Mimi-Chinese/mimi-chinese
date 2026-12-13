@@ -1070,3 +1070,4 @@
 理发店 barbershop
 航空公司 airline
 茶馆 teahouse
+画廊 art gallery
