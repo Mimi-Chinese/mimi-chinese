@@ -27457,3 +27457,153 @@
 医院 把 这 封 信 贴 在 了 走廊 的 墙 上 。 | The hospital posted the letter on the corridor wall.
 一 个 年轻 的 护士 看 了 ， 偷偷 地 哭 了 。 | A young nurse read it and quietly cried.
 她 说 ， 她 本来 很 累 ， 想 换 工作 ， 可是 这 封 信 让 她 觉得 ， 一切 都 是 值得 的 。 | She said she'd been exhausted and wanted to change jobs, but the letter made her feel it was all worth it.
+# 我 的 桌子 | My desk
+@ 1
+这 是 我 的 桌子 。 | This is my desk.
+桌子 上 有 书 。 | There are books on the desk.
+桌子 上 有 电脑 。 | There's a computer on the desk.
+桌子 上 有 一 个 杯子 。 | There's a cup on the desk.
+桌子 上 也 有 米米 ！ | Mimi is on the desk too!
+# 去 看 医生 | Going to the doctor
+@ 1
+我 不 舒服 。 | I don't feel well.
+我 去 医院 。 | I go to the hospital.
+医生 看 了 看 我 。 | The doctor looks at me.
+医生 说 ： “ 你 要 多 睡觉 。 ” | The doctor says: "You need more sleep."
+我 回家 睡觉 了 。 | I went home to sleep.
+# 中国 菜 | Chinese food
+@ 1
+我 喜欢 中国 菜 。 | I like Chinese food.
+我 喜欢 吃 米饭 。 | I like rice.
+我 也 喜欢 吃 面条 。 | I also like noodles.
+我 的 中国 朋友 会 做 菜 。 | My Chinese friend can cook.
+他 做 的 菜 很 好吃 。 | The food he makes is delicious.
+# 小 白 老 了 | Xiaobai is old
+@ 1
+小 白 是 一 只 狗 。 | Xiaobai is a dog.
+小 白 很 老 了 。 | Xiaobai is very old.
+它 不 能 跑 了 。 | It can't run anymore.
+它 每天 都 睡觉 。 | It sleeps every day.
+小月 每天 都 和 它 说话 。 | Xiaoyue talks to it every day.
+# 打 电话 | A phone call
+@ 1
+“ 喂 ， 你 好 ！ ” | "Hello!"
+“ 你 好 ！ 你 是 小 雨 吗 ？ ” | "Hello! Is this Xiaoyu?"
+“ 是 。 你 是 谁 ？ ” | "Yes. Who's this?"
+“ 我 是 你 的 同学 小 花 。 ” | "I'm your classmate Xiaohua."
+“ 你 好 ， 小 花 ！ ” | "Hi, Xiaohua!"
+# 回家 | Going home
+@ 1
+下午 五 点 ， 我 回家 了 。 | At five p.m. I went home.
+妈妈 在 家 。 | Mom is home.
+爸爸 不 在 家 。 | Dad isn't home.
+米米 在 门 前面 。 | Mimi is in front of the door.
+米米 说 ： “ 喵 ！ ” | Mimi says: "Meow!"
+# 一 本 书 | A book
+@ 1
+这 本 书 很 好 。 | This book is good.
+书 里 有 很 多 小 猫 。 | There are many kittens in the book.
+我 喜欢 看 这 本 书 。 | I like reading this book.
+妹妹 也 喜欢 看 。 | My sister likes reading it too.
+我们 一起 看 。 | We read it together.
+# 大 和 小 | Big and small
+@ 1
+安安 很 大 。 | Anan is big.
+米米 很 小 。 | Mimi is small.
+安安 喜欢 米米 。 | Anan likes Mimi.
+米米 也 喜欢 安安 。 | Mimi likes Anan too.
+它们 是 朋友 。 | They're friends.
+# 我 去 买 茶 | I go buy tea
+@ 1
+爷爷 的 茶 没有 了 。 | Grandpa's tea ran out.
+我 去 商店 买 茶 。 | I go to the store to buy tea.
+茶 很 贵 。 | The tea is expensive.
+我 买 了 一点儿 。 | I bought a little.
+爷爷 说 ： “ 谢谢 你 ！ ” | Grandpa says: "Thank you!"
+# 下午 | Afternoon
+@ 1
+今天 下午 我 没 去 学校 。 | I didn't go to school this afternoon.
+我 和 朋友 去 看 电影 。 | My friend and I went to see a movie.
+电影 很 好看 。 | The movie was good.
+看 了 电影 ， 我们 去 吃 饭 。 | After the movie we went to eat.
+我们 很 高兴 。 | We were very happy.
+# 奶奶 的 包子 | Grandma's buns
+@ 3
+奶奶 做 的 包子 是 全 世界 最 好吃 的 。 | Grandma's buns are the best in the world.
+每次 我 去 奶奶 家 ， 她 都 会 做 一 大 锅 。 | Every time I visit, she makes a big pot.
+我 问 奶奶 有 什么 秘密 ， 她 笑 着 说 ： “ 没有 秘密 ， 就是 多 一点儿 时间 。 ” | I asked her secret; she laughed: "No secret, just a bit more time."
+她 说 ， 面 要 等 两 个 小时 ， 肉 要 自己 切 ， 不 能 着急 。 | She says the dough must rest two hours and the meat must be chopped by hand; you can't rush.
+今年 ， 我 跟 奶奶 学 做 了 一 次 。 | This year I learned from her once.
+我 做 的 不 太 好看 ， 可是 奶奶 说 ， 味道 跟 她 的 一样 。 | Mine weren't very pretty, but Grandma said they tasted just like hers.
+# 小区 里 的 猫 | The neighborhood cats
+@ 3
+我们 小区 里 有 很 多 流浪 猫 。 | Our neighborhood has many stray cats.
+有 一 位 老 奶奶 每天 都 给 它们 吃 的 。 | An old lady feeds them every day.
+有 的 邻居 不 高兴 ， 说 猫 太 多 了 ， 晚上 很 吵 。 | Some neighbors are unhappy, saying there are too many cats and they're noisy at night.
+小月 知道 了 ， 跟 医院 的 同事 一起 给 这些 猫 做 了 手术 ， 让 它们 不 能 再 生 小 猫 。 | Xiaoyue heard and, with colleagues, neutered the cats so they couldn't have more kittens.
+还 给 一些 猫 找 到 了 新 的 主人 。 | She also found new owners for some.
+现在 ， 小区 里 的 猫 少 了 ， 邻居 们 也 不 抱怨 了 。 | Now there are fewer cats, and the neighbors have stopped complaining.
+# 坐 飞机 | Flying
+@ 3
+大明 很 怕 坐 飞机 ， 每次 坐 飞机 都 很 紧张 。 | Daming is afraid of flying and always nervous on planes.
+这 次 他 要 去 很 远 的 地方 出差 ， 只能 坐 飞机 。 | This time he had to travel far for work, so flying was the only option.
+飞机 起飞 的 时候 ， 他 紧紧 地 抓 着 椅子 。 | During takeoff he gripped his seat tightly.
+旁边 的 小 女孩儿 看 了 看 他 ， 给 了 他 一 块 糖 ， 说 ： “ 叔叔 ， 吃 糖 就 不 怕 了 。 ” | The little girl beside him gave him a candy: "Mister, eat candy and you won't be scared."
+大明 笑 了 ， 吃 了 糖 ， 真的 没 那么 紧张 了 。 | Daming laughed, ate it, and really felt less nervous.
+下 飞机 的 时候 ， 他 对 小 女孩儿 说 ： “ 谢谢 你 ， 你 是 我 的 小 老师 。 ” | Getting off, he told her: "Thank you; you're my little teacher."
+# 一 个 新 朋友 | A new friend
+@ 3
+安娜 在 学校 门口 认识 了 一 个 卖 水果 的 阿姨 。 | Anna got to know a fruit-selling auntie by the school gate.
+每次 买 水果 ， 阿姨 都 会 教 她 一 个 新 词 。 | Every time she buys fruit, the auntie teaches her a new word.
+今天 学 “ 甜 ” ， 明天 学 “ 酸 ” 。 | Today "sweet", tomorrow "sour".
+一 个 月 以后 ， 安娜 已经 认识 了 所有 水果 的 名字 。 | A month later Anna knew the names of all the fruits.
+阿姨 也 跟 安娜 学 了 几 句 英语 ， 有 外国 客人 来 的 时候 ， 就 用 上 了 。 | The auntie learned a few English phrases from Anna too and uses them with foreign customers.
+她们 说 ， 这 是 “ 水果 换 语言 ” 。 | They call it "fruit for language".
+# 下雨 天 的 游戏 | A rainy-day game
+@ 3
+外面 下 着 大 雨 ， 小 东 不 能 出去 踢 足球 。 | It was pouring, so Xiaodong couldn't go out to play soccer.
+他 很 无聊 ， 一直 在 房间 里 走 来 走 去 。 | He was bored and paced around his room.
+爸爸 拿 出 了 一 盒 旧 的 象棋 ， 说 ： “ 我们 下棋 吧 。 ” | Dad brought out an old box of Chinese chess: "Let's play."
+小 东 不 会 下 ， 爸爸 一 步 一 步 地 教 他 。 | Xiaodong didn't know how, so Dad taught him step by step.
+他们 下 了 一 个 下午 ， 小 东 一 次 也 没 赢 。 | They played all afternoon and Xiaodong didn't win once.
+可是 他 说 ： “ 明天 下雨 ， 我们 再 下 ！ ” | But he said: "If it rains tomorrow, let's play again!"
+# 安安 的 床 | Anan's bed
+@ 3
+小月 给 安安 买 了 一 张 新 床 ， 又 大 又 软 。 | Xiaoyue bought Anan a new bed, big and soft.
+可是 安安 每天 晚上 还是 睡 在 门口 的 地 上 。 | But every night Anan still slept on the floor by the door.
+小月 很 奇怪 ， 把 新 床 放 到 门口 ， 安安 还是 不 睡 。 | Puzzled, Xiaoyue moved the bed to the door, but Anan still wouldn't use it.
+后来 ， 她 把 自己 的 一 件 旧 衣服 放 在 床 上 。 | Then she put one of her old shirts on the bed.
+那天 晚上 ， 安安 终于 睡 到 了 床 上 ， 鼻子 一直 靠 着 那 件 衣服 。 | That night Anan finally slept in it, nose pressed to the shirt.
+小月 明白 了 ， 安安 要 的 不 是 一 张 好 床 ， 是 一 个 有 家 的 味道 的 地方 。 | Xiaoyue understood: Anan didn't want a good bed, but a place that smelled like home.
+# 我 的 新 学校 | My new school
+@ 3
+今年 ， 我 上 中学 了 ， 新 学校 离 家 很 远 。 | This year I started middle school, and the new school is far from home.
+每天 早上 ， 我 要 六 点 起床 ， 坐 四十 分钟 的 公交车 。 | Every morning I get up at six and ride the bus forty minutes.
+一开始 ， 我 觉得 很 累 ， 也 很 想 以前 的 同学 。 | At first I was tired and missed my old classmates.
+可是 新 学校 的 老师 很 好 ， 同学 也 很 热情 。 | But the teachers at the new school are kind and the classmates friendly.
+现在 ， 我 在 公交车 上 看 书 ， 四十 分钟 很 快 就 过去 了 。 | Now I read on the bus, and forty minutes passes quickly.
+我 越来越 喜欢 我 的 新 学校 了 。 | I like my new school more and more.
+# 老 照片 | Old photos
+@ 3
+周末 ， 妈妈 拿 出 了 一 本 很 旧 的 照片 本 。 | On the weekend Mom brought out a very old photo album.
+里面 有 爸爸 妈妈 年轻 时候 的 照片 。 | It had photos of Mom and Dad when they were young.
+爸爸 那时候 很 瘦 ， 头发 很 长 ， 我们 都 不 认识 他 了 。 | Dad was thin with long hair back then; we hardly recognized him.
+妈妈 穿 着 一 条 红色 的 裙子 ， 非常 漂亮 。 | Mom wore a red dress and looked beautiful.
+爸爸 说 ， 他 就是 因为 这 条 裙子 ， 才 第一 次 注意 到 妈妈 的 。 | Dad said it was that dress that first made him notice Mom.
+妈妈 听 了 ， 不好意思 地 笑 了 。 | Mom heard and smiled shyly.
+# 一 次 考试 | An exam
+@ 3
+小星 的 数学 一直 不 好 ， 这 次 考试 前 ， 他 每天 晚上 都 复习 到 很 晚 。 | Xiaoxing has always been weak at math; before this exam he reviewed late every night.
+考试 那天 ， 他 发现 很 多 题 他 都 会 。 | On exam day he found he could do many of the questions.
+成绩 出来 了 ， 他 考 了 八十五 分 ， 是 他 考 得 最 好 的 一 次 。 | When results came, he scored eighty-five, his best ever.
+他 拿 着 试卷 跑 回家 ， 给 爸爸 妈妈 看 。 | He ran home with the paper to show his parents.
+爸爸 说 ： “ 分数 不 是 最 重要 的 ， 重要 的 是 你 努力 了 。 ” | Dad said: "The score isn't most important; what matters is you tried hard."
+可是 小星 看到 ， 爸爸 还是 偷偷 地 拍 了 一 张 试卷 的 照片 。 | But Xiaoxing saw Dad still secretly took a photo of the paper.
+# 小 白 的 窗户 | Xiaobai's window
+@ 3
+小 白 现在 走 得 很 慢 ， 很 少 出去 了 。 | Xiaobai walks very slowly now and rarely goes out.
+小月 把 它 的 床 放 在 了 客厅 的 大 窗户 旁边 。 | Xiaoyue put its bed by the big living room window.
+这样 ， 小 白 每天 都 能 看到 外面 的 树 、 鸟 和 走 过 的 人 。 | That way Xiaobai can see the trees, birds and passersby every day.
+有 时候 ， 楼下 的 小 朋友 会 在 窗户 外面 跟 它 打 招呼 。 | Sometimes the kids downstairs wave to it outside the window.
+小 白 就 会 轻轻 地 摇 一 摇 尾巴 。 | Xiaobai gently wags its tail.
+小月 说 ， 世界 变 小 了 ， 可是 小 白 的 世界 还是 很 美 。 | Xiaoyue says the world has gotten smaller, but Xiaobai's world is still beautiful.
