@@ -132,8 +132,8 @@ function home() {
    <div class="moonrow">${moon(w.h / st.goal)}<div><h1>${w.h < 10 ? w.h.toFixed(1) : Math.round(w.h)} / ${st.goal} h</h1>
    <p>this week. The moon fills as you read and listen.</p>
    <div class="days">${w.days.map((d, i) => `<i class="${d.s >= 60 ? 'on' : ''} ${d.today ? 'today' : ''}" title="${'MTWTFSS'[i]}"><b>${'MTWTFSS'[i]}</b></i>`).join('')}</div></div></div></header>
-   ${testDue() ? `<a class="due" href="#test"><b>${lastTest() ? 'Monthly level check is due' : 'Find your level'}</b><span>10 minutes · reading and listening · start →</span></a>` : ''}
-   ${startCard()}${nudgeCard()}
+   ${startCard()}
+   ${testDue() ? `<a class="due" href="#test"><b>${lastTest() ? 'Monthly level check is due' : 'Find your level'}</b><span>10 minutes · reading and listening · start →</span></a>` : ''}${nudgeCard()}
    ${planBox(nx)}
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : sm.p ? `Picked for you · you've met ${Math.round(sm.p * 100)}% of its words` : 'Up next'} · level ${nx.lv || 1}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
@@ -150,7 +150,8 @@ function home() {
   hskWords().then(H => { const r = $('#road'); if (!r) return; const {k} = knownAt(), n = [1, 2, 3, 4, 5].reduce((s, l) => s + H[l].filter(w => k.has(w)).length, 0); r.querySelector('span').textContent = `${n.toLocaleString()} of ${CUM[5].toLocaleString()} HSK 1-5 words known →`; }).catch(() => {});
   // long shelves: open each one at its first unread story
   document.querySelectorAll('.shelf').forEach(sh => { const u = sh.querySelector('.spine:not(.read)'); if (u && u.offsetLeft > sh.clientWidth) sh.scrollLeft = u.offsetLeft - 22; });
-  if (!st.seenGuide) { st.seenGuide = true; save(); setTimeout(() => guide(), 400); }
+  // the welcome slides + First steps card already introduce the app; the full guide stays one tap away (?)
+  if (!st.seenGuide) { st.seenGuide = true; save(); }
 }
 function guide(id) { $('#guide').classList.add('up'); $('#guide').scrollTop = 0; if (id) setTimeout(() => document.getElementById(id)?.scrollIntoView({block: 'start'}), 350); }
 
@@ -183,7 +184,7 @@ const rsetBox = () => { const row = (lbl, items) => `<div class="rrow"><span>${l
    ${row('Text size', [[24, 'S'], [30, 'M'], [38, 'L'], [46, 'XL']].map(([v, l]) => [(st.fsz || 30) === v, `data-fsz="${v}"`, l]))}
    ${row('Characters', [[!st.trad, 'data-trad="0"', '简 Simplified'], [!!st.trad, 'data-trad="1"', '繁 Traditional']])}
    ${row('Voice', [[!dev(), 'data-vc="mimi"', 'Mimi\'s recordings'], [dev(), 'data-vc="device"', 'This phone\'s voice']])}
-   ${!voices.length ? '<p class="k">No Chinese voice on this phone yet. On iPhone: Settings, Accessibility, Spoken Content, Voices, Chinese; pick one marked Enhanced or Premium.</p>' : `<p class="k">Phone voice: ${esc(voices[0].name)}. Enhanced or Premium voices from your phone's settings sound most natural.</p>`}</div>`; };
+   ${st.vc !== 'device' ? '' : !voices.length ? '<p class="k">No Chinese voice on this phone yet. On iPhone: Settings, Accessibility, Spoken Content, Voices, Chinese; pick one marked Enhanced or Premium.</p>' : `<p class="k">Phone voice: ${esc(voices[0].name)}. Enhanced or Premium voices from your phone's settings sound most natural.</p>`}</div>`; };
 /* ---------- grammar patterns: found automatically in each story, so new stories get notes too ---------- */
 // re runs on "|word|word|…|"; lv = highest story level that still shows it (basics stop showing once you are past them)
 const GRAM = [
@@ -685,6 +686,7 @@ function authErr(err) {
   if (c === 'network-request-failed') return 'No connection. Check your internet and try again.';
   if (c === 'popup-closed-by-user' || c === 'cancelled-popup-request') return '';
   if (c === 'unauthorized-domain') return 'Google sign-in isn\'t allowed on this address yet. Use email for now.';
+  if (!c) return 'Couldn\'t reach the sign-in service. Check your connection and try again, or keep learning without an account.'; // script didn't load / offline
   return ((err && err.message) || 'Sign-in failed.').replace(/^Firebase: /, '').replace(/ \(auth\/.*\)\.?$/, '.');
 }
 function welcome() {
@@ -1346,7 +1348,7 @@ const startCard = () => { const n = stepsDone();
   const i = START.findIndex((_, k) => !(st.start || {})[k]);
   return `<section class="startc"><div class="k">${n ? `First steps · ${n} of ${START.length} done` : 'New to Chinese?'}</div><h2>${n ? esc(stepTitle(START[i])) : 'First steps'}</h2>
    <p>${n ? 'Your next step. One or two a day takes about two weeks.' : 'Pinyin, the four tones and your first 150 words, in short steps. About two weeks at one or two a day.'}</p>
-   <div class="row2"><button class="btn red" data-go="start-${i}">${n ? 'Continue' : 'Start here'}</button><button class="btn ghost2" ${n ? 'data-go="start"' : 'id="startx"'}>${n ? 'All steps' : 'I know some already'}</button></div></section>`; };
+   <div class="row2"><button class="btn red" data-go="start-${i}">${n ? 'Continue' : 'Start here'}</button><button class="btn ghost2" ${n ? 'data-go="start"' : 'id="startx"'}>${n ? 'All steps' : 'Skip'}</button></div></section>`; };
 function startList() {
   studying = false; const n = stepsDone();
   app.innerHTML = `<div class="bar"><button class="icon" data-go="home" aria-label="Back">${ico.back}</button><h2>First steps</h2></div>
@@ -1521,7 +1523,7 @@ document.addEventListener('click', e => {
   if (t.id === 'obskipall' || t.id === 'obguest') { st.guest = true; save(); return go('home'); }
   if (t.dataset.acct) { wl = {i: SLIDES.length, mode: t.dataset.acct}; return go('welcome'); }
   if (t.id === 'nudgex') { st.nudgeAt = Date.now() + 7 * 864e5; save(); return home(); }
-  if (t.id === 'startx') { st.startOff = true; save(); return home(); }
+  if (t.id === 'startx') { st.startOff = true; save(); toast('First steps hidden. You can open them again from Me.'); return home(); }
   if (t.dataset.stdone) { const i = +t.dataset.stdone; markStep(i); if (t.dataset.then) return go(t.dataset.then); return go(i + 1 < START.length ? 'start-' + (i + 1) : 'start'); }
   if (t.dataset.stwords) { const i = +t.dataset.stwords; firstWords().then(F => { const n = F.slice(START[i].n * 15, START[i].n * 15 + 15).filter(addFromBank).length; markStep(i); save(); badge(); toast(n ? `Added ${n} words to Review` : 'These words are already in Review'); startStep(i); }); return; }
   if (t.dataset.sdrill) return AUD?.t.has(t.dataset.sdrill) ? sayDrill(t.dataset.sdrill, 0, {}) : sayWord(t.dataset.sdrill);
