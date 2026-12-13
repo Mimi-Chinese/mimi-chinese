@@ -53,7 +53,10 @@ function playFile(src, text) {
 }
 // recorded audio when the app has it, device voice otherwise
 const dev = () => st.vc === 'device' && voices.length > 0;
-const sayLine = (id, i) => id === 'own' || dev() ? say(sentText(id === 'own' ? ownCur.s[i] : byId(id).s[i])) : AUD?.s.has(`${id}-${i}`) ? playFile(`audio/s/${id}-${i}.mp3`, sentText(byId(id).s[i])) : say(sentText(byId(id).s[i]));
+// trial of a more natural voice (audio-trial/ from tools/voice_trial.py), for the stories it covers
+let TRIAL = null; fetch('audio-trial/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) TRIAL = new Set(j.s); }).catch(() => {});
+const trialKey = (id, i) => st.vc === 'trial' && TRIAL?.has(`${id}-${i}`);
+const sayLine = (id, i) => trialKey(id, i) ? playFile(`audio-trial/s/${id}-${i}.mp3`, sentText(byId(id).s[i])) : id === 'own' || dev() ? say(sentText(id === 'own' ? ownCur.s[i] : byId(id).s[i])) : AUD?.s.has(`${id}-${i}`) ? playFile(`audio/s/${id}-${i}.mp3`, sentText(byId(id).s[i])) : say(sentText(byId(id).s[i]));
 const sayWord = w => !dev() && AUD?.w.has(w) ? playFile(`audio/w/${hexn(w)}.mp3`, w) : say(w);
 const sayDrill = (hz, v, o) => AUD?.t.has(hz) ? playFile(`audio/t/${hexn(hz)}-${v % AUD.n}.mp3`, hz) : say(hz, o);
 const hush = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (cur_a) cur_a.pause(); speaking = false; };
@@ -183,7 +186,8 @@ const rsetBox = () => { const row = (lbl, items) => `<div class="rrow"><span>${l
   return `<div class="rset" role="group" aria-label="Reading settings">
    ${row('Text size', [[24, 'S'], [30, 'M'], [38, 'L'], [46, 'XL']].map(([v, l]) => [(st.fsz || 30) === v, `data-fsz="${v}"`, l]))}
    ${row('Characters', [[!st.trad, 'data-trad="0"', '简 Simplified'], [!!st.trad, 'data-trad="1"', '繁 Traditional']])}
-   ${row('Voice', [[!dev(), 'data-vc="mimi"', 'Mimi\'s recordings'], [dev(), 'data-vc="device"', 'This phone\'s voice']])}
+   ${row('Voice', [[!dev() && st.vc !== 'trial', 'data-vc="mimi"', 'Mimi\'s recordings'], [dev(), 'data-vc="device"', 'This phone\'s voice'], ...(TRIAL ? [[st.vc === 'trial', 'data-vc="trial"', 'New voice (trial)']] : [])])}
+   ${st.vc === 'trial' ? `<p class="k">The new voice is only on Level 1 stories 1 to 3 for now. Other stories keep Mimi's recordings.</p>` : ''}
    ${st.vc !== 'device' ? '' : !voices.length ? '<p class="k">No Chinese voice on this phone yet. On iPhone: Settings, Accessibility, Spoken Content, Voices, Chinese; pick one marked Enhanced or Premium.</p>' : `<p class="k">Phone voice: ${esc(voices[0].name)}. Enhanced or Premium voices from your phone's settings sound most natural.</p>`}</div>`; };
 /* ---------- grammar patterns: found automatically in each story, so new stories get notes too ---------- */
 // re runs on "|word|word|…|"; lv = highest story level that still shows it (basics stop showing once you are past them)
