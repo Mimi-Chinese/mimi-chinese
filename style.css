@@ -101,6 +101,7 @@ button.w:hover{background:var(--wash)}
 .w .py{font:700 13px/1.2 "Nunito",sans-serif;min-height:16px;letter-spacing:.01em}
 .w .hz{display:flex}
 .w.saved .hz{background:linear-gradient(transparent 82%,color-mix(in srgb,var(--red) 55%,transparent) 82%,color-mix(in srgb,var(--red) 55%,transparent) 94%,transparent 94%)}
+.wg{display:inline-flex;align-items:flex-end}
 .w.punc{font-weight:400;padding-inline:0}
 .nopy .w .py{visibility:hidden}
 .c1{color:var(--k1)}.c2{color:var(--k2)}.c3{color:var(--k3)}.c4{color:var(--k4)}.c5{color:var(--t5)}
@@ -370,7 +371,7 @@ a.btn{text-decoration:none}
 .g-sign .sent,.g-notice .sent,.g-menu .sent,.g-ad .sent{border:2px solid var(--ink);border-radius:8px;margin:12px 0;padding-right:12px}
 .g-sign .sent{border-color:var(--t3);background:color-mix(in srgb,var(--t3) 7%,transparent)}
 .g-menu .sent{border-style:dashed;border-color:var(--t2)}
-.g-ad .sent{border-color:var(--t1)}
+.g-ad .sent{border-color:var(--brand)}
 .g-post .sent,.g-review .sent,.g-email .sent{border-left:3px solid var(--brand);border-radius:0 12px 12px 0;margin:6px 0}
 .g-chat .sent.live,.g-sign .sent.live,.g-notice .sent.live,.g-menu .sent.live{background:color-mix(in srgb,var(--t2) 20%,var(--bg))}
 .trin{min-height:96px}.trout{margin-top:14px}.tren{margin:10px 0 0;color:var(--ink);font-size:17px;line-height:1.5;opacity:.8}
@@ -395,3 +396,7 @@ button.lbar{width:100%;text-align:left;padding:4px 0}
 .gx .hz{display:block;font:20px/1.4 var(--hz)}.gx small{color:var(--soft);font-size:13px}
 .gx mark{background:color-mix(in srgb,var(--t2) 35%,transparent);color:inherit;border-radius:4px}
 .gx .icon{flex:none}
+.btn.file{text-decoration:none}
+.row3 .btn{padding-inline:10px;font-size:15px;line-height:1.15}.row3 .btn svg{flex:none}
+.ebtns{justify-content:center;margin-top:16px}.ebtns .btn{flex:0 1 auto}
+.trin,.trh{font-family:"Outfit","Noto Serif SC","Songti SC",sans-serif}
