@@ -374,3 +374,24 @@ a.btn{text-decoration:none}
 .g-post .sent,.g-review .sent,.g-email .sent{border-left:3px solid var(--brand);border-radius:0 12px 12px 0;margin:6px 0}
 .g-chat .sent.live,.g-sign .sent.live,.g-notice .sent.live,.g-menu .sent.live{background:color-mix(in srgb,var(--t2) 20%,var(--bg))}
 .trin{min-height:96px}.trout{margin-top:14px}.tren{margin:10px 0 0;color:var(--ink);font-size:17px;line-height:1.5;opacity:.8}
+/* word bank + grammar map */
+button.lbar{width:100%;text-align:left;padding:4px 0}
+.wlist{margin-top:12px}
+.wrow{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:10px;padding:10px 0;border-bottom:1px solid var(--wash);align-items:center}
+.wrow .ww{display:flex;align-items:baseline;gap:10px;text-align:left}
+.wrow .ww b{font:500 24px/1.2 var(--hz)}.wrow .ww span{color:var(--soft);font-size:14px}
+.wrow small{grid-column:1;color:var(--soft);font-size:13px;line-height:1.35}
+.wrow .plus,.wrow .ok{grid-column:2;grid-row:1/3;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:600 22px var(--ui);font-style:normal}
+.wrow .plus{background:var(--brand);color:#fff}.wrow .ok{color:var(--t3)}
+.gpts{display:flex;flex-wrap:wrap;gap:8px}
+.gpt{display:flex;flex-direction:column;align-items:flex-start;padding:8px 12px;border-radius:12px;background:var(--wash);border:1.5px solid transparent;text-align:left}
+.gpt b{font:500 17px/1.3 var(--hz)}.gpt small{color:var(--soft);font-size:12px}
+.gpt.some{border-color:color-mix(in srgb,var(--brand) 35%,transparent)}
+.gpt.got{background:var(--brand);color:#fff}.gpt.got small{color:#fff;opacity:.8}
+.gpt.on{outline:3px solid var(--t2);outline-offset:1px}
+.gdet{flex-basis:100%;padding:12px 14px;border-radius:14px;border:1.5px solid var(--wash);margin:2px 0 6px}
+.gdet p{margin:0 0 10px}
+.gx{display:flex;gap:8px;align-items:flex-start;margin:0 0 10px}
+.gx .hz{display:block;font:20px/1.4 var(--hz)}.gx small{color:var(--soft);font-size:13px}
+.gx mark{background:color-mix(in srgb,var(--t2) 35%,transparent);color:inherit;border-radius:4px}
+.gx .icon{flex:none}
