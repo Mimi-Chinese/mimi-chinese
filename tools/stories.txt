@@ -24718,3 +24718,147 @@
 女儿 听 了 ， 笑 了 ， 好像 轻松 了 一点儿 。 | His daughter laughed and seemed a little more relaxed.
 演出 的 时候 ， 她 确实 拉 错 了 一 个 音 ， 可是 她 没有 停 ， 一直 拉 到 了 最后 。 | During the performance she did hit one wrong note, but she didn't stop and played to the end.
 下台 以后 ， 她 说 ： “ 爸爸 ， 我 错 了 一 个 地方 ， 可是 没 关系 ， 对 吧 ？ ” | Afterward she said: "Dad, I got one spot wrong, but that's okay, right?"
+# 我 的 朋友 安娜 | My friend Anna
+@ 1
+这 是 我 的 朋友 。 | This is my friend.
+她 叫 安娜 。 | Her name is Anna.
+安娜 是 美国 人 。 | Anna is American.
+她 会 说 汉语 。 | She can speak Chinese.
+她 喜欢 吃 中国 菜 。 | She likes Chinese food.
+我们 是 好 朋友 。 | We are good friends.
+# 早上 | Morning
+@ 1
+早上 六 点 ， 我 起床 了 。 | At six in the morning I got up.
+我 喝 了 一 杯 水 。 | I drank a glass of water.
+我 吃 了 米饭 。 | I ate rice.
+米米 也 起床 了 。 | Mimi got up too.
+米米 想 吃 东西 。 | Mimi wants to eat.
+# 医生 | The doctor
+@ 1
+我 不 舒服 。 | I don't feel well.
+妈妈 和 我 去 医院 。 | Mom and I go to the hospital.
+医生 说 ： “ 你 怎么 了 ？ ” | The doctor says: "What's wrong?"
+我 说 ： “ 我 很 热 。 ” | I say: "I'm very hot."
+医生 说 ： “ 你 要 睡觉 ， 多 喝 水 。 ” | The doctor says: "You need to sleep and drink more water."
+# 小 狗 | The puppy
+@ 1
+我 的 朋友 有 一 只 小 狗 。 | My friend has a puppy.
+小 狗 很 小 。 | The puppy is very small.
+它 是 黑色 的 。 | It is black.
+它 喜欢 和 我 玩 。 | It likes to play with me.
+我 也 想 有 一 只 小 狗 。 | I want a puppy too.
+# 几 点 了 ？ | What time is it?
+@ 1
+“ 现在 几 点 ？ ” | "What time is it now?"
+“ 现在 九 点 。 ” | "It's nine now."
+“ 九 点 了 ？ 我 要 去 工作 ！ ” | "Nine already? I have to go to work!"
+“ 你 几 点 工作 ？ ” | "What time do you start work?"
+“ 九 点 ！ 再见 ！ ” | "Nine! Bye!"
+# 吃 水果 | Eating fruit
+@ 1
+桌子 上 有 很 多 水果 。 | There's lots of fruit on the table.
+有 苹果 ， 也 有 西瓜 。 | There are apples and watermelon.
+我 喜欢 吃 西瓜 。 | I like eating watermelon.
+妹妹 喜欢 吃 苹果 。 | My sister likes eating apples.
+米米 不 吃 水果 。 | Mimi doesn't eat fruit.
+# 我 的 书 | My book
+@ 1
+我 的 书 在 哪儿 ？ | Where is my book?
+不 在 桌子 上 。 | It's not on the table.
+不 在 椅子 上 。 | It's not on the chair.
+妈妈 说 ： “ 在 床 下面 。 ” | Mom says: "It's under the bed."
+是 米米 ！ | It was Mimi!
+# 去 饭馆 | Going to a restaurant
+@ 1
+今天 我们 去 饭馆 吃 饭 。 | Today we're eating at a restaurant.
+爸爸 想 吃 鱼 。 | Dad wants fish.
+妈妈 想 吃 菜 。 | Mom wants vegetables.
+我 想 吃 面条 。 | I want noodles.
+我们 吃 了 很 多 。 | We ate a lot.
+# 天气 | The weather
+@ 1
+今天 天气 很 好 。 | The weather is nice today.
+不 冷 也 不 热 。 | Not cold, not hot.
+我们 去 外面 。 | We go outside.
+小 白 也 去 。 | Xiaobai goes too.
+小 白 很 高兴 。 | Xiaobai is very happy.
+# 再见 | Goodbye
+@ 1
+大明 要 去 北京 了 。 | Daming is going to Beijing.
+他 在 北京 工作 。 | He'll work in Beijing.
+我们 都 去 看 他 。 | We all go to see him off.
+他 说 ： “ 谢谢 你们 ！ ” | He says: "Thank you all!"
+我们 说 ： “ 再见 ！ ” | We say: "Goodbye!"
+# 新 邻居 | New neighbors
+@ 2
+我 家 对面 来 了 新 邻居 。 | New neighbors moved in across from us.
+他们 有 一 个 小 女孩儿 ， 五 岁 。 | They have a little girl, five years old.
+小 女孩儿 很 喜欢 米米 。 | The little girl really likes Mimi.
+她 每天 都 来 我 家 看 米米 。 | She comes to see Mimi every day.
+米米 也 喜欢 她 ， 让 她 摸 头 。 | Mimi likes her too and lets her pat its head.
+妈妈 说 ： “ 米米 有 新 朋友 了 。 ” | Mom says: "Mimi has a new friend."
+# 我 的 房间 | My room
+@ 2
+我 的 房间 不 大 ， 可是 很 舒服 。 | My room isn't big but it's comfortable.
+窗户 旁边 有 一 张 桌子 ， 我 在 那里 学习 。 | There's a desk by the window where I study.
+桌子 上 有 很 多 书 和 一 个 电脑 。 | On the desk are lots of books and a computer.
+床 上 有 一 个 大 熊猫 ， 是 奶奶 送 我 的 。 | On the bed is a big panda Grandma gave me.
+我 每天 晚上 都 和 它 一起 睡觉 。 | I sleep with it every night.
+# 去 动物园 | Going to the zoo
+@ 2
+星期天 ， 爸爸 带 我 去 动物园 。 | On Sunday Dad took me to the zoo.
+动物园 里 有 很 多 动物 。 | There were many animals at the zoo.
+我 最 喜欢 熊猫 ， 它们 一直 在 吃 东西 。 | I liked the pandas best; they kept eating.
+我们 还 看 了 老虎 和 大象 。 | We also saw tigers and elephants.
+大象 非常 大 ， 我 有点儿 怕 。 | The elephant was huge; I was a bit scared.
+回家 的 路 上 ， 我 在 车 上 睡着 了 。 | On the way home I fell asleep in the car.
+# 迟到 了 | Late
+@ 2
+今天 早上 ， 我 起床 起 晚 了 。 | This morning I got up late.
+我 没 吃 早饭 就 去 学校 了 。 | I went to school without breakfast.
+到 学校 的 时候 ， 已经 八 点 十 分 了 。 | When I got to school it was already ten past eight.
+老师 问 我 ： “ 你 为什么 迟到 ？ ” | The teacher asked me: "Why are you late?"
+我 说 ： “ 对不起 ， 我 起 晚 了 。 ” | I said: "Sorry, I got up late."
+明天 我 要 早 一点儿 睡觉 。 | Tomorrow I'll go to bed earlier.
+# 安安 和 球 | Anan and the ball
+@ 2
+小月 给 安安 买 了 一 个 红色 的 球 。 | Xiaoyue bought Anan a red ball.
+可是 安安 不 知道 怎么 玩 。 | But Anan didn't know how to play.
+小 白 拿 着 球 ， 跑 给 安安 看 。 | Xiaobai took the ball and ran to show Anan.
+安安 看 了 一会儿 ， 也 开始 跑 。 | Anan watched a while and started running too.
+现在 ， 安安 每天 都 要 玩 球 。 | Now Anan wants to play ball every day.
+# 学 汉字 | Learning characters
+@ 2
+今天 我 学 了 一 个 新 汉字 ： “ 好 ” 。 | Today I learned a new character: 好.
+老师 说 ， “ 好 ” 有 一 个 “ 女 ” ， 一 个 “ 子 ” 。 | The teacher said 好 has a 女 and a 子.
+我 觉得 很 有意思 。 | I thought it was interesting.
+回家 以后 ， 我 写 了 二十 次 。 | After I got home I wrote it twenty times.
+现在 我 不 会 忘 了 。 | Now I won't forget it.
+# 下雪 了 | It's snowing
+@ 2
+今天 早上 ， 外面 下雪 了 。 | This morning it snowed outside.
+这 是 今年 第一 次 下雪 。 | It's the first snow this year.
+米米 在 窗户 旁边 看 雪 。 | Mimi watches the snow by the window.
+它 不 想 出去 ， 因为 太 冷 了 。 | It doesn't want to go out because it's too cold.
+我 和 弟弟 穿 了 很 多 衣服 ， 出去 玩 了 。 | My brother and I put on lots of clothes and went out to play.
+# 生病 的 妈妈 | Mom is sick
+@ 2
+妈妈 生病 了 ， 今天 不 能 起床 。 | Mom is sick and can't get up today.
+爸爸 去 上班 了 ， 家里 只有 我 和 妈妈 。 | Dad went to work; only Mom and I are home.
+我 给 妈妈 拿 了 水 和 药 。 | I brought Mom water and medicine.
+中午 ， 我 给 她 做 了 面条 。 | At noon I made her noodles.
+妈妈 说 ： “ 你 长 大 了 ， 谢谢 你 。 ” | Mom said: "You've grown up. Thank you."
+# 打 篮球 | Playing basketball
+@ 2
+下午 ， 我 和 同学 一起 打 篮球 。 | In the afternoon I played basketball with classmates.
+小 东 打 得 最 好 ， 他 很 高 。 | Xiaodong plays best; he's tall.
+我 打 得 不 好 ， 可是 我 很 喜欢 。 | I don't play well, but I love it.
+我们 打 了 两 个 小时 。 | We played for two hours.
+回家 以后 ， 我 吃 了 很 多 饭 。 | When I got home I ate a lot.
+# 一 封 信 | A letter
+@ 2
+今天 我 收到 了 一 封 信 。 | Today I got a letter.
+信 是 我 以前 的 同学 写 的 。 | It was from a former classmate.
+她 现在 住 在 别的 城市 。 | She lives in another city now.
+她 说 她 很 想 我 。 | She said she misses me a lot.
+我 马上 给 她 写 了 一 封 回信 。 | I wrote her a reply right away.
