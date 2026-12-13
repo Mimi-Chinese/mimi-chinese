@@ -24862,3 +24862,162 @@
 她 现在 住 在 别的 城市 。 | She lives in another city now.
 她 说 她 很 想 我 。 | She said she misses me a lot.
 我 马上 给 她 写 了 一 封 回信 。 | I wrote her a reply right away.
+# 第一 次 当 老板 | First time as boss
+@ 4
+小 东 开 了 一 家 小 咖啡馆 ， 请 了 两 个 员工 。 | Xiaodong opened a small café and hired two staff.
+以前 他 是 员工 ， 总 觉得 老板 很 轻松 。 | He used to be an employee and always thought bosses had it easy.
+现在 他 发现 ， 老板 要 管 的 事情 太 多 了 ： 买 东西 、 算账 、 打扫 ， 还 要 照顾 员工 的 情绪 。 | Now he finds a boss has too much to handle: stock, accounts, cleaning, and staff morale.
+第一 个 月 ， 他 每天 工作 十四 个 小时 ， 瘦 了 五 公斤 。 | The first month he worked fourteen hours a day and lost five kilos.
+后来 ， 他 学会 了 让 员工 负责 一些 事情 ， 自己 也 轻松 了 一点儿 。 | Later he learned to let staff handle some things, and it got a bit easier.
+他 说 ： “ 当 了 老板 ， 才 知道 以前 的 老板 也 不 容易 。 ” | He said: "Only as a boss did I realize my old boss had it hard too."
+# 爷爷 的 菜 | Grandpa's cooking
+@ 4
+奶奶 去世 以后 ， 爷爷 一个人 生活 ， 每天 只 吃 方便面 。 | After Grandma died, Grandpa lived alone and ate only instant noodles.
+小 雨 很 担心 ， 决定 每 个 周末 去 教 他 做 菜 。 | Xiaoyu was worried and decided to teach him to cook every weekend.
+爷爷 一辈子 没 进 过 厨房 ， 连 盐 放 在 哪儿 都 不 知道 。 | Grandpa had never been in a kitchen and didn't even know where the salt was.
+第一 次 炒 鸡蛋 ， 他 把 鸡蛋 炒 黑 了 。 | The first time scrambling eggs, he burned them black.
+可是 他 学 得 很 认真 ， 还 拿 本子 记 下来 。 | But he studied seriously and wrote notes in a notebook.
+半 年 以后 ， 他 已经 能 做 好 几 个 奶奶 以前 常 做 的 菜 了 。 | Half a year later he could make several dishes Grandma used to cook.
+# 小 白 的 生日 | Xiaobai's birthday
+@ 4
+今天 是 小 白 十二 岁 的 生日 。 | Today is Xiaobai's twelfth birthday.
+医生 说 过 ， 小 白 的 心脏 不 好 ， 能 过 十二 岁 生日 已经 很 不 容易 了 。 | The vet had said Xiaobai's heart was weak, so reaching twelve was no small thing.
+小月 请 了 几 个 朋友 ， 还 准备 了 狗 能 吃 的 蛋糕 。 | Xiaoyue invited a few friends and prepared a dog-safe cake.
+小 白 戴 着 一 个 小 帽子 ， 看起来 有点儿 不好意思 。 | Xiaobai wore a little hat and looked a bit embarrassed.
+安安 一直 在 旁边 ， 等 小 白 吃 完 了 ， 才 去 吃 自己 的 那 块 。 | Anan stayed close and waited until Xiaobai finished before eating its own piece.
+小月 照 了 很 多 照片 ， 她 想 把 今天 好好 地 记住 。 | Xiaoyue took lots of photos; she wanted to remember today well.
+# 一 次 面试 | An interview
+@ 4
+安娜 去 一 家 中国 公司 面试 ， 面试 全部 用 汉语 。 | Anna interviewed at a Chinese company, entirely in Chinese.
+她 准备 了 很 久 ， 可是 一 进去 还是 很 紧张 。 | She had prepared a long time but was still nervous going in.
+第一 个 问题 ， 她 就 没 听 懂 。 | She didn't understand the very first question.
+她 想 了 想 ， 很 诚实 地 说 ： “ 对不起 ， 能 请 您 再 说 一 遍 吗 ？ ” | She thought and honestly said: "Sorry, could you please say that again?"
+面试官 笑 了 ， 说 得 慢 了 一些 。 | The interviewer smiled and spoke more slowly.
+后来 她 才 知道 ， 面试官 觉得 她 很 诚实 ， 这 是 她 得到 工作 的 原因 之一 。 | Later she learned the interviewer found her honest, one reason she got the job.
+# 地铁 上 的 书 | A book on the subway
+@ 4
+小李 每天 坐 地铁 上班 ， 要 坐 一 个 小时 。 | Xiao Li rides the subway an hour to work every day.
+以前 他 在 地铁 上 一直 看 手机 ， 下车 的 时候 眼睛 很 累 。 | He used to stare at his phone the whole time, getting off with tired eyes.
+后来 ， 他 开始 带 一 本 书 。 | Then he started bringing a book.
+一 年 下来 ， 他 在 地铁 上 读 完 了 三十 多 本 书 。 | Over a year, he finished over thirty books on the subway.
+他 发现 ， 那 一 个 小时 从 浪费 的 时间 变成 了 一 天 中 最 有 意思 的 时间 。 | He found that hour went from wasted time to the most interesting part of his day.
+# 王 老师 的 学生 | Teacher Wang's student
+@ 4
+有 一 天 ， 一 个 三十 多 岁 的 男人 来 看 退休 的 王 老师 。 | One day a man in his thirties came to see retired Teacher Wang.
+他 说 ， 二十 年 前 他 是 王 老师 的 学生 ， 那时候 成绩 很 差 ， 大家 都 觉得 他 没 希望 。 | He said twenty years ago he'd been her student; his grades were bad and everyone thought he was hopeless.
+只有 王 老师 每天 放学 后 留 下来 给 他 补课 。 | Only Teacher Wang stayed after school every day to tutor him.
+现在 ， 他 已经 是 一 名 医生 了 。 | Now he's a doctor.
+王 老师 已经 不 太 记得 了 ， 可是 他 一直 没有 忘记 。 | Teacher Wang barely remembered, but he never forgot.
+他 说 ： “ 您 一 句 鼓励 的 话 ， 改变 了 我 的 一生 。 ” | He said: "Your one word of encouragement changed my life."
+# 节约 用 水 | Saving water
+@ 4
+这 个 夏天 很 久 没有 下雨 ， 城市 开始 缺 水 。 | It hadn't rained in a long time this summer, and the city began to run short of water.
+政府 要求 大家 节约 用 水 。 | The government asked everyone to save water.
+大明 家 开始 想 办法 ： 洗 菜 的 水 用来 浇 花 ， 洗澡 的 时间 也 短 了 。 | Daming's family found ways: vegetable-washing water went to the plants, and showers got shorter.
+儿子 还 在 家里 贴 了 很 多 “ 节约 用 水 ” 的 小 纸条 。 | His son even stuck "Save water" notes all over the house.
+一 个 月 以后 ， 他们 家 用 的 水 少 了 三分之一 。 | A month later their water use dropped by a third.
+大明 说 ， 以前 从来 没 想 过 ， 水 是 这么 珍贵 的 东西 。 | Daming said he'd never realized before how precious water is.
+# 米米 的 新 朋友 | Mimi's new friend
+@ 4
+楼下 的 邻居 最近 养 了 一 只 小 猫 ， 非常 活泼 。 | The downstairs neighbor recently got a very lively kitten.
+有 一 天 ， 小 猫 跑 到 了 小月 家 门口 ， 米米 看见 了 ， 很 不 客气 地 叫 了 一 声 。 | One day the kitten ran to Xiaoyue's door; Mimi saw it and hissed rudely.
+小 猫 不但 不 怕 ， 反而 跑 过去 想 跟 米米 玩 。 | The kitten wasn't scared at all and ran over wanting to play.
+米米 年纪 大 了 ， 没有 力气 跟 它 闹 ， 只好 让 它 在 旁边 待 着 。 | Mimi, being old, didn't have the energy to fuss and let it stay nearby.
+后来 ， 小 猫 每天 都 来 ， 两 只 猫 常常 一起 在 窗户 前面 晒 太阳 。 | Later the kitten came every day, and the two cats often sunbathed by the window together.
+小月 说 ， 米米 好像 突然 当 了 奶奶 。 | Xiaoyue says Mimi seems to have suddenly become a grandma.
+# 自己 修 东西 | Fixing things yourself
+@ 4
+小星 家 的 洗衣机 坏 了 ， 修理 的 人 说 要 三 天 后 才 能 来 。 | Xiaoxing's washing machine broke, and the repairman said he couldn't come for three days.
+小星 等 不 及 ， 决定 自己 在 网 上 找 办法 。 | Xiaoxing couldn't wait and decided to look for a fix online.
+他 看 了 好 几 个 视频 ， 发现 可能 是 一 个 小 零件 坏 了 。 | After watching several videos, he found a small part was probably broken.
+他 买 了 一 个 新 零件 ， 花 了 一 个 下午 ， 终于 把 洗衣机 修 好 了 。 | He bought a new part and spent an afternoon finally fixing it.
+妻子 很 吃惊 ， 说 他 以前 连 灯泡 都 不 会 换 。 | His wife was amazed; he used to not even be able to change a light bulb.
+从 那 以后 ， 家里 有 东西 坏 了 ， 他 都 先 自己 试 一 试 。 | Since then, when something breaks he tries to fix it himself first.
+# 老 同学 聚会 | Class reunion
+@ 4
+大学 毕业 十 年 ， 同学 们 第一 次 聚会 。 | Ten years after university, the classmates had their first reunion.
+有 的 人 胖 了 ， 有 的 人 头发 少 了 ， 大家 互相 看 着 都 笑 了 。 | Some had gotten heavier, some had less hair; everyone laughed looking at each other.
+以前 最 安静 的 同学 ， 现在 开 了 自己 的 公司 。 | The quietest classmate now ran his own company.
+以前 最 爱 说话 的 ， 现在 成 了 一 名 老师 。 | The most talkative one had become a teacher.
+大家 聊 到 很 晚 ， 好像 又 回到 了 大学 的 宿舍 。 | They talked until late, as if back in their university dorm.
+分别 的 时候 ， 大家 说 好 ， 以后 每 年 都 要 见 一 次 。 | When parting, everyone agreed to meet every year from now on.
+# 一 块 钱 的 故事 | The one-yuan story
+@ 5
+小 时候 ， 小 东 在 路 上 捡 到 一 块 钱 ， 交 给 了 路边 的 警察 。 | As a kid, Xiaodong found one yuan on the street and handed it to a nearby policeman.
+警察 很 认真 地 写 了 记录 ， 还 表扬 了 他 。 | The policeman carefully recorded it and praised him.
+那时候 他 不 明白 ， 为什么 一 块 钱 也 要 这么 认真 。 | Back then he didn't understand why one yuan deserved such seriousness.
+很 多 年 以后 ， 小 东 自己 也 成 了 一 名 警察 。 | Many years later Xiaodong became a policeman himself.
+有 一 天 ， 一 个 小 女孩儿 拿 着 五 毛 钱 来 找 他 ， 说 是 在 路 上 捡 的 。 | One day a little girl brought him fifty cents she'd found on the road.
+他 蹲 下来 ， 拿出 本子 ， 像 当年 那 位 警察 一样 ， 认真 地 写 了 记录 。 | He crouched, took out his notebook and, like that policeman long ago, carefully recorded it.
+# 安安 学会 了 玩 | Anan learns to play
+@ 5
+安安 在 外面 流浪 了 很 多 年 ， 刚 来 的 时候 ， 对 玩具 一点儿 兴趣 也 没有 。 | Anan had been a stray for many years and at first had no interest in toys.
+小月 扔 球 ， 它 只是 看 着 ， 好像 不 明白 为什么 要 去 追 。 | When Xiaoyue threw a ball, it just watched, as if not understanding why it should chase it.
+她 查 了 很 多 资料 ， 知道 很 多 流浪 狗 从来 没有 机会 学 怎么 玩 。 | She read a lot and learned many strays never get the chance to learn how to play.
+她 不 着急 ， 每天 拿 着 玩具 在 安安 面前 慢慢 地 动 ， 让 它 自己 去 发现 。 | She didn't rush; every day she slowly moved a toy in front of Anan and let it discover on its own.
+一 年 多 以后 的 一 个 早上 ， 安安 突然 叼 着 一 个 玩具 跑 到 她 面前 ， 摇 着 尾巴 。 | One morning over a year later, Anan suddenly ran up to her with a toy in its mouth, wagging its tail.
+小月 蹲 下来 ， 眼泪 一下子 就 流 了 出来 。 | Xiaoyue crouched down, and tears suddenly streamed out.
+# 城市 和 农村 | City and countryside
+@ 5
+大明 在 城市 长 大 ， 一直 以为 农村 的 生活 很 简单 、 很 轻松 。 | Daming grew up in the city and always assumed country life was simple and easy.
+有 一 年 夏天 ， 他 去 一 个 农村 朋友 家 住 了 一 个 月 。 | One summer he stayed a month at a friend's home in the countryside.
+他 发现 ， 朋友 一家 每天 早上 四 点 就 起床 ， 一直 忙 到 天 黑 。 | He found the family got up at four every morning and worked until dark.
+种 地 要 看 天气 ， 一 场 大 雨 就 可能 让 一 年 的 努力 白费 。 | Farming depends on the weather; one heavy rain can waste a year's work.
+他 帮 着 干 了 几 天 活 ， 腰 疼 得 直 不 起来 。 | He helped for a few days and his back hurt so much he couldn't straighten up.
+回到 城市 以后 ， 他 吃饭 的 时候 ， 再 也 不 剩 一 粒 米 了 。 | Back in the city, he never left a single grain of rice uneaten again.
+# 小 白 的 照片 墙 | Xiaobai's photo wall
+@ 5
+小月 在 客厅 的 一 面 墙 上 ， 挂 满 了 小 白 的 照片 。 | Xiaoyue covered a living room wall with photos of Xiaobai.
+从 刚 到 家 时 的 小 狗 ， 到 现在 白 了 脸 的 老 狗 ， 每 一 张 都 有 一 个 故事 。 | From the puppy that first came home to the white-faced old dog now, each photo had a story.
+有 一 张 是 小 白 第一 次 见到 雪 ， 整 个 脸 都 埋 在 雪 里 。 | One shows Xiaobai seeing snow for the first time, its whole face buried in it.
+有 一 张 是 安安 刚 来 那天 ， 小 白 把 自己 的 小 床 让 给 了 它 。 | One is from the day Anan came, when Xiaobai gave up its own bed for it.
+朋友 来 家里 ， 常常 站 在 墙 前面 看 很 久 。 | Friends who visit often stand in front of the wall for a long time.
+小月 说 ， 这些 照片 提醒 她 ， 不管 以后 会 怎么样 ， 这些 日子 都 是 真的 。 | Xiaoyue says the photos remind her that whatever happens later, these days were real.
+# 一 次 迟到 的 道歉 | A late apology
+@ 5
+安娜 刚 到 中国 的 时候 ， 在 一 家 饭馆 里 跟 服务员 吵 了 一 架 。 | When Anna first came to China, she argued with a waiter at a restaurant.
+当时 她 觉得 是 服务员 态度 不 好 ， 后来 才 明白 ， 是 自己 的 汉语 让 对方 误会 了 。 | She thought the waiter was rude, but later realized her Chinese had caused a misunderstanding.
+这 件 事 一直 让 她 很 不 舒服 。 | It always bothered her.
+五 年 以后 ， 她 又 去 了 那 家 饭馆 ， 没想到 那 个 服务员 还 在 。 | Five years later she went back and was surprised to find the same waiter still there.
+她 走 过去 ， 用 流利 的 汉语 说 ： “ 你 可能 不 记得 了 ， 可是 我 想 跟 你 说 对不起 。 ” | She went over and said in fluent Chinese: "You may not remember, but I want to apologize."
+服务员 愣 了 一下 ， 然后 笑 了 ： “ 我 记得 ！ 你 的 汉语 进步 太 大 了 ！ ” | The waiter paused, then laughed: "I remember! Your Chinese has improved so much!"
+# 爸爸 学 跳舞 | Dad learns to dance
+@ 5
+小 雨 的 爸爸 退休 以后 ， 整天 在 家里 看 电视 ， 越来越 不 爱 说话 。 | After retiring, Xiaoyu's dad watched TV all day and talked less and less.
+妈妈 很 担心 ， 拉 着 他 去 参加 社区 的 跳舞 班 。 | Mom was worried and dragged him to the community dance class.
+爸爸 一开始 很 不 情愿 ， 觉得 一 个 大 男人 跳舞 很 丢脸 。 | Dad was very reluctant at first, thinking it embarrassing for a grown man to dance.
+可是 跳 了 几 次 以后 ， 他 发现 班 里 有 很 多 跟 他 一样 的 退休 老人 。 | But after a few times he found the class had many retirees like him.
+现在 ， 他 每 个 星期 去 三 次 ， 还 当 了 班长 。 | Now he goes three times a week and has even become class leader.
+小 雨 说 ， 爸爸 现在 话 比 以前 多 多 了 ， 每次 打 电话 都 要 讲 跳舞 的 事 。 | Xiaoyu says Dad talks much more now and tells her about dancing on every call.
+# 两 杯 咖啡 | Two cups of coffee
+@ 5
+每天 早上 八 点 ， 一 位 老人 都 会 来 小 东 的 咖啡馆 ， 点 两 杯 咖啡 。 | Every morning at eight, an old man came to Xiaodong's café and ordered two coffees.
+他 一个人 坐 在 窗户 旁边 ， 一 杯 自己 喝 ， 另 一 杯 放 在 对面 。 | He sat alone by the window, drinking one and setting the other across from him.
+有 一 天 ， 小 东 忍 不 住 问 他 原因 。 | One day Xiaodong couldn't help asking why.
+老人 说 ， 他 和 妻子 结婚 五十 年 ， 每天 早上 都 在 这里 喝 咖啡 。 | The old man said he and his wife had been married fifty years and had coffee here every morning.
+去年 妻子 去世 了 ， 可是 他 还是 习惯 点 两 杯 。 | His wife died last year, but he still habitually orders two.
+从 那天 起 ， 小 东 每天 都 会 在 对面 那 杯 咖啡 旁边 ， 放 一 朵 小 花 。 | From that day on, Xiaodong put a small flower beside the second cup every day.
+# 一 次 停电 的 晚上 | A night without power
+@ 5
+那 是 一 个 夏天 的 晚上 ， 整 个 城市 突然 停电 了 。 | One summer night, the whole city suddenly lost power.
+没有 空调 ， 家里 热 得 待 不 下去 ， 大家 都 走 到 了 楼下 。 | Without air conditioning homes were unbearably hot, so everyone went downstairs.
+平时 互相 不 认识 的 邻居 ， 坐 在 一起 聊天 、 扇 扇子 。 | Neighbors who usually didn't know each other sat together chatting and fanning themselves.
+有 人 拿 出 了 西瓜 ， 有 人 拿 出 了 吉他 ， 孩子 们 在 黑暗 中 跑 来 跑 去 。 | Someone brought out watermelon, someone a guitar, and kids ran around in the dark.
+抬 头 一 看 ， 天 上 的 星星 比 平时 多 了 好 几 倍 。 | Looking up, there were many times more stars than usual.
+电 来 了 以后 ， 很 多 人 都 说 ， 有点儿 舍不得 这 个 停电 的 晚上 。 | When the power came back, many said they were a little sorry to see that night end.
+# 学 开车 | Learning to drive
+@ 5
+小星 的 妈妈 五十 岁 才 开始 学 开车 ， 家里 人 都 劝 她 别 学 了 。 | Xiaoxing's mom only started learning to drive at fifty, and the family urged her to stop.
+她 第一 次 考试 没有 通过 ， 第二 次 也 没有 。 | She failed her first test, and her second.
+每次 失败 ， 她 都 很 难过 ， 可是 第二 天 还是 照样 去 练习 。 | Each failure made her sad, but the next day she went to practice as usual.
+第三 次 考试 ， 她 终于 通过 了 。 | On her third test she finally passed.
+拿到 驾照 那天 ， 她 开车 带 着 全家 人 去 了 海边 。 | The day she got her license, she drove the whole family to the seaside.
+一路上 ， 她 开 得 很 慢 、 很 稳 ， 小星 觉得 这 是 他 坐 过 的 最 让 人 安心 的 车 。 | All the way she drove slowly and steadily; Xiaoxing felt it was the most reassuring ride he'd ever had.
+# 一 只 鸟 的 冬天 | A bird's winter
+@ 5
+冬天 的 一 个 早上 ， 小李 在 阳台 上 发现 了 一 只 受伤 的 小 鸟 。 | One winter morning Xiao Li found an injured little bird on his balcony.
+它 的 翅膀 好像 断 了 ， 飞 不 起来 ， 冷 得 发抖 。 | Its wing seemed broken; it couldn't fly and was shivering.
+小李 把 它 放 在 一 个 纸箱 里 ， 第二 天 带 去 了 小月 的 医院 。 | Xiao Li put it in a cardboard box and took it to Xiaoyue's clinic the next day.
+小月 说 ， 只要 好好 照顾 ， 春天 的 时候 应该 就 能 飞 了 。 | Xiaoyue said with good care it should be able to fly by spring.
+那 个 冬天 ， 小李 每天 下班 第一 件 事 ， 就是 去 看 小 鸟 。 | That winter, the first thing Xiao Li did after work each day was check on the bird.
+春天 来 了 ， 他 打开 窗户 ， 小 鸟 在 他 头 上 飞 了 一 圈 ， 然后 飞 向 了 远方 。 | When spring came he opened the window; the bird circled over his head once, then flew off into the distance.
