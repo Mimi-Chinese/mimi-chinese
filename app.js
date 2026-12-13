@@ -1,5 +1,8 @@
 {
 const S = window.STORIES, $ = s => document.querySelector(s), app = $('#app');
+const BYID = new Map(S.map(s => [s.id, s])), byId = id => BYID.get(+id);
+// each story's distinct words, worked out once (scoring thousands of stories on every screen made the app lag)
+const wordsOf = s => s._w || (s._w = [...new Set(s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0])))]);
 const COLORS = ['var(--t1)','var(--t2)','var(--t3)','var(--t4)'];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -49,7 +52,7 @@ function playFile(src, text) {
   });
 }
 // recorded audio when the app has it, device voice otherwise
-const sayLine = (id, i) => id === 'own' ? say(sentText(ownCur.s[i])) : AUD?.s.has(`${id}-${i}`) ? playFile(`audio/s/${id}-${i}.mp3`, sentText(S.find(s => s.id === id).s[i])) : say(sentText(S.find(s => s.id === id).s[i]));
+const sayLine = (id, i) => id === 'own' ? say(sentText(ownCur.s[i])) : AUD?.s.has(`${id}-${i}`) ? playFile(`audio/s/${id}-${i}.mp3`, sentText(byId(id).s[i])) : say(sentText(byId(id).s[i]));
 const sayWord = w => AUD?.w.has(w) ? playFile(`audio/w/${hexn(w)}.mp3`, w) : say(w);
 const sayDrill = (hz, v, o) => AUD?.t.has(hz) ? playFile(`audio/t/${hexn(hz)}-${v % AUD.n}.mp3`, hz) : say(hz, o);
 const hush = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (cur_a) cur_a.pause(); speaking = false; };
@@ -93,6 +96,7 @@ function moon(f) {
    values="M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y + 7} 45 ${y} T 105 ${y} V 110 H -5 Z;M-5 ${y} Q 20 ${y - 7} 45 ${y} T 105 ${y} V 110 H -5 Z"/></path>
   <circle cx="50" cy="50" r="46" fill="none" stroke="#fff8f0" stroke-width="3"/></svg>`;
 }
+const SHELF = 30, PAGE = 50;
 const SPINE = ['#1f45c8', '#e9b949', '#1b1613', '#13a37c', '#c9c2b8', '#9cc0ee', '#6b4fd8', '#1f45c8', '#e9b949', '#13a37c'];
 // three small things for today; each ticks itself off from what you actually did
 function planBox(nx) {
@@ -107,7 +111,7 @@ function planBox(nx) {
 function home() {
   const w = week(), hr = new Date().getHours();
   const greet = hr < 11 ? ['早上好', 'Good morning'] : hr < 18 ? ['下午好', 'Good afternoon'] : ['晚上好', 'Good evening'];
-  const met = new Set(S.filter(s => st.done[s.id]).flatMap(s => s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0]))));
+  const met = new Set(S.filter(s => st.done[s.id]).flatMap(wordsOf));
   const sm = smartNext(), nx = sm.s;
   app.innerHTML = `<header class="hero"><div class="big" aria-hidden="true">月</div><button class="help" data-guide="g-week" aria-label="How to use">?</button>
    <div class="hello"><b>${greet[0]}</b>${greet[1]}</div>
@@ -119,9 +123,9 @@ function home() {
    <section class="next"><div class="k">${st.done[nx.id] ? 'Read it again' : sm.p ? `Picked for you · you've met ${Math.round(sm.p * 100)}% of its words` : 'Up next'} · level ${nx.lv || 1}</div><h2>${esc(nx.title)}</h2><span class="en">${esc(nx.en)}</span>
     <p class="first">${esc(sentText(nx.s[0]))}</p><button class="btn red" data-story="${nx.id}">${ico.play}Start reading</button></section>
    ${[...new Set(S.filter(s => !s.kind).map(s => s.lv || 1))].sort().map(lv => { const L = S.filter(s => (s.lv || 1) === lv && !s.kind); return `<div class="shelfhead"><h3>Level ${lv}</h3><span>${L.filter(s => st.done[s.id]).length} of ${L.length} read</span></div>
-   <div class="shelf" aria-label="Level ${lv} stories">${L.map((s, k) => { const i = s.id - 1, c = SPINE[i % SPINE.length], h = 240 + (i * 53 % 6) * 14, t = s.title.replace(/[，？！]/g, '');
+   <div class="shelf" aria-label="Level ${lv} stories">${(() => { const f = Math.max(0, L.findIndex(s => !st.done[s.id])), a = Math.max(0, Math.min(f - 4, L.length - SHELF)); return L.slice(a, a + SHELF).map((s, k0) => { const k = a + k0, i = s.id - 1, c = SPINE[i % SPINE.length], h = 240 + (i * 53 % 6) * 14, t = s.title.replace(/[，？！]/g, '');
      return `<button class="spine ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}" aria-label="Level ${lv} story ${k + 1}: ${esc(s.en)}"
-     style="background:${c};color:${['#e9b949', '#c9c2b8', '#9cc0ee'].includes(c) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${h}px"><b style="font-size:${Math.min(30, Math.floor((h - 80) / [...t].length))}px">${esc(t)}</b><small>${k + 1}</small></button>`; }).join('')}</div>`; }).join('')}
+     style="background:${c};color:${['#e9b949', '#c9c2b8', '#9cc0ee'].includes(c) ? '#1b1613' : '#fff'};width:${58 + (i * 37 % 5) * 7}px;height:${h}px"><b style="font-size:${Math.min(30, Math.floor((h - 80) / [...t].length))}px">${esc(t)}</b><small>${k + 1}</small></button>`; }).join('') + (L.length > SHELF ? `<button class="spine more" data-go="shelf-${lv}" aria-label="All ${L.length} level ${lv} stories"><b>全部</b><small>All ${L.length}</small></button>` : ''); })()}</div>`; }).join('')}
    <div class="shelfhead"><h3>Out in the world</h3><span>real-life units, each ends with your turn to speak</span></div>
    <div class="tickets">${S.filter(s => s.kind === 'unit').map(s => `<button class="ticket ${st.done[s.id] ? 'read' : ''}" data-story="${s.id}"><b>${esc(s.title)}</b><span>${esc(s.en)}</span><small>Level ${s.lv}${st.done[s.id] ? ' · done' : ''}</small></button>`).join('')}</div>
    <section class="next"><div class="row2"><button class="btn ghost2" data-go="own">Read your own text</button><button class="btn ghost2" data-go="listen">${ico.ear.replace('width="40" height="40"', 'width="22" height="22"')}Listen mode</button></div><p class="k" style="margin-top:8px">Paste or photograph any Chinese, or play stories hands free on walks.</p></section>
@@ -137,7 +141,7 @@ let cur = null, playing = false;
 // native-style texts: written the way Chinese people write them, shown in their usual form
 const GENRE = {news: 'News report', opinion: 'Opinion', chat: 'Group chat', sign: 'Signs and notices', menu: 'Menu', notice: 'Notice', post: 'Social post', ad: 'Advert', review: 'Review', email: 'Email'};
 function reader(id) {
-  const s = id === 'own' ? ownCur : S.find(x => x.id === id); if (!s) return go(id === 'own' ? 'own' : 'home'); cur = s;
+  const s = id === 'own' ? ownCur : byId(id); if (!s) return go(id === 'own' ? 'own' : 'home'); cur = s;
   app.innerHTML = `<div class="bar"><button class="icon" data-go="${s.own ? 'own' : 'home'}" aria-label="Back">${ico.back}</button><h2>${esc(s.en)}</h2>
    <button class="qa" data-guide="g-read" aria-label="How to use">?</button><button class="btn red" id="all" style="height:44px">${ico.play}Listen</button></div>
    <div class="pills" role="group" aria-label="Pinyin">${[['all', 'Pinyin on'], ['new', 'Only new words'], ['off', 'Pinyin off']].map(([k, l]) => `<button class="pill ${st.py === k ? 'on' : ''}" data-py="${k}" aria-pressed="${st.py === k}">${l}</button>`).join('')}
@@ -358,13 +362,24 @@ function padEvents() {
   app.addEventListener('pointerup', e => { if (!pts.length) return; const H = cv.getBoundingClientRect().height, p = pts.map(q => [q[0], 1 - q[1] / H]); pts = []; const t = classify(p); if (t) answer(t); else $('#hint').textContent = 'Draw a longer line'; });
 }
 
+/* ---------- one level's full list, a page at a time ---------- */
+function shelfView(lv, pg) {
+  const L = S.filter(s => !s.kind && String(s.lv || 1) === String(lv)), n = Math.ceil(L.length / PAGE) || 1;
+  if (pg == null) pg = Math.floor(Math.max(0, L.findIndex(s => !st.done[s.id])) / PAGE);
+  pg = Math.max(0, Math.min(n - 1, pg));
+  const nav = `<div class="pgnav"><button class="pill" data-go="shelf-${lv}-${pg - 1}" ${pg ? '' : 'disabled'}>← Prev</button><span>${pg * PAGE + 1}–${Math.min(L.length, (pg + 1) * PAGE)} of ${L.length}</span><button class="pill" data-go="shelf-${lv}-${pg + 1}" ${pg < n - 1 ? '' : 'disabled'}>Next →</button></div>`;
+  app.innerHTML = `<div class="lnav"><button class="icon" data-go="home" aria-label="Back">${ico.back}</button><span>Level ${lv} · ${L.filter(s => st.done[s.id]).length} of ${L.length} read</span><span></span></div>${nav}
+   <ol class="slist">${L.slice(pg * PAGE, (pg + 1) * PAGE).map((s, k) => `<li><button class="${st.done[s.id] ? 'read' : ''}" data-story="${s.id}"><i>${pg * PAGE + k + 1}</i><b>${esc(s.title.replace(/ /g, ''))}</b><span>${esc(s.en)}</span>${st.done[s.id] ? '<em>✓</em>' : ''}</button></li>`).join('')}</ol>${nav}`;
+  scrollTo(0, 0);
+}
+
 /* ---------- listen mode ---------- */
 let ls = null;
 function listen() {
   studying = true;
   if (!ls) { const nx = S.find(s => !st.done[s.id]) || S[0]; ls = {id: nx.id, i: 0, on: false}; }
-  const s = S.find(x => x.id === ls.id), x = s.s[ls.i];
-  app.innerHTML = `<div class="radio"><label class="k" for="rpick">Playing</label><select id="rpick" class="rpick">${S.map(x => `<option value="${x.id}" ${x.id === s.id ? 'selected' : ''}>${x.kind ? 'Unit' : `L${x.lv || 1}`} · ${esc(x.title.replace(/ /g, ''))} · ${esc(x.en)}${st.done[x.id] ? ' ✓' : ''}</option>`).join('')}</select>
+  const s = byId(ls.id), x = s.s[ls.i];
+  app.innerHTML = `<div class="radio"><label class="k" for="rpick">Playing</label><select id="rlv" class="rpick" aria-label="Level">${[...new Set(S.map(y => y.kind ? 'u' : String(y.lv || 1)))].sort().map(v => `<option value="${v}" ${(s.kind ? 'u' : String(s.lv || 1)) === v ? 'selected' : ''}>${v === 'u' ? 'Real-life units' : `Level ${v}`}</option>`).join('')}</select><select id="rpick" class="rpick">${(() => { const L = S.filter(y => s.kind ? y.kind : !y.kind && (y.lv || 1) === (s.lv || 1)), j = L.indexOf(s), a = Math.max(0, Math.min(j - 50, L.length - 100)); return L.slice(a, a + 100); })().map(x => `<option value="${x.id}" ${x.id === s.id ? 'selected' : ''}>${x.kind ? 'Unit' : `L${x.lv || 1}`} · ${esc(x.title.replace(/ /g, ''))} · ${esc(x.en)}${st.done[x.id] ? ' ✓' : ''}</option>`).join('')}</select>
    <div class="k">Line ${ls.i + 1} of ${s.s.length}</div>
    <div class="rline">${x.t.map(t => word(t)).join('')}</div><p class="ren">${esc(x.en)}</p>
    <div class="rbar"><span style="width:${(ls.i + 1) / s.s.length * 100}%"></span></div>
@@ -386,7 +401,7 @@ async function saveOffline(lv, btn) {
 }
 async function radio() {
   while (ls.on && location.hash === '#listen') {
-    const s = S.find(x => x.id === ls.id); listen();
+    const s = byId(ls.id); listen();
     await sayLine(s.id, ls.i); if (!ls.on) break;
     await new Promise(r => setTimeout(r, 500)); await sayLine(s.id, ls.i); if (!ls.on) break;
     await new Promise(r => setTimeout(r, 900));
@@ -455,7 +470,7 @@ let sp = null, rec = null;
 function speak() {
   studying = true;
   if (!sp) { const nx = S.find(s => !st.done[s.id]) || S[0]; sp = {id: nx.id, i: 0}; }
-  const s = S.find(x => x.id === sp.id), x = s.s[sp.i], syl = surface(x.t);
+  const s = byId(sp.id), x = s.s[sp.i], syl = surface(x.t);
   sp.syl = syl;
   const res = sp.res, ok = res ? res.filter(r => r.ok).length : 0;
   app.innerHTML = `<div class="tones">${spTabs('speak')}<h1>Say it back. <button class="qa" data-guide="g-speak" aria-label="How to use" style="vertical-align:middle">?</button></h1>
@@ -631,13 +646,19 @@ function testResult() {
 
 
 /* ---------- smart next story: most familiar unread story at your level ---------- */
-function knownWords() { return new Set([...S.filter(s => st.done[s.id]).flatMap(s => s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0]))), ...Object.keys(st.cards)]); }
+function knownWords() { return new Set([...S.filter(s => st.done[s.id]).flatMap(wordsOf), ...Object.keys(st.cards)]); }
+let SN = null;
 function smartNext() {
+  const key = Object.keys(st.done).length + ':' + Object.keys(st.cards).length + ':' + JSON.stringify(lastTest() || 0);
+  if (SN && SN.key === key && !st.done[SN.r.s.id]) return SN.r;
+  const r = smartNext0(); SN = {key, r}; return r;
+}
+function smartNext0() {
   const kn = knownWords(), lt0 = lastTest(), maxDone = Math.max(0, ...S.filter(s => st.done[s.id]).map(s => s.lv || 1));
   const cap = Math.max(1, maxDone, lt0 ? Math.min(TOPL, lt0.level + 1) : 1);
   const cand = S.filter(s => !s.kind && !st.done[s.id] && (s.lv || 1) <= cap);
   if (!cand.length) return {s: S.find(s => !st.done[s.id] && !s.kind) || S[0], p: 0};
-  const score = s => { const ws = [...new Set(s.s.flatMap(x => x.t.filter(t => t.length > 1).map(t => t[0])))]; return ws.filter(w => kn.has(w)).length / ws.length; };
+  const score = s => { const ws = wordsOf(s); return ws.filter(w => kn.has(w)).length / ws.length; };
   // first-timers start at the beginning of their level; afterwards pick the most familiar story
   if (!kn.size) { const lv = lt0 ? Math.max(1, Math.min(TOPL, lt0.level + 1)) : 1; return {s: cand.find(s => (s.lv || 1) === lv) || cand[0], p: 0}; }
   const best = cand.map(s => ({s, p: score(s)})).sort((a, b) => b.p - a.p || a.s.id - b.s.id)[0];
@@ -690,7 +711,7 @@ const who = x => x.t[1] && x.t[1][0] === '：' ? x.t[0][0] : null;
 const enOf = y => y.en.replace(/^[^:"]{1,20}:\s*/, '');
 const plain = t => t.filter(x => x.length > 1).map(x => x[0]).join('');
 function talk(id) {
-  const s = S.find(x => x.id === id); if (!s) return go('home');
+  const s = byId(id); if (!s) return go('home');
   const lines = s.s.filter(x => !x.task), roles = [...new Set(lines.map(who).filter(Boolean))];
   if (!rp || rp.id !== id) rp = {id, role: null, i: 0, res: {}};
   if (!rp.role) {
@@ -716,7 +737,7 @@ function talk(id) {
 function lcsRatio(a, b) { const m = a.length, n = b.length; if (!m || !n) return 0; const d = Array(n + 1).fill(0);
   for (let i = 1; i <= m; i++) { let p = 0; for (let j = 1; j <= n; j++) { const t = d[j]; d[j] = a[i - 1] === b[j - 1] ? p + 1 : Math.max(d[j], d[j - 1]); p = t; } } return d[n] / Math.max(m, n); }
 function rpListen() {
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition, s = S.find(x => x.id === rp.id), lines = s.s.filter(x => !x.task), x = lines[rp.i];
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition, s = byId(rp.id), lines = s.s.filter(x => !x.task), x = lines[rp.i];
   const r = new SR(); r.lang = 'zh-CN'; r.maxAlternatives = 3; r.interimResults = false; hush();
   $('#rpmsg').textContent = 'Listening…';
   r.onresult = e => { const want = plain(x.t.slice(2)), alts = [...e.results[0]].map(a => a.transcript.replace(/[^一-鿿]/g, ''));
@@ -937,7 +958,7 @@ function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
   document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'speak' && (h.startsWith('chat') || h === 'day')) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h.startsWith('talk')))));
   if (ls) ls.on = false; if (rec) rec.stop(); if (dy?.r) { const r = dy.r; dy.r = null; r.abort?.(); dy.text += dy.live; dy.live = ''; } if (tk) tk.playing = false;
-  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
+  if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h === 'own') own(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h.startsWith('shelf-')) { const [lv, pg] = h.slice(6).split('-'); shelfView(lv, pg == null ? null : +pg); } else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
   scrollTo(0, 0); badge();
 }
 document.addEventListener('click', e => {
@@ -959,7 +980,7 @@ document.addEventListener('click', e => {
   if (t.id === 'rpre') { hush(); rp.playing = false; rp.role = null; return talk(rp.id); }
   if (t.id === 'rpmic') return rpListen();
   if (t.id === 'rppeek') { rp.peek = true; return talk(rp.id); }
-  if (t.id === 'rphear') { const L = S.find(x => x.id === rp.id); return sayLine(rp.id, L.s.indexOf(L.s.filter(x => !x.task)[rp.i])); }
+  if (t.id === 'rphear') { const L = byId(rp.id); return sayLine(rp.id, L.s.indexOf(L.s.filter(x => !x.task)[rp.i])); }
   if (t.id === 'rpnext') { if (rp.playing) { hush(); rp.playing = false; } rp.i++; rp.peek = false; return talk(rp.id); }
   if (t.id === 'cvgo' || t.id === 'cvagain') { tk = {id: tk.id, log: [], node: null, said: 0, turns: 0}; return cvEnter('start'); }
   if (t.id === 'cven') { st.cvEn = !st.cvEn; save(); return chatView(tk.id); }
@@ -1012,8 +1033,8 @@ document.addEventListener('click', e => {
   if (t.id === 'pout') { fb.auth.signOut(); syncMsg = ''; return; }
   if (t.id === 'psync') { syncMsg = 'Syncing…'; me(); return pull().then(me); }
   if (t.id === 'smine') return sp.url && new Audio(sp.url).play().catch(() => {});
-  if (t.id === 'snext' || t.id === 'sprev') { const s = S.find(x => x.id === sp.id), d = t.id === 'snext' ? 1 : -1; sp.i += d;
-    if (sp.i >= s.s.length) { sp.id = sp.id % S.length + 1; sp.i = 0; } else if (sp.i < 0) { sp.id = (sp.id + S.length - 2) % S.length + 1; sp.i = S.find(x => x.id === sp.id).s.length - 1; }
+  if (t.id === 'snext' || t.id === 'sprev') { const s = byId(sp.id), d = t.id === 'snext' ? 1 : -1; sp.i += d;
+    if (sp.i >= s.s.length) { sp.id = sp.id % S.length + 1; sp.i = 0; } else if (sp.i < 0) { sp.id = (sp.id + S.length - 2) % S.length + 1; sp.i = byId(sp.id).s.length - 1; }
     sp.res = null; sp.err = ''; return speak(); }
   if (t.classList.contains('w') && t.closest('.tones')) return sayWord(t.dataset.w);
   if (t.id === 'hear') return hear();
@@ -1030,7 +1051,8 @@ padEvents();
 addEventListener('keydown', e => { if (e.key === 'Escape') { closeWord(); $('#guide').classList.remove('up'); } });
 document.addEventListener('pointerdown', e => { if ($('#drawer').classList.contains('up') && !e.target.closest('#drawer') && !e.target.closest('.w')) closeWord(); });
 app.addEventListener('submit', e => { if (e.target.id === 'pform') { e.preventDefault(); authDo('in'); } if (e.target.id === 'gform') { e.preventDefault(); checkType($('#gin').value); } });
-app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); if (e.target.id === 'ophoto' && e.target.files[0]) ocr(e.target.files[0]); if (e.target.id === 'rpick') { const on = ls.on; ls.on = false; hush(); ls = {id: +e.target.value, i: 0, on: false}; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } } });
+app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); if (e.target.id === 'ophoto' && e.target.files[0]) ocr(e.target.files[0]); if (e.target.id === 'rlv') { const v = e.target.value, L = S.filter(y => v === 'u' ? y.kind : !y.kind && String(y.lv || 1) === v), nx = L.find(y => !st.done[y.id]) || L[0]; const on = ls.on; ls.on = false; hush(); ls = {id: nx.id, i: 0, on: false}; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } }
+  if (e.target.id === 'rpick') { const on = ls.on; ls.on = false; hush(); ls = {id: +e.target.value, i: 0, on: false}; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } } });
 addEventListener('resize', () => { if (location.hash === '#speak') drawChart(); });
 addEventListener('hashchange', route); route();
 if (window.FB_CONFIG) fbInit().catch(() => {});

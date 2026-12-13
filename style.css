@@ -342,3 +342,15 @@ a.btn{text-decoration:none}
 .g-ad .sent{border-color:var(--t1)}
 .g-post .sent,.g-review .sent,.g-email .sent{border-left:3px solid var(--brand);border-radius:0 12px 12px 0;margin:6px 0}
 .g-chat .sent.live,.g-sign .sent.live,.g-notice .sent.live,.g-menu .sent.live{background:color-mix(in srgb,var(--t2) 20%,var(--bg))}
+/* full level list, paged */
+.spine.more{background:var(--wash);color:var(--ink);border:2px dashed currentColor;width:64px;height:240px}
+.pgnav{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:720px;margin:10px auto;padding:0 18px;font:600 14px var(--ui)}
+.pgnav .pill[disabled]{opacity:.35}
+.slist{list-style:none;max-width:720px;margin:0 auto;padding:0 14px}
+.slist button{display:grid;grid-template-columns:42px 1fr auto;grid-template-rows:auto auto;align-items:center;gap:0 10px;width:100%;text-align:left;padding:12px 8px;border-bottom:1px solid var(--wash)}
+.slist i{grid-row:1/3;font:600 14px var(--ui);opacity:.5;font-style:normal}
+.slist b{font:22px/1.3 var(--brush);font-weight:400}
+.slist span{grid-column:2;font:14px var(--ui);opacity:.7}
+.slist em{grid-row:1/3;grid-column:3;color:var(--t3, #13a37c);font-style:normal;font-weight:700}
+.slist .read b{opacity:.6}
+#rlv{margin-bottom:6px}
