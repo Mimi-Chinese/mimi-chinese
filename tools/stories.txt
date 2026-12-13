@@ -26395,3 +26395,154 @@
 男人 从 包 里 拿 出 一 块 巧克力 ， 让 他 吃 下 。 | The man took a chocolate bar from his bag and had him eat it.
 过 了 一会儿 ， 小 东 好 多 了 ， 想 问 他 的 名字 ， 他 却 已经 下车 了 。 | After a while Xiaodong felt better and wanted his name, but the man had already gotten off.
 从 那 以后 ， 小 东 包 里 也 总是 放 着 一 块 巧克力 ， 怕 有 人 需要 。 | Since then Xiaodong always keeps a chocolate bar in his bag in case someone needs it.
+# 我 的 哥哥 | My older brother
+@ 1
+我 有 一 个 哥哥 。 | I have an older brother.
+哥哥 十五 岁 。 | My brother is fifteen.
+他 很 高 。 | He is tall.
+他 喜欢 打 篮球 。 | He likes playing basketball.
+我 也 想 打 篮球 。 | I want to play basketball too.
+# 米米 吃 饭 | Mimi eats
+@ 1
+米米 饿 了 。 | Mimi is hungry.
+它 看 着 我 。 | It looks at me.
+我 给 它 吃 鱼 。 | I give it fish.
+米米 吃 了 很 多 。 | Mimi ate a lot.
+它 想 睡觉 了 。 | It wants to sleep now.
+# 买 书 | Buying a book
+@ 1
+我 想 买 一 本 书 。 | I want to buy a book.
+我 和 爸爸 去 书店 。 | Dad and I go to the bookstore.
+书店 里 有 很 多 书 。 | The bookstore has lots of books.
+我 买 了 一 本 汉语 书 。 | I bought a Chinese book.
+书 不 贵 。 | The book isn't expensive.
+# 打 电话 给 妈妈 | Calling Mom
+@ 1
+“ 喂 ， 妈妈 ！ ” | "Hello, Mom!"
+“ 你 在 哪儿 ？ ” | "Where are you?"
+“ 我 在 学校 。 ” | "I'm at school."
+“ 你 几 点 回家 ？ ” | "What time are you coming home?"
+“ 五 点 。 ” | "Five."
+“ 好 ， 再见 ！ ” | "Okay, bye!"
+# 小 狗 和 小 猫 | Puppy and kitten
+@ 1
+我 有 一 只 小 狗 。 | I have a puppy.
+我 的 朋友 有 一 只 小 猫 。 | My friend has a kitten.
+小 狗 喜欢 小 猫 。 | The puppy likes the kitten.
+小 猫 不 喜欢 小 狗 。 | The kitten doesn't like the puppy.
+小 猫 走 了 。 | The kitten walked away.
+# 喝 水 | Drinking water
+@ 1
+今天 很 热 。 | It's hot today.
+我 喝 了 很 多 水 。 | I drank a lot of water.
+妈妈 也 喝 了 很 多 水 。 | Mom drank a lot of water too.
+小 白 也 想 喝 水 。 | Xiaobai wants water too.
+我 给 小 白 一 杯 水 。 | I give Xiaobai a cup of water.
+# 我 想 去 中国 | I want to go to China
+@ 1
+我 想 去 中国 。 | I want to go to China.
+我 想 去 北京 。 | I want to go to Beijing.
+我 想 吃 中国 菜 。 | I want to eat Chinese food.
+我 想 说 汉语 。 | I want to speak Chinese.
+明年 我 去 中国 ！ | Next year I'm going to China!
+# 老师 来 了 | The teacher comes
+@ 1
+老师 来 了 。 | The teacher has come.
+同学们 都 坐 下 了 。 | The classmates all sat down.
+老师 说 ： “ 你们 好 ！ ” | The teacher says: "Hello, everyone!"
+我们 说 ： “ 老师 好 ！ ” | We say: "Hello, teacher!"
+今天 我们 学 汉字 。 | Today we're learning characters.
+# 星期五 | Friday
+@ 1
+今天 是 星期五 。 | Today is Friday.
+明天 不 去 学校 。 | No school tomorrow.
+我 很 高兴 。 | I'm very happy.
+晚上 我 想 看 电影 。 | I want to watch a movie tonight.
+妈妈 说 ： “ 好 。 ” | Mom says: "Okay."
+# 安安 的 家 | Anan's home
+@ 1
+安安 是 小月 的 狗 。 | Anan is Xiaoyue's dog.
+以前 ， 安安 没有 家 。 | Before, Anan had no home.
+现在 ， 安安 有 家 了 。 | Now Anan has a home.
+它 有 小月 ， 有 小 白 ， 有 米米 。 | It has Xiaoyue, Xiaobai and Mimi.
+安安 很 高兴 。 | Anan is very happy.
+# 一 碗 汤 | A bowl of soup
+@ 5
+小李 第一 次 去 女朋友 家 吃饭 ， 她 的 妈妈 做 了 一 大 桌子 菜 。 | The first time Xiao Li ate at his girlfriend's home, her mother cooked a whole table of dishes.
+其中 有 一 碗 汤 ， 他 喝 了 一 口 ， 发现 咸 得 几乎 喝 不 下去 。 | Among them was a soup; he took a sip and found it almost too salty to drink.
+可是 他 看见 阿姨 紧张 地 看 着 他 ， 就 笑 着 说 ： “ 很 好喝 ！ ” 然后 把 一 碗 都 喝 完 了 。 | But seeing the aunt watching him anxiously, he smiled and said "Delicious!" and finished the bowl.
+阿姨 很 高兴 ， 马上 又 给 他 盛 了 一 碗 。 | The aunt was delighted and immediately served him another.
+后来 结婚 了 ， 他 才 知道 ， 那天 阿姨 太 紧张 ， 放 了 两 次 盐 。 | After they married, he learned that day she'd been so nervous she salted it twice.
+这 件 事 成 了 他们 家 每 年 过年 都 要 讲 一 遍 的 笑话 。 | It became a joke the family retells every New Year.
+# 两 个 老人 的 约定 | Two old men's pact
+@ 5
+公园 里 有 两 个 老人 ， 每天 下午 三 点 都 在 同 一 张 石头 桌子 前 下棋 。 | Two old men played chess at the same stone table in the park every day at three.
+他们 下 了 十几 年 ， 谁 也 不 知道 对方 叫 什么 ， 只 叫 “ 老 张 ” “ 老 李 ” 。 | They'd played for over a decade, knowing each other only as "Old Zhang" and "Old Li".
+有 一 天 ， 老 张 没有 来 ， 第二 天 也 没有 来 。 | One day Old Zhang didn't come, nor the next day.
+老 李 每天 还是 三 点 坐 在 那里 ， 把 棋 摆 好 ， 等 着 。 | Old Li still sat there at three every day, set up the pieces and waited.
+一 个 星期 以后 ， 老 张 终于 来 了 ， 原来 他 住院 了 。 | A week later Old Zhang finally came; he'd been in the hospital.
+老 李 什么 也 没 问 ， 只是 说 ： “ 该 你 走 了 。 ” 两 个 人 都 笑 了 。 | Old Li asked nothing, only said: "Your move." Both laughed.
+# 安安 和 新 邻居 | Anan and the new neighbors
+@ 5
+小月 楼上 搬 来 了 一 家 人 ， 他们 的 小 儿子 特别 怕 狗 。 | A family moved in upstairs from Xiaoyue, and their young son was very afraid of dogs.
+每次 在 楼梯 上 遇到 安安 ， 他 都 会 吓 得 大 哭 。 | Every time he met Anan on the stairs he burst into tears.
+小月 想 了 一 个 办法 ： 让 孩子 先 在 门 后面 看 安安 ， 然后 在 远处 给 它 扔 饼干 。 | Xiaoyue had an idea: first let the child watch Anan through the door, then toss it biscuits from a distance.
+安安 非常 配合 ， 每次 都 安静 地 坐 着 ， 一点儿 也 不 动 。 | Anan cooperated perfectly, sitting quietly without moving each time.
+一 个 月 以后 ， 孩子 第一 次 伸 出 手 ， 摸 了 摸 安安 的 头 。 | A month later the child reached out and patted Anan's head for the first time.
+现在 ， 他 每天 放学 第一 件 事 ， 就是 来 敲 小月 的 门 ， 问 安安 能 不 能 出来 玩 。 | Now the first thing he does after school is knock on Xiaoyue's door to ask if Anan can come play.
+# 一 次 失败 的 创业 | A failed startup
+@ 5
+大明 三十 岁 的 时候 ， 辞 了 工作 ， 和 朋友 一起 开 了 一 家 公司 。 | At thirty Daming quit his job and started a company with a friend.
+他们 把 所有 的 钱 都 投 了 进去 ， 每天 工作 十几 个 小时 。 | They put in all their money and worked over ten hours a day.
+可是 两 年 以后 ， 公司 还是 失败 了 ， 他们 欠 了 很 多 钱 。 | But two years later the company still failed, and they owed a lot of money.
+那 段 时间 ， 大明 几乎 不 敢 回家 ， 怕 看到 妻子 失望 的 眼神 。 | In that period Daming hardly dared go home, afraid to see disappointment in his wife's eyes.
+可是 妻子 只是 说 ： “ 钱 没 了 可以 再 赚 ， 你 学到 的 东西 是 别人 拿 不 走 的 。 ” | But his wife just said: "Money can be earned again; what you've learned no one can take away."
+五 年 以后 ， 大明 用 那 次 失败 的 经验 ， 开 了 第二 家 公司 ， 这 次 成功 了 。 | Five years later Daming used that failure's lessons to start a second company, and this time it succeeded.
+# 外婆 的 手机 | Grandma's phone
+@ 5
+小 雨 的 外婆 八十五 岁 了 ， 一个人 住 在 农村 。 | Xiaoyu's grandma is eighty-five and lives alone in the countryside.
+小 雨 给 她 买 了 一 个 智能 手机 ， 想 每天 跟 她 视频 。 | Xiaoyu bought her a smartphone, wanting to video chat daily.
+可是 外婆 总是 把 手机 放 在 抽屉 里 ， 怕 弄 坏 了 。 | But Grandma always kept it in a drawer, afraid of breaking it.
+小 雨 只好 请 邻居 的 孩子 每天 下午 去 外婆 家 ， 帮 她 打开 视频 。 | Xiaoyu had to ask the neighbor's kid to visit every afternoon and open the video call for her.
+慢慢 地 ， 外婆 自己 学会 了 ， 还 会 在 视频 里 给 小 雨 看 她 种 的 菜 。 | Gradually Grandma learned herself and would show Xiaoyu her vegetable garden on video.
+现在 ， 每天 下午 四 点 ， 不管 小 雨 多 忙 ， 都 会 准时 接 外婆 的 电话 。 | Now every day at four, however busy, Xiaoyu answers Grandma's call on time.
+# 一 个 人 的 圣诞节 | A solo Christmas
+@ 5
+汤姆 在 中国 的 第一 个 圣诞节 ， 一个人 在 宿舍 ， 觉得 特别 孤单 。 | Tom's first Christmas in China, he was alone in the dorm and felt very lonely.
+他 给 家里 打 了 电话 ， 挂 了 以后 更 难过 了 。 | He called home, and after hanging up felt even sadder.
+这时 ， 有 人 敲 门 ， 是 他 的 中国 室友 和 几 个 同学 。 | Just then came a knock: his Chinese roommate and a few classmates.
+他们 拿 着 一 棵 很 小 的 树 ， 还有 一 锅 饺子 。 | They carried a tiny tree and a pot of dumplings.
+室友 说 ： “ 我们 不 太 懂 圣诞节 ， 可是 我们 知道 ， 过节 的 时候 ， 不 应该 一个人 。 ” | The roommate said: "We don't really understand Christmas, but we know nobody should be alone on a holiday."
+那天 晚上 ， 汤姆 吃 了 很 多 饺子 ， 觉得 这 是 他 过 得 最 特别 的 一 个 圣诞节 。 | That night Tom ate lots of dumplings and felt it was his most special Christmas.
+# 小 白 的 礼物 | Xiaobai's gift
+@ 5
+小 白 年轻 的 时候 ， 有 一 个 习惯 ： 每次 出去 散步 ， 都 会 叼 一 根 树枝 回来 ， 放 在 小月 的 门口 。 | When Xiaobai was young, it had a habit of bringing back a stick from every walk and leaving it at Xiaoyue's door.
+这些 年 ， 小月 把 那些 树枝 都 留 了 下来 ， 放 在 一 个 大 箱子 里 。 | Over the years Xiaoyue kept all those sticks in a big box.
+现在 小 白 老 了 ， 已经 很 久 没有 带 树枝 回来 了 。 | Now Xiaobai is old and hasn't brought one back in a long time.
+有 一 天 散步 回来 ， 小月 发现 门口 放 着 一 根 很 小 的 树枝 。 | One day after a walk, Xiaoyue found a tiny stick at the door.
+她 回 头 一 看 ， 小 白 正 慢慢 地 走 进 屋子 ， 尾巴 轻轻 地 摇 着 。 | She turned and saw Xiaobai slowly walking in, tail gently wagging.
+小月 把 那 根 树枝 放 在 了 箱子 最 上面 ， 这 是 她 收到 过 的 最 珍贵 的 礼物 。 | Xiaoyue put that stick at the very top of the box; it was the most precious gift she'd ever received.
+# 一 场 演出 | A performance
+@ 5
+小 东 的 女儿 在 学校 的 演出 里 演 一 棵 树 ， 整 场 只 需要 站 着 ， 一 句 话 也 没有 。 | Xiaodong's daughter played a tree in the school show, just standing there with no lines at all.
+很 多 家长 觉得 这 个 角色 不 重要 ， 可是 女儿 准备 得 非常 认真 。 | Many parents thought the role unimportant, but his daughter prepared very seriously.
+她 每天 在家 练习 “ 站 得 像 一 棵 树 ” ， 还 研究 风 吹 过来 的 时候 ， 树 应该 怎么 动 。 | She practiced "standing like a tree" at home every day and even studied how a tree moves when the wind blows.
+演出 那天 ， 别的 孩子 都 有点儿 紧张 ， 只有 她 站 得 很 稳 。 | On show day the other kids were a little nervous; only she stood rock steady.
+演出 结束 以后 ， 老师 专门 表扬 了 她 ， 说 她 是 “ 最 认真 的 一 棵 树 ” 。 | After the show the teacher praised her specially as "the most dedicated tree".
+小 东 说 ， 女儿 让 他 明白 ， 没有 不 重要 的 角色 ， 只有 不 认真 的 人 。 | Xiaodong says his daughter taught him there are no unimportant roles, only people who don't take them seriously.
+# 回 到 老 学校 | Back to the old school
+@ 5
+毕业 二十 年 后 ， 小星 回到 了 自己 的 小学 。 | Twenty years after graduating, Xiaoxing returned to his primary school.
+学校 已经 完全 变 了 样 ， 旧 教学楼 不 见 了 ， 操场 也 变 大 了 。 | The school had changed completely; the old building was gone and the playground was bigger.
+他 有点儿 失望 ， 正 准备 离开 ， 突然 看见 操场 边 上 的 那 棵 大 树 。 | Slightly disappointed, he was about to leave when he saw the big tree at the edge of the playground.
+树 还 在 ， 树 下 的 石头 椅子 也 还 在 。 | The tree was still there, and so was the stone bench beneath it.
+他 走 过去 ， 在 椅子 上 坐 了 很 久 ， 想起 了 很 多 早就 忘记 的 事 。 | He went and sat on the bench a long time, remembering many things he'd long forgotten.
+他 想 ， 一 个 地方 可以 变 ， 可是 只要 有 一 样 东西 还 在 ， 记忆 就 能 回来 。 | He thought: a place can change, but as long as one thing remains, the memories can come back.
+# 安娜 的 中国 家人 | Anna's Chinese family
+@ 5
+安娜 在 中国 生活 了 八 年 ， 最 让 她 感动 的 ， 是 房东 一家 人 。 | Anna has lived in China eight years, and what moves her most is her landlord's family.
+刚 搬 来 的 时候 ， 房东 阿姨 就 常常 叫 她 过去 吃饭 。 | From the time she moved in, the landlady often invited her over for meals.
+她 生病 的 时候 ， 阿姨 给 她 煮 粥 ， 她 过 生日 的 时候 ， 叔叔 给 她 做 长寿面 。 | When she was sick, the aunt made her porridge; on her birthday, the uncle made her longevity noodles.
+春节 的 时候 ， 他们 还 给 她 准备 了 红包 ， 跟 自己 的 孩子 一样 。 | At Spring Festival they even prepared a red envelope for her, just like for their own kids.
+安娜 说 ， 她 来 中国 的 时候 ， 以为 自己 只是 来 工作 的 。 | Anna says when she came to China she thought she was just here to work.
+没想到 ， 她 在 这里 多 了 一 个 家 。 | She never expected to gain another family here.
