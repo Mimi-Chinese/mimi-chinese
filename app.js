@@ -562,12 +562,18 @@ async function toggleRec() {
 /* ---------- profile, sign-in and sync (Firebase, free Spark plan) ---------- */
 let fb = null, user = null, syncMsg = '';
 const loadJs = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
-async function fbInit() {
+let fbP = null;
+const fbInit = () => fbP || (fbP = fbLoad().catch(e => { fbP = null; throw e; }));
+async function fbLoad() {
   if (fb || !window.FB_CONFIG) return fb;
   const v = 'https://www.gstatic.com/firebasejs/13.4.0/';
   await loadJs(v + 'firebase-app-compat.js'); await Promise.all([loadJs(v + 'firebase-auth-compat.js'), loadJs(v + 'firebase-firestore-compat.js')]);
   firebase.initializeApp(window.FB_CONFIG); fb = {auth: firebase.auth(), db: firebase.firestore()};
-  fb.auth.onAuthStateChanged(async u => { user = u; if (u) await pull(); if (location.hash === '#me') me(); });
+  fb.auth.getRedirectResult().catch(err => wMsg(authErr(err)));
+  fb.auth.onAuthStateChanged(async u => { user = u;
+    if (u) { if (!st.authed) { st.authed = true; save(); } if (location.hash === '#welcome') { wMsg('Signing in…'); await pull(); return go('home'); } await pull(); }
+    else if (st.authed) { st.authed = false; save(); wl = {i: SLIDES.length, mode: ''}; return go('welcome'); }
+    if (location.hash === '#me') me(); });
   return fb;
 }
 function merge(r) {
@@ -607,11 +613,7 @@ function me() {
   const tot = Object.values(st.time).reduce((a, b) => a + b, 0) / 3600, w = week(), learned = Object.values(st.cards).filter(x => x.card.state === 2).length;
   const name = st.name || (user && user.displayName) || '';
   const box = !window.FB_CONFIG ? `<p class="k">Sign-in isn't switched on yet. Until it is, your progress stays on this device.</p>`
-    : user ? `<p class="k">Signed in as ${esc(user.email || '')}. ${esc(syncMsg)}</p><div class="row2"><button class="btn ghost2" id="psync">Sync now</button><button class="btn ghost2" id="pout">Sign out</button></div>`
-    : `<button class="btn red gbtn" id="pgoogle"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#fff" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>Continue with Google</button>
-       <form id="pform" class="pform"><input id="pemail" type="email" autocomplete="email" placeholder="Email" required><input id="ppass" type="password" autocomplete="current-password" placeholder="Password (6+ characters)" minlength="6" required>
-       <div class="row2"><button class="btn ghost2" type="submit">Sign in</button><button class="btn ghost2" type="button" id="pnew">Create account</button></div></form>
-       <p class="k">${esc(syncMsg)}</p>`;
+    : `<p class="k">${user ? `Signed in as ${esc(user.email || user.displayName || '')}. ` : ''}${esc(syncMsg)}</p><div class="row2">${user ? '<button class="btn ghost2" id="psync">Sync now</button>' : ''}<button class="btn ghost2" id="pout">Sign out</button></div>`;
   app.innerHTML = `<div class="tones"><div class="avatar" aria-hidden="true">${esc([...(name || '我')][0].toUpperCase())}</div>
    <label class="k" for="pname">Your name</label><input id="pname" class="pname" value="${esc(name)}" placeholder="Your name" maxlength="24" autocomplete="nickname">
    <div class="pstats">${[[tot.toFixed(1), 'hours in total'], [w.h.toFixed(1), 'hours this week'], [Object.keys(st.done).length, 'stories read'], [Object.keys(st.cards).length, 'words saved'], [learned, 'words learned']].map(([n, l]) => [n, +n === 1 ? l.replace('hours', 'hour').replace('stories', 'story').replace('words', 'word') : l]).map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join('')}</div>
@@ -620,16 +622,83 @@ function me() {
    <h3 class="ph">Weekly goal</h3><div class="pills" style="padding:0">${[5, 7, 10, 14].map(g => `<button class="pill ${st.goal === g ? 'on' : ''}" data-goal="${g}">${g} h</button>`).join('')}</div>
    <h3 class="ph">Level checks</h3>${(st.tests || []).length ? `<div class="bars">${st.tests.slice(-6).map(x => `<div class="lbar"><span>${new Date(x.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}</span><div><i style="width:${Math.min(100, x.words / 53.6)}%"></i></div><b>HSK ${x.level} · ${x.words}</b></div>`).join('')}</div>` : '<p class="k">No checks yet.</p>'}
    <a class="btn ghost2" href="#test" style="margin-top:10px">Take a level check</a>
-   <h3 class="ph">Account</h3><p class="k">Sign in to keep your progress if you change phones or clear your browser.</p>${box}</div>`;
+   <h3 class="ph">Account</h3>${box}</div>`;
   hskCard($('#hskc')).catch(() => {});
   if (window.FB_CONFIG) fbInit().catch(() => { syncMsg = 'Sign-in couldn\'t load. Check your connection.'; });
 }
+/* ---------- welcome slides + sign in / create account (first open, and after signing out) ---------- */
+const SLIDES = [
+  ['', 'Hi, I\'m Mimi', 'Learn Chinese by reading short stories, from your very first words to real conversation.'],
+  ['读', 'Tap any word', 'Hear it, see its tones in colour and how its characters are built, then save it to review.'],
+  ['声', 'Hear and say the tones', 'Train your ear, shadow real sentences with pitch feedback, and talk through everyday situations.'],
+  ['月', 'Learn at your pace', 'Your weekly hours fill the moon. No streaks, so a missed day costs nothing.']];
+let wl = {i: 0, mode: ''}, wBusy = false, fbFail = false;
+const needAuth = () => window.FB_CONFIG && !st.authed && !fbFail;
+const wMsg = m => { const e = $('#obmsg'); if (e) e.textContent = m; };
+function authErr(err) {
+  const c = (err && err.code || '').replace('auth/', '');
+  if (/invalid-credential|invalid-login-credentials|wrong-password|user-not-found/.test(c)) return 'That email and password don\'t match an account. Check them, or create an account.';
+  if (c === 'email-already-in-use') { wl.mode = 'in'; return 'That email already has an account. Enter your password to sign in.'; }
+  if (c === 'invalid-email' || c === 'missing-email') return 'That email doesn\'t look right.';
+  if (c === 'weak-password' || c === 'missing-password') return 'Use a password of 6 or more characters.';
+  if (c === 'too-many-requests') return 'Too many tries. Wait a minute and try again.';
+  if (c === 'network-request-failed') return 'No connection. Check your internet and try again.';
+  if (c === 'popup-closed-by-user' || c === 'cancelled-popup-request') return '';
+  if (c === 'unauthorized-domain') return 'Google sign-in isn\'t allowed on this address yet. Use email for now.';
+  return ((err && err.message) || 'Sign-in failed.').replace(/^Firebase: /, '').replace(/ \(auth\/.*\)\.?$/, '.');
+}
+function welcome() {
+  document.body.classList.add('onb'); studying = false;
+  if (window.FB_CONFIG) fbInit().catch(() => { fbFail = true; wMsg('Sign-in couldn\'t load. Check your connection, or continue without an account.'); if (wl.mode) welcome(); });
+  const n = SLIDES.length, i = Math.min(wl.i, n), dots = `<div class="wdots">${[...Array(n + 1)].map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>`;
+  const mimi = '<img class="wmimi" src="icon-512.png" alt="">';
+  let body;
+  if (i < n) { const [hz, h, p] = SLIDES[i];
+    body = `<button class="obskip" id="obskip">Skip</button><div class="wart">${hz ? `<b>${hz}</b>` : mimi}</div><h1>${h}</h1><p class="sub">${p}</p>${dots}
+      <button class="btn red wgo" id="obnext">Next</button>`;
+  } else if (!wl.mode) {
+    body = `<div class="wart">${mimi}</div><h1>Keep your progress</h1><p class="sub">With an account, your stories, words and hours stay safe and follow you to any phone.</p>${dots}
+      <button class="btn red wgo" id="obnew">Create account</button><button class="btn ghost2 wgo" id="obin">I already have an account</button>
+      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}<p class="k" id="obmsg" aria-live="polite"></p>`;
+  } else { const nw = wl.mode === 'new';
+    body = `<button class="obskip" id="obback">Back</button><h1>${nw ? 'Create account' : 'Sign in'}</h1>
+      <button class="btn red gbtn" id="obgoogle"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#fff" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>Continue with Google</button>
+      <p class="wor">or with email</p>
+      <form id="obform" class="pform" novalidate>${nw ? `<input id="obname" type="text" autocomplete="nickname" placeholder="Your name (optional)" maxlength="24" value="${esc(st.name || '')}">` : ''}
+       <input id="obemail" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Email" value="${esc(wl.email || '')}">
+       <input id="obpass" type="password" autocomplete="${nw ? 'new' : 'current'}-password" placeholder="${nw ? 'Choose a password (6+ characters)' : 'Password'}">
+       <button class="btn red gbtn" type="submit" id="obsub">${nw ? 'Create account' : 'Sign in'}</button></form>
+      <p class="k" id="obmsg" aria-live="polite">${esc(wl.msg || '')}</p>
+      <button class="wlink" id="obswap">${nw ? 'Already have an account? Sign in' : 'New here? Create an account'}</button>${nw ? '' : '<button class="wlink" id="obforgot">Forgot your password?</button>'}
+      ${fbFail ? '<button class="wlink" id="obskipall">Continue without an account</button>' : ''}`;
+  }
+  wl.msg = '';
+  app.innerHTML = `<div class="tones welcome">${body}</div>`;
+}
 async function authDo(kind) {
-  try { await fbInit();
-    if (kind === 'google') await fb.auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());
-    else { const e = $('#pemail').value.trim(), p = $('#ppass').value; if (!e || p.length < 6) { syncMsg = 'Enter an email and a password of 6+ characters.'; return me(); }
-      await (kind === 'new' ? fb.auth.createUserWithEmailAndPassword(e, p) : fb.auth.signInWithEmailAndPassword(e, p)); }
-  } catch (err) { syncMsg = (err.message || 'Sign-in failed').replace(/^Firebase: /, ''); me(); }
+  if (wBusy) return; const sub = $('#obsub'), lbl = sub && sub.textContent;
+  try {
+    if (kind === 'google') { wBusy = true; wMsg('Opening Google…'); await fbInit();
+      try { await fb.auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()); }
+      catch (err) { if (/popup-blocked|operation-not-supported/.test(err.code || '')) await fb.auth.signInWithRedirect(new firebase.auth.GoogleAuthProvider()); else throw err; }
+      return;
+    }
+    const e = $('#obemail').value.trim(), p = $('#obpass').value; wl.email = e;
+    if (!/^\S+@\S+\.\S+$/.test(e)) return wMsg('Enter your email address.');
+    if (kind === 'reset') { await fbInit(); await fb.auth.sendPasswordResetEmail(e); return wMsg('Check your email for a link to reset your password.'); }
+    if (p.length < 6) return wMsg(kind === 'new' ? 'Choose a password of 6 or more characters.' : 'Enter your password (6 or more characters).');
+    wBusy = true; if (sub) { sub.disabled = true; sub.textContent = kind === 'new' ? 'Creating account…' : 'Signing in…'; } wMsg('');
+    await fbInit();
+    if (kind === 'new') { const nm = ($('#obname') || {}).value; if (nm && nm.trim()) { st.name = nm.trim(); st.nameSet = true; save(); }
+      const r = await fb.auth.createUserWithEmailAndPassword(e, p); if (st.name && r.user) r.user.updateProfile({displayName: st.name}).catch(() => {}); }
+    else await fb.auth.signInWithEmailAndPassword(e, p);
+  } catch (err) { const m0 = wl.mode, m = authErr(err); if (wl.mode !== m0) { wl.msg = m; welcome(); } else { wMsg(m); if (sub) { sub.disabled = false; sub.textContent = lbl; } } }
+  finally { wBusy = false; }
+}
+function signOut() {
+  st.authed = false; save(); syncMsg = ''; wl = {i: 0, mode: ''};
+  const done = () => go('welcome');
+  if (fb) fb.auth.signOut().finally(done); else done();
 }
 
 /* ---------- monthly level test (HSK 3.0 levels 1-6) ---------- */
@@ -1202,6 +1271,9 @@ function gDetail(p) {
 function go(v) { location.hash = v; }
 function route() {
   stopPlay(); closeWord(); studying = false; const h = location.hash.slice(1) || 'home';
+  if (h !== 'welcome' && needAuth()) return go('welcome');
+  document.body.classList.toggle('onb', h === 'welcome');
+  if (h === 'welcome') { if (!needAuth()) return go('home'); welcome(); return scrollTo(0, 0); }
   document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', h.startsWith(b.dataset.go) || (b.dataset.go === 'speak' && (h.startsWith('chat') || h === 'day')) || (b.dataset.go === 'home' && (h.startsWith('story') || h === 'listen' || h.startsWith('own') || h === 'translate' || h.startsWith('talk') || h.startsWith('quiz') || h === 'library'))));
   if (ls) ls.on = false; if (rec) rec.stop(); if (dy?.r) { const r = dy.r; dy.r = null; r.abort?.(); dy.text += dy.live; dy.live = ''; } if (tk) tk.playing = false;
   if (h.startsWith('story-')) reader(+h.slice(6)); else if (h.startsWith('talk-')) talk(+h.slice(5)); else if (h.startsWith('quiz-')) { const q = +h.slice(5); if (!qz || qz.id !== q || qz.k >= qz.items.length) qz = null; quiz(q); } else if (h === 'own') own(); else if (h === 'translate') translator(); else if (h === 'ownread') reader('own'); else if (h === 'listen') listen(); else if (h === 'library') library(); else if (h.startsWith('words-')) wordBank(+h.slice(6)); else if (h === 'grammar') grammarMap(); else if (h === 'speak') speak(); else if (h === 'chat') chatList(); else if (h.startsWith('chat-')) chatView(+h.slice(5)); else if (h === 'day') dayView(); else if (h === 'me') me(); else if (h === 'test') testView(); else if (h === 'review') review(); else if (h === 'tones') tones(); else home();
@@ -1300,9 +1372,15 @@ document.addEventListener('click', e => {
   if (t.dataset.q) return answerQ(+t.dataset.q);
   if (t.id === 'tplay') return sayWord(lt.items[lt.i].w[0]);
   if (t.dataset.goal) { st.goal = +t.dataset.goal; st.goalSet = true; save(); return me(); }
-  if (t.id === 'pgoogle') return authDo('google');
-  if (t.id === 'pnew') return authDo('new');
-  if (t.id === 'pout') { fb.auth.signOut(); syncMsg = ''; return; }
+  if (t.id === 'obnext') { wl.i++; return welcome(); }
+  if (t.id === 'obskip') { wl.i = SLIDES.length; return welcome(); }
+  if (t.id === 'obnew' || t.id === 'obin') { wl.mode = t.id === 'obnew' ? 'new' : 'in'; return welcome(); }
+  if (t.id === 'obback') { wl.mode = ''; return welcome(); }
+  if (t.id === 'obswap') { wl.email = $('#obemail').value.trim(); wl.mode = wl.mode === 'new' ? 'in' : 'new'; return welcome(); }
+  if (t.id === 'obgoogle') return authDo('google');
+  if (t.id === 'obforgot') return authDo('reset');
+  if (t.id === 'obskipall') { fbFail = true; return go('home'); }
+  if (t.id === 'pout') return signOut();
   if (t.id === 'psync') { syncMsg = 'Syncing…'; me(); return pull().then(me); }
   if (t.id === 'smine') return sp.url && new Audio(sp.url).play().catch(() => {});
   if (t.id === 'snext' || t.id === 'sprev') { const s = byId(sp.id), d = t.id === 'snext' ? 1 : -1; sp.i += d;
@@ -1316,13 +1394,16 @@ document.addEventListener('click', e => {
   if (t.dataset.mode) { tg = {mode: t.dataset.mode, round: 0, res: []}; return tones(); }
 });
 // long-press a sentence for English
+let wx = null; app.addEventListener('touchstart', e => { wx = e.target.closest('.welcome') && !e.target.closest('form') ? e.touches[0].clientX : null; }, {passive: true});
+app.addEventListener('touchend', e => { if (wx === null) return; const d = e.changedTouches[0].clientX - wx; wx = null;
+  if (Math.abs(d) > 50 && !wl.mode) { wl.i = Math.max(0, Math.min(SLIDES.length, wl.i + (d < 0 ? 1 : -1))); welcome(); } });
 let lp; app.addEventListener('pointerdown', e => { const s = e.target.closest('.story .sent'); if (!s) return; lp = setTimeout(() => s.classList.toggle('open'), 450); });
 ['pointerup', 'pointerleave', 'pointercancel', 'pointermove'].forEach(ev => app.addEventListener(ev, () => clearTimeout(lp)));
 app.addEventListener('contextmenu', e => { if (e.target.closest('.story .sent')) e.preventDefault(); });
 padEvents();
 addEventListener('keydown', e => { if (e.key === 'Escape') { closeWord(); $('#guide').classList.remove('up'); } });
 document.addEventListener('pointerdown', e => { if ($('#drawer').classList.contains('up') && !e.target.closest('#drawer') && !e.target.closest('.w')) closeWord(); });
-app.addEventListener('submit', e => { if (e.target.id === 'pform') { e.preventDefault(); authDo('in'); } if (e.target.id === 'gform') { e.preventDefault(); checkType($('#gin').value); } });
+app.addEventListener('submit', e => { if (e.target.id === 'obform') { e.preventDefault(); authDo(wl.mode === 'new' ? 'new' : 'in'); } if (e.target.id === 'gform') { e.preventDefault(); checkType($('#gin').value); } });
 app.addEventListener('change', e => { if (e.target.id === 'pname') { st.name = e.target.value.trim(); st.nameSet = true; save(); } if (e.target.id === 'sfile' && e.target.files[0]) analyse(e.target.files[0]); if (e.target.id === 'ophoto' && e.target.files[0]) ocr(e.target.files[0]); if (e.target.id === 'rlv') { const v = e.target.value, L = S.filter(y => v === 'u' ? y.kind : !y.kind && String(y.lv || 1) === v), nx = L.find(y => !st.done[y.id]) || L[0]; const on = ls.on; ls.on = false; hush(); ls = {id: nx.id, i: 0, on: false}; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } }
   if (e.target.id === 'rpick') { const on = ls.on; ls.on = false; hush(); ls = {id: +e.target.value, i: 0, on: false}; listen(); if (on) { ls.on = true; setTimeout(radio, 300); } } });
 addEventListener('resize', () => { if (location.hash === '#speak') drawChart(); });
