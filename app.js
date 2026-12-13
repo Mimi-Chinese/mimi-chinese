@@ -424,7 +424,7 @@ function listen() {
 // store the app and one level's recorded lines so Listen mode works with no signal (subway, flights)
 async function saveOffline(lv, btn) {
   const L = S.filter(x => lv === 'u' ? x.kind : !x.kind && String(x.lv || 1) === String(lv));
-  const urls = ['./', 'index.html', 'app.js', 'style.css', 'stories.js', 'fsrs.js', 'chars.js', 'audio/index.json', 'manifest.webmanifest', 'icon.svg', 'firebase-config.js', 'convos.js', 'stories.min.js',
+  const urls = ['./', 'index.html', 'app.js', 'style.css', 'stories.js', 'fsrs.js', 'chars.js', 'audio/index.json', 'manifest.webmanifest', 'icon-192.png', 'apple-touch-icon.png', 'firebase-config.js', 'convos.js', 'stories.min.js',
     ...L.flatMap(x => x.s.map((_, i) => `audio/s/${x.id}-${i}.mp3`)).filter(u => AUD.s.has(u.slice(8, -4)))];
   const c = await caches.open('mimi-audio'); let n = 0, fail = 0;
   for (let i = 0; i < urls.length; i += 6) await Promise.all(urls.slice(i, i + 6).map(u => c.add(u).then(() => n++, () => fail++)).concat([Promise.resolve(btn.textContent = `Saving… ${Math.round((i / urls.length) * 100)}%`)]));
