@@ -27912,3 +27912,153 @@
 老师 还 说 ， 安娜 是 她 教 过 的 学生 里 ， 进步 最 大 的 一 个 。 | She also said Anna had improved the most of any student she'd taught.
 安娜 读 了 好 几 遍 ， 心里 非常 感动 。 | Anna read it several times and was deeply moved.
 她 马上 用 中文 回 了 一 封 长 信 ， 谢谢 老师 当年 的 耐心 。 | She immediately wrote back a long letter in Chinese thanking her teacher for her patience back then.
+# 我 的 同学 | My classmate
+@ 1
+这 是 我 的 同学 。 | This is my classmate.
+他 叫 小 东 。 | His name is Xiaodong.
+他 是 北京 人 。 | He is from Beijing.
+他 很 喜欢 看 书 。 | He loves reading.
+我们 是 好 朋友 。 | We're good friends.
+# 喝 什么 ？ | What to drink?
+@ 1
+“ 你 喝 茶 吗 ？ ” | "Do you drink tea?"
+“ 不 喝 ， 谢谢 。 ” | "No, thanks."
+“ 你 喝 水 吗 ？ ” | "Do you drink water?"
+“ 喝 ， 谢谢 ！ ” | "Yes, thanks!"
+“ 给 你 。 ” | "Here you go."
+# 米米 很 老 | Mimi is old
+@ 1
+米米 是 一 只 老 猫 。 | Mimi is an old cat.
+它 十五 岁 了 。 | It's fifteen.
+它 不 喜欢 动 。 | It doesn't like to move.
+它 喜欢 在 床 上 睡觉 。 | It likes to sleep on the bed.
+小月 很 爱 米米 。 | Xiaoyue loves Mimi very much.
+# 我们 去 吃 饭 | Let's go eat
+@ 1
+现在 十二 点 了 。 | It's twelve now.
+我 很 饿 。 | I'm very hungry.
+你 想 吃 什么 ？ | What do you want to eat?
+我 想 吃 面条 。 | I want noodles.
+我们 去 吃 面条 吧 ！ | Let's go eat noodles!
+# 爷爷 的 狗 | Grandpa's dog
+@ 1
+爷爷 有 一 只 狗 。 | Grandpa has a dog.
+狗 很 大 。 | The dog is big.
+它 是 黑色 的 。 | It's black.
+它 每天 和 爷爷 去 外面 。 | It goes out with Grandpa every day.
+爷爷 很 喜欢 它 。 | Grandpa likes it a lot.
+# 看 书 | Reading
+@ 1
+妈妈 喜欢 看 书 。 | Mom likes reading.
+她 每天 晚上 都 看 书 。 | She reads every evening.
+我 也 喜欢 看 书 。 | I like reading too.
+我们 一起 看 书 。 | We read together.
+米米 在 我们 旁边 睡觉 。 | Mimi sleeps beside us.
+# 去 学校 | Going to school
+@ 1
+今天 星期一 。 | Today is Monday.
+我 去 学校 。 | I'm going to school.
+我 坐 车 去 。 | I go by car.
+爸爸 开 车 。 | Dad drives.
+学校 不 远 。 | School isn't far.
+# 买 苹果 | Buying apples
+@ 1
+“ 苹果 多少 钱 ？ ” | "How much are the apples?"
+“ 五 块 钱 。 ” | "Five yuan."
+“ 我 买 三 个 。 ” | "I'll buy three."
+“ 好 ， 十五 块 。 ” | "Okay, fifteen yuan."
+“ 谢谢 ！ ” | "Thanks!"
+# 下雨 | Rain
+@ 1
+今天 下雨 。 | It's raining today.
+我 不 想 去 外面 。 | I don't want to go outside.
+我 在 家 看 电视 。 | I watch TV at home.
+妹妹 在 睡觉 。 | My sister is sleeping.
+米米 也 在 睡觉 。 | Mimi is sleeping too.
+# 晚上 好 | Good evening
+@ 1
+晚上 七 点 ， 爸爸 回家 了 。 | At seven p.m. Dad came home.
+我 说 ： “ 爸爸 好 ！ ” | I say: "Hi, Dad!"
+爸爸 说 ： “ 你 好 ！ 你 吃 饭 了 吗 ？ ” | Dad says: "Hi! Have you eaten?"
+我 说 ： “ 没有 。 我 想 和 你 一起 吃 。 ” | I say: "No. I want to eat with you."
+爸爸 很 高兴 。 | Dad is very happy.
+# 一 个 人 的 菜园 | One person's garden
+@ 5
+李 爷爷 退休 后 ， 在 楼顶 上 开 了 一 个 小 菜园 ， 种 了 西红柿 、 黄瓜 和 很 多 叫 不 出 名字 的 菜 。 | After retiring, Grandpa Li started a little rooftop garden with tomatoes, cucumbers and many vegetables nobody could name.
+一开始 ， 邻居 们 觉得 他 很 奇怪 ， 还 有 人 担心 楼顶 会 坏 。 | At first neighbors thought him odd, and some worried the roof would be damaged.
+可是 第一 年 夏天 ， 菜 长 得 太 好 了 ， 李 爷爷 一个人 吃 不 完 ， 就 给 每 家 都 送 了 一些 。 | But the first summer the vegetables grew so well he couldn't eat them all, so he gave some to every household.
+第二 年 ， 几 个 邻居 主动 来 帮忙 ， 楼顶 的 菜园 变 大 了 一 倍 。 | The second year several neighbors came to help, and the garden doubled in size.
+现在 ， 每 个 周末 ， 楼顶 上 都 很 热闹 ， 老人 们 种 菜 ， 孩子 们 浇水 ， 年轻人 拍照 。 | Now every weekend the rooftop bustles: old folks planting, kids watering, young people taking photos.
+李 爷爷 说 ， 他 种 的 不 只是 菜 ， 还有 一 个 小区 的 感情 。 | Grandpa Li says he's growing not just vegetables but a neighborhood's bonds.
+# 安安 的 新 朋友 | Anan's new friend
+@ 5
+小区 里 搬 来 了 一 个 坐 轮椅 的 男孩 ， 他 很 少 出门 ， 也 没有 朋友 。 | A boy in a wheelchair moved into the neighborhood; he rarely went out and had no friends.
+有 一 天 ， 小月 带 着 安安 散步 ， 男孩 在 窗户 里 看 着 它们 。 | One day as Xiaoyue walked Anan, the boy watched them from his window.
+安安 停 了 下来 ， 一直 看 着 窗户 ， 怎么 拉 都 不 走 。 | Anan stopped and kept staring at the window, refusing to move however she pulled.
+小月 就 敲 了 门 ， 问 男孩 想 不 想 认识 安安 。 | So Xiaoyue knocked and asked if the boy wanted to meet Anan.
+从 那天 起 ， 每天 下午 ， 男孩 都 会 在 楼下 等 安安 ， 安安 会 把 头 放 在 他 的 腿 上 ， 让 他 摸 很 久 。 | From that day, every afternoon the boy waits downstairs for Anan, who rests its head on his lap and lets him pet it a long time.
+男孩 的 妈妈 说 ， 儿子 已经 很 久 没有 笑 得 这么 开心 了 。 | The boy's mother says her son hasn't laughed so happily in a long time.
+# 一 句 话 | One sentence
+@ 5
+大明 小 时候 成绩 很 差 ， 老师 们 都 觉得 他 没有 希望 了 。 | As a child Daming had terrible grades, and his teachers all thought he was hopeless.
+只有 一 位 年轻 的 语文 老师 ， 在 他 的 作文 本 上 写 了 一 句 话 ： “ 你 的 想法 很 特别 ， 继续 写 下去 。 ” | Only one young Chinese teacher wrote a line in his composition book: "Your ideas are unusual; keep writing."
+这 句 话 他 读 了 无数 遍 ， 一直 留 着 那 个 本子 。 | He read the line countless times and kept the notebook.
+后来 ， 他 成 了 一 名 作家 ， 出版 了 好 几 本 书 。 | Later he became a writer and published several books.
+有 一 次 签名 会 上 ， 一 位 头发 白 了 的 女士 排 在 队 里 ， 正是 当年 的 那 位 老师 。 | At a book signing, a white-haired woman stood in line: that very teacher.
+大明 站 起来 ， 深深 地 低 下 头 ， 说 ： “ 是 您 的 一 句 话 ， 让 我 走 到 了 今天 。 ” | Daming stood and bowed his head deeply: "It was your one sentence that brought me here today."
+# 一 次 停电 | A blackout
+@ 5
+夏天 最 热 的 一 天 ， 整 个 小区 突然 停电 了 ， 电梯 也 停 了 。 | On the hottest day of summer, the whole neighborhood suddenly lost power, elevators included.
+住 在 十八 楼 的 张 奶奶 八十 多 岁 了 ， 一个人 在 家 ， 又 热 又 没 水 。 | Granny Zhang, in her eighties, lived alone on the eighteenth floor, hot and without water.
+楼下 的 几 个 年轻人 知道 了 ， 轮流 爬 楼梯 给 她 送 水 、 送 冰 。 | Several young people downstairs heard and took turns climbing the stairs to bring her water and ice.
+有 一 个 小伙子 还 把 自己 家 的 扇子 拿 了 上去 ， 陪 她 聊天 到 晚上 。 | One young man even brought up his own fan and chatted with her until evening.
+第二 天 ， 电 来 了 ， 张 奶奶 做 了 一 大 锅 汤 ， 请 那些 年轻人 来 喝 。 | The next day the power came back, and Granny Zhang made a big pot of soup for them.
+她 说 ： “ 你们 跟 我 的 孙子 一样 。 ” | She said: "You're just like my grandsons."
+# 老 照相馆 | The old photo studio
+@ 5
+小 镇 上 有 一 家 开 了 五十 年 的 照相馆 ， 老板 姓 王 ， 已经 七十 多 岁 了 。 | The town has a photo studio open fifty years, run by Mr. Wang, now over seventy.
+现在 大家 都 用 手机 拍照 ， 来 照相馆 的 人 越来越 少 。 | Now everyone uses phones, and fewer people come to the studio.
+可是 每 年 春节 ， 还是 会 有 很 多 家庭 来 拍 全家福 。 | But every Spring Festival many families still come for family portraits.
+王 老板 有 一 个 习惯 ， 每 张 照片 都 会 留 一 张 ， 放 在 店 里 的 墙 上 。 | Mr. Wang has a habit of keeping a copy of every photo for the shop wall.
+有 的 家庭 ， 墙 上 有 他们 三十 年 的 照片 ： 孩子 长 大 了 ， 父母 老 了 ， 又 有 了 新 的 孩子 。 | For some families, the wall holds thirty years of photos: children growing up, parents aging, new children arriving.
+王 老板 说 ， 这 面 墙 就是 小 镇 的 历史 。 | Mr. Wang says the wall is the town's history.
+# 外婆 的 手 | Grandma's hands
+@ 5
+小 雨 的 外婆 年轻 的 时候 是 做 衣服 的 ， 一辈子 做 了 无数 件 衣服 。 | Xiaoyu's grandma was a tailor when young and made countless clothes in her life.
+现在 外婆 八十 岁 了 ， 手 有点儿 抖 ， 眼睛 也 看 不 清楚 了 。 | Now she's eighty; her hands tremble and her eyes are dim.
+小 雨 结婚 前 ， 外婆 说 要 给 她 做 一 件 衣服 。 | Before Xiaoyu's wedding, Grandma said she'd make her a garment.
+家里 人 都 劝 她 别 做 了 ， 太 累 ， 可是 她 坚持 。 | The family urged her not to, too tiring, but she insisted.
+她 做 了 整整 三 个 月 ， 每天 只 能 做 一 个 小时 。 | She worked a full three months, only an hour a day.
+婚礼 那天 ， 小 雨 穿 着 外婆 做 的 衣服 ， 外婆 看着 她 ， 笑 得 像 个 孩子 。 | On the wedding day Xiaoyu wore Grandma's garment, and Grandma watched her, smiling like a child.
+# 小 白 的 春天 | Xiaobai's spring
+@ 5
+冬天 过去 了 ， 很 多 人 都 没 想到 ， 小 白 还 在 。 | Winter passed, and many hadn't expected Xiaobai would still be here.
+医生 说 ， 这 已经 是 一 个 小 奇迹 了 。 | The vet says it's already a small miracle.
+天气 暖和 以后 ， 小 白 的 精神 好 了 很 多 ， 又 能 在 院子 里 慢慢 地 走 几 圈 了 。 | Once it warmed up, Xiaobai perked up a lot and could slowly walk a few laps in the yard again.
+有 一 天 ， 它 在 花 前面 停 了 很 久 ， 闻 了 又 闻 ， 好像 第一 次 认识 春天 。 | One day it stopped before some flowers a long time, sniffing again and again, as if meeting spring for the first time.
+小月 坐 在 旁边 ， 没有 催 它 。 | Xiaoyue sat nearby and didn't hurry it.
+她 想 ， 能 和 小 白 一起 再 看 一 次 花 开 ， 已经 是 最 好 的 礼物 了 。 | She thought seeing the flowers bloom with Xiaobai once more was already the best gift.
+# 一 个 秘密 的 帮助 | A secret help
+@ 5
+小 东 上 大学 的 时候 ， 家里 很 穷 ， 每 个 学期 都 担心 交 不 起 学费 。 | When Xiaodong was at university, his family was poor, and every term he worried about tuition.
+大学 第二 年 ， 他 突然 收到 一 封 信 ， 说 有 人 匿名 帮 他 交 了 四 年 的 学费 。 | In his second year he suddenly got a letter saying someone had anonymously paid all four years.
+他 问 了 很 多 人 ， 都 不 知道 是 谁 。 | He asked many people; nobody knew who.
+毕业 十 年 后 ， 他 回 学校 参加 活动 ， 才 从 一 位 老 教授 那里 知道 了 真相 。 | Ten years after graduating, at a school event, he learned the truth from an old professor.
+原来 ， 帮 他 的 是 学校 食堂 的 一 位 老 师傅 ， 那 是 他 一辈子 的 积蓄 。 | It was an old cook in the school cafeteria, using his life savings.
+老 师傅 已经 去世 了 ， 小 东 后来 在 学校 设 了 一 个 奖学金 ， 用 的 是 老 师傅 的 名字 。 | The old cook had passed away, and Xiaodong later set up a scholarship at the school in his name.
+# 一 场 雪 的 约定 | A snow promise
+@ 5
+安娜 小 时候 住 在 一 个 从来 不 下雪 的 地方 ， 她 一直 梦想 看 一 次 真正 的 大 雪 。 | Anna grew up somewhere it never snowed and always dreamed of seeing real heavy snow.
+来 中国 的 第一 年 冬天 ， 她 的 中国 朋友 答应 她 ， 一定 带 她 去 东北 看 雪 。 | Her first winter in China, her Chinese friend promised to take her to the northeast to see snow.
+可是 那 年 工作 太 忙 ， 没 去 成 ， 第二 年 ， 朋友 生病 了 ， 也 没 去 成 。 | But that year work was too busy, and the next year her friend fell ill.
+第三 年 冬天 ， 她们 终于 坐 上 了 去 哈尔滨 的 火车 。 | In the third winter they finally boarded a train to Harbin.
+下 火车 的 那 一 刻 ， 雪 正 在 下 ， 安娜 站 在 雪 里 ， 一句话 也 说 不 出来 。 | The moment they stepped off, snow was falling, and Anna stood in it speechless.
+朋友 笑 着 说 ： “ 等 了 三 年 ， 值得 吗 ？ ” 安娜 点 了 点 头 ， 眼泪 和 雪 一起 落 了 下来 。 | Her friend laughed: "Three years of waiting, worth it?" Anna nodded, tears falling with the snow.
+# 一 只 猫 的 告别 | A cat's farewell
+@ 5
+楼下 王 叔叔 家 的 老 猫 去世 了 ， 它 活 了 十八 岁 。 | Uncle Wang's old cat downstairs died at eighteen.
+王 叔叔 很 难过 ， 好 几 天 都 不 想 出门 。 | Uncle Wang was heartbroken and didn't want to go out for days.
+小月 去 看 他 ， 带 去 了 一 本 小 相册 ， 里面 是 这些 年 她 在 医院 给 那 只 猫 拍 的 照片 。 | Xiaoyue visited with a small album of photos she'd taken of the cat at the clinic over the years.
+王 叔叔 一 张 一 张 地 看 ， 看 到 最后 一 张 ， 是 猫 躺 在 他 的 腿 上 睡觉 。 | Uncle Wang looked through them one by one; the last showed the cat asleep on his lap.
+他 说 ： “ 它 跟 了 我 十八 年 ， 比 很 多 人 都 久 。 ” | He said: "It was with me eighteen years, longer than most people."
+回家 以后 ， 小月 抱 着 米米 坐 了 很 久 ， 什么 也 没 说 。 | Back home, Xiaoyue held Mimi for a long time without saying anything.
