@@ -1073,3 +1073,4 @@
 画廊 art gallery
 哈尔滨 Harbin
 队友 teammate
+水饺 boiled dumplings
